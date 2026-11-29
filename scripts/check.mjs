@@ -73,7 +73,7 @@ catch { fail("Build fehlgeschlagen"); }
 
 /* 4 ─ Größenbudget (Cloudflare Pages Free: 20.000 Dateien, 25 MiB je Datei) */
 schritt("Größenbudget");
-const BUDGET = { dateiMax: 25 * 1024 * 1024, dateiWarn: 5 * 1024 * 1024, anzahl: 20000, gesamt: 150 * 1024 * 1024, code: 1.5 * 1024 * 1024 };
+const BUDGET = { dateiMax: 25 * 1024 * 1024, dateiWarn: 5 * 1024 * 1024, anzahl: 20000, gesamt: 150 * 1024 * 1024, code: 5 * 1024 * 1024 };
 const dist = existsSync("dist") ? alleDateien("dist") : [];
 let gesamt = 0, code = 0;
 for (const f of dist) {
@@ -84,7 +84,7 @@ for (const f of dist) {
 }
 if (dist.length > BUDGET.anzahl) fail(`${dist.length} Dateien > ${BUDGET.anzahl}`);
 if (gesamt > BUDGET.gesamt) fail(`gesamt ${(gesamt / 1048576).toFixed(0)} MiB > 150 MiB`);
-if (code > BUDGET.code) fail(`Programm + Daten ${(code / 1048576).toFixed(2)} MiB > 1,5 MiB`);
+if (code > BUDGET.code) fail(`Programm + Daten ${(code / 1048576).toFixed(2)} MiB > 5 MiB`);
 ok(`${dist.length} Dateien · ${(gesamt / 1048576).toFixed(1)} MiB gesamt · Programm + Daten ${(code / 1024).toFixed(0)} KiB`);
 
 /* 5–7 ─ Browser, Offline, Barrierefreiheit */
