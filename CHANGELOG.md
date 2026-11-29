@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-11-29
+- Nachtrag v9.10 aus dem Artifact übernommen (`nachtrag.js`): Brets Decks 8–11 (Tiere, Fundhinweise, Lohn; ohne Kartenpunkt), 1 Bug (Grafik nach 01.002.002 schlechter, mit Workarounds), Patch-Stand 29.11. (weiter 01.002.002). Mini-Nachtrag wegen Größenbudget. Cache-Stand `?v=116`.
+
 ## 2026-11-28
 - Nachtrag v9.9 aus dem Artifact übernommen (`nachtrag.js`, `lage.js`): 8 neue Orte (4 Kokain-Flamingos → 55/125: Key Lento Surfside Dr, Port Gellhorn gelber Bungalow, Washburn Ave, Wohnwagenpark gegenüber La Cascara; Brets Decks 4–7 mit Tieren und Lohn), 3 Tipps (Beutetaschen-Geld-Glitch, Rennen neu starten, Geldautomat mit Haftbombe), 1 Auto-Info (Beschlagnahme im Fahndungsgebiet), Patch-Stand 28.11. (weiter 01.002.002); 4 neue ungefähre Pins. Bewusst kleiner Nachtrag wegen Größenbudget. Cache-Stand `?v=115`.
 
