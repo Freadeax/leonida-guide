@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-11-29
+- Nachtrag v9.11 aus dem Artifact übernommen (`nachtrag.js`, `lage.js`): 12 neue Orte (Brets Decks 12–15, 6 Kokain-Flamingos in Port Gellhorn → 61/125, 2 Zweitexemplare Magazine), 20 Ergänzungen (Waffenfundorte u. a. Midlife Crisis VF5, Russo's 1992, Furry DW-9; WAiNK-Lagen; Flamingo Cottonmouth Lake), 8 Tipps, 1 Glitch, 4 Verpassbares, 1 Auto-, 8 Jagd-Infos; 16 neue ungefähre Pins. `nachtrag.py` ergänzt jetzt auch frühere Nachtrags-Orte. Cache-Stand `?v=117`.
 - Größenbudget „Programm + Daten“ von 1,5 MiB auf 5 MiB angehoben (`scripts/check.mjs`, `CLAUDE.md`), damit tägliche Nachträge wieder vollen Umfang haben.
 - Nachtrag v9.10 aus dem Artifact übernommen (`nachtrag.js`): Brets Decks 8–11 (Tiere, Fundhinweise, Lohn; ohne Kartenpunkt), 1 Bug (Grafik nach 01.002.002 schlechter, mit Workarounds), Patch-Stand 29.11. (weiter 01.002.002). Mini-Nachtrag wegen Größenbudget. Cache-Stand `?v=116`.
 
