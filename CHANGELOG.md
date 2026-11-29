@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-11-29
+- Größenbudget „Programm + Daten“ von 1,5 MiB auf 5 MiB angehoben (`scripts/check.mjs`, `CLAUDE.md`), damit tägliche Nachträge wieder vollen Umfang haben.
 - Nachtrag v9.10 aus dem Artifact übernommen (`nachtrag.js`): Brets Decks 8–11 (Tiere, Fundhinweise, Lohn; ohne Kartenpunkt), 1 Bug (Grafik nach 01.002.002 schlechter, mit Workarounds), Patch-Stand 29.11. (weiter 01.002.002). Mini-Nachtrag wegen Größenbudget. Cache-Stand `?v=116`.
 
 ## 2026-11-28
