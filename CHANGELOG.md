@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-11-30
+- Nachtrag v9.12 aus dem Artifact übernommen (`nachtrag.js`, `lage.js`): 52 neue Orte (33 Kokain-Flamingos → 94/125 Fundstellen, v. a. Vice City, Kelly/Lummox/Leonard County; Magazin Nr. 27 „Law and Litigation in Leonida“ + 15 Zweitexemplare; 2 No-Flusher-Tags; Papa Audacity/DacityCoin), 37 Ergänzungen (15 Waffenfundorte, 5 Kenton-Wracks als Unterwasser-Entdeckung, Brets Decks 5/7–11 mit Gebiet, 9 WAiNK-Lagen, Buchtausch 2), 11 Tipps, 9 Verpassbares, 14 Bugs mit Workarounds, 1 Auto-, 2 Lager-, 7 Jagd-Infos; Patch-Stand unverändert 01.002.002; 58 neue ungefähre Pins. Cache-Stand `?v=118`.
+
 ## 2026-11-29
 - Nachtrag v9.11 aus dem Artifact übernommen (`nachtrag.js`, `lage.js`): 12 neue Orte (Brets Decks 12–15, 6 Kokain-Flamingos in Port Gellhorn → 61/125, 2 Zweitexemplare Magazine), 20 Ergänzungen (Waffenfundorte u. a. Midlife Crisis VF5, Russo's 1992, Furry DW-9; WAiNK-Lagen; Flamingo Cottonmouth Lake), 8 Tipps, 1 Glitch, 4 Verpassbares, 1 Auto-, 8 Jagd-Infos; 16 neue ungefähre Pins. `nachtrag.py` ergänzt jetzt auch frühere Nachtrags-Orte. Cache-Stand `?v=117`.
 - Größenbudget „Programm + Daten“ von 1,5 MiB auf 5 MiB angehoben (`scripts/check.mjs`, `CLAUDE.md`), damit tägliche Nachträge wieder vollen Umfang haben.
