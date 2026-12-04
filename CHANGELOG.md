@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-04
+- Wartungskern v0.2 ins Repository übernommen: Nachtragsinventur, zweisprachige Batch-Prüfung, Vorschau mit lesbarem Diff und SHA-256-Bericht sowie Integrationstests am aktuellen Datenstand. Spieldaten und Kartenkacheln unverändert.
+
 ## 2026-11-30
 - Nachtrag v9.12 aus dem Artifact übernommen (`nachtrag.js`, `lage.js`): 52 neue Orte (33 Kokain-Flamingos → 94/125 Fundstellen, v. a. Vice City, Kelly/Lummox/Leonard County; Magazin Nr. 27 „Law and Litigation in Leonida“ + 15 Zweitexemplare; 2 No-Flusher-Tags; Papa Audacity/DacityCoin), 37 Ergänzungen (15 Waffenfundorte, 5 Kenton-Wracks als Unterwasser-Entdeckung, Brets Decks 5/7–11 mit Gebiet, 9 WAiNK-Lagen, Buchtausch 2), 11 Tipps, 9 Verpassbares, 14 Bugs mit Workarounds, 1 Auto-, 2 Lager-, 7 Jagd-Infos; Patch-Stand unverändert 01.002.002; 58 neue ungefähre Pins. Cache-Stand `?v=118`.
 
