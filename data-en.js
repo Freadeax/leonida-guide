@@ -223,7 +223,7 @@ E.STRANGERS = [["Get Shirley's Rum · Steal the Scooter", "Parrot money (about $
   ["Dunk's Robbery Tips", "–", ""], ["Thrillbillies · Twist Wrist Smash Grab · Mall Rats · The Impaler · Hometown Heroes", "Trophy “The Lone Rider”", ""],
   ["The Last Mile: Passing the Torch · Backseat Pilot · Pete's Deliveries", "counts for Strangers & Freaks", ""], ["Attend Eddie Acosta's Party", "–", "doesn't count for Strangers & Freaks"]];
 E.STRANGERS_INFO = "Trophy “Strangers & Freaks”: complete 8 strands. Kirk, Kyle, Yago and Pilot Pete definitely count; the source doesn't name the other 4.";
-E.HUNDERT = [["Story chapters completed", "Story & tasks", "all required missions"], ["Optional tasks", "Story & tasks", "side tasks, random events (200+)"], ["Gang operations", "Story & tasks", "all required"],
+E.HUNDERT = [["Story chapters completed", "Story & tasks", "all required missions"], ["Optional tasks", "Story & tasks", "side tasks and random events"], ["Gang operations", "Story & tasks", "all required"],
   ["Bank jobs", "Story & tasks", "all required"], ["Payday Loan jobs", "Story & tasks", "all required"], ["Bank vaults", "Story & tasks", "large banks only"], ["Smash 'n' grabs", "Story & tasks", "pawn shops, jewelers"],
   ["Stick-ups (store robberies)", "Story & tasks", ""], ["Narcotics fenced ($)", "Story & tasks", "$"], ["Jewelry fenced ($)", "Story & tasks", "$"], ["Marked bills fenced ($)", "Story & tasks", "$"],
   ["Vehicles fenced ($)", "Story & tasks", "$"], ["Collectible card sets", "Exploration & activities", "480 cards"], ["Cocaine flamingos", "Exploration & activities", ""], ["WAiNK locations", "Exploration & activities", ""],
@@ -233,7 +233,7 @@ E.HUNDERT = [["Story chapters completed", "Story & tasks", "all required mission
   ["Kenton sets", "Exploration & activities", ""], ["Meditations", "Exploration & activities", "10 spots – spots 2–9 once each as Jason and as Lucia"], ["Drone time trials", "Exploration & activities", "all required"],
   ["Stunts", "Exploration & activities", "jumps, under bridges, knife flights, BASE"], ["Challenges", "Exploration & activities", ""], ["Bret's target decks", "Exploration & activities", "all required"],
   ["Vehicles scanned (WAiNK)", "Discovery", ""], ["Weapons found", "Discovery", "53 guns, 9 melee, 4 explosives"], ["Animals studied (binoculars)", "Discovery", ""]];
-E.HUNDERT_INFO = "35 items according to GameTrek (the page itself says 31). You enter the numbers, the app tracks progress.";
+E.HUNDERT_INFO = "35 objectives for 100% completion. You enter the numbers, the app tracks progress.";
 E.ROADMAP = [["1 · Story and whatever comes along (60–80 h)", "All story missions. Along the way scan vehicles, study animals, do optional tasks and store robberies. In chapter 1 accept Lucia's meditation invitation after “Down to Earth”."],
   ["2 · 100% list and challenges (about 100 h)", "First the required categories: 39 gang operations, 22 bank jobs + 8 vaults, 42 shooting range golds, 42 drone races, 15 target decks, 7 Payday Loans. Then collectibles and activities. Nothing is missable for 100% after the story."],
   ["3 · Cleanup (about 10 h)", "Catch Me If You Can, Challenging Tank, Gunslinger, Personal Best, Little Boxes, On the Spot, Actions Speak Louder and remaining story trophies."]];
