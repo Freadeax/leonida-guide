@@ -1,0 +1,27 @@
+{
+  "version": "9.12",
+  "counts": {
+    "orte": 300,
+    "tipps": 159,
+    "glitches": 14,
+    "bugs": 42,
+    "verpassbar": 37,
+    "autos": 33,
+    "lager": 17,
+    "jagd": 40,
+    "patches": 10
+  },
+  "sources": 395,
+  "lage_records": 1294,
+  "findings": [
+    "translation orte: n-kokain-flamingo-port-gellhorn-dach-des-gelben-bu/t",
+    "translation orte: n-kokain-flamingo-wohnwagenpark-gegenuber-la-casca/t",
+    "duplicate candidate glitches: rote scheune speichern und laden schleife",
+    "duplicate candidate glitches: rote scheune speichern und laden schleife",
+    "duplicate candidate glitches: pillen duplizierung bei hamlet ohne laden",
+    "duplicate candidate glitches: rote scheune speichern und laden schleife",
+    "duplicate candidate glitches: ego perspektive inoffiziell",
+    "duplicate candidate glitches: pillen duplizierung bei hamlet ohne laden"
+  ],
+  "scope": "Nachtrag only; external base IDs and sources require full site check"
+}
