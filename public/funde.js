@@ -141,8 +141,8 @@ const N = [
     ["w-s11", "WAiNK-Skulptur", "Monument of Leonidan Supremacy", "SR-73 im Norden von Manifest Canyon, westlich der Hauptstraße, nördlich von Port Gellhorn", "Off SR-73 in northern Manifest Canyon, west of the main road, north of Port Gellhorn", [-5861, 5542], 2],
     ["w-nf1", "No-Flusher-Tag", "No Flusher Tag 1", "Shore Dr, Ocean Beach – am Boden gegenüber „The Buckingham“", "Shore Dr, Ocean Beach – on the ground opposite “The Buckingham”", [1925, 620], 1],
     ["w-nf2", "No-Flusher-Tag", "No Flusher Tag 2", "Shore Dr, Ocean Beach – vor der Bar „The Banana Hole“", "Shore Dr, Ocean Beach – outside “The Banana Hole” bar", [1925, 700], 1]
-  ].map(([id, typ, n, r, ren, p, g]) => ({ id, k: "samm", typ, n, r, p: p || undefined, g, q: "e", src: ["psw"], t: "Mit der WAiNK-App scannen (Steuerkreuz hoch → R1/RB). 100 von 112 Scans für 100 % und Trophäe „You WAiNKer!“.",
-    en: { n, r: ren, t: "Scan with the WAiNK app (D-pad up → R1/RB). 100 of 112 scans for 100% and trophy “You WAiNKer!”." } })),
+  ].map(([id, typ, n, r, ren, p, g]) => ({ id, k: "samm", typ, n, r, p: p || undefined, g, q: "e", src: ["psw", "pp100"], t: "Mit der WAiNK-App scannen (Steuerkreuz hoch → R1/RB). 100 von 108 Scans für 100 % und Trophäe „You WAiNKer!“.",
+    en: { n, r: ren, t: "Scan with the WAiNK app (D-pad up → R1/RB). 100 of 108 scans for 100% and trophy “You WAiNKer!”." } })),
 
   /* ================================================= SAMMELKARTEN (nicht Key Lento) */
   ...[

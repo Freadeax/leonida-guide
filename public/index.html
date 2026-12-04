@@ -866,7 +866,7 @@ RENDER.cheats = () => {
     ${sicht.map(c => `<tr><td><b>${esc(c[1])}</b><div class="hilfe">${esc(c[2])} · ${esc(c[0])}</div></td>
       <td>${c[3] ? `<span class="dpad">${c[3].split(" ").map(a => `<span>${a}</span>`).join("")}</span>` : `<span class="hilfe">noch unbekannt</span>`}</td>
       <td>${esc(c[4])}</td></tr>`).join("")}
-    </tbody></table></div>${quellenHtml(["rb", "mf"])}`;
+    </tbody></table></div>${quellenHtml(["cheatpp", "cheatheat", "cheatvideo", "rb", "mf"])}`;
   const s = $("#ch-suche"); s.oninput = () => { UI.cSuche = s.value; const p = s.selectionStart; RENDER.cheats(); const n = $("#ch-suche"); n.focus(); try { n.setSelectionRange(p, p); } catch (e) {} };
   el.onclick = e => {
     if (e.target.dataset.ck) { UI.cKat = e.target.dataset.ck; RENDER.cheats(); }
@@ -1033,7 +1033,7 @@ RENDER.hundert = () => {
   const fertig = LH.HUNDERT.filter(r => (+z[r[0]] || 0) >= r[3]).length;
   const gruppen = [...new Set(LH.HUNDERT.map(r => r[2]))];
   el.innerHTML = `<h1>100 % Checkliste</h1><p class="unter">${fertig} von ${LH.HUNDERT.length} Punkten erfüllt · Spielstand „${esc(P().name)}“</p>
-    <div class="karte-box hinweis">${esc(LH.HUNDERT_INFO)}${quellenHtml(["gm100"])}</div>
+    <div class="karte-box hinweis">${esc(LH.HUNDERT_INFO)}${quellenHtml(["pp100", "gm100"])}</div>
     ${gruppen.map(g => `<h2>${esc(g)}</h2>` + LH.HUNDERT.filter(r => r[2] === g).map(r => {
       const geld = r[5] === "$", ok = (+z[r[0]] || 0) >= r[3];
       return `<div class="eintrag ${ok ? "fertig" : ""}"><div class="txt"><div class="titel">${esc(r[1])}</div>
