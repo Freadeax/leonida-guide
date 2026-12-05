@@ -18,6 +18,8 @@ Object.assign(LH.QUELLEN, {
   ozc:  { name: "Of Zen and Computing (Geld)", url: "https://www.ofzenandcomputing.com/best-early-money-spots-in-gta-6/" },
   psw:  { name: "Push Square (WAiNK)", url: "https://www.pushsquare.com/guides/gta-6-waink-landmark-locations" },
   psk:  { name: "Push Square (Sammelkarten)", url: "https://www.pushsquare.com/guides/gta-6-collectible-card-locations" },
+  ppSwingers: { name: "PowerPyx (Liberty City Swingers)", url: "https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/" },
+  gcCardSets: { name: "Game Checklists (Sammelkarten)", url: "https://game-checklists.com/gta6/card-sets-checklist/" },
   psm:  { name: "Push Square (Magazine)", url: "https://www.pushsquare.com/guides/gta-6-magazines-books-and-comics-locations" },
   psu:  { name: "Push Square (Unterwasser)", url: "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures" },
   psh:  { name: "Push Square (Basketball)", url: "https://www.pushsquare.com/guides/gta-6-basketball-hoop-locations" },
@@ -146,7 +148,9 @@ const N = [
 
   /* ================================================= SAMMELKARTEN (nicht Key Lento) */
   ...[
-    ["k-ichiro", "Ichiro Yamada (Liberty City Swingers)", "Port VC Terminal, Gulf St, Port Vice City – Lagerraum „Storage“, großer Holztisch", "Port VC Terminal, Gulf St, Port Vice City – “Storage” room, big wooden table", [600, -480], 1, 5, "In Kapitel 5 während „Doggie Bag“: durchs offene Rolltor, an der Wache vorbei, links durch die Türen „Storage“.", "In chapter 5 during “Doggie Bag”: through the open shutter, past the guard, left through the “Storage” doors.", ["psk"]],
+    ["k-ichiro", "Ichiro Yamada (Silber, Liberty City Swingers)", "Port VC Terminal, Gulf St, Port Vice City – Lagerraum „Storage“, großer Holztisch", "Port VC Terminal, Gulf St, Port Vice City – “Storage” room, big wooden table", [600, -480], 1, 5, "In Kapitel 5 während „Doggie Bag“: durchs offene Rolltor, an der Wache vorbei, links durch die Türen „Storage“.", "In chapter 5 during “Doggie Bag”: through the open shutter, past the guard, left through the “Storage” doors.", ["psk", "ppSwingers", "gcCardSets"], "Ichiro Yamada (Silver, Liberty City Swingers)", "m"],
+    ["k-ichiro-bronze", "Ichiro Yamada (Bronze, Liberty City Swingers)", "Vespucci Island, Vice Beach – in einer Garage", "Vespucci Island, Vice Beach – inside a garage", null, undefined, 0, "Die Quellen stimmen beim Gebiet und bei der Garage überein, aber nicht beim genauen Ablageort.", "The sources agree on the area and the garage, but differ on exactly where to look inside.", ["ppSwingers", "gcCardSets"], undefined, "m"],
+    ["k-ichiro-gold", "Ichiro Yamada (Gold, Liberty City Swingers)", "Waning Sands, Leonard County – auf einer Couch in einer Garage", "Waning Sands, Leonard County – on a couch in a garage", null, undefined, 0, "", "", ["ppSwingers", "gcCardSets"], undefined, "m"],
     ["k-jd", "J.D. Wild Card (Backyard Wrestling)", "Kleine Siedlung an der Aminita Road, Grassrivers, kurz südlich von Hamlet", "Small settlement off Aminita Road, Grassrivers, just south of Hamlet", [-2760, -3620], 0, 0, "Neben einem geköpften Krokodil.", "Next to a decapitated crocodile.", ["psk"]],
     ["k-tracy", "Tracy (Delights Dancers)", "Vice-Dale Water Dept, Westbrook Dr, Salton", "Vice-Dale Water Dept, Westbrook Dr, Salton", [-1416, -556], 1, 4, "Während „Power Play“: Leiter aufs Dach des östlichen Gebäudes am Fluss, Wand hoch, durch die offene Tür – im ersten Raum neben einem Klappstuhl.", "During “Power Play”: ladder to the roof of the eastern building by the river, climb the wall, through the open door – first room next to a folding chair.", ["psk"]],
     ["k-malena", "Malena (Jack of Hearts Dancers)", "Aussichtsturm nördlich von Rusty Willis Jr. Hunting Supplies, Forest Mill Rd, Mount Kalaga", "Lookout tower north of Rusty Willis Jr. Hunting Supplies, Forest Mill Rd, Mount Kalaga", [-3080, 7020], 0, 0, "Treppe hoch, im Turm links neben der Tür.", "Climb the stairs, inside the tower left of the door.", ["psk"]],
@@ -155,8 +159,8 @@ const N = [
     ["k-ratster", "The Ratster (The Legends of Ratface)", "Großer Aussichtsturm im Buckskin Swamp", "Large lookout tower in Buckskin Swamp", [-4150, 960], 0, 0, "Oben am Geländer direkt hinter dem Alligator-Maskottchen.", "At the top on the railing right behind the alligator mascot.", ["psk"]],
     ["k-kyle", "Kyle Lewicki (Vice City Narcos)", "Dynamix Fitness, Bayside – hinterer Flur auf einer Bank", "Dynamix Fitness, Bayside – back hallway on a bench", [-320, 980], 1, 0, "", "", ["ppk"]],
     ["k-rightred", "Right Wing, rot (Right Wing: America's Hero)", "Bayside Apartments, Lobby im Erdgeschoss – Tischchen im Raum mit den Poolspielsachen", "Bayside Apartments, ground-floor lobby – small table in the room with the pool toys", [-350, 1020], 1, 0, "", "", ["ppk"]]
-  ].map(([id, n, r, ren, p, g, c, t, ten, src]) => ({ id, k: "samm", typ: "Sammelkarte", n, r, p, g, c: c || undefined, q: "e", src, t: t || undefined,
-    en: { n: n.replace("Right Wing, rot", "Right Wing, red"), r: ren, t: ten || undefined } })),
+  ].map(([id, n, r, ren, p, g, c, t, ten, src, nen, q = "e"]) => ({ id, k: "samm", typ: "Sammelkarte", n, r, p: p || undefined, g, c: c || undefined, q, src, t: t || undefined,
+    en: { n: nen || n.replace("Right Wing, rot", "Right Wing, red"), r: ren, t: ten || undefined } })),
 
   /* ================================================= MAGAZINE, BÜCHER, COMICS */
   ...[
