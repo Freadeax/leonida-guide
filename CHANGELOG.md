@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-05
+- Liberty City Swingers: Ichiro Yamada in Bronze, Silber und Gold getrennt erfasst. Der bestehende Fortschrittsschlüssel für Silber und die Kartenkacheln bleiben unverändert.
+
 ## 2026-12-04
 - v9.13: Alle 35 Ziele der 100-%-Liste abgeglichen, WAiNK auf 108 korrigiert und Rockstar-Update 930.087.001 vom 30.11. zweisprachig ergänzt. 43 zuvor fehlende Cheat-Eingabefolgen ergänzt. Zwei Trophäennamen und den DETONATED-Quellenlink korrigiert.
 - Wartungskern v0.2 ins Repository übernommen: Nachtragsinventur, zweisprachige Batch-Prüfung, Vorschau mit lesbarem Diff und SHA-256-Bericht sowie Integrationstests am aktuellen Datenstand. Spieldaten und Kartenkacheln unverändert.
