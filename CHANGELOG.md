@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-08
+- Die Checkliste verknüpft alle 33 Unterwasserfunde und 15 Jagdaufträge mit bestehenden Fundorten. County-Routen führen zu 125 Flamingos. Hinweise für WAiNK, Waffen und Fahrzeugverkauf ergänzt und den Jagdtext korrigiert. Veröffentlichung prüft Python, Chromium und WebKit.
+
 ## 2026-12-05
 - Liberty City Swingers: Ichiro Yamada in Bronze, Silber und Gold getrennt erfasst. Der bestehende Fortschrittsschlüssel für Silber und die Kartenkacheln bleiben unverändert.
 

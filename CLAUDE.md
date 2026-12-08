@@ -13,7 +13,7 @@ Projektsprache ist Deutsch. Statische Web-App (Karte + Ratgeber zu GTA VI / Leon
 ## 2. Prüfungen
 - `npm run check` läuft vor jedem Merge: Syntax (JS + JSON), Datentests (eindeutige IDs, gültige Koordinaten, Kategorien, Quellen, alle `at`-Verweise, vollständige Kachelpakete, Lizenzhinweis), Build, Größenbudget, Browser (PC, iPad, iPhone, jeweils DE und EN, alle Ansichten ohne JS-Fehler), Offline (Karte lädt nur aus eigenen Dateien) und Barrierefreiheit (Sprache, Viewport, Namen für Bedienelemente, Feldbeschriftungen, Alt-Texte).
 - Größenbudget: je Datei ≤ 25 MiB (Cloudflare-Grenze, Warnung ab 5 MiB), ≤ 20.000 Dateien, gesamt ≤ 150 MiB, Programm + Daten ohne Leaflet und Kacheln ≤ 5 MiB (bis 29.11.2026: 1,5 MiB; angehoben auf Wunsch von Philipp, GitHub Pages liefert gzip aus → ca. 1–1,5 MB Übertragung).
-- Browserprüfungen brauchen Playwright (`npm i -D playwright && npx playwright install chromium`). Ohne Playwright werden sie übersprungen und als Warnung gemeldet – vor einem Merge nicht akzeptabel.
+- Browserprüfungen brauchen Playwright (`npm i -D playwright && npx playwright install chromium`). Fehlendes Playwright bricht die Abnahme ab. Vor dem Merge auch `npm run check:webkit` ausführen. Für beide Browser: `npx playwright install --with-deps chromium webkit`.
 
 ## 3. Bereitstellung: GitHub Pages (ohne GitHub Actions)
 - Live: https://freadeax.github.io/leonida-guide/ (Seite liegt unter einem Unterpfad → nur relative Pfade verwenden).

@@ -195,7 +195,7 @@ E.GLITCHES = [["Red barn: save-and-load loop", "Bag the goods in the red barn ea
   ["Store robbery reset (from Marbles)", "Rob a few stores early on, then reset a mission to refill the stores and repeat. One source only, steps not verified."]];
 E.GLITCH_WARNUNG = "According to games.gg there is no verified money glitch with reproducible steps yet. Glitches can be patched any time. “Money generator” sites are scams.";
 E.ANGELN = ["Catch and release only – fish can't be kept or sold.", "Available right from the start, e.g. at the Key Lento dock.", "Trophy “Baited My Tackle”: beat Cal in a fishing challenge.", "Catching 100 fish unlocks the filter cheat “Fisheye”."];
-E.JAGD_INFO = ["Only hunting earns money: kill and sell animals. The sources don't yet say where or for how much.", "Unlocked through Bret Vogel: mission “Veteran Hunted” (chapter 2, Lummox County, Jason only).",
+E.JAGD_INFO = ["Bret pays Jason for animals on his active hunting order. Their condition at delivery affects the payout.", "Unlocked through Bret Vogel: mission “Veteran Hunted” (chapter 2, Lummox County, Jason only).",
   "Use weak weapons on small animals so the carcass isn't damaged. Engage alligators, bears and boars from range.", "Trophy “Fair Game”: hunt a unique animal for Bret."];
 E.TIERE = [["American alligator", "Wetland"], ["American black bear", "Forest, wetland"], ["American crocodile", "Coastal"], ["American red fox", "Forest"], ["Blue axanthic iguana", "Coastal, urban"],
   ["Box turtle", "Coastal, forest, urban"], ["Cane toad", "Coastal"], ["Eastern cottontail rabbit", "Forest, wetland"], ["Eastern diamondback rattlesnake", "Coastal, forest"],

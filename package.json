@@ -6,8 +6,10 @@
   "type": "module",
   "engines": { "node": ">=22" },
   "scripts": {
+    "inventory": "node tools/site_inventory.mjs",
     "build": "node scripts/build.mjs",
     "check": "node scripts/check.mjs",
+    "check:webkit": "node scripts/check.mjs --webkit",
     "publish": "node scripts/publish.mjs",
     "verify-deploy": "node scripts/verify-deploy.mjs"
   },
