@@ -8,7 +8,9 @@ python tools/maintenance.py inventory --site public
 python tools/maintenance.py plan --site public --batch /pfad/zur/recherche.json
 python tools/stage.py --site public --batch /pfad/zur/recherche.json --output /tmp/leonida-vorschau
 python -m unittest discover -s tests -v
+npm run inventory
 npm run check
+npm run check:webkit
 ```
 
 Statt des Verzeichnisses akzeptieren Inventur, Planung und Staging auch eine
@@ -27,7 +29,9 @@ Belege und DE/EN-Texte. Neue Orte, Koordinaten und Verweise sind noch nicht
 freigegeben. Keine Quellen automatisch als bestätigt behandeln, keine
 fremden Kartendatenbanken kopieren und keine Pins erfinden.
 
-Vor dem Merge: Python-Tests und `npm run check` mit Chromium,
+Die Gesamtinventur liest Basisdaten und Nachträge in der Ladefolge der App. Sie zählt typisierte Einträge, meldet unbekannte Quellen und prüft Verweise der Sammelrouten. Ein Karteneintrag entspricht nicht automatisch einem eigenen Sammlerstück.
+
+Vor dem Merge: Python-Tests sowie Browserprüfungen mit Chromium und WebKit,
 **0 Fehler und 0 Warnungen**. Bei fehlenden Prüfungen bleibt der PR ein
 Entwurf. Veröffentlichungen nur vom geprüften `main` mit `npm run publish`,
 anschließend mit `npm run verify-deploy` verifizieren. Kein Force-Push,

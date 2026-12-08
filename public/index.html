@@ -268,6 +268,7 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
 <script src="i18n-en.js?v=118"></script>
 <script src="nachtrag.js?v=118"></script>
 <script src="lage.js?v=118"></script>
+<script src="sammelziele.js"></script>
 <script>
 "use strict";
 /* =========================================================================
@@ -925,7 +926,7 @@ RENDER.tipps = () => {
 RENDER.jagd = () => {
   $("#s-jagd").innerHTML = `<h1>Jagd & Angeln</h1><p class="unter">Angeln ist Freizeit, Geld bringt nur die Jagd.</p>
     <h2>Angeln</h2><div class="karte-box"><ul style="margin:0;padding-left:18px">${LH.ANGELN.map(t => `<li style="margin:6px 0">${esc(t)}</li>`).join("")}</ul>${quellenHtml(["sh", "at", "tn", "rb"])}</div>
-    <h2>Jagd</h2><div class="karte-box"><ul style="margin:0;padding-left:18px">${LH.JAGD_INFO.map(t => `<li style="margin:6px 0">${esc(t)}</li>`).join("")}</ul>${quellenHtml(["at", "pp", "pd"])}</div>
+    <h2>Jagd</h2><div class="karte-box"><ul style="margin:0;padding-left:18px">${LH.JAGD_INFO.map(t => `<li style="margin:6px 0">${esc(t)}</li>`).join("")}</ul>${quellenHtml(["at", "n82caad", "pd"])}</div>
     <h2>Jagdbare Tiere (${LH.TIERE.length})</h2>
     <div class="tab-scroll"><table><thead><tr><th>Tier</th><th>Lebensraum</th><th>Empfohlene Waffe</th></tr></thead><tbody>
     ${LH.TIERE.map(t => `<tr><td>${esc(t[0])} ${t[3] ? '<span class="badge b-e">selten</span>' : ""}</td><td>${esc(t[1])}</td><td>${esc(t[2])}</td></tr>`).join("")}
@@ -1026,6 +1027,48 @@ RENDER.missionen = () => {
 };
 
 /* ---- 100 % ---- */
+function sammelhilfe(id) {
+  const en = LANG === "en";
+  const ids = LH.SAMMELZIELE[id];
+  if (ids) {
+    const liste = ids.map(ortId => {
+      const o = ORT[ortId];
+      const erledigt = istDone("o:" + ortId);
+      return `<li><button class="btn klein" data-ortdetail="${esc(ortId)}">${erledigt ? "✓ " : ""}${esc(o.n)}</button></li>`;
+    }).join("");
+    return `<details class="karte-box"><summary>${en ? "Locations in guide order" : "Fundorte in Guide-Reihenfolge"} (${ids.length})</summary><ol>${liste}</ol>${quellenHtml([id === "h16" ? "n50ca6d" : "n82caad"])}</details>`;
+  }
+  if (id === "h14") {
+    const regionen = [["Mariana", "mariana", "1–37"], ["Vice-Dale", "vice_dale", "38–76"], ["Kelly", "kelly", "77–95"], ["Leonard", "leonard", "96–108"], ["Lummox", "lummox", "109–125"]];
+    const gruppen = regionen.map(([name, anker, nummer]) => {
+      const [start, ende] = nummer.split("–").map(Number);
+      const eintraege = LH.FLAMINGO_ROUTE.slice(start - 1, ende).map(([ort, id], i) => {
+        const nr = start + i;
+        const url = LH.QUELLEN.cb85bcc.url + "#" + anker + "_county:~:text=" + encodeURIComponent("#" + nr + " –");
+        const detail = id ? ` <button class="btn klein" data-ortdetail="${esc(id)}">${en ? "Guide entry" : "Fundort öffnen"}</button>` : "";
+        return `<li><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(ort)}</a>${detail}</li>`;
+      }).join("");
+      return `<details><summary>${name} County · ${nummer}</summary><ol start="${start}">${eintraege}</ol></details>`;
+    }).join("");
+    return `<details class="karte-box"><summary>${en ? "All 125 locations by county" : "Alle 125 Fundorte nach County"}</summary><p>${en ? "Numbers follow the PowerPyx route. Select a location for the walkthrough." : "Die Nummern folgen der Route von PowerPyx. Tippe auf den Ortsnamen für den Fundhinweis."}</p>${gruppen}</details>`;
+  }
+  if (id === "h15") {
+    const namen = en ? ["Landmarks", "Curiosities", "Sculptures", "Peewees billboards", "No Flusher tags"] : ["Wahrzeichen", "Kuriositäten", "Skulpturen", "Peewees-Plakate", "No-Flusher-Tags"];
+    const gruppen = Object.entries(LH.SCAN_GRUPPEN).map(([slug, ids], i) => {
+      const liste = ids.map(id => `<li><button class="btn klein" data-ortdetail="${esc(id)}">${istDone("o:" + id) ? "✓ " : ""}${esc(ORT[id].n)}</button></li>`).join("");
+      return `<details><summary>${namen[i]} (${ids.length})</summary><ol>${liste}</ol><a href="https://www.powerpyx.com/gta-6-all-${slug}-locations/">PowerPyx</a></details>`;
+    }).join("");
+    return `<details class="karte-box"><summary>${en ? "108 scans by category" : "108 Scans nach Kategorie"}</summary>${gruppen}</details>`;
+  }
+  const texte = {
+    h12: [en ? "Moses accepts tracker-free cars from chapter 2. Pay ’n’ Spray accepts standard trackers from chapter 3. Check Randy’s wish list before selling a requested model." : "Moses nimmt ab Kapitel 2 Autos ohne Tracker. Pay ’n’ Spray nimmt ab Kapitel 3 Standard-Tracker. Schau vor dem Verkauf auf Randys Wunschliste.", "#autos", en ? "Selling vehicles" : "Fahrzeuge verkaufen"],
+    h34: [en ? "Pick up or buy each standard weapon once. Check Progress → Weapons for the models already counted." : "Jede Standardwaffe zählt beim ersten Aufheben oder Kaufen. Bereits gezählte Modelle findest du unter Fortschritt → Waffen.", LH.QUELLEN.pp100.url, "PowerPyx"]
+  };
+  if (!texte[id]) return "";
+  const [text, url, label] = texte[id];
+  return `<p class="hilfe">${esc(text)} <a href="${esc(url)}">${esc(label)}</a></p>`;
+}
+
 RENDER.hundert = () => {
   const el = $("#s-hundert");
   const z = P().zahlen = P().zahlen || {};
@@ -1041,9 +1084,12 @@ RENDER.hundert = () => {
         <div class="fort" style="margin-top:6px;max-width:260px"><i style="width:${Math.round(wert(r) / r[3] * 100)}%;${ok ? "background:var(--gruen)" : ""}"></i></div></div>
         <div class="zeile" style="gap:6px;flex-wrap:nowrap">${geld ? "" : `<button class="btn klein" data-dz="${r[0]}" data-d="-1" aria-label="weniger">−</button>`}
         <input class="feld" data-z="${r[0]}" aria-label="${esc(r[1])}" inputmode="numeric" value="${+z[r[0]] || 0}" style="width:${geld ? 110 : 64}px;min-height:36px;padding:6px 8px;text-align:center">
-        ${geld ? "" : `<button class="btn klein" data-dz="${r[0]}" data-d="1" aria-label="mehr">+</button>`}</div></div>`;
+        ${geld ? "" : `<button class="btn klein" data-dz="${r[0]}" data-d="1" aria-label="mehr">+</button>`}</div></div>${sammelhilfe(r[0])}`;
     }).join("")).join("")}`;
-  el.onclick = e => { const b = e.target.closest("[data-dz]"); if (!b) return; const id = b.dataset.dz; z[id] = Math.max(0, (+z[id] || 0) + +b.dataset.d); speichern(); RENDER.hundert(); };
+  el.onclick = e => {
+    const ort = e.target.closest("[data-ortdetail]");
+    if (ort) return detail(ort.dataset.ortdetail);
+    const b = e.target.closest("[data-dz]"); if (!b) return; const id = b.dataset.dz; z[id] = Math.max(0, (+z[id] || 0) + +b.dataset.d); speichern(); RENDER.hundert(); };
   el.onchange = e => { if (e.target.dataset.z) { z[e.target.dataset.z] = Math.max(0, +String(e.target.value).replace(/\D/g, "") || 0); speichern(); RENDER.hundert(); } };
 };
 

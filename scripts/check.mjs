@@ -13,7 +13,7 @@ const fail = (t) => { fehler.push(t); console.log(`  ✗ ${t}`); };
 const warn = (t) => { warnungen.push(t); console.log(`  ! ${t}`); };
 
 // Reihenfolge wie in index.html (nachtrag.js ergänzt Orte, lage.js setzt die geprüften Positionen)
-const DATEN = ["data.js", "gebiete.js", "funde.js", "community.js", "orte.js", "positionen.js", "data-en.js", "nachtrag.js", "lage.js"];
+const DATEN = ["data.js", "gebiete.js", "funde.js", "community.js", "orte.js", "positionen.js", "data-en.js", "nachtrag.js", "lage.js", "sammelziele.js"];
 const alleDateien = (dir) => readdirSync(dir).flatMap((f) => {
   const p = join(dir, f); return statSync(p).isDirectory() ? alleDateien(p) : [p];
 });
@@ -47,6 +47,19 @@ else {
     if (o.p && (!Array.isArray(o.p) || o.p.length !== 2 || o.p.some((z) => !Number.isFinite(z)))) fail(`Ort ${o.id}: ungültige Koordinaten`);
     if (o.k && LH.KATEGORIEN && !LH.KATEGORIEN.some((k) => k.id === o.k)) fail(`Ort ${o.id}: unbekannte Kategorie ${o.k}`);
     for (const q of o.src || []) if (LH.QUELLEN && !LH.QUELLEN[q]) fail(`Ort ${o.id}: unbekannte Quelle ${q}`);
+  }
+  for (const [ziel, ortIds] of Object.entries(LH.SAMMELZIELE)) {
+    const anzahl = LH.HUNDERT.find(r => r[0] === ziel)?.[4];
+    if (ortIds.length !== anzahl || new Set(ortIds).size !== anzahl) fail(ziel + ": unvollständige Fundortliste");
+    for (const id of ortIds) if (!ids.has(id)) fail(ziel + ": unbekannter Fundort " + id);
+  }
+  if (LH.FLAMINGO_ROUTE.length !== 125) fail("Flamingo-Route: 125 Fundorte erwartet");
+  const scanZiele = Object.values(LH.SCAN_GRUPPEN).flat();
+  if (new Set(scanZiele).size !== 108 || scanZiele.some(id => !ids.has(id))) fail("WAiNK: ungültige Zuordnungen");
+  const zugeordnet = new Set();
+  for (const [region, id] of LH.FLAMINGO_ROUTE) {
+    if (!region || (id && (!ids.has(id) || zugeordnet.has(id)))) fail("Flamingo-Route: ungültiger Eintrag " + region);
+    if (id) zugeordnet.add(id);
   }
   const verweise = [];
   (function lauf(x, pfad) {
@@ -92,8 +105,8 @@ let pw = null;
 try { pw = await import("playwright"); } catch {
   try { const { createRequire } = await import("node:module"); pw = createRequire(import.meta.url)(join(execFileSync("npm", ["root", "-g"]).toString().trim(), "playwright")); } catch {}
 }
-if (!pw) warn("Playwright nicht installiert – Browser-, Offline- und Barrierefreiheitsprüfung übersprungen (npm i -D playwright && npx playwright install chromium)");
-else if (existsSync("dist/index.html")) {
+if (!pw) fail("Playwright nicht installiert – Browser-, Offline- und Barrierefreiheitsprüfung übersprungen (npm i -D playwright && npx playwright install chromium)");
+else {
   const TYP = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json" };
   const server = createServer((req, res) => {
     const pfad = join("dist", decodeURIComponent(req.url.split("?")[0]).replace(/\/$/, "/index.html"));
@@ -101,11 +114,14 @@ else if (existsSync("dist/index.html")) {
     res.writeHead(200, { "content-type": TYP[extname(pfad)] || "application/octet-stream" }); res.end(readFileSync(pfad));
   }).listen(0);
   const URL = `http://127.0.0.1:${server.address().port}/`;
-  const views = [...html.matchAll(/\["(\w+)", "[^"]+", "[^"]*"\]/g)].map((m) => m[1]);
-  const browser = await pw.chromium.launch();
+  const nav = html.match(/const VIEWS = (\[[\s\S]*?\n\]);/);
+  if (!nav) throw new Error("Navigation fehlt");
+  const views = [...nav[1].matchAll(/\["(\w+)", "[^"]+", "[^"]*"\]/g)].map((m) => m[1]);
+  const engine = process.argv.includes("--webkit") ? "webkit" : "chromium";
+  const browser = await pw[engine].launch();
   const geraete = [["PC", { viewport: { width: 1400, height: 900 } }], ["iPad", pw.devices["iPad Pro 11"]], ["iPhone", pw.devices["iPhone 14"]]];
 
-  schritt("Browser");
+  schritt("Browser · " + engine);
   for (const [name, opt] of geraete) for (const lang of ["de", "en"]) {
     const c = await browser.newContext(opt); const p = await c.newPage(); const err = [];
     p.on("pageerror", (e) => err.push(e.message));
@@ -167,4 +183,4 @@ else if (existsSync("dist/index.html")) {
 }
 
 console.log(`\n${fehler.length ? "✗" : "✓"} ${fehler.length} Fehler, ${warnungen.length} Warnungen`);
-process.exit(fehler.length ? 1 : 0);
+process.exit(fehler.length || warnungen.length ? 1 : 0);

@@ -7,11 +7,13 @@ GTA-6-Helfer für Leonida: interaktive Karte (Legende wie im Spiel, Pins, Cluste
 ## Entwicklung
 ```
 npm run build          # public/ → dist/
-npm run check          # alle Prüfungen (vor jedem Merge)
+npm run inventory      # Gesamtbestand, Typen, Routen und Verweise als JSON
+npm run check          # Chromium und Datenprüfungen
+npm run check:webkit   # dieselben Geräteprofile in WebKit
 npm run publish        # main prüfen, bauen und nach gh-pages veröffentlichen
 npm run verify-deploy  # Live-Build-ID mit main vergleichen
 ```
-Node 22. Keine Abhängigkeiten zur Laufzeit; Playwright nur lokal für die Browserprüfungen.
+Node 22. Keine Abhängigkeiten zur Laufzeit; Playwright lokal für die Browserprüfungen (Chromium und WebKit). Installation mit `npm install --no-save playwright` und `npx playwright install --with-deps chromium webkit`.
 
 ## Bereitstellung (GitHub Pages, ohne Actions)
 - GitHub Pages liefert den Zweig **`gh-pages`** aus. Einmalig: *Settings → Pages → Source: Deploy from a branch → `gh-pages` / (root)*.
