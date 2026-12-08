@@ -471,7 +471,7 @@ LH.ANGELN = [
   "100 Fische fangen schaltet den Filter-Cheat „Fisheye“ frei."
 ];
 LH.JAGD_INFO = [
-  "Geld bringt nur die Jagd: Tiere erlegen und verkaufen. Wo und für wie viel, nennen die Quellen noch nicht.",
+  "Bret bezahlt Jason für die Tiere seines aktiven Jagdauftrags. Der Zustand bei der Ablieferung beeinflusst den Erlös.",
   "Freischaltung über Bret Vogel: Mission „Veteran Hunted“ (Kapitel 2, Lummox County, nur als Jason).",
   "Kleine Tiere mit schwachen Waffen jagen, damit der Kadaver nicht beschädigt wird. Alligatoren, Bären und Wildschweine aus Distanz.",
   "Trophäe „Fair Game“: ein einzigartiges Tier für Bret jagen."
