@@ -79,5 +79,34 @@ export async function checkGuide(page,url) {
   assert.equal(await page.locator("div[data-report]:not([hidden])").count(),0);
   await click("#report-reset");
   assert.equal(await page.locator("[data-report]:not([hidden])").count(),82);
+  await page.evaluate(()=>gehe("autos"));await view("autos");
+  for(const [k,v] of Object.entries({price:20000,cost:3000,damage:10,bonus:400,repair:150,minutes:20})){
+    await page.fill('#biz-cars [data-biz="'+k+'"]',String(v));
+  }
+  assert.equal(await page.evaluate(()=>Business.calc(P().business).net),15250);
+  await click("#biz-cars [data-sold]");
+  await page.reload();await view("autos");
+  assert.equal(await page.evaluate(()=>P().business.sold.length),1);
+  await page.evaluate(()=>detail("pns-12"));await wait(".atlas-frame canvas");
+  await click("#atlas-zoom");
+  assert.equal(await page.getAttribute(".atlas-frame canvas","data-zoom"),"3");
+  await click('[data-a="zu"]');
+  await page.evaluate(()=>{S.einst.strict=true;S.einst.kapitel=1;S.einst.spoiler=false;detail("moses");});
+  await wait("#reveal-pin");assert.equal(await page.locator("#blatt canvas").count(),0);
+  await click("#reveal-pin");await wait("#bookmark");await click('[data-a="zu"]');
+  assert.equal(await page.evaluate(()=>[...Object.values(LH.SAMMELZIELE).flat(),...Object.values(LH.SCAN_GRUPPEN).flat()].every(id=>LeonidaXY.valid(ORT[id].p))),true);
+  await page.evaluate(()=>{S.einst.strict=false;gehe("tour");});await view("tour");
+  await page.selectOption('[data-road="mode"]',"air");await wait("#road-report strong");
+  await page.evaluate(()=>gehe("start"));await view("start");
+  await click('[data-ask="Flamingo #12"]');await view("suche");
+  assert.equal(await page.locator("#guide-hits [data-hit]").count(),1);
+  await click("#guide-hits [data-hit]");await wait("#blatt .field-help");
+  assert.equal(await page.evaluate(()=>ORT[detailId].field.nr),12);
+  await click('[data-a="zu"]');
+  assert.equal(await page.evaluate(()=>Object.keys(migriere({mv:2,done:{"flamingo:2":1}}).done)[0]),"o:pp-fl-2");
+  await page.evaluate(()=>{S.einst.kapitel=3;gehe("autos");});await view("autos");
+  await click("#biz-cars [data-unlock]");await view("missionen");
+  await wait('[data-buyer="Randy"]');
+  await click('[data-buyer="Randy"]');await view("autos");
   await page.evaluate(()=>{localStorage.removeItem("leonida-helper-v3");});
 }

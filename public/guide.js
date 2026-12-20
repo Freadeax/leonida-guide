@@ -128,12 +128,14 @@ RENDER.start=()=>{
   $("#s-start").innerHTML=`<div class="panorama">${art}<div class="mission-lead"><small>${m?say("Nächste Mission","Next mission"):say("Alle Pflichtmissionen","All required missions")}</small>
     <h1>${esc(title)}</h1>
     <button class="primary" data-resume>${say("Missionen öffnen","Open missions")}${glyph("arrow")}</button></div></div>
+    ${Atlas.dashboard()}
     ${heading(say("Dein Spielstand","Your save"),"bilanz")}${metricCards()}
     ${heading(say("Schnellzugriff","Quick access"),"mehr")}
-    <div class="quick">${[["karte",say("Orte und Koordinaten","Locations and coordinates")],["tour",next?.n||say("Orte vormerken","Save locations")],["codes",say("Zugänge finden","Find access codes")],["tipps",say("Bugs und Lösungen","Bugs and fixes")]].map(([v,h])=>`<a href="#${v}">${glyph(v)}<span><b>${nameOf(v)}</b><small>${esc(h)}</small></span>${glyph("arrow")}</a>`).join("")}</div>
+    <div class="quick">${[["karte",say("Orte und Koordinaten","Locations and coordinates")],["tour",(Atlas.canSee(next)&&next?.n)||say("Orte vormerken","Save locations")],["codes",say("Zugänge finden","Find access codes")],["tipps",say("Bugs und Lösungen","Bugs and fixes")]].map(([v,h])=>`<a href="#${v}">${glyph(v)}<span><b>${nameOf(v)}</b><small>${esc(h)}</small></span>${glyph("arrow")}</a>`).join("")}</div>
     ${heading(say("Zuletzt ergänzt","Latest additions"),"neu")}
     <a class="news-line" href="#neu"><b>${esc(LH.STAND)}</b> ${esc(LH.NEU_LOG[0].punkte.join(" · "))}</a>`;
-  $("[data-resume]").onclick=()=>m?visitMission(m):gehe("missionen");
+  Atlas.home();
+  $("[data-resume]").onclick=()=>m&&canReveal(m)?visitMission(m):gehe("missionen");
 };
 RENDER.mehr=()=>{
   $("#s-mehr").innerHTML=`<div class="kopf-zeile"><h1>${say("Alle Bereiche","All sections")}</h1>${sprachSchalter()}</div>`+groups.map(([label,ids])=>`<h2>${label}</h2><div class="quick">${ids.map(id=>`<a href="#${id}">${glyph(id)}<b>${nameOf(id)}</b>${glyph("arrow")}</a>`).join("")}</div>`).join("");
@@ -156,7 +158,7 @@ RENDER.bilanz=()=>{
       Object.assign(UI,{mSuche:"",mNurTipps:false,mNurOffen:false,mOffen:k});
       jump("missionen",'[data-mk="'+k+'"]');
     }else if(b.dataset.type){
-      Object.assign(UI,{fKat:b.dataset.type,fTyp:null,fStadt:"",fSuche:"",fOffen:false,fSaved:false,fLinked:false});
+      Object.assign(UI,{fKat:b.dataset.type,fTyp:null,fStadt:"",fSuche:"",fOffen:false,fSaved:false,fLinked:false,fPhotos:false});
       $("#v-fundorte").scrollTop=0;gehe("fundorte");
     }
   };
@@ -208,7 +210,7 @@ function drawTour(){
   Roads.paint(group,points,bounds);
 }
 function locationRow(o){
-  return `<button class="result-name" data-place="${esc(o.id)}"><b>${esc(o.n)}</b><small>${esc([o.stadt||o.r,o.p?(o.g<2?"≈ ":"")+LeonidaXY.cell(o.p):o.typ].filter(Boolean).join(" · "))}</small></button>`;
+  return `<button class="result-name" data-place="${esc(o.id)}"><b>${Atlas.canSee(o)?esc(o.n):say("Verdeckter Ort","Hidden place")}</b><small>${esc([o.stadt||o.r,o.p?(o.g<2?"≈ ":"")+LeonidaXY.cell(o.p):o.typ].filter(Boolean).join(" · "))}</small></button>`;
 }
 RENDER.tour=()=>{
   const ids=tourIds(),places=ids.map(ortById),el=$("#s-tour");
@@ -218,9 +220,9 @@ RENDER.tour=()=>{
   el.innerHTML=`<h1>${nameOf("tour")}</h1><p class="unter">${places.length?`${done} / ${ids.length} ${say("gefunden","found")}`:say("Merke dir Orte über „Zur Tour“ in der Suche oder im Ortsdetail.","Use Add to tour in search or location details to save stops.")}</p>
     <div class="aktionen"><a class="primary" href="#suche">+ ${say("Ort hinzufügen","Add stop")}</a>
     ${coords.some(Boolean)?`<button class="btn" data-draw>${say("Tour auf Karte","Map tour")}</button>`:""}
-    ${places.some(o=>point(o)&&!istDone("o:"+o.id))?`<button class="btn" data-next-stop>${say("Nächster Kartenpunkt","Next map pin")}</button>`:""}</div>
+    ${places.some(o=>Atlas.canSee(o)&&point(o)&&!istDone("o:"+o.id))?`<button class="btn" data-next-stop>${say("Nächster Kartenpunkt","Next map pin")}</button>`:""}</div>
     ${Roads.panel()}
-    <ol class="stops">${places.map((o,i)=>`<li data-stop="${i}"><input type="checkbox" class="haken" aria-label="${esc(o.n)}" ${istDone("o:"+o.id)?"checked":""}>${locationRow(o)}
+    <ol class="stops">${places.map((o,i)=>`<li data-stop="${i}"><input type="checkbox" class="haken" aria-label="${Atlas.canSee(o)?esc(o.n):say("Verdeckter Ort","Hidden place")}" ${istDone("o:"+o.id)?"checked":""}>${locationRow(o)}
     <div>${[["karte",say("Karte","Map"),!point(o)],["up",say("Nach oben","Up"),i===0],["down",say("Nach unten","Down"),i===places.length-1],["close",say("Entfernen","Remove"),false]].map(([key,title,off])=>`<button class="square" title="${title}" aria-label="${title}" data-shift="${key}" ${off?"disabled":""}>${glyph(key)}</button>`).join("")}</div></li>`).join("")}</ol>
     <label for="tour-note"><b>${say("Notiz zum Spielstand","Save notes")}</b></label><textarea class="feld" id="tour-note" maxlength="8000">${esc(P().notiz||"")}</textarea>
     <small role="status" id="saved-note">${say("Automatisch in diesem Browser gespeichert.","Autosaved in this browser.")}</small>`;
@@ -235,7 +237,7 @@ RENDER.tour=()=>{
   };
   el.onclick=e=>{
     if(e.target.closest("[data-draw]")){KARTE.showTour=true;return gehe("karte");}
-    if(e.target.closest("[data-next-stop]"))return zeigeAufKarte(places.find(o=>point(o)&&!istDone("o:"+o.id)).id);
+    if(e.target.closest("[data-next-stop]"))return zeigeAufKarte(places.find(o=>Atlas.canSee(o)&&point(o)&&!istDone("o:"+o.id)).id);
     const b=e.target.closest("[data-shift]");if(!b)return;
     const i=+b.closest("li").dataset.stop,act=b.dataset.shift;
     if(act==="karte")return zeigeAufKarte(ids[i]);
@@ -254,7 +256,7 @@ document.addEventListener("click",e=>{
   if($("#v-tour").classList.contains("on"))RENDER.tour();
 });
 const fold=s=>String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss");
-const tabs=["fundorte","missionen","codes","cheats","tipps","neu","autos","jagd","hundert","trophaeen"];
+const tabs=["fundorte","missionen","codes","cheats","tipps","neu","autos","geld","jagd","hundert","trophaeen"];
 let query="",category="";
 RENDER.suche=()=>{
   const root=$("#s-suche");
@@ -264,10 +266,16 @@ RENDER.suche=()=>{
     <div id="result-count" class="unter" role="status"></div><div id="guide-hits"></div>`;
   const rows=[];
   const add=(type,title,subtitle,run,extra="",place=null)=>rows.push({type,title,subtitle,run,place,head:fold(title),text:fold([title,subtitle,extra].join(" "))});
-  for(const o of alleOrte())add("fundorte",o.n,o.r,()=>detail(o.id),[o.stadt,o.typ,o.waffen,o.codes,o.t,P().placeNotes?.[o.id]].join(" "),o);
+  for(const o of alleOrte().filter(Atlas.canSee))add("fundorte",o.n,o.r,()=>detail(o.id),[o.stadt,o.typ,o.waffen,o.codes,o.t,P().placeNotes?.[o.id]].join(" "),o);
   for(const m of LH.MISSIONEN.filter(canReveal))add("missionen",m.n,TX(LH.KAPITEL_NAMEN)[m.kap],()=>visitMission(m),m.alt);
+  LH.GELD.forEach((g,i)=>{if(!S.einst.strict||canReveal(g))add("geld",g.n,g.w,()=>jump("geld",'[data-method="'+i+'"]'),g.risiko);});
+  if(!S.einst.strict||S.einst.spoiler||S.einst.kapitel>=3){
+    for(const [id,n] of LH.REQUEST_CARS)add("autos",n,say("Wunschliste · Standort und Budget","Wishlist · location and budget"),()=>{
+      const b=Business.clean(P().business);b.car=id;b.channel="Randy";P().business=b;speichern();jump("autos","#biz-cars");
+    },"Randy");
+  }
   const code=(n,w,c)=>add("codes",n,[w,c].join(" · "),()=>{UI.codeSuche=String(c);jump("codes","#c-suche");});
-  LH.ORTE.forEach(o=>o.codes?.forEach(([w,c])=>code(o.n,w,c)));
+  LH.ORTE.filter(Atlas.canSee).forEach(o=>o.codes?.forEach(([w,c])=>code(o.n,w,c)));
   LH.CODES_EXTRA.forEach(o=>code(o.n,o.w,o.c));
   LH.CHEATS.forEach(c=>add("cheats",c[1],c[2],()=>{Object.assign(UI,{cSuche:c[1],cNurCode:false,cKat:"Alle"});jump("cheats","#ch-suche");},c.join(" ")));
   const report=(n,t)=>add("tipps",n,t,()=>jump("tipps","#tip-filter",n));
@@ -288,7 +296,7 @@ RENDER.suche=()=>{
       const on=category===chip.dataset.scope;chip.classList.toggle("on",on);chip.setAttribute("aria-pressed",String(on));
     }
     const active=q||category;
-    hits=active?rows.filter(r=>(!category||category===r.type)&&terms.every(w=>r.text.includes(w))):[];
+    hits=active?rows.filter(r=>(!category||category===r.type)&&terms.every(w=>/^#\d+$/.test(w)?r.text.split(/\s+/).includes(w):r.text.includes(w))):[];
     if(q){ const rank=r=>r.head===q?4:r.head.startsWith(q)?3:r.head.includes(q)?2:terms.every(w=>r.head.includes(w))?1:0; hits.sort((a,b)=>rank(b)-rank(a)); }
     if(xy?.p && (!category||category==="fundorte"))hits.unshift({type:"karte",title:LeonidaXY.label(xy.p),subtitle:nameOf("karte"),run:()=>{KARTE.pendingXY=xy;gehe("karte");}});
     $("#result-count").textContent=active?hits.length+" "+say("Treffer","matches"):say("Häufig gesucht","Popular searches");

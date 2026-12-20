@@ -16,7 +16,7 @@ const fail = (t) => { fehler.push(t); console.log(`  ✗ ${t}`); };
 const warn = (t) => { warnungen.push(t); console.log(`  ! ${t}`); };
 
 // Reihenfolge wie in index.html (nachtrag.js ergänzt Orte, lage.js setzt die geprüften Positionen)
-const DATEN = ["data.js", "gebiete.js", "funde.js", "community.js", "orte.js", "positionen.js", "data-en.js", "nachtrag.js", "lage.js", "sammelziele.js", "dezember.js"];
+const DATEN = ["data.js", "gebiete.js", "funde.js", "community.js", "orte.js", "positionen.js", "data-en.js", "nachtrag.js", "lage.js", "sammelziele.js", "dezember.js","atlas-data.js","field-notes.js"];
 const alleDateien = (dir) => readdirSync(dir).flatMap((f) => {
   const p = join(dir, f); return statSync(p).isDirectory() ? alleDateien(p) : [p];
 });
@@ -64,6 +64,9 @@ else {
     if (!region || (id && (!ids.has(id) || zugeordnet.has(id)))) fail("Flamingo-Route: ungültiger Eintrag " + region);
     if (id) zugeordnet.add(id);
   }
+  if(zugeordnet.size!==125||LH.FLAMINGO_ROUTE.some(([,id],i)=>ids.get(id)?.field?.nr!==i+1||!ids.get(id)?.p))fail("Flamingo-Suchgebiete fehlen");
+  if([...scanZiele,...Object.values(LH.SAMMELZIELE).flat()].some(id=>!ids.get(id)?.p))fail("Sammelposition fehlt");
+  if(new Set(LH.REQUEST_CARS.map(c=>c[0])).size!==19)fail("Fahrzeugliste prüfen");
   const verweise = [];
   (function lauf(x, pfad) {
     if (Array.isArray(x)) x.forEach((v, i) => lauf(v, `${pfad}[${i}]`));
