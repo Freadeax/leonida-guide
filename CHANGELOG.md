@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-20
+- Patch vom 8. Dezember, Verbrecherprofil, Glitch-Status, Quellen und Suche ergänzt. Englische Doppelungen und Import ungültiger Spielstände korrigiert. Browserprüfungen erweitert.
+
 ## 2026-12-08
 - Die Checkliste verknüpft alle 33 Unterwasserfunde und 15 Jagdaufträge mit bestehenden Fundorten. County-Routen führen zu 125 Flamingos. Hinweise für WAiNK, Waffen und Fahrzeugverkauf ergänzt und den Jagdtext korrigiert. Veröffentlichung prüft Python, Chromium und WebKit.
 
