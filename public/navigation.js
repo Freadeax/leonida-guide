@@ -6,7 +6,7 @@ const Roads=(()=>{
   const time=s=>s<60?Math.round(s)+" s":Math.round(s/60)+" min";
   const credit='<a target="_blank" rel="noopener" href="https://github.com/rolux/gtageolib">gtadb.org and all contributors</a> · <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>';
   const settings=()=>S.einst.routing||{};
-  const selected=()=>tourIds().map(ortById).filter(o=>!settings().remaining||!istDone("o:"+o.id));
+  const selected=()=>tourIds().map(ortById).filter(o=>Atlas.canSee(o)&&(!settings().remaining||!istDone("o:"+o.id)));
   const anchor=o=>o.p?o:ORT[o.at];
   const options=()=>({...settings(),short:settings().mode==="short"});
   function request(stops,opt){
@@ -16,7 +16,7 @@ const Roads=(()=>{
     cache=new Promise(resolve=>{
       try{
         if(!worker){
-          worker=new Worker("road-worker.js?v=20261220b");
+          worker=new Worker("road-worker.js?v=20261220c");
           worker.onmessage=({data})=>{
             if(data.result.error)cacheKey=null;
             jobs.get(data.id)?.(data.result);jobs.delete(data.id);
@@ -50,24 +50,25 @@ const Roads=(()=>{
   }
   function total(r){
     const valid=r.legs.filter(x=>!x.error);
-    if(!valid.length)return T("Keine Straßenverbindung","No road connection");
+    if(!valid.length)return T("Keine Verbindung","No connection");
     return (valid.length<r.legs.length?T("Teilstrecke · ","Partial · "):"")+fmt(valid.reduce((s,l)=>s+l.meters,0))+" · ≈ "+time(valid.reduce((s,l)=>s+l.seconds,0));
   }
   function breakdown(r,os){
+    const terrain=["boat","air"].includes(settings().mode);
     return r.legs.map((l,i)=>{
       const a=os[i],b=os[i+1];
       const caption=`${i+1} → ${i+2} · ${esc(b.n)}`;
       if(l.error){
-        const reason=!anchor(a)?.p||!anchor(b)?.p?T("Position fehlt","Missing position"):l.error==="access"?
+        const reason=l.error==="limit"?T("Suchgrenze erreicht. Zwischenstopp setzen.","Search limit reached. Add a stop."):terrain?T("Keine durchgehende Verbindung. Position oder Wasserzugang (220 m) prüfen.","No connection. Check coordinates or water access (220 m)."):!anchor(a)?.p||!anchor(b)?.p?T("Position fehlt","Missing position"):l.error==="access"?
           T("Kein passender Straßenzugang innerhalb von 180 m. Prüfe Wasserlage oder Filter.","No suitable road access within 180 m. Check water or filters."):
           T("Netze getrennt oder Fahrtrichtung blockiert. Filter prüfen.","Disconnected network or direction blocked. Check filters.");
         return `<div class="road-error">${caption}<br>${reason}</div>`;
       }
       return `<details class="fold"><summary><span>${caption}<small>${fmt(l.meters)} · ≈ ${time(l.seconds)}</small></span></summary>
         <p>${esc(a.n)} → ${esc(b.n)}</p>
-        <p class="hilfe">${T("Abstand zur Straße an Start und Ziel","Start and end offsets")} · ${fmt(r.stops[i].gap)} / ${fmt(r.stops[i+1].gap)}</p>
+        <p class="hilfe">${T("Abstand zum Netz an Start und Ziel","Start and end offsets")} · ${fmt(r.stops[i].gap)} / ${fmt(r.stops[i+1].gap)}</p>
         ${l.warnings.length?`<p class="road-caution">${l.warnings.map(w=>w==="private"?T("Privatzufahrt","Private access"):T("Unbefestigter Weg","Dirt road")).join(" · ")}</p>`:""}
-        ${steps(l,i)||T("Gleicher Straßenpunkt","Same road point")}</details>`;
+        ${steps(l,i)||(terrain?T("Verlauf auf Karte prüfen","Check path on map"):T("Gleicher Straßenpunkt","Same road point"))}</details>`;
     }).join("");
   }
   function panel(){
@@ -76,11 +77,12 @@ const Roads=(()=>{
     return `<section class="road-card" data-noi18n>
       <div class="road-head"><b>${T("Routenplaner","Route planner")}</b>
       <select class="feld" data-road="mode" aria-label="${T("Berechnung","Mode")}">
-        ${[["fast",T("Schnellste Fahrt","Fastest drive")],["short",T("Kürzeste Strecke","Shortest drive")],["direct",T("Luftlinie","Straight line")]].map(([k,v])=>`<option value="${k}" ${opt.mode===k?"selected":""}>${v}</option>`).join("")}
+        ${[["fast",T("Schnellste Fahrt","Fastest drive")],["short",T("Kürzeste Strecke","Shortest drive")],["walk",T("Zu Fuß","Walk")],["cycle",T("Fahrrad","Bicycle")],["boat",T("Boot · Wasserraster","Boat · water grid")],["air",T("Helikopter · Direktflug","Helicopter · direct")],["direct",T("Luftlinie","Straight line")]].map(([k,v])=>`<option value="${k}" ${opt.mode===k?"selected":""}>${v}</option>`).join("")}
       </select></div>
-      <div class="road-choices">${toggle("remaining","Nur offene Stopps","Unfinished only")}${opt.mode==="direct"?"":toggle("noHighway","Ohne Schnellstraßen","No highways")+toggle("paved","Ohne Feldwege","No dirt roads")+toggle("publicOnly","Ohne Privatwege","No private roads")}</div>
+      <div class="road-choices">${toggle("remaining","Nur offene Stopps","Unfinished only")}${["direct","boat","air"].includes(opt.mode)?"":(["walk","cycle"].includes(opt.mode)?"":toggle("noHighway","Ohne Schnellstraßen","No highways"))+toggle("paved","Ohne Feldwege","No dirt roads")+toggle("publicOnly","Ohne Privatwege","No private roads")}</div>
+      <small>${({walk:T("5 km/h auf Straßen in beide Richtungen. Keine Gehwegdaten.","5 km/h on roads in both directions. No sidewalk data."),cycle:T("18 km/h, auf Feldwegen 10,8. Keine Schnellstraßen. Radwege fehlen.","18 km/h, dirt 10.8. No highways. Bike paths omitted."),boat:T("43,2 km/h auf 10-m-Wasserraster. Brücken, Wassertiefe und Hindernisse vor Ort prüfen.","43.2 km/h on a 10 m water grid. Check bridges, depth and obstacles."),air:T("162 km/h Luftlinie. Höhe, Landeplätze und Hindernisse ungeprüft.","162 km/h straight line. Terrain, landing and obstacles unchecked.")})[opt.mode]||""}</small>
       <div id="road-report" aria-live="polite"></div>
-      <div class="aktionen">${n>=4&&n<=25&&!opt.remaining&&opt.mode!=="direct"?`<button class="btn klein" id="road-opt">${T("Zwischenstopps optimieren","Optimize intermediate stops")}</button>`:""}
+      <div class="aktionen">${n>=4&&n<=25&&!opt.remaining&&!["direct","air","boat"].includes(opt.mode)&&n===tourIds().length?`<button class="btn klein" id="road-opt">${T("Zwischenstopps optimieren","Optimize intermediate stops")}</button>`:""}
       ${tourIds().length>1?`<button class="btn klein" id="road-reverse">${T("Reihenfolge umkehren","Reverse stops")}</button>`:""}
       <button class="btn klein" id="road-pick">${T("Auf Karte wählen","Pick on map")}</button></div>
       <div id="road-preview"></div>
@@ -118,7 +120,7 @@ const Roads=(()=>{
       if(!box.isConnected)return;
       if(r.error){box.textContent=failure();return;}
       box.innerHTML=`<strong>${total(r)}</strong>
-        <small>${T("Modellzeit ohne Verkehr und Zuwege. Abbiegehinweise aus dem Straßenverlauf.","Model time excludes traffic and access gaps. Directions inferred from road geometry.")}</small>
+        <small>${T("Modellzeit ohne Verkehr und Zuwege.","Model time excludes traffic and access gaps.")}</small>
         ${os.some(o=>!o.eigen&&anchor(o)?.g<2)?`<div class="road-caution">${T("Enthält ungefähre Kartenpositionen.","Includes approximate positions.")}</div>`:""}
         ${breakdown(r,os)}`;
       box.onclick=e=>{
@@ -143,12 +145,12 @@ const Roads=(()=>{
       host.open=false;map.setView(ll(...p),Math.max(5,map.getZoom()),{animate:false});zielSetzen(...p);
     };
     host.innerHTML=`<summary>${total(r)}</summary><div><button class="btn klein" id="road-fit">${T("Gesamtroute","Fit route")}</button>
-      ${breakdown(r,os)}<small>${T("Gestrichelt = Abstand zum Straßennetz, kein geprüfter Fußweg.","Dashed = road offset, not a verified footpath.")} · ${credit}</small></div>`;
+      ${breakdown(r,os)}<small>${T("Gestrichelt = Abstand zum Netz, kein geprüfter Fußweg.","Dashed = access gap, not a verified footpath.")} · ${credit}</small></div>`;
     r.legs.forEach(l=>{
       if(l.error||l.line.length<2)return;
       const coords=l.line.map(p=>ll(...p));
       const layer=L.polyline(coords,{interactive:false,weight:9,color:"#211936",opacity:.88}).addTo(group);
-      L.polyline(coords,{interactive:false,weight:5,color:"#ff579d",opacity:1}).addTo(group);
+      L.polyline(coords,{interactive:false,weight:5,color:opt.mode==="boat"?"#49e9ff":opt.mode==="air"?"#ffc669":"#ff579d",opacity:1}).addTo(group);
       bounds.push(layer.getBounds().getNorthEast(),layer.getBounds().getSouthWest());
     });
     r.stops.forEach((s,i)=>{

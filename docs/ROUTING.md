@@ -38,7 +38,7 @@ Die Filter „Sammelziele“ und „Mit Sammelziel verknüpft“ lesen IDs aus S
 
 - 65.483 Knoten und 72.902 Abschnitte. Koordinaten in Dezimetern gespeichert. X nach Osten, Y nach Norden und Z nach oben. Der Browser lädt etwa 3,1 MB erst bei Bedarf.
 - Nur gemeinsame Knoten verbinden Straßen. Fahrspuren bestimmen erlaubte Richtungen. Wasser-, Bahn-, Fahrrad- und Flugfeldverbindungen sowie gesperrte Klassen werden ausgefiltert. Straßenpunkte werden auf Segmente projiziert und in Fahrtrichtung eingefügt.
-- Die Zugangssuche prüft bis 180 m Entfernung. Ein 10-m-Raster verwirft längere Wasserquerungen näherungsweise. Privat- und Schnellstraßenzugänge werden bei der Auswahl schwächer gewichtet. Bei 1.210 von 1.314 positionierten Orten ergab sich im Standardmodus ein möglicher Zugang. Er garantiert keine durchgehende Verbindung.
+- Die Zugangssuche prüft bis 180 m Entfernung. Ein 10-m-Raster verwirft längere Wasserquerungen näherungsweise. Privat- und Schnellstraßenzugänge werden bei der Auswahl schwächer gewichtet. Bei 1.504 von 1.642 positionierten Orten ergab sich im Standardmodus ein möglicher Zugang. Er garantiert keine durchgehende Verbindung.
 - Der Web Worker berechnet einzelne Etappen mit A*. Für die Reihenfolge erstellt Dijkstra eine gerichtete Kostenmatrix. Bis zwölf Stopps wird die beste Reihenfolge per dynamischer Programmierung ermittelt. Bei 13 bis 25 Stopps sucht eine Heuristik durch Umkehren von Teilfolgen nach Verbesserungen. Sie kann bessere oder erreichbare Folgen übersehen.
 - `node scripts/road-check.mjs` vergleicht A* mit Dijkstra und prüft unter anderem Einbahnstraßen, Kreuzungen ohne Verbindung, Filter, Wasser, fehlende Ziele und beide Optimierungsverfahren. Jasons Haus bis La Perle ergibt ca. 8,47 km in 339 Sekunden oder 7,86 km in 365 Sekunden. Das sind Modellwerte.
 
@@ -48,14 +48,14 @@ Unter [100 %](https://freadeax.github.io/leonida-guide/#hundert) eine Gruppe, de
 
 | Gruppe | Einträge | Mit Position vor Prüfung des Zugangs |
 | --- | ---: | ---: |
-| WAiNK | 108 | 97 |
-| Flamingos | 125 | 21 |
-| Unterwasser-Entdeckungen | 33 | 31 |
-| Brets Zielscheiben-Decks | 15 | 12 |
+| WAiNK | 108 | 108 |
+| Flamingos | 125 | 125 |
+| Unterwasser-Entdeckungen | 33 | 33 |
+| Brets Zielscheiben-Decks | 15 | 15 |
 
 Von jedem Halt aus sucht Dijkstra auf den gerichteten Straßen den nächsten erreichbaren Fund nach Zeit oder Entfernung. Das liefert eine lokale Auswahl. Die gesamte Runde kann danach mit der Zwischenstopp-Optimierung verbessert werden. Auch bei einer Unterwasser-Entdeckung endet die Berechnung an einer Straße. Die Vorschau nennt den jeweiligen Abstand.
 
-Manuelle Zähler verraten keine konkreten Orte. Deshalb zählen für die Routenauswahl die einzelnen Haken. Sind mehr Haken als manuell erfasste Funde vorhanden, lässt sich die Zahl ausdrücklich anheben. Alle 125 Flamingos lassen sich im County-Verzeichnis abhaken. Ein Haken mit Orts-ID wird mit der Karte geteilt. Die übrigen Haken verwenden die fortlaufende Nummer der hinterlegten PowerPyx-Liste im Profil. Bei Änderung der Nummerierung diese Schlüssel migrieren.
+Manuelle Zähler verraten keine konkreten Orte. Deshalb zählen für die Routenauswahl die einzelnen Haken. Sind mehr Haken als manuell erfasste Funde vorhanden, lässt sich die Zahl ausdrücklich anheben. Alle 125 Flamingos lassen sich im County-Verzeichnis abhaken. Jeder nummerierte Haken ist mit einem Suchgebiet verbunden. [Details zu Atlas 12](ATLAS.md) Bei Änderung der Nummerierung diese Schlüssel migrieren.
 
 ## Meldungen einordnen
 

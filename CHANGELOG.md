@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-20
+- Atlas 12 mit direkter Startsuche, 125 nummerierten Flamingo-Gebieten, 224 ergänzten Ortspositionen, Kartenausschnitten, Bildverweisen, Freischaltmissionen, Verkaufs- und Budgetplanung, erweitertem Spoilerschutz und vier weiteren Reiseprofilen. [Methodik](docs/ATLAS.md).
 - 100-Prozent-Checkliste um Sammeltouren mit Straßenzugang und einzelne Flamingo-Haken erweitert. Fehlerberichte nach Plattform, Patchhinweisen und Einzelbelegen filterbar.
 - Straßenrouten mit Wegbeschreibung, Zwischenstopp-Optimierung und Filtern. Merkliste, Ortsnotizen, Sammelzielfilter und teilbare Ortslinks ergänzt. Kartengenauigkeit und Quellenlage getrennt. [Anleitung und Datenquellen](docs/ROUTING.md).
 - Neue Startseite, gemeinsame Suche, Tour mit Kartenebene und Notiz sowie Fortschritt nach Kapitel und Kategorie. Navigation, Ortsdetails, mobile Listen und längere Nachschlagebereiche überarbeitet. Profilexport und Browserprüfungen erweitert.

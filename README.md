@@ -1,4 +1,5 @@
 # Leonida Guide
+[Atlas 12 öffnen](https://freadeax.github.io/leonida-guide/) · [Anleitung und Datenherkunft](docs/ATLAS.md) · [Quellenprüfung](research/atlas-2026-12-20.md)
 
 GTA-6-Helfer für Leonida: interaktive Karte (Legende wie im Spiel, Pins, Cluster, „gefunden“-Haken) mit Fundorten, Geld, Missionen, Codes, Cheats und 100-%-Checkliste. Deutsch/Englisch. Läuft am PC, iPad und iPhone (Safari/Chrome).
 

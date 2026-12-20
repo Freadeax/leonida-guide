@@ -1,0 +1,82 @@
+ID,Name,Kategorie,Verweis,Quellen
+gang-9,9 · M7 Compound,gang,,ppg gmg
+kl-karte-bernard,Karte „Marquise Bernard“ (Los Santos Panic),samm,kenton,sag tbl
+kl-drake,Karte „Drake“ (Silber),samm,,tbl
+dienst-globe-oil-gas,Globe Oil Gas,dienst,,pp
+dienst-247-gas,247 Gas,dienst,,pp
+dienst-righto-cash-carry,Righto Cash & Carry,dienst,,pp
+dienst-superprecious-market,!Superprecious! Market,dienst,,pp
+dienst-247,247,dienst,,pp
+raub-white-sands-jewelry-pawn,White Sands Jewelry Pawn,raub,,pp
+raub-akoya-jewelers,Akoya Jewelers,raub,,pp
+raub-casa-de-empe-o,Casa de Empeño,raub,,pp
+aktiv-animal-crackers-grayson-2-rennen,Animal Crackers – Grayson (2 Rennen),aktiv,,pp
+aktiv-animal-crackers-redshaw-s-2-rennen,Animal Crackers – Redshaw's (2 Rennen),aktiv,,pp
+aktiv-animal-crackers-ranchers-2-rennen,Animal Crackers – Ranchers (2 Rennen),aktiv,,pp
+waffe-duval-signature-es9,Duval Signature ES9,waffe,,det c628e14 c07311f c944303
+waffe-caminos-signature-k17,Caminos Signature K17,waffe,,det c628e14 c6e63a8
+waffe-the-silver-1992,The Silver 1992,waffe,laden-bigshots,det
+waffe-dazzler-dq-9,Dazzler DQ-9,waffe,laden-ironoak,det
+waffe-scrapper-vf5c,Scrapper VF5C,waffe,gang-6,det
+waffe-throttler-vero,Throttler Vero,waffe,gang-13,det
+waffe-brontasaurus-bat,Brontasaurus Bat,waffe,,det c07311f c944303
+st-bluepearl,Fischerhütte „Blue Pearl's Rest“,geld,,vp
+k-ichiro-bronze,"Ichiro Yamada (Bronze, Liberty City Swingers)",samm,,ppSwingers gcCardSets
+k-ichiro-gold,"Ichiro Yamada (Gold, Liberty City Swingers)",samm,,ppSwingers gcCardSets
+bret-decks,Brets Ziel-Decks 1–3 (von 15),aktiv,killtelligence,psb
+stunts,Stuntsprünge – bekannte Namen (24 von 130),aktiv,,ppsj
+g-chiliad,Mount-Chiliad-Anspielung (GTA V),geheim,,rdgb
+c-garage-mit-74-vamos-randys-wunschliste,Garage mit '74 Vamos (Randys Wunschliste),code,,c685aaf c1e54be
+c-shahiid-bin-hakim-villa-kaffeebar-in-der,Shahiid-Bin-Hakim-Villa: Kaffeebar in der Garage,geld,,cf0e4d3
+c-pannenfahrzeug-mit-drogentasche,Pannenfahrzeug mit Drogentasche,geld,,c9a8043
+c-billardtisch-ohne-gegner-isla-tropical,Billardtisch (ohne Gegner): Isla Tropical,aktiv,,c532c64
+c-schiessstaende-waiver-pass-und-leihwaffe,Schießstände: Waiver Pass und Leihwaffen,aktiv,,c6c49fb c49159e
+c-videospiel-tenebrae-lux-konsole-zu-hause,Videospiel „Tenebrae Lux“ (Konsole zu Hause),aktiv,,ce24cf4 c949083
+c-videospiel-street-trash-iii-konsole-zu-h,Videospiel „Street Trash III“ (Konsole zu Hause),aktiv,,ce24cf4 c949083
+c-videospiel-time-jackers-rewind-konsole-z,Videospiel „Time Jackers Rewind“ (Konsole zu Hause),aktiv,,ce24cf4 c949083
+c-challenge-helipad-flyovers,Challenge „Helipad Flyovers“,aktiv,,ccdd6a2
+c-klingelton-wind-chimes,Klingelton „Wind Chimes“,geheim,,c8eb273
+c-karte-11-kalisha-silber-silver-america-s,Karte #11 Kalisha (Silber) – America's Next Top Hooker,samm,,cf25b8b
+c-karte-9-nevaeh-delights-dancers,Karte #9 Nevaeh – Delights Dancers,samm,,cf4f5ae
+c-karte-34-julia-bronze-nine1nine-dancers,Karte #34 Julia (Bronze) – Nine1Nine Dancers,samm,,c8f9b69
+c-karte-flamer-rot-red-right-wing-america-,Karte Flamer (Rot) – Right Wing: America's Hero,samm,,cdafd72
+c-hawk-little-morgan-revolver,Hawk & Little Morgan (Revolver),waffe,,c628e14 cfede0f
+c-operation-furball-furry-auf-der-flucht,Operation Furball (Furry auf der Flucht),aktiv,,c1bf48b cd80acb c6e63a8
+c-liegengebliebenes-auto-mit-drogen,Liegengebliebenes Auto mit Drogen,geld,,c3bda24 c2a329d
+c-unfallopfer-will-sahara-verklagen-jason,Unfallopfer will Sahara verklagen (Jason),geld,,c3bda24
+c-kyle-2-collect-chemicals-for-kyle,Kyle 2: Collect Chemicals for Kyle,aktiv,,ceb44a6
+c-kyle-3-buddy-check-on-kyle,Kyle 3: Buddy? (Check on Kyle),aktiv,,cba05c8
+c-tyrone-1-take-out-kitty-litter,Tyrone 1: Take Out Kitty Litter,aktiv,,c68ba0c
+c-tyrone-2-spin-on-this,Tyrone 2: Spin On This,aktiv,,c364d9e
+c-pilot-pete-2-the-last-mile-backseat-pilo,Pilot Pete 2: The Last Mile – Backseat Pilot,aktiv,,c2bdf5f c1bd9ba
+c-progen-emerus-royal-ruby,Progen Emerus „Royal Ruby“,geheim,,c9eacac
+c-progen-emerus-purple-drank-mit-nos,Progen Emerus „Purple Drank“ mit NOS,geheim,,c9eacac
+v9-24b18928,Kokain-Flamingo – Featherstone Nordspitze,samm,,r99c56c5 r93ec487 r9751285
+v9-8fb8f90b,Kokain-Flamingo – Featherstone Südostufer,samm,,r99c56c5 r93ec487 r9751285
+v9-d78fb76d,Kokain-Flamingo – Featherstone Südufer,samm,,r99c56c5 r93ec487 r9751285
+v9-266790f6,Kokain-Flamingo – Wrack der Meerwunder 1/3,samm,,r99c56c5 r93ec487 r9751285
+v9-5534232d,Kokain-Flamingo – Wrack der Meerwunder 2/3,samm,,r99c56c5 r93ec487 r9751285
+v9-5a6a8979,Kokain-Flamingo – Wrack der Meerwunder 3/3,samm,,r99c56c5 r93ec487 r9751285
+v9-63b3fc36,Stuntsprung: Richard Barebone State Park (Freeway),aktiv,,r93ec487
+v9-2aed8b10,Karte Anthony Ross (Altrosa) – Vice City Manatees,samm,,r90eae0b
+v9-34eb3697,Karte John Morgan (Grün) – Vice City Manatees,samm,,r90eae0b
+v9-3250b875,Karte Tusi Taurua (Silber) – Vice City Manatees,samm,,r90eae0b
+v9-b68b84ab,Karte Noah Marcus (Bronze) – Liberty City Penetrators,samm,,r90eae0b
+v9-edba41c8,Karte Laki Maiva (Gold) – Los Santos Pounders,samm,,r90eae0b
+v9-64237997,Karte Beverly (Silber) – America's Next Top Hooker,samm,,r90eae0b
+n-meteoritensplitter-leuchtturm-insel-leonida-bay,Meteoritensplitter – Leuchtturm-Insel Leonida Bay,samm,,nb05408
+n-meteorit-wrack-der-meerwunder-mast,Meteorit – Wrack der Meerwunder (Mast),samm,,nb05408
+n-meteorit-east-lummox-county-baumstamm,"Meteorit – East Lummox County, Baumstamm",samm,,nb05408
+n-prasident-russo-3-iaa-black-site-luke-mit-baum-t,Präsident Russo 3: IAA Black Site (Luke mit Baum-Tastenfeld),geheim,,n7588bb n8d59b0 n1c9790 n629cc8
+n-moses-auftrag-declasse-vamos,Moses-Auftrag: Declasse Vamos,aktiv,,n932b51
+n-andrew-nodes-truffade-thrax-no-flusher,Andrew Nodes Truffade Thrax (No Flusher),geheim,,n3f5fc0 neab8cd
+n-grotti-dolce-vita-rsx,Grotti Dolce Vita RSX,geheim,,neab8cd n5477d8
+n-kokain-flamingo-kanal-westlich-von-key-lento-ver,"Kokain-Flamingo – Kanal westlich von Key Lento, verlassener Pickup",samm,,n2de5ed
+n-70-riata-schrottteil-3-3-verlassene-tankstelle-o,'70 Riata – Schrottteil 3/3: verlassene Tankstelle Old Fort Rd,geheim,,naf25a6 naa7106
+n-64-mamba-gt-schrottteil-2-4-teich-am-thrillbilly,'64 Mamba GT – Schrottteil 2/4: Teich am Thrillbilly Mud Club,geheim,,naf25a6 naa7106
+n-reynolds-kit-car-schrottteil-2-5-casanova-island,Reynolds Kit Car – Schrottteil 2/5: Casanova Island,geheim,,naf25a6 naa7106 nee71ab
+n-reynolds-kit-car-schrottteil-3-5-container-an-de,Reynolds Kit Car – Schrottteil 3/5: Container an der Wild Hog Point,geheim,,naf25a6 naa7106
+n-kokain-flamingo-sud-kelly-county-toilettenhaus,"Kokain-Flamingo – Süd-Kelly-County, Toilettenhaus",samm,,ncfd789
+n-kokain-flamingo-sudlich-von-bonanza-feuerstelle,"Kokain-Flamingo – Südlich von Bonanza, Feuerstelle",samm,,ncfd789
+n-kokain-flamingo-sudwest-hyde-island-1-2,Kokain-Flamingo – Südwest-Hyde-Island 1/2,samm,,ncfd789
+n-kokain-flamingo-richard-barebone-state-park-1-2,Kokain-Flamingo – Richard Barebone State Park 1/2,samm,,ncfd789
