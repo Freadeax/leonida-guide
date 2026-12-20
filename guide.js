@@ -156,18 +156,18 @@ RENDER.bilanz=()=>{
       Object.assign(UI,{mSuche:"",mNurTipps:false,mNurOffen:false,mOffen:k});
       jump("missionen",'[data-mk="'+k+'"]');
     }else if(b.dataset.type){
-      Object.assign(UI,{fKat:b.dataset.type,fTyp:null,fStadt:"",fSuche:"",fOffen:false});
+      Object.assign(UI,{fKat:b.dataset.type,fTyp:null,fStadt:"",fSuche:"",fOffen:false,fSaved:false,fLinked:false});
       $("#v-fundorte").scrollTop=0;gehe("fundorte");
     }
   };
 };
 function hideTour(){
   KARTE.routeLayer?.remove();KARTE.routeLayer=null;
-  $("#end-route")?.remove();
+  $("#end-route")?.remove();$("#road-overlay")?.remove();
 }
 function drawTour(){
   hideTour();
-  const map=KARTE.map, points=tourIds().map(ortById);
+  const map=KARTE.map, points=Roads.selected();
   const group=L.layerGroup().addTo(map),bounds=[];
   KARTE.routeLayer=group;
   const stacks=new Map();
@@ -179,7 +179,7 @@ function drawTour(){
     const anchor=o.p?o:ORT[o.at];
     if(!anchor?.p){previous=null;return;}
     const pos=ll(...anchor.p);bounds.push(pos);
-    if(previous)L.polyline([previous,pos],{color:"#ffdf86",weight:4,dashArray:"8 6",interactive:false}).addTo(group);
+    if(previous && S.einst.routing?.mode==="direct")L.polyline([previous,pos],{color:"#ffdf86",weight:4,dashArray:"8 6",interactive:false}).addTo(group);
     const key=anchor.p.join(",");
     if(!stacks.has(key))stacks.set(key,[]);
     stacks.get(key).push({o,anchor,pos,i});
@@ -205,6 +205,7 @@ function drawTour(){
   const btn=document.createElement("button");btn.id="end-route";
   btn.textContent=say("Tour ausblenden","Hide tour")+" · "+bounds.length+"/"+points.length+" ×";
   btn.onclick=hideTour;L.DomEvent.disableClickPropagation(btn);map.getContainer().appendChild(btn);
+  Roads.paint(group,points,bounds);
 }
 function locationRow(o){
   return `<button class="result-name" data-place="${esc(o.id)}"><b>${esc(o.n)}</b><small>${esc([o.stadt||o.r,o.p?(o.g<2?"≈ ":"")+LeonidaXY.cell(o.p):o.typ].filter(Boolean).join(" · "))}</small></button>`;
@@ -213,16 +214,17 @@ RENDER.tour=()=>{
   const ids=tourIds(),places=ids.map(ortById),el=$("#s-tour");
   const point=o=>o.p||ORT[o.at]?.p;
   const coords=places.map(point);
-  const length=coords.every(Boolean)?coords.slice(1).reduce((sum,p,i)=>sum+LeonidaXY.distance(coords[i],p),0):null;
   const done=ids.filter(id=>istDone("o:"+id)).length;
-  el.innerHTML=`<h1>${nameOf("tour")}</h1><p class="unter">${places.length?`${done} / ${ids.length} ${say("gefunden","found")}`+(length!==null&&ids.length>1?` · ≈ ${Math.round(length).toLocaleString(LOC)} ${say("Karteneinheiten Luftlinie","map units in straight lines")}`:""):say("Merke dir Orte über „Zur Tour“ in der Suche oder im Ortsdetail.","Use Add to tour in search or location details to save stops.")}</p>
+  el.innerHTML=`<h1>${nameOf("tour")}</h1><p class="unter">${places.length?`${done} / ${ids.length} ${say("gefunden","found")}`:say("Merke dir Orte über „Zur Tour“ in der Suche oder im Ortsdetail.","Use Add to tour in search or location details to save stops.")}</p>
     <div class="aktionen"><a class="primary" href="#suche">+ ${say("Ort hinzufügen","Add stop")}</a>
     ${coords.some(Boolean)?`<button class="btn" data-draw>${say("Tour auf Karte","Map tour")}</button>`:""}
     ${places.some(o=>point(o)&&!istDone("o:"+o.id))?`<button class="btn" data-next-stop>${say("Nächster Kartenpunkt","Next map pin")}</button>`:""}</div>
+    ${Roads.panel()}
     <ol class="stops">${places.map((o,i)=>`<li data-stop="${i}"><input type="checkbox" class="haken" aria-label="${esc(o.n)}" ${istDone("o:"+o.id)?"checked":""}>${locationRow(o)}
     <div>${[["karte",say("Karte","Map"),!point(o)],["up",say("Nach oben","Up"),i===0],["down",say("Nach unten","Down"),i===places.length-1],["close",say("Entfernen","Remove"),false]].map(([key,title,off])=>`<button class="square" title="${title}" aria-label="${title}" data-shift="${key}" ${off?"disabled":""}>${glyph(key)}</button>`).join("")}</div></li>`).join("")}</ol>
     <label for="tour-note"><b>${say("Notiz zum Spielstand","Save notes")}</b></label><textarea class="feld" id="tour-note" maxlength="8000">${esc(P().notiz||"")}</textarea>
     <small role="status" id="saved-note">${say("Automatisch in diesem Browser gespeichert.","Autosaved in this browser.")}</small>`;
+  Roads.mount();
   $("#tour-note").oninput=e=>{
     P().notiz=e.target.value;
     $("#saved-note").textContent=speichern()?say("Gespeichert","Saved"):say("Speichern fehlgeschlagen","Save failed");
@@ -262,7 +264,7 @@ RENDER.suche=()=>{
     <div id="result-count" class="unter" role="status"></div><div id="guide-hits"></div>`;
   const rows=[];
   const add=(type,title,subtitle,run,extra="",place=null)=>rows.push({type,title,subtitle,run,place,head:fold(title),text:fold([title,subtitle,extra].join(" "))});
-  for(const o of alleOrte())add("fundorte",o.n,o.r,()=>detail(o.id),[o.stadt,o.typ,o.waffen,o.codes,o.t].join(" "),o);
+  for(const o of alleOrte())add("fundorte",o.n,o.r,()=>detail(o.id),[o.stadt,o.typ,o.waffen,o.codes,o.t,P().placeNotes?.[o.id]].join(" "),o);
   for(const m of LH.MISSIONEN.filter(canReveal))add("missionen",m.n,TX(LH.KAPITEL_NAMEN)[m.kap],()=>visitMission(m),m.alt);
   const code=(n,w,c)=>add("codes",n,[w,c].join(" · "),()=>{UI.codeSuche=String(c);jump("codes","#c-suche");});
   LH.ORTE.forEach(o=>o.codes?.forEach(([w,c])=>code(o.n,w,c)));
