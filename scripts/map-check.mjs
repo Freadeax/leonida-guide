@@ -51,6 +51,10 @@ export async function checkMap(page,url) {
   });
   assert.equal(await test(()=>$("#kx-sum").textContent.includes(String(LH.ORTE.filter(o=>o.p&&o.g===2).length))),true);
   await test(()=>{KARTE.tools.open(true);$("#xy-reset").click();KARTE.tools.open(false);zeigeAufKarte("jason-haus");});
+  await click(".kx-pop [data-pa=tour]");
+  assert.equal(await test(()=>tourIds().includes("jason-haus")),true);
+  await click(".kx-pop [data-pa=tour]");
+  assert.equal(await test(()=>tourIds().includes("jason-haus")),false);
   await click(".kx-pop [data-pa=done]");
   assert.equal(await test(()=>istDone("o:jason-haus")),true);
   await test(()=>{KARTE.map.closePopup();$("#kx-gef").click();});

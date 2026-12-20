@@ -206,13 +206,15 @@
     const t = [o.r, o.t].filter(Boolean).join(" — ");
     return `<div class="kx-p-kopf"><span class="kx-ic ${HELL(c) ? "hell" : ""}" style="background:${c}">${svg(z[3])}</span><div><h3>${esc(o.n)}</h3><small>${esc((EN ? GI[z[0]].en : GI[z[0]].de) + " · " + zName(z) + (o.typ && o.typ !== z[1] && o.typ !== z[2] && o.k !== "gang" ? " · " + o.typ : ""))}</small></div></div>
       ${lageText(o)}<span class="kx-pos">${LeonidaXY.label(o.p)}</span>${t ? `<div class="kx-p-t">${esc(t.length > 420 ? t.slice(0, 420) + " …" : t)}</div>` : ""}
-      <div class="kx-p-akt"><button data-pa="done" class="${fertig ? "ok" : "prim"}">${fertig ? "✓ " + T("Gefunden", "Found") : T("Als gefunden markieren", "Mark as found")}</button><button data-pa="xy">${T("Position","Position")}</button><button data-pa="info">${T("Details", "Details")}</button></div>`;
+      <div class="kx-p-akt"><button data-pa="done" class="${fertig ? "ok" : "prim"}">${fertig ? "✓ " + T("Gefunden", "Found") : T("Als gefunden markieren", "Mark as found")}</button><button data-pa="tour" aria-pressed="${tourIds().includes(o.id)}">${tourIds().includes(o.id)?T("Von Tour entfernen","Remove stop"):T("Zur Tour","Add to tour")}</button><button data-pa="xy">${T("Position","Position")}</button><button data-pa="info">${T("Details", "Details")}</button></div>`;
   }
   function popupBinden(o, popup) {
     const el = popup.getElement(); if (!el) return;
     el.querySelectorAll("[data-pa]").forEach(b => b.onclick = ev => {
       L.DomEvent.stop(ev);
-      if (b.dataset.pa === "done") {
+      if (b.dataset.pa === "tour") {
+        if(toggleStop(o.id)){popup.setContent(popupHtml(o));popupBinden(o,popup);}
+      } else if (b.dataset.pa === "done") {
         setDone("o:" + o.id, !istDone("o:" + o.id));
         markerAktualisieren();
         if (K2.liste) listeZeigen(K2.liste);
