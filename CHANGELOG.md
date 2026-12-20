@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-20
+- Straßenrouten mit Wegbeschreibung, Zwischenstopp-Optimierung und Filtern. Merkliste, Ortsnotizen, Sammelzielfilter und teilbare Ortslinks ergänzt. Kartengenauigkeit und Quellenlage getrennt. [Anleitung und Datenquellen](docs/ROUTING.md).
 - Neue Startseite, gemeinsame Suche, Tour mit Kartenebene und Notiz sowie Fortschritt nach Kapitel und Kategorie. Navigation, Ortsdetails, mobile Listen und längere Nachschlagebereiche überarbeitet. Profilexport und Browserprüfungen erweitert.
 - Karte v12 mit zentraler X/Y-Projektion, Raster, Ortslinks, Messwerkzeugen und bearbeitbaren Markierungen. Getrennte Genauigkeitsstufen, überlagerte Treffer und Profilwechsel werden geprüft.
 - Patch vom 8. Dezember, Verbrecherprofil, Glitch-Status, Quellen und Suche ergänzt. Englische Doppelungen und Import ungültiger Spielstände korrigiert. Browserprüfungen erweitert.

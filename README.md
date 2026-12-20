@@ -4,6 +4,7 @@ GTA-6-Helfer für Leonida: interaktive Karte (Legende wie im Spiel, Pins, Cluste
 
 **Live:** https://freadeax.github.io/leonida-guide/
 [Oberfläche, Suche und Touren](docs/OBERFLAECHE.md) · [Direkt zur Karte](https://freadeax.github.io/leonida-guide/#karte)
+[Meine Tour öffnen](https://freadeax.github.io/leonida-guide/#tour) · [Straßenberechnung, Merkliste und Vergleich mit anderen Helfern](docs/ROUTING.md)
 
 Anleitung zur [Karte, Koordinatensuche und Streckenmessung](docs/KARTE.md).
 

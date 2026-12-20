@@ -17,7 +17,7 @@ Ohne Fragment öffnet die Seite die Übersicht. Alle bisherigen Direktlinks blei
 - Strg+K bzw. Cmd+K öffnet die Suche. Mehrere Wörter dürfen an unterschiedlichen Stellen im Eintrag vorkommen. Ein Klick öffnet den passenden Eintrag. Esc im Suchfeld entfernt Suchtext und Kategorie.
 - Die Suchergebnisse schließen bei aktivem Spoilerschutz spätere Missionen und verborgene Story-Trophäen aus. Freitexte anderer Module können Handlungshinweise enthalten.
 - „Zur Tour“ steht im Kartenfenster, in den Ortsdetails und bei Fundorten in der Suche bereit. Bei „Tour auf Karte“ steht die Zahl für die Reihenfolge. Ein Plus kennzeichnet mehrere Stopps mit identischen Koordinaten. Antippen öffnet die Auswahl.
-- Die Verbindungslinien sind Luftlinien zwischen den vorhandenen Koordinaten. Ein Eintrag ohne Kartenposition oder Anker unterbricht die Linie. Die Distanz erscheint nur bei durchgehender Zuordnung. Gestrichelte Umrandungen bezeichnen ungefähre oder nahe Positionen.
+- [Straßenrouten](ROUTING.md) zeigen Etappen, Zufahrten und Abzweigungen. Luftlinie bleibt als eigener Modus verfügbar.
 - Haken für Tour und Fundorte sind identisch. Entfernen eines Stopps behält den Haken bei. Unter Spielstand lassen sich Tour und Notiz mit dem Profil exportieren und importieren. Der Guide liest keine Konsolenspielstände aus.
 
 ## Wartung

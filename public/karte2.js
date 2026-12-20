@@ -148,6 +148,8 @@
     const z = zeile(o);
     if (E.ausLeg[z[0]] || E.ausZeile[zKey(z)]) return false;
     if (E.stadt && o.stadt !== E.stadt) return false;
+    if (E.onlySaved && !P().bookmarks?.includes(o.id)) return false;
+    if (E.onlyLinked && !linkedPlaces.has(o.id)) return false;
     if (E.nurOffen && istDone("o:" + o.id)) return false;
     if (E.exakt && o.g !== 2) return false;
     if (!E.ungefaehr && o.g === 0) return false;
@@ -197,7 +199,7 @@
   /* ---------- Popup ---------- */
   function lageText(o) {
     if (o.eigen) return T("Eigene Markierung","Own pin");
-    if (o.g === 2) return `<div class="kx-p-lage">${T("Lage geprüft", "Verified location")}: <b>${esc(o.anker || "gtadb")}</b></div>`;
+    if (o.g === 2) return `<div class="kx-p-lage">${T("Kartenanker", "Map anchor")}: <b>${esc(o.anker || "gtadb")}</b></div>`;
     if (o.g === 1) return `<div class="kx-p-lage">${T("In der Nähe von", "Near")}: <b>${esc(o.anker || "")}</b></div>`;
     return `<div class="kx-p-lage ung"><b>${T("Ungefähre Lage", "Approximate location")}</b>${o.gebiet ? " – " + T("irgendwo in ", "somewhere in ") + esc(o.gebiet) : ""}. ${T("Genaue Stelle: Beschreibung beachten.", "Exact spot: see description.")}</div>`;
   }
@@ -205,7 +207,7 @@
     const z = zeile(o), c = farbe(z), fertig = istDone("o:" + o.id);
     const t = [o.r, o.t].filter(Boolean).join(" — ");
     return `<div class="kx-p-kopf"><span class="kx-ic ${HELL(c) ? "hell" : ""}" style="background:${c}">${svg(z[3])}</span><div><h3>${esc(o.n)}</h3><small>${esc((EN ? GI[z[0]].en : GI[z[0]].de) + " · " + zName(z) + (o.typ && o.typ !== z[1] && o.typ !== z[2] && o.k !== "gang" ? " · " + o.typ : ""))}</small></div></div>
-      ${lageText(o)}<span class="kx-pos">${LeonidaXY.label(o.p)}</span>${t ? `<div class="kx-p-t">${esc(t.length > 420 ? t.slice(0, 420) + " …" : t)}</div>` : ""}
+      ${lageText(o)}${o.q ? `<div class="kx-p-lage">${esc(trS(QTXT[o.q]))}</div>` : ""}<span class="kx-pos">${LeonidaXY.label(o.p)}</span>${t ? `<div class="kx-p-t">${esc(t.length > 420 ? t.slice(0, 420) + " …" : t)}</div>` : ""}
       <div class="kx-p-akt"><button data-pa="done" class="${fertig ? "ok" : "prim"}">${fertig ? "✓ " + T("Gefunden", "Found") : T("Als gefunden markieren", "Mark as found")}</button><button data-pa="tour" aria-pressed="${tourIds().includes(o.id)}">${tourIds().includes(o.id)?T("Von Tour entfernen","Remove stop"):T("Zur Tour","Add to tour")}</button><button data-pa="xy">${T("Position","Position")}</button><button data-pa="info">${T("Details", "Details")}</button></div>`;
   }
   function popupBinden(o, popup) {
@@ -234,7 +236,8 @@
     const v = $("#v-karte"); if ($("#kx-seite")) return;
     v.insertAdjacentHTML("beforeend", `<aside id="kx-seite" aria-label="${T("Kartenlegende", "Map legend")}">
       <div id="kx-kopf"><h2>${T("Leonida-Karte", "Leonida map")}<small id="kx-sum"></small></h2><button class="kx-zu" id="kx-zu" aria-label="${T("Seitenleiste schließen", "Close sidebar")}">‹</button></div>
-      <div id="kx-knoepfe"><button id="kx-alle"></button><button id="kx-gef"></button></div>
+      <div id="kx-knoepfe"><button id="kx-alle"></button><button id="kx-gef"></button>
+        <button id="kx-saved">★ ${T("Merkliste","Bookmarks")}</button><button id="kx-linked">${T("Sammelziele","Collection goals")}</button></div>
       <div id="kx-schalter"><select id="kx-ung" class="xy-level" aria-label="${T("Genauigkeit","Accuracy")}">
         <option value="all">${T("Alle Lagen · gestrichelt ≈ ungefähr","All positions · dashed ≈ approximate")}</option>
         <option value="near">${T("Anker und nahe Treffer","Anchors and nearby points")}</option>
@@ -246,6 +249,9 @@
     $("#kx-auf").onclick = () => seiteAuf(true);
     $("#kx-zu").onclick = () => seiteAuf(false);
     $("#kx-alle").onclick = () => { const alleAus = GRUPPEN.every(g => E.ausLeg[g.id]); GRUPPEN.forEach(g => E.ausLeg[g.id] = !alleAus); if (alleAus) E.ausZeile = {}; speichern(); markerAktualisieren(); seiteInhalt(); };
+    for(const [id,key] of [["#kx-saved","onlySaved"],["#kx-linked","onlyLinked"]]){
+      $(id).onclick=()=>{E[key]=!E[key];speichern();markerAktualisieren();};
+    }
     $("#kx-gef").onclick = () => { E.nurOffen = !E.nurOffen; speichern(); markerAktualisieren(); seiteInhalt(); };
     $("#kx-ung").value = E.exakt ? "exact" : E.ungefaehr ? "all" : "near";
     $("#kx-ung").onchange = e => { E.exakt=e.target.value==="exact"; E.ungefaehr=e.target.value==="all"; speichern(); markerAktualisieren(); };
@@ -282,6 +288,9 @@
     const alle = alleOrte(), karte = alle.filter(sichtbarOrt).length, d = alle.filter(o => istDone("o:" + o.id)).length;
     $("#kx-sum").textContent = `${d}/${alle.length} ${T("gefunden", "found")} · ${karte} ${T("eingeblendet", "shown")}`;
     $("#kx-alle").textContent = GRUPPEN.every(g => E.ausLeg[g.id]) ? T("Alle einblenden", "Show all") : T("Alle ausblenden", "Hide all");
+    for(const [id,key] of [["#kx-saved","onlySaved"],["#kx-linked","onlyLinked"]]){
+      $(id).classList.toggle("on",!!E[key]);$(id).setAttribute("aria-pressed",!!E[key]);
+    }
     $("#kx-gef").textContent = T("Gefundene ausblenden", "Hide found"); $("#kx-gef").classList.toggle("on", !!E.nurOffen);
     if (K2.seiteAuf) seiteInhalt(true);
   }
@@ -345,7 +354,7 @@
     detailZu(); hinZu(ziel?.id || id);
   };
   function reset(){
-    E.ausLeg={}; E.ausZeile={}; E.stadt=""; E.nurOffen=false; E.ungefaehr=true;
+    E.ausLeg={}; E.ausZeile={}; E.stadt=""; E.nurOffen=false; E.onlySaved=false; E.onlyLinked=false; E.ungefaehr=true;
     $("#kx-stadt").value=""; E.exakt=false; $("#kx-ung").value="all";
     K2.liste=null; speichern(); markerAktualisieren(); seiteInhalt();
   }

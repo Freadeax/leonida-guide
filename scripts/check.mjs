@@ -1,3 +1,4 @@
+import "./road-check.mjs";
 import {checkGuide} from "./guide-check.mjs";
 import {checkMap} from "./map-check.mjs";
 // npm run check – läuft vor jedem Merge.

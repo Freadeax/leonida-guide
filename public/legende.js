@@ -131,7 +131,7 @@
   window.LH_LEGENDE = { GRUPPEN, zeile, svg };
 
   /* ---------- Lage-Hinweise im Detailblatt ---------- */
-  if (typeof GTXT === "object") { GTXT[2] = T("Lage geprüft (gtadb-Ort)", "Location verified (gtadb place)"); GTXT[1] = T("Lage: in der Nähe / im Gebiet", "Location: nearby / in area"); GTXT[0] = T("Lage ungefähr", "Approximate location"); }
+  if (typeof GTXT === "object") { GTXT[2] = T("Kartenanker (gtadb-Ort)", "Map anchor (gtadb place)"); GTXT[1] = T("Lage: in der Nähe / im Gebiet", "Location: nearby / in area"); GTXT[0] = T("Lage ungefähr", "Approximate location"); }
   const altDetail = window.detail;
   window.detail = function (id) {
     altDetail.apply(this, arguments);

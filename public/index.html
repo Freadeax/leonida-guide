@@ -420,6 +420,7 @@ function zeige(v) {
     karteStart();
     setTimeout(() => {
       KARTE.map.invalidateSize();
+      if(KARTE.pickStop){KARTE.pickStop=false;KARTE.tools.open(true);}
       if (KARTE.showTour) { KARTE.showTour=false; drawTour(); }
       if (KARTE.pendingXY) { KARTE.tools.go(KARTE.pendingXY); KARTE.pendingXY=null; }
       if (KARTE.offenNach) { const id = KARTE.offenNach; KARTE.offenNach = null; zeigeAufKarte(id); }
@@ -567,7 +568,7 @@ function sucheEinrichten() {
     const q = norm(inp.value.trim());
     if (q.length < 2) { box.classList.remove("on"); return; }
     const xy = LeonidaXY.parse(inp.value);
-    const eigene = alleOrte().filter(o => norm([o.n, o.r, o.t, o.typ, o.stadt, (o.waffen || []).join(" "), (o.codes || []).map(c => c.join(" ")).join(" ")].join(" ")).includes(q)).slice(0, 25);
+    const eigene = alleOrte().filter(o => norm([P().placeNotes?.[o.id],o.n, o.r, o.t, o.typ, o.stadt, (o.waffen || []).join(" "), (o.codes || []).map(c => c.join(" ")).join(" ")].join(" ")).includes(q)).slice(0, 25);
     const geb = LH.GEBIETE.filter(g => norm(g[0]).includes(q)).slice(0, 5);
     const gt = window.GTADB_ORTE.filter(g => norm(g[0]).includes(q)).slice(0, 15);
     let h = eigene.map(o => `<button data-o="${o.id}"><span class="punkt" style="background:${(KAT[o.k] || KAT.eigen).farbe}"></span><span>${esc(o.n)}<small>${esc([o.typ, o.stadt || o.r].filter(Boolean).join(" · ") || KAT[o.k]?.name || "")}${o.p || o.at ? "" : " · nicht auf der Karte"}</small></span></button>`).join("");
@@ -613,7 +614,8 @@ function detail(id) {
       ${o.eigen ? `<button class="btn" data-a="edit">${LANG==="en"?"Edit pin":"Punkt bearbeiten"}</button><button class="btn" data-a="del">Punkt löschen</button>` : ""}
     </div>
     ${ziel?.p ? `<p class="hilfe">Koordinaten: x ${ziel.p[0]} · y ${ziel.p[1]}</p>` : ""}
-    ${quellenHtml(o.src)}`;
+    ${quellenHtml(o.src)}${placeTools(o)}`;
+  mountPlace(o);
   b.classList.add("on"); $("#blatt-hg").classList.add("on"); b.scrollTop = 0;
 }
 function detailZu() { $("#blatt").classList.remove("on"); $("#blatt-hg").classList.remove("on"); detailId = null;  }
@@ -664,20 +666,23 @@ RENDER.fundorte = () => {
   const orte = alleOrte();
   const gesamtD = orte.filter(o => istDone("o:" + o.id)).length;
   const q = UI.fSuche.toLowerCase();
-  const passt = o => (!UI.fKat || o.k === UI.fKat) && (!UI.fTyp || o.typ === UI.fTyp) && (!UI.fStadt || o.stadt === UI.fStadt) && (!UI.fOffen || !istDone("o:" + o.id)) &&
-    (!q || [o.n, o.r, o.t, o.typ, o.stadt, (o.waffen || []).join(" ")].join(" ").toLowerCase().includes(q));
+  const saved=new Set(P().bookmarks||[]);
+  const passt = o => (!UI.fSaved||saved.has(o.id)) && (!UI.fLinked||linkedPlaces.has(o.id)) && (!UI.fKat || o.k === UI.fKat) && (!UI.fTyp || o.typ === UI.fTyp) && (!UI.fStadt || o.stadt === UI.fStadt) && (!UI.fOffen || !istDone("o:" + o.id)) &&
+    (!q || [P().placeNotes?.[o.id],o.n, o.r, o.t, o.typ, o.stadt, (o.waffen || []).join(" ")].join(" ").toLowerCase().includes(q));
   const typen = UI.fKat ? [...new Set(orte.filter(o => o.k === UI.fKat && (!UI.fStadt || o.stadt === UI.fStadt)).map(o => o.typ))].sort() : [];
   const zeile = o => `<div class="eintrag ${istDone("o:" + o.id) ? "fertig" : ""}"><input type="checkbox" class="haken" data-d="${o.id}" ${istDone("o:" + o.id) ? "checked" : ""} aria-label="erledigt">
-      <div class="txt" data-o="${o.id}"><div class="titel">${esc(o.n)}</div><div class="ort">${esc([o.stadt && !(o.r || "").includes(o.stadt) ? o.stadt : "", o.r || ""].filter(Boolean).join(" · "))}</div><div class="zeile" style="gap:5px;margin-top:4px">${o.v ? '<span class="badge b-v">Verpassbar</span>' : ""}${o.c ? `<span class="badge b-k">Kap. ${esc(o.c)}</span>` : ""}${o.q === "u" ? '<span class="badge b-u">Quellen uneins</span>' : ""}${!o.p && !o.at && o.k !== "eigen" ? '<span class="badge">ohne Kartenpunkt</span>' : ""}</div></div>
+      <div class="txt" data-o="${o.id}"><div class="titel">${saved.has(o.id)?"★ ":""}${esc(o.n)}</div><div class="ort">${esc([o.stadt && !(o.r || "").includes(o.stadt) ? o.stadt : "", o.r || ""].filter(Boolean).join(" · "))}</div><div class="zeile" style="gap:5px;margin-top:4px">${o.v ? '<span class="badge b-v">Verpassbar</span>' : ""}${o.c ? `<span class="badge b-k">Kap. ${esc(o.c)}</span>` : ""}${o.q === "u" ? '<span class="badge b-u">Quellen uneins</span>' : ""}${!o.p && !o.at && o.k !== "eigen" ? '<span class="badge">ohne Kartenpunkt</span>' : ""}</div></div>
       ${o.p || o.at ? `<button class="btn klein" data-k="${o.id}">Karte</button>` : ""}</div>`;
   let h = `<h1>Fundorte</h1><p class="unter">${gesamtD} von ${orte.length} erledigt · Spielstand „${esc(P().name)}“</p>
     <div class="zeile" style="gap:10px"><input class="feld" id="f-suche" type="search" placeholder="Name, Typ, Waffe suchen…" value="${esc(UI.fSuche)}" style="flex:2;min-width:200px">
     <select class="feld" id="f-stadt-l" aria-label="Stadt oder Gebiet" style="flex:1;min-width:170px"><option value="">Alle Städte & Gebiete</option>${LH.STAEDTE.map(st => `<option ${UI.fStadt === st ? "selected" : ""}>${esc(st)}</option>`).join("")}</select></div>
+    <div class="chips" data-noi18n><button class="chip ${UI.fSaved?"on":""}" data-saved aria-pressed="${!!UI.fSaved}">★ ${say("Merkliste","Bookmarks")} · ${saved.size}</button>
+    <button class="chip ${UI.fLinked?"on":""}" data-linked aria-pressed="${!!UI.fLinked}">${say("Mit Sammelziel verknüpft","Linked to collection goals")}</button></div>
     <div class="chips"><button class="chip ${!UI.fKat ? "on" : ""}" data-fk="">Alle</button>${LH.KATEGORIEN.filter(k => orte.some(o => o.k === k.id)).map(k => `<button class="chip ${UI.fKat === k.id ? "on" : ""}" data-fk="${k.id}"><i style="background:${k.farbe}"></i>${esc(k.name)}</button>`).join("")}
     <button class="chip ${UI.fOffen ? "on" : ""}" data-fo="1">Nur offene</button></div>
     ${typen.length > 1 ? `<div class="chips" style="margin-top:-2px"><button class="chip ${!UI.fTyp ? "on" : ""}" data-ft="" style="min-height:34px;font-size:13px">Alle Typen</button>${typen.map(t => `<button class="chip ${UI.fTyp === t ? "on" : ""}" data-ft="${esc(t)}" style="min-height:34px;font-size:13px">${esc(t)}</button>`).join("")}</div>` : ""}`;
-  const fokussiert = !!(UI.fKat || q || UI.fStadt);
-  const scope=JSON.stringify([UI.fKat,q,UI.fStadt,UI.fTyp]);
+  const fokussiert = !!(UI.fSaved || UI.fLinked || UI.fKat || q || UI.fStadt);
+  const scope=JSON.stringify([UI.fKat,q,UI.fStadt,UI.fTyp,UI.fSaved,UI.fLinked]);
   if(UI.scope!==scope){UI.fAuf={};UI.scope=scope;}
   LH.KATEGORIEN.forEach(k => {
     const liste = orte.filter(o => o.k === k.id && (!UI.fStadt || o.stadt === UI.fStadt)); if (!liste.length) return;
@@ -701,7 +706,9 @@ RENDER.fundorte = () => {
   el.onclick = e => {
     const t = e.target;
     const fk=t.closest("[data-fk]");
-    if (fk) { UI.fKat = fk.dataset.fk || null; UI.fTyp = null; RENDER.fundorte(); }
+    if(t.closest("[data-saved]")){UI.fSaved=!UI.fSaved;RENDER.fundorte();}
+    else if(t.closest("[data-linked]")){UI.fLinked=!UI.fLinked;RENDER.fundorte();}
+    else if (fk) { UI.fKat = fk.dataset.fk || null; UI.fTyp = null; RENDER.fundorte(); }
     else if (t.dataset.ft !== undefined) { UI.fTyp = t.dataset.ft || null; RENDER.fundorte(); }
     else if (t.closest("[data-fo]")) { UI.fOffen = !UI.fOffen; RENDER.fundorte(); }
     else if (t.dataset.k) zeigeAufKarte(t.dataset.k);
@@ -1145,7 +1152,7 @@ function importieren(txt) {
           typeof o.n === "string" && LeonidaXY.valid([o.x,o.y]) && !ORT[o.id])))) throw new Error("kein Spielstand");
     if (p.eigen && new Set(p.eigen.map(o=>o.id)).size!==p.eigen.length) throw new Error("Doppelte Punkt-ID");
     const id = "p" + Date.now().toString(36);
-    S.profile[id] = migriere({ name: (p.name || "Import") + " (Import)", done: p.done, eigen: Array.isArray(p.eigen) ? p.eigen : [], zahlen: p.zahlen || {}, tour: cleanTour(p.tour), notiz: typeof p.notiz==="string"?p.notiz:"", mv: p.mv || 1 });
+    S.profile[id] = migriere({ name: (p.name || "Import") + " (Import)", done: p.done, eigen: Array.isArray(p.eigen) ? p.eigen : [], zahlen: p.zahlen || {}, tour: cleanTour(p.tour), ...placeData(p), notiz: typeof p.notiz==="string"?p.notiz:"", mv: p.mv || 1 });
     const vorher = S.aktiv;
     S.aktiv = id;
     if (!speichern()) { S.aktiv = vorher; delete S.profile[id]; return; }
@@ -1163,6 +1170,14 @@ $("#k-lang").onclick = () => setzeSprache(LANG === "en" ? "de" : "en");
 <script src="kartenwerkzeuge.js"></script>
 <script src="karte2.js"></script>
 <script src="guide.js"></script>
-<script>navBauen(); zeige(location.hash.slice(1));</script>
+<script src="navigation.js"></script>
+<script>
+navBauen(); zeige(location.hash.slice(1));
+const sharedPlace=new URLSearchParams(location.search).get("place");
+if(sharedPlace && Object.hasOwn(ORT,sharedPlace)){
+  detail(sharedPlace);
+  history.replaceState(null,"",location.pathname+location.hash);
+}
+</script>
 </body>
 </html>

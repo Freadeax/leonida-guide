@@ -33,6 +33,7 @@ window.kartenwerkzeuge = function(map, visible, reset) {
     <div class="xy-actions">${btn("toggle","Raster","Grid")}${btn("home","Übersicht","Overview")}${btn("reset","Filter löschen","Reset filters")}
     ${btn("save","Punkt setzen","Save pin")}${btn("copy","X/Y kopieren","Copy X/Y")}${btn("link","Kartenlink","Map link")}</div>
     <div class="xy-actions">${btn("measure","Messen","Measure")}${btn("add","+ Punkt","+ Point")}${btn("clear","Beenden","Finish")}</div>
+    ${btn("route","+ Kartenmitte zur Tour","+ Add center to tour")}
     <div id="xy-note" role="status"></div>
     <details id="xy-near"><summary>${T("Nächste sichtbare Orte","Nearest visible places")}</summary><div></div></details>`;
   let route = [], frame = 0;
@@ -111,6 +112,18 @@ window.kartenwerkzeuge = function(map, visible, reset) {
     if(!go(X.parse($("#xy-input").value))) note(T("X/Y oder Feld A01 bis R23 eingeben.","Enter X/Y or a cell from A01 to R23."));
     else $("#xy-input").blur();
   };
+  $("#xy-route").onclick=()=>{
+    const p=center();
+    if(!X.valid(p))return note(T("Außerhalb der Karte","Outside map"));
+    const existing=P().eigen.find(e=>e.x===p[0]&&e.y===p[1]);
+    const entry=existing||{id:"e"+Date.now().toString(36),n:X.label(p),t:"",x:p[0],y:p[1]};
+    if(!existing)P().eigen.push(entry);
+    if(!saveTour([...new Set([...tourIds(),entry.id])])){
+      if(!existing)P().eigen.pop();
+      return;
+    }
+    markerAktualisieren();open(false);gehe("tour");
+  };
   $("#xy-save").onclick=()=>{ const p=center(); if(X.valid(p)) eigenAnlegen(...p); };
   async function copy(value) {
     try { await navigator.clipboard.writeText(value); note(T("Kopiert","Copied")); }
@@ -143,7 +156,7 @@ window.kartenwerkzeuge = function(map, visible, reset) {
     coord.textContent="⌖  "+X.label(p);
     if(panel.hidden) return;
     $("#xy-pos").textContent=X.label(p);
-    for(const id of ["save","copy","link","measure","add"]) $("#xy-"+id).disabled=!X.valid(p);
+    for(const id of ["save","route","copy","link","measure","add"]) $("#xy-"+id).disabled=!X.valid(p);
     $("#xy-add").disabled ||= !route.length;
     $("#xy-clear").disabled = !route.length;
     if(route.length){

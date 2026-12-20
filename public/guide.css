@@ -213,3 +213,23 @@ button:disabled{opacity:.42;cursor:default}
 #v-karte .kx-p-akt button[aria-pressed=true]{color:var(--tuerkis)}
 .tour-stack{max-height:35vh;overflow:auto;display:grid;gap:4px}
 .tour-stack button{min-height:44px;background:var(--bg3);border:0;border-radius:8px;color:var(--txt);text-align:left;padding:9px}
+.road-card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;margin:18px 0;padding:clamp(12px,2vw,22px)}
+.road-head,.road-choices{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap}
+.road-head select{width:auto;max-width:100%}
+.road-choices{justify-content:flex-start;margin:8px 0;color:var(--mut);font-size:14px}
+.road-choices label{display:flex;align-items:center;gap:7px;min-height:40px;cursor:pointer}
+.road-choices input{accent-color:var(--tuerkis);width:18px;height:18px}
+.road-card small,#road-overlay small{display:block;color:var(--mut);font-size:13px;margin:6px 0;line-height:1.55}
+#road-report strong{font-size:22px;color:var(--tuerkis)}
+.road-step{width:100%;display:flex;align-items:center;justify-content:space-between;text-align:left;background:none;color:var(--txt);gap:10px;border:0;border-bottom:1px solid var(--line);padding:10px 6px;min-height:44px;font:inherit}
+.road-step:hover{background:var(--bg3)}
+.road-step b{white-space:nowrap;color:var(--tuerkis)}
+.road-error,.road-caution{color:#ffcb84;background:#352a25;padding:10px;margin:8px 0;border-radius:10px}
+#road-overlay{position:absolute;top:calc(112px + var(--sat));left:10px;z-index:465;max-width:calc(100% - 60px);background:#161d2bf7;color:var(--txt);border-radius:12px;border:1px solid #ff85ab;font:14px/1.5 system-ui;overflow:auto;max-height:calc(100% - 180px)}
+#road-overlay[open]{width:390px}
+#road-overlay>summary{cursor:pointer;padding:10px 12px;font-weight:bold;color:#ffa3c4}
+#road-overlay>div{padding:0 12px 12px}
+#road-overlay a,.road-card a,#bookmark[aria-pressed=true]{color:var(--tuerkis)}
+.road-card .aktionen{margin:12px 0}
+#place-note{display:block;width:100%}
+.leaflet-container:has(#end-route) .leaflet-marker-pane .leaflet-marker-icon:not(.waypoint):not(:has(.ziel)):not(:hover):not(:focus){opacity:.22!important}
