@@ -16,7 +16,7 @@ const Roads=(()=>{
     cache=new Promise(resolve=>{
       try{
         if(!worker){
-          worker=new Worker("road-worker.js?v=20261220a");
+          worker=new Worker("road-worker.js?v=20261220b");
           worker.onmessage=({data})=>{
             if(data.result.error)cacheKey=null;
             jobs.get(data.id)?.(data.result);jobs.delete(data.id);
@@ -162,7 +162,7 @@ const Roads=(()=>{
     };
     if(focus)highlight(focus);else fit();
   }
-  return {mount,panel,paint,selected};
+  return {mount,panel,paint,selected,request,total,options};
 })();
 
 const linkedPlaces=new Set([...Object.values(LH.SAMMELZIELE).flat(),...Object.values(LH.SCAN_GRUPPEN).flat(),...LH.FLAMINGO_ROUTE.map(x=>x[1])].filter(Boolean));

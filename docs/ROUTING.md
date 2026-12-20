@@ -41,3 +41,22 @@ Die Filter „Sammelziele“ und „Mit Sammelziel verknüpft“ lesen IDs aus S
 - Die Zugangssuche prüft bis 180 m Entfernung. Ein 10-m-Raster verwirft längere Wasserquerungen näherungsweise. Privat- und Schnellstraßenzugänge werden bei der Auswahl schwächer gewichtet. Bei 1.210 von 1.314 positionierten Orten ergab sich im Standardmodus ein möglicher Zugang. Er garantiert keine durchgehende Verbindung.
 - Der Web Worker berechnet einzelne Etappen mit A*. Für die Reihenfolge erstellt Dijkstra eine gerichtete Kostenmatrix. Bis zwölf Stopps wird die beste Reihenfolge per dynamischer Programmierung ermittelt. Bei 13 bis 25 Stopps sucht eine Heuristik durch Umkehren von Teilfolgen nach Verbesserungen. Sie kann bessere oder erreichbare Folgen übersehen.
 - `node scripts/road-check.mjs` vergleicht A* mit Dijkstra und prüft unter anderem Einbahnstraßen, Kreuzungen ohne Verbindung, Filter, Wasser, fehlende Ziele und beide Optimierungsverfahren. Jasons Haus bis La Perle ergibt ca. 8,47 km in 339 Sekunden oder 7,86 km in 365 Sekunden. Das sind Modellwerte.
+
+## Sammeltouren aus der Checkliste
+
+Unter [100 %](https://freadeax.github.io/leonida-guide/#hundert) eine Gruppe, den Startpunkt und maximal 3, 5, 10, 15 oder 24 Funde wählen. Die Vorschau verändert die vorhandene Tour nicht. Mit der Übernahme wechselt die Ansicht zu „Meine Tour“. Der Planer übernimmt dort gewählte Straßenfilter. Im Luftlinienmodus nutzt er für Sammeltouren die schnellste Fahrt. Für den Start wird „Nur offene Stopps“ bei Übernahme ausgeschaltet. Ein als Start gewählter Fund erscheint nur einmal.
+
+| Gruppe | Einträge | Mit Position vor Prüfung des Zugangs |
+| --- | ---: | ---: |
+| WAiNK | 108 | 97 |
+| Flamingos | 125 | 21 |
+| Unterwasser-Entdeckungen | 33 | 31 |
+| Brets Zielscheiben-Decks | 15 | 12 |
+
+Von jedem Halt aus sucht Dijkstra auf den gerichteten Straßen den nächsten erreichbaren Fund nach Zeit oder Entfernung. Das liefert eine lokale Auswahl. Die gesamte Runde kann danach mit der Zwischenstopp-Optimierung verbessert werden. Auch bei einer Unterwasser-Entdeckung endet die Berechnung an einer Straße. Die Vorschau nennt den jeweiligen Abstand.
+
+Manuelle Zähler verraten keine konkreten Orte. Deshalb zählen für die Routenauswahl die einzelnen Haken. Sind mehr Haken als manuell erfasste Funde vorhanden, lässt sich die Zahl ausdrücklich anheben. Alle 125 Flamingos lassen sich im County-Verzeichnis abhaken. Ein Haken mit Orts-ID wird mit der Karte geteilt. Die übrigen Haken verwenden die fortlaufende Nummer der hinterlegten PowerPyx-Liste im Profil. Bei Änderung der Nummerierung diese Schlüssel migrieren.
+
+## Meldungen einordnen
+
+[Tipps und Glitches](https://freadeax.github.io/leonida-guide/#tipps) kombiniert Suchtext, Eintragsart, Plattformangabe und Anzahl der verknüpften Quellen. Patchhinweise stehen getrennt von älteren Fehlerberichten zur Auswahl. Die Quellenzahl zählt unterschiedliche Referenzen am Eintrag und bewertet weder Unabhängigkeit noch Aktualität. Das Datum bezeichnet den Eintrag. PS5 umfasst die Pro und Xbox umfasst die Series-Modelle. Die Plattform bezieht sich auf die Nennung im Plattformfeld, auch wenn dort Unsicherheit vermerkt ist. Glitches ohne strukturiertes Plattformfeld stehen unter „Ohne Angabe“. Die Filter bestätigen keine Funktionsfähigkeit auf einem bestimmten Patch.

@@ -204,10 +204,30 @@ function optimize(g,ids,opt){
   if(!Number.isFinite(cost(order)))return null;
   return cost(order)<cost(base)-.001?order:base;
 }
+// Choose the next reachable stop by directed driving cost. The first point is the origin.
+function collect(graph,ids,opt){
+  const remaining=new Set(ids.map((_,i)=>i).filter(i=>i&&ids[i]!=null));
+  const order=[0];
+  if(ids[0]==null)return {error:"origin"};
+  const limit=Math.min(24,Math.max(1,Math.floor(opt.collect)));
+  while(remaining.size&&order.length<=limit){
+    const costs=solve(graph,ids[order.at(-1)],null,opt);
+    let next=null,best=Infinity;
+    for(const i of remaining){
+      const cost=costs[ids[i]];
+      if(cost<best){best=cost;next=i;}
+    }
+    if(next===null)break;
+    order.push(next);remaining.delete(next);
+  }
+  return {order,unavailable:ids.filter(x=>x==null).length,unselected:remaining.size};
+}
 function plan(base,points,opt={}){
   const graph=prepare(base,points,opt);
   const ids=graph.stops.map(s=>s?.id);
-  const order=opt.optimize?optimize(graph,ids,opt):ids.map((_,i)=>i);
+  const batch=opt.collect?collect(graph,ids,opt):null;
+  if(batch?.error)return batch;
+  const order=batch?batch.order:opt.optimize?optimize(graph,ids,opt):ids.map((_,i)=>i);
   if(!order)return {error:"optimization"};
   const legs=[];
   for(let n=1;n<order.length;n++){
@@ -216,7 +236,7 @@ function plan(base,points,opt={}){
     const path=solve(graph,a.id,b.id,opt);
     legs.push(path?describe(graph,a.id,path):{error:"disconnected"});
   }
-  return {order,legs,stops:order.map(i=>{const s=graph.stops[i];return s?{point:s.point.slice(0,2),gap:s.gap}:null;})};
+  return {...batch,order,legs,stops:order.map(i=>{const s=graph.stops[i];return s?{point:s.point.slice(0,2),gap:s.gap}:null;})};
 }
 if(typeof self!=="undefined"){
   let graph;
