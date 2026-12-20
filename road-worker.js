@@ -28,7 +28,70 @@ function network(data){
   }
   return {nodes,adj,tiles,land,edges};
 }
+// Water cells on GTADB terrain grid. Coastline access is a gap, never a sailed segment.
+const waterPoint=i=>[(i%1500)*10-10995,10995-Math.floor(i/1500)*10];
+function waterStop(wet,p){
+  if(!p||!p.every(Number.isFinite))return null;
+  let best=null,limit=220;
+  const x=Math.floor((p[0]+11000)/10),y=Math.floor((11000-p[1])/10);
+  for(let j=Math.max(0,y-22);j<=Math.min(1999,y+22);j++)
+    for(let i=Math.max(0,x-22);i<=Math.min(1499,x+22);i++){
+      const id=j*1500+i;
+      if(!wet(id))continue;
+      const point=waterPoint(id),gap=dist(point,p);
+      if(gap<=limit){limit=gap;best={id,gap,point};}
+    }
+  return best;
+}
+function waterPath(wet,a,b){
+  const heap=[{id:a.id,cost:0,f:0}],costs=new Map([[a.id,0]]),prev=new Map();
+  while(heap.length){
+    const {id,cost}=pop(heap);
+    if(cost!==costs.get(id))continue;
+    if(id===b.id){
+      const line=[];
+      let last=0;
+      for(let n=id;n!=null;n=prev.get(n)){
+        const d=n-prev.get(n);
+        if(d!==last)line.push(waterPoint(n));
+        last=d;
+      }
+      return {line:line.reverse(),meters:cost,seconds:cost/12,steps:[],warnings:[]};
+    }
+    if(costs.size>350000)return {error:"limit"};
+    const x=id%1500;
+    for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){
+      if((!dx&&!dy)||x+dx<0||x+dx>=1500)continue;
+      const next=id+dx+dy*1500;
+      if(!wet(next)||dx&&dy&&(!wet(id+dx)||!wet(id+dy*1500)))continue;
+      const value=cost+(dx&&dy?Math.SQRT2*10:10);
+      if(value>=(costs.get(next)??Infinity))continue;
+      prev.set(next,id);costs.set(next,value);
+      const u=Math.abs(next%1500-b.id%1500),v=Math.abs(Math.floor(next/1500)-Math.floor(b.id/1500));
+      push(heap,{id:next,cost:value,f:value+10*(Math.max(u,v)+(Math.SQRT2-1)*Math.min(u,v))});
+    }
+  }
+  return {error:"disconnected"};
+}
+function terrainPlan(g,points,boat){
+  const wet=i=>i>=0&&i<3000000&&g.land.length===375000&&!(g.land.charCodeAt(i>>3)&(1<<(i&7)));
+  const stops=points.map(p=>boat?waterStop(wet,p):p&&{point:p,gap:0});
+  const legs=stops.slice(1).map((b,i)=>{
+    const a=stops[i];if(!a||!b)return {error:"access"};
+    if(boat)return waterPath(wet,a,b);
+    const meters=dist(a.point,b.point);
+    return {meters,seconds:meters/45,line:[a.point,b.point],steps:[],warnings:[]};
+  });
+  return {stops,legs,order:stops.map((_,i)=>i)};
+}
+function speed(e,opt){
+  if(opt.mode==="walk")return 1.4;
+  if(opt.mode==="cycle")return e.kind===5?3:5;
+  return e.speed;
+}
+
 function allowed(e,opt){
+  if(["cycle","walk"].includes(opt.mode)&&(e.kind<=1||e.flags&4))return false;
   return !(opt.noHighway && (e.kind<=1 || e.flags&4)) && !(opt.paved && e.kind===5) && !(opt.publicOnly && e.kind===7);
 }
 function crossesWater(land,p,q,d){
@@ -65,6 +128,14 @@ function snap(g,p,opt){
 // Split each affected segment once, even when several stops share the same one-way road.
 function prepare(base,points,opt){
   const nodes=base.nodes.slice(),adj=base.adj.slice(),splits=new Map();
+  if(opt.mode==="walk"){
+    for(const e of base.edges){
+      if((e.flags&3)===3||!allowed(e,opt))continue;
+      const [a,b]=e.flags&1?[e.b,e.a]:[e.a,e.b];
+      if(adj[a]===base.adj[a])adj[a]=adj[a].slice();
+      adj[a].push({to:b,edge:e,m:e.m});
+    }
+  }
   const stops=points.map(p=>snap(base,p,opt));
   for(const s of stops){
     if(!s)continue;
@@ -72,7 +143,7 @@ function prepare(base,points,opt){
     splits.get(s.edge).push(s);
   }
   for(const [edge,items] of splits){
-    const {a,b,flags}=edge;
+    const {a,b}=edge,flags=opt.mode==="walk"?3:edge.flags;
     adj[a]=adj[a].filter(x=>x.edge!==edge);adj[b]=adj[b].filter(x=>x.edge!==edge);
     let last=a;
     function link(next){
@@ -128,12 +199,12 @@ function solve(g,src,dst,opt){
     for(const arc of g.adj[id]){
       const {to,edge,m}=arc;
       if(!allowed(edge,opt))continue;
-      const weight=opt.short?m:m/edge.speed;
+      const weight=opt.short?m:m/speed(edge,opt);
       const next=cost+weight;
       if(next>=costs[to])continue;
       costs[to]=next;
       if(prev)prev[to]={from:id,arc};
-      const bound=dst==null?0:dist(g.nodes[to],g.nodes[dst])/(opt.short?1:45);
+      const bound=dst==null?0:dist(g.nodes[to],g.nodes[dst])/(opt.short?1:opt.mode==="walk"?1.4:opt.mode==="cycle"?5:45);
       push(heap,{id:to,cost:next,f:next+bound});
     }
   }
@@ -143,7 +214,7 @@ function solve(g,src,dst,opt){
   for(let i=dst;i!==src;i=prev[i].from)path.push(prev[i].arc);
   return path.reverse();
 }
-function describe(g,start,path){
+function describe(g,start,path,opt){
   const line=[g.nodes[start]],steps=[],warnings=new Set();
   let meters=0,seconds=0,previous=null,from=start;
   for(const arc of path){
@@ -159,7 +230,7 @@ function describe(g,start,path){
     if(!last||last.action!==action||last.name!==e.name||turn&&action!=="circle"){
       steps.push({at:line.length-1,action,name:e.name,kind:e.kind,angle,m:0});
     }
-    steps.at(-1).m+=arc.m;meters+=arc.m;seconds+=arc.m/e.speed;
+    steps.at(-1).m+=arc.m;meters+=arc.m;seconds+=arc.m/speed(e,opt);
     previous=heading;from=arc.to;line.push(next);
   }
   return {meters,seconds,line:line.map(p=>p.slice(0,2)),steps,warnings:[...warnings]};
@@ -223,6 +294,7 @@ function collect(graph,ids,opt){
   return {order,unavailable:ids.filter(x=>x==null).length,unselected:remaining.size};
 }
 function plan(base,points,opt={}){
+  if(["boat","air"].includes(opt.mode))return terrainPlan(base,points,opt.mode==="boat");
   const graph=prepare(base,points,opt);
   const ids=graph.stops.map(s=>s?.id);
   const batch=opt.collect?collect(graph,ids,opt):null;
@@ -234,7 +306,7 @@ function plan(base,points,opt={}){
     const a=graph.stops[order[n-1]],b=graph.stops[order[n]];
     if(!a||!b){legs.push({error:"access"});continue;}
     const path=solve(graph,a.id,b.id,opt);
-    legs.push(path?describe(graph,a.id,path):{error:"disconnected"});
+    legs.push(path?describe(graph,a.id,path,opt):{error:"disconnected"});
   }
   return {...batch,order,legs,stops:order.map(i=>{const s=graph.stops[i];return s?{point:s.point.slice(0,2),gap:s.gap}:null;})};
 }

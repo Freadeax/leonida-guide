@@ -11,7 +11,7 @@ const Collections=(()=>{
   const count=id=>groups[id].filter((v,i)=>istDone(id==="h14"?key(i+1):"o:"+v)).length;
   function html(){
     const last=tourIds().map(ortById).filter(o=>o.p).at(-1);
-    const origins=[...new Set([last?.id,"jason-haus",...P().eigen.map(o=>o.id),...P().bookmarks||[],...tourIds()].filter(id=>id&&ortById(id)?.p))];
+    const origins=[...new Set([last?.id,"jason-haus",...P().eigen.map(o=>o.id),...P().bookmarks||[],...tourIds()].filter(id=>id&&ortById(id)?.p&&Atlas.canSee(ortById(id))))];
     return `<section class="road-card" id="collections" data-noi18n>
       <div class="road-head"><b>${T("Sammeltour planen","Plan a collection run")}</b><a href="#tour">${T("Meine Tour","My tour")} ↗</a></div>
       <div class="collection-grid">
@@ -33,7 +33,7 @@ const Collections=(()=>{
       UI.collectSize=+$("#collection-size").value;
       const ids=groups[id],done=count(id),manual=+P().zahlen[id]||0;
       const target=goals.find(r=>r[0]===id)[3];
-      const available=ids.filter(i=>i&&ORT[i]?.p&&!istDone("o:"+i)).length;
+      const available=ids.filter(i=>i&&ORT[i]?.p&&Atlas.canSee(ORT[i])&&!istDone("o:"+i)).length;
       $("#collection-progress").innerHTML=`<strong>${done} / ${ids.length} ${T("abgehakt","checked")}</strong> · ${available} ${T("offen mit Position","open with coordinates")}
         <div class="fort"><i style="width:${100*done/ids.length}%"></i></div>
         <small>${T("Checkliste","Checklist")} · ${manual} / ${target} · ${T("Manuelle Zähler verraten nicht, welche Orte bereits besucht wurden.","Manual totals do not identify individual finds.")}</small>
@@ -55,9 +55,9 @@ const Collections=(()=>{
     update();
     run.onclick=async()=>{
       const origin=ortById(UI.collectOrigin),ticket=++version;
-      const os=[origin,...groups[UI.collectGoal].filter(id=>id&&id!==origin.id&&ORT[id]?.p&&!istDone("o:"+id)).map(id=>ORT[id])];
+      const os=[origin,...groups[UI.collectGoal].filter(id=>id&&id!==origin.id&&ORT[id]?.p&&Atlas.canSee(ORT[id])&&!istDone("o:"+id)).map(id=>ORT[id])];
       const opt=Roads.options();
-      if(opt.mode==="direct")opt.mode="fast";
+      if(!["fast","short"].includes(opt.mode))opt.mode="fast";
       run.disabled=true;
       result.textContent=T("Vergleiche Straßenverbindungen …","Comparing road connections …");
       const r=await Roads.request(os,{...opt,collect:UI.collectSize});

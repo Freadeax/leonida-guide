@@ -143,7 +143,7 @@
 
   /* ---------- Sichtbarkeit ---------- */
   function sichtbarOrt(o) {
-    if (!o.p) return false;
+    if (!o.p||!Atlas.canSee(o)) return false;
 
     const z = zeile(o);
     if (E.ausLeg[z[0]] || E.ausZeile[zKey(z)]) return false;
@@ -275,7 +275,7 @@
 
   function daten() {
     const D = {};
-    alleOrte().forEach(o => {
+    alleOrte().filter(Atlas.canSee).forEach(o => {
       if (E.stadt && o.stadt !== E.stadt) return;
       const z = zeile(o), g = D[z[0]] = D[z[0]] || { n: 0, d: 0, z: {} };
       const r = g.z[z[1]] = g.z[z[1]] || { z, n: 0, d: 0, liste: [] };
@@ -341,6 +341,7 @@
   function hinZu(id) {
     const o = ortById(id); if (!o) return;
     if (!breit()) seiteAuf(false);
+    if(!Atlas.canSee(o))return detail(o.id);
     if (!o.p) { if(o.at && ortById(o.at)?.p) return hinZu(o.at); detail(id); return; }
     KARTE.map.closePopup();
     KARTE.map.setView(ll(...o.p),Math.max(KARTE.map.getZoom(),o.g===0 ? 4 : 5),{animate:false});

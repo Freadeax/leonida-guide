@@ -208,7 +208,7 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
 .kap-geld .betrag{color:var(--gruen);font-weight:700;margin:4px 0}
 .kap-geld .karte-box.aktuell{border-color:var(--pink)}
 </style>
-<link rel="stylesheet" href="guide.css?v=5810dcd9b9">
+<link rel="stylesheet" href="guide.css?v=7be614bb2c">
 </head>
 <body>
 <div class="app">
@@ -275,6 +275,8 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
 <script src="lage.js?v=34c775e43d"></script>
 <script src="sammelziele.js?v=60629cd3cd"></script>
 <script src="dezember.js?v=1b129e92ef"></script>
+<script src="atlas-data.js?v=49ac428006"></script>
+<script src="field-notes.js?v=25a247d6e3"></script>
 <script>
 "use strict";
 /* =========================================================================
@@ -311,6 +313,11 @@ function laden() {
 }
 /* v6: „Heavy Lifting“ ist neu m4-6 – alte Haken ab m4-6 rücken eins weiter */
 function migriere(p) {
+  for(const [key,value] of Object.entries(p.done||{})){
+    if(!/^flamingo:[0-9]+$/.test(key))continue;
+    const id=LH.FLAMINGO_ROUTE[Number(key.slice(9))-1]?.[1];
+    if(id){if(value)p.done["o:"+id]=1;delete p.done[key];}
+  }
   if ((p.mv || 1) >= 2) return p;
   for (let n = 40; n >= 6; n--) if (p.done["m:m4-" + n]) { delete p.done["m:m4-" + n]; p.done["m:m4-" + (n + 1)] = 1; }
   p.mv = 2; return p;
@@ -568,7 +575,7 @@ function sucheEinrichten() {
     const q = norm(inp.value.trim());
     if (q.length < 2) { box.classList.remove("on"); return; }
     const xy = LeonidaXY.parse(inp.value);
-    const eigene = alleOrte().filter(o => norm([P().placeNotes?.[o.id],o.n, o.r, o.t, o.typ, o.stadt, (o.waffen || []).join(" "), (o.codes || []).map(c => c.join(" ")).join(" ")].join(" ")).includes(q)).slice(0, 25);
+    const eigene = alleOrte().filter(Atlas.canSee).filter(o => norm([P().placeNotes?.[o.id],o.n, o.r, o.t, o.typ, o.stadt, (o.waffen || []).join(" "), (o.codes || []).map(c => c.join(" ")).join(" ")].join(" ")).includes(q)).slice(0, 25);
     const geb = LH.GEBIETE.filter(g => norm(g[0]).includes(q)).slice(0, 5);
     const gt = window.GTADB_ORTE.filter(g => norm(g[0]).includes(q)).slice(0, 15);
     let h = eigene.map(o => `<button data-o="${o.id}"><span class="punkt" style="background:${(KAT[o.k] || KAT.eigen).farbe}"></span><span>${esc(o.n)}<small>${esc([o.typ, o.stadt || o.r].filter(Boolean).join(" · ") || KAT[o.k]?.name || "")}${o.p || o.at ? "" : " · nicht auf der Karte"}</small></span></button>`).join("");
@@ -593,9 +600,14 @@ function sucheEinrichten() {
 
 /* ================================================================= DETAIL */
 let detailId = null;
-function detail(id) {
+function detail(id, reveal=false) {
   const o = ortById(id); if (!o) return;
   detailId = id;
+  if(!reveal&&!Atlas.canSee(o)){
+    const sheet=$("#blatt");
+    sheet.innerHTML=`<div class="blatt-kopf"><h2>${say("Ab Kapitel","From chapter")} ${o.c}</h2><button class="x" data-a="zu" aria-label="${say("Schließen","Close")}">×</button></div><button class="primary" id="reveal-pin">${say("Diesen Ort einmal anzeigen","Show this place once")}</button>`;
+    $("#reveal-pin").onclick=()=>detail(id,true);sheet.classList.add("on");$("#blatt-hg").classList.add("on");return;
+  }
   const k = KAT[o.k] || KAT.eigen, key = "o:" + o.id, fertig = istDone(key);
   const ziel = o.p ? o : (o.at ? ortById(o.at) : null);
   const b = $("#blatt");
@@ -603,7 +615,8 @@ function detail(id) {
     <div class="blatt-kopf"><h2>${esc(o.n)}</h2><button class="x" data-a="zu" aria-label="Schließen">✕</button></div>
     <div class="kat-zeile"><span class="punkt" style="background:${k.farbe}"></span>${esc(k.name)}${o.typ && o.typ !== (LH.TYP_STANDARD || {})[o.k] ? " · " + esc(o.typ) : ""}${o.r ? " · " + esc(o.r) : ""}${o.stadt && !(o.r || "").includes(o.stadt) ? " · " + esc(o.stadt) : ""}</div>
     <div class="zeile" style="gap:6px">${badges(o)}</div>
-    ${o.t ? `<p>${esc(o.t)}</p>` : ""}
+    ${Atlas.illustration(o)}
+    ${o.t && !o.field ? `<p>${esc(o.t)}</p>` : ""}
     ${o.s ? `<ol>${o.s.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
     ${o.waffen ? `<p><b>Einzigartige Waffe hier:</b> ${o.waffen.map(esc).join(", ")}</p>` : ""}
     ${o.codes ? `<div class="codes">${o.codes.map(([l, c]) => `<div class="code"><small>${esc(l)}</small><b>${esc(c)}</b></div>`).join("")}</div>` : ""}
@@ -614,8 +627,8 @@ function detail(id) {
       ${o.eigen ? `<button class="btn" data-a="edit">${LANG==="en"?"Edit pin":"Punkt bearbeiten"}</button><button class="btn" data-a="del">Punkt löschen</button>` : ""}
     </div>
     ${ziel?.p ? `<p class="hilfe">Koordinaten: x ${ziel.p[0]} · y ${ziel.p[1]}</p>` : ""}
-    ${quellenHtml(o.src)}${placeTools(o)}`;
-  mountPlace(o);
+    ${quellenHtml(o.src)}${placeTools(o)}${Atlas.related(o)}`;
+  mountPlace(o);Atlas.mount(o);
   b.classList.add("on"); $("#blatt-hg").classList.add("on"); b.scrollTop = 0;
 }
 function detailZu() { $("#blatt").classList.remove("on"); $("#blatt-hg").classList.remove("on"); detailId = null;  }
@@ -663,11 +676,11 @@ const UI = { fKat: null, fOffen: false, fSuche: "", cKat: "Alle", cNurCode: fals
 RENDER.fundorte = () => {
   const el = $("#s-fundorte");
   UI.fAuf = UI.fAuf || {};
-  const orte = alleOrte();
+  const orte = alleOrte().filter(Atlas.canSee);
   const gesamtD = orte.filter(o => istDone("o:" + o.id)).length;
   const q = UI.fSuche.toLowerCase();
   const saved=new Set(P().bookmarks||[]);
-  const passt = o => (!UI.fSaved||saved.has(o.id)) && (!UI.fLinked||linkedPlaces.has(o.id)) && (!UI.fKat || o.k === UI.fKat) && (!UI.fTyp || o.typ === UI.fTyp) && (!UI.fStadt || o.stadt === UI.fStadt) && (!UI.fOffen || !istDone("o:" + o.id)) &&
+  const passt = o => (!UI.fPhotos||o.atlas?.image||o.field) && (!UI.fSaved||saved.has(o.id)) && (!UI.fLinked||linkedPlaces.has(o.id)) && (!UI.fKat || o.k === UI.fKat) && (!UI.fTyp || o.typ === UI.fTyp) && (!UI.fStadt || o.stadt === UI.fStadt) && (!UI.fOffen || !istDone("o:" + o.id)) &&
     (!q || [P().placeNotes?.[o.id],o.n, o.r, o.t, o.typ, o.stadt, (o.waffen || []).join(" ")].join(" ").toLowerCase().includes(q));
   const typen = UI.fKat ? [...new Set(orte.filter(o => o.k === UI.fKat && (!UI.fStadt || o.stadt === UI.fStadt)).map(o => o.typ))].sort() : [];
   const zeile = o => `<div class="eintrag ${istDone("o:" + o.id) ? "fertig" : ""}"><input type="checkbox" class="haken" data-d="${o.id}" ${istDone("o:" + o.id) ? "checked" : ""} aria-label="erledigt">
@@ -677,12 +690,13 @@ RENDER.fundorte = () => {
     <div class="zeile" style="gap:10px"><input class="feld" id="f-suche" type="search" placeholder="Name, Typ, Waffe suchen…" value="${esc(UI.fSuche)}" style="flex:2;min-width:200px">
     <select class="feld" id="f-stadt-l" aria-label="Stadt oder Gebiet" style="flex:1;min-width:170px"><option value="">Alle Städte & Gebiete</option>${LH.STAEDTE.map(st => `<option ${UI.fStadt === st ? "selected" : ""}>${esc(st)}</option>`).join("")}</select></div>
     <div class="chips" data-noi18n><button class="chip ${UI.fSaved?"on":""}" data-saved aria-pressed="${!!UI.fSaved}">★ ${say("Merkliste","Bookmarks")} · ${saved.size}</button>
-    <button class="chip ${UI.fLinked?"on":""}" data-linked aria-pressed="${!!UI.fLinked}">${say("Mit Sammelziel verknüpft","Linked to collection goals")}</button></div>
+    <button class="chip ${UI.fLinked?"on":""}" data-linked aria-pressed="${!!UI.fLinked}">${say("Sammelziele","Collection goals")}</button>
+    <button class="chip ${UI.fPhotos?"on":""}" data-photos aria-pressed="${!!UI.fPhotos}">${say("Mit Bildlink","With image link")}</button></div>
     <div class="chips"><button class="chip ${!UI.fKat ? "on" : ""}" data-fk="">Alle</button>${LH.KATEGORIEN.filter(k => orte.some(o => o.k === k.id)).map(k => `<button class="chip ${UI.fKat === k.id ? "on" : ""}" data-fk="${k.id}"><i style="background:${k.farbe}"></i>${esc(k.name)}</button>`).join("")}
     <button class="chip ${UI.fOffen ? "on" : ""}" data-fo="1">Nur offene</button></div>
     ${typen.length > 1 ? `<div class="chips" style="margin-top:-2px"><button class="chip ${!UI.fTyp ? "on" : ""}" data-ft="" style="min-height:34px;font-size:13px">Alle Typen</button>${typen.map(t => `<button class="chip ${UI.fTyp === t ? "on" : ""}" data-ft="${esc(t)}" style="min-height:34px;font-size:13px">${esc(t)}</button>`).join("")}</div>` : ""}`;
-  const fokussiert = !!(UI.fSaved || UI.fLinked || UI.fKat || q || UI.fStadt);
-  const scope=JSON.stringify([UI.fKat,q,UI.fStadt,UI.fTyp,UI.fSaved,UI.fLinked]);
+  const fokussiert = !!(UI.fPhotos || UI.fSaved || UI.fLinked || UI.fKat || q || UI.fStadt);
+  const scope=JSON.stringify([UI.fKat,q,UI.fStadt,UI.fTyp,UI.fSaved,UI.fLinked,UI.fPhotos]);
   if(UI.scope!==scope){UI.fAuf={};UI.scope=scope;}
   LH.KATEGORIEN.forEach(k => {
     const liste = orte.filter(o => o.k === k.id && (!UI.fStadt || o.stadt === UI.fStadt)); if (!liste.length) return;
@@ -706,7 +720,8 @@ RENDER.fundorte = () => {
   el.onclick = e => {
     const t = e.target;
     const fk=t.closest("[data-fk]");
-    if(t.closest("[data-saved]")){UI.fSaved=!UI.fSaved;RENDER.fundorte();}
+    if(t.closest("[data-photos]")){UI.fPhotos=!UI.fPhotos;RENDER.fundorte();}
+    else if(t.closest("[data-saved]")){UI.fSaved=!UI.fSaved;RENDER.fundorte();}
     else if(t.closest("[data-linked]")){UI.fLinked=!UI.fLinked;RENDER.fundorte();}
     else if (fk) { UI.fKat = fk.dataset.fk || null; UI.fTyp = null; RENDER.fundorte(); }
     else if (t.dataset.ft !== undefined) { UI.fTyp = t.dataset.ft || null; RENDER.fundorte(); }
@@ -721,11 +736,12 @@ RENDER.fundorte = () => {
 /* ---- Geld ---- */
 RENDER.geld = () => {
   const el = $("#s-geld");
-  const sortiert = LH.GELD.slice().sort((a, b) => UI.geldSort === "e" ? b.e - a.e : a.kap - b.kap || b.e - a.e);
+  const sortiert = LH.GELD.filter(g=>!S.einst.strict||canReveal(g)).sort((a, b) => UI.geldSort === "e" ? b.e - a.e : a.kap - b.kap || b.e - a.e);
   const kapAkt = Math.min(+S.einst.kapitel || 1, 6);
   el.innerHTML = `<h1>Geld verdienen</h1><p class="unter">Einfachste Methode je Kapitel, Regeln zum Sichern, alle Methoden und ein Ziel-Rechner. Beträge sind Richtwerte aus Guides.</p>
+  ${Business.panel("money")}
   <h2>Einfachste Methode je Kapitel</h2>
-  <div class="kap-geld">${(LH.GELD_KAPITEL || []).map((g, i) => `<div class="karte-box ${i + 1 === kapAkt ? "aktuell" : ""}"><div class="kap">${esc(TX(g.kap))}${i + 1 === kapAkt ? " · " + esc(TX({ de: "du bist hier", en: "you are here" })) : ""}</div>
+  <div class="kap-geld">${(LH.GELD_KAPITEL || []).filter((g,i)=>!S.einst.strict||S.einst.spoiler||i<kapAkt).map((g, i) => `<div class="karte-box ${i + 1 === kapAkt ? "aktuell" : ""}"><div class="kap">${esc(TX(g.kap))}${i + 1 === kapAkt ? " · " + esc(TX({ de: "du bist hier", en: "you are here" })) : ""}</div>
     <b>${esc(TX(g.titel))}</b><div class="betrag">${esc(TX(g.betrag))}</div><div>${esc(TX(g.text))}</div>
     ${g.at ? `<button class="btn klein" data-k="${g.at}" style="margin-top:8px">Auf der Karte</button>` : ""}${quellenHtml(g.src)}</div>`).join("")}</div>
   <p class="hilfe">Dein Kapitel stellst du unter Missionen ein.</p>
@@ -733,7 +749,7 @@ RENDER.geld = () => {
   ${LH.GELD_REGELN.map((r, i) => `<div class="karte-box ${i === 0 ? "warn" : ""}"><b>${esc(r.titel)}</b> <span class="badge b-${r.q}">${QTXT[r.q]}</span><div>${esc(r.text)}</div>${quellenHtml(r.src)}</div>`).join("")}
   <h2>Methoden</h2>
   <div class="tab-scroll"><table><thead><tr><th data-s="kap">Ab Kap. ${UI.geldSort === "kap" ? "▾" : ""}</th><th>Methode</th><th data-s="e">Ertrag ${UI.geldSort === "e" ? "▾" : ""}</th><th>Risiko</th><th></th></tr></thead><tbody>
-  ${sortiert.map(m => `<tr><td>${m.kap}</td><td>${esc(m.n)}</td><td>${esc(m.w)}</td><td>${esc(m.risiko)}</td><td>${m.at ? `<button class="btn klein" data-k="${m.at}">Ort</button>` : ""}</td></tr>`).join("")}
+  ${sortiert.map(m => `<tr data-method="${LH.GELD.indexOf(m)}"><td>${m.kap}</td><td>${esc(m.n)}</td><td>${esc(m.w)}</td><td>${esc(m.risiko)}</td><td>${m.at ? `<button class="btn klein" data-k="${m.at}">Ort</button>` : ""}</td></tr>`).join("")}
   </tbody></table></div>
   <h2>Ziel-Rechner</h2>
   <div class="karte-box">
@@ -745,6 +761,7 @@ RENDER.geld = () => {
     <div id="g-erg" style="margin-top:12px"></div>
     <p class="hilfe">Rechnet mit dem Mittelwert pro Durchgang. In Kapitel 1 lohnt Farmen nicht – das Bargeld ist am Kapitelende weg.</p>
   </div>`;
+  Business.mount("money");
   const rechne = () => {
     UI.gIst = $("#g-ist").value; UI.gZiel = $("#g-ziel").value; UI.gKap = $("#g-kap").value;
     const ist = +String(UI.gIst).replace(/\D/g, "") || 0, ziel = +String(UI.gZiel).replace(/\D/g, "") || 0, kap = +UI.gKap;
@@ -796,7 +813,7 @@ RENDER.fahndung = () => {
 RENDER.codes = () => {
   const el = $("#s-codes");
   const zeilen = [];
-  LH.ORTE.forEach(o => (o.codes || []).forEach(([l, c]) => zeilen.push({ n: o.n, w: l, c, q: o.q, id: o.id, src: o.src })));
+  LH.ORTE.filter(Atlas.canSee).forEach(o => (o.codes || []).forEach(([l, c]) => zeilen.push({ n: o.n, w: l, c, q: o.q, id: o.id, src: o.src })));
   LH.CODES_EXTRA.forEach(x => zeilen.push(x));
   const q = UI.codeSuche.toLowerCase();
   const sicht = zeilen.filter(z => !q || [z.n, z.w, z.c].join(" ").toLowerCase().includes(q));
@@ -844,13 +861,13 @@ RENDER.trophaeen = () => {
   el.innerHTML = `<h1>Trophäen</h1><p class="unter">${d} von ${alle.length} erledigt</p>
     <div class="zeile"><div class="fort" style="height:8px"><i style="width:${Math.round(d / alle.length * 100)}%"></i></div></div>
     <div class="karte-box warn"><b>Verpassbar:</b> „Positive Mental Attitude“ – die Balkon-Meditation in Kapitel 1. <button class="btn klein" data-k="medi-1" style="margin-left:6px">Details</button></div>
-    <div class="karte-box">${esc(LH.TROPHAEEN_INFO)}${S.einst.spoiler ? "" : " Story-Trophäen sind unscharf – antippen zum Aufdecken."}</div>
+    <div class="karte-box">${esc(LH.TROPHAEEN_INFO)}${S.einst.spoiler ? "" : " Story-Trophäen sind verdeckt – antippen zum Aufdecken."}</div>
     <details class="karte-box"><summary style="cursor:pointer;font-weight:700;min-height:28px">Platin-Roadmap (ca. 200 Std.)</summary>${LH.ROADMAP.map(r => `<p><b>${esc(r[0])}</b><br>${esc(r[1])}</p>`).join("")}${quellenHtml(["gmpl", "pp"])}</details>
     <div class="chips">${[["alle", "Alle"], ["offen", "Offen"], ["erledigt", "Erledigt"], ["verpassbar", "Verpassbar"]].map(([k, n]) => `<button class="chip ${UI.tFilter === k ? "on" : ""}" data-tf="${k}">${n}</button>`).join("")}</div>
     ${sicht.map(t => {
       const verdeckt = t[4] && !S.einst.spoiler && !UI.aufgedeckt[t[0]];
       return `<div class="eintrag ${istDone("t:" + t[0]) ? "fertig" : ""}"><input type="checkbox" class="haken" data-t="${t[0]}" ${istDone("t:" + t[0]) ? "checked" : ""} aria-label="erledigt">
-      <div class="txt ${verdeckt ? "spoiler" : ""}" data-sp="${verdeckt ? t[0] : ""}"><div class="titel">${esc(t[1])}</div><div class="ort">${esc(t[3])}</div></div>
+      <div class="txt" data-sp="${verdeckt ? t[0] : ""}">${verdeckt?`<button class="btn klein" data-sp="${t[0]}">${say("Story-Trophäe aufdecken","Reveal story trophy")}</button>`:`<div class="titel">${esc(t[1])}</div><div class="ort">${esc(t[3])}</div>`}</div>
       <span class="badge" style="border-color:${STUFE[t[2]][1]};color:${STUFE[t[2]][1]}">${STUFE[t[2]][0]}</span>${t[5] ? '<span class="badge b-v">Verpassbar</span>' : ""}</div>`;
     }).join("")}${quellenHtml(["tn", "pp"])}`;
   el.onclick = e => {
@@ -912,12 +929,14 @@ RENDER.autos = () => {
   const garagen = LH.ORTE.filter(o => o.k === "dienst" && (o.typ === "Garage" || o.typ === trS("Garage")));
   const el = $("#s-autos");
   el.innerHTML = `<h1>Autos & Lager</h1><p class="unter">Wo du Autos loswirst, was sie bringen und wo du sie abstellst.</p>
+    ${Business.panel("cars")}
     <h2>Autos verkaufen</h2>${LH.AUTOS.map(box).join("")}
     <h2>Pay 'n' Spray (${spray.length})</h2>
     <div class="karte-box">${spray.map(o => `<div class="eintrag"><div class="txt" data-o="${o.id}"><div class="titel">${esc(o.n.replace("Pay 'n' Spray – ", ""))}</div><div class="ort">${esc(o.r)}</div></div>${o.p || o.at ? `<button class="btn klein" data-k="${o.id}">Karte</button>` : `<span class="hilfe">Lage offen</span>`}</div>`).join("")}${quellenHtml(["pps"])}</div>
     <h2>Garagen, Safehouses & Werkzeuge</h2>${LH.LAGER.map(box).join("")}
     <h2>Garagen (${garagen.length})</h2>
     <div class="karte-box">${garagen.map(o => `<div class="eintrag"><div class="txt" data-o="${o.id}"><div class="titel">${neuBadge((LH.NEU_IDS || {})[o.id])}${esc(o.n)}</div><div class="ort">${esc(o.t || "")}${o.r ? " · " + esc(o.r) : ""}</div></div>${o.p || o.at ? `<button class="btn klein" data-k="${o.id}">Karte</button>` : `<span class="hilfe">Lage offen</span>`}</div>`).join("")}</div>`;
+  Business.mount("cars");
   el.onclick = e => { if (e.target.dataset.k) zeigeAufKarte(e.target.dataset.k); else if (e.target.closest("[data-o]")) detail(e.target.closest("[data-o]").dataset.o); };
 };
 
@@ -930,17 +949,17 @@ RENDER.missionen = () => {
   const alle = LH.MISSIONEN, d = alle.filter(m => istDone("m:" + m.id)).length;
   const q = (UI.mSuche || "").trim().toLowerCase();
   const passt = m => (!UI.mNurTipps || missionTipp(m)) && (!UI.mNurOffen || !istDone("m:" + m.id)) &&
-    (!q || [m.n, m.alt].join(" ").toLowerCase().includes(q));
+    (!q || (canReveal(m)||UI.mAuf[m.id]) && [m.n, m.alt].join(" ").toLowerCase().includes(q));
   const naechste = alle.find(m => !m.opt && !istDone("m:" + m.id));
   const mitTipps = alle.filter(missionTipp).length;
   let h = `<div class="kopf-zeile"><div><h1>Missionen</h1><p class="unter">${d} von ${alle.length} erledigt · ${mitTipps} mit Tricks</p></div></div>
     <details class="fold"><summary>${say("Reihenfolge und Quellen","Order and sources")}</summary><p>${esc(TX(LH.MISSIONEN_INFO))}</p>${quellenHtml(["gmm", "pp"])}</details>
-    <div class="karte-box"><label class="zeile" style="gap:10px"><span style="flex:1"><b>Ich bin in</b><div class="hilfe">Missionen späterer Kapitel bleiben unscharf (Spoiler-Schutz). Antippen deckt einzeln auf.</div></span>
+    <div class="karte-box"><label class="zeile" style="gap:10px"><span style="flex:1"><b>Ich bin in</b><div class="hilfe">Missionen späterer Kapitel bleiben verdeckt (Spoiler-Schutz). Antippen deckt einzeln auf.</div></span>
       <select class="feld" id="m-kap" style="width:auto;min-width:170px">${[1, 2, 3, 4, 5, 6].map(k => `<option value="${k}" ${kapAkt === k ? "selected" : ""}>${k === 6 ? "Story beendet" : "Kapitel " + k}</option>`).join("")}</select></label></div>`;
   if (naechste && !q) {
     const verdeckt = !S.einst.spoiler && naechste.kap > kapAkt;
     h += `<div class="karte-box" style="border-color:var(--pink)"><div class="hilfe">Nächste Pflichtmission</div>
-      <div class="zeile" style="gap:10px;margin-top:4px"><b class="${verdeckt ? "spoiler" : ""}" style="flex:1">${esc(naechste.n)}${naechste.alt ? ` <span class="hilfe">(${esc(naechste.alt)})</span>` : ""}</b>
+      <div class="zeile" style="gap:10px;margin-top:4px"><b style="flex:1">${verdeckt?say("Verdeckte Mission","Hidden mission"):esc(naechste.n)}${!verdeckt&&naechste.alt ? ` <span class="hilfe">(${esc(naechste.alt)})</span>` : ""}</b>
       <span class="badge">${esc(TX(LH.KAPITEL_NAMEN)[naechste.kap] || "")}</span><button class="btn klein" data-zu="${naechste.id}">Anzeigen</button></div></div>`;
   }
   h += `<div class="m-werkzeug"><input class="feld" id="m-suche" type="search" placeholder="Mission suchen…" value="${esc(UI.mSuche || "")}" style="flex:1;min-width:180px">
@@ -957,7 +976,7 @@ RENDER.missionen = () => {
     h += sicht.map(m => {
       const verdeckt = !S.einst.spoiler && k > kapAkt && !UI.mAuf[m.id];
       const tp = missionTipp(m), fertig = istDone("m:" + m.id), auf = UI.mDet[m.id] && !verdeckt;
-      const wer = m.wer === "J" ? "Jason" : m.wer === "L" ? "Lucia" : "";
+      const wer = verdeckt?"":m.wer === "J" ? "Jason" : m.wer === "L" ? "Lucia" : "";
       let det = "";
       if (auf) {
         const zeilen = [];
@@ -970,20 +989,20 @@ RENDER.missionen = () => {
         const tipps = tp ? (tp[LANG] || tp.de || []) : [];
         det = `<div class="m-detail">${zeilen.length ? `<dl>${zeilen.map(z => `<dt>${z[0]}</dt><dd>${z[1]}</dd>`).join("")}</dl>` : ""}
           ${tipps.length ? `<b>Tricks</b><ul>${tipps.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : `<div class="hilfe">Keine besonderen Tricks bekannt – einfach der Story folgen.</div>`}
-          ${tp ? quellenHtml(LH.MISSION_QUELLEN) : ""}</div>`;
+          ${Atlas.missionLinks(m)}${tp ? quellenHtml(LH.MISSION_QUELLEN) : ""}</div>`;
       }
       return `<div class="mission"><div class="eintrag ${fertig ? "fertig" : ""}"><input type="checkbox" class="haken" data-m="${m.id}" ${fertig ? "checked" : ""} aria-label="erledigt">
-        <div class="txt mkopf ${verdeckt ? "spoiler" : ""}" data-md="${m.id}" data-sp="${verdeckt ? m.id : ""}"><div class="titel">${esc(m.n)}</div>${m.alt ? `<div class="ort">${esc(m.alt)}</div>` : ""}</div>
+        <div class="txt mkopf" data-md="${m.id}" data-sp="${verdeckt ? m.id : ""}"><div class="titel">${verdeckt?`<button class="btn klein" data-sp="${m.id}">${say("Mission aufdecken","Reveal mission")}</button>`:esc(m.n)}</div>${!verdeckt&&m.alt ? `<div class="ort">${esc(m.alt)}</div>` : ""}</div>
         ${wer ? `<span class="badge b-wer">${wer}</span>` : ""}${m.opt ? '<span class="badge">optional</span>' : ""}${tp ? '<span class="badge b-tipp">Tipp</span>' : ""}${tp && tp.v ? '<span class="badge b-v">!</span>' : ""}
         <span class="pfeil" data-md="${m.id}">${verdeckt ? "" : auf ? "▾" : "▸"}</span></div>${det}</div>`;
     }).join("");
   });
   h += `<h2>Strangers & Freaks</h2><div class="karte-box">${esc(LH.STRANGERS_INFO)}</div>
     <div class="tab-scroll"><table><thead><tr><th>Kap.</th><th>Person</th><th>Missionen</th><th>Belohnung</th></tr></thead><tbody>
-    ${LH.STRANGERS.map(r => `<tr><td>${r[0]}</td><td><b>${esc(r[1])}</b>${r[4] ? `<div class="hilfe">${esc(r[4])}</div>` : ""}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join("")}
+    ${LH.STRANGERS.filter(r=>S.einst.spoiler||r[0]<=kapAkt).map(r => `<tr><td>${r[0]}</td><td><b>${esc(r[1])}</b>${r[4] ? `<div class="hilfe">${esc(r[4])}</div>` : ""}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join("")}
     </tbody></table></div>${quellenHtml(["gmsf"])}`;
   el.innerHTML = h;
-  $("#m-kap").onchange = e => { S.einst.kapitel = +e.target.value; speichern(); UI.mOffen = null; RENDER.missionen(); };
+  $("#m-kap").onchange = e => { S.einst.kapitel = +e.target.value; UI.mAuf={};UI.aufgedeckt={};KARTE.map?.closePopup();$("#k-treffer").replaceChildren();markerAktualisieren(); speichern(); UI.mOffen = null; RENDER.missionen(); };
   const ms = $("#m-suche"); ms.oninput = () => { UI.mSuche = ms.value; const p = ms.selectionStart; RENDER.missionen(); const n = $("#m-suche"); n.focus(); try { n.setSelectionRange(p, p); } catch (e) {} };
   el.onclick = e => {
     const t = e.target;
@@ -1071,7 +1090,7 @@ RENDER.hundert = () => {
 RENDER.neu = () => {
   const el = $("#s-neu");
   const ids = LH.NEU_IDS || {};
-  const neueOrte = Object.keys(ids).map(ortById).filter(Boolean).sort((a, b) => String(ids[b.id]).localeCompare(String(ids[a.id])) || a.n.localeCompare(b.n));
+  const neueOrte = Object.keys(ids).map(ortById).filter(Boolean).filter(Atlas.canSee).sort((a, b) => String(ids[b.id]).localeCompare(String(ids[a.id])) || a.n.localeCompare(b.n));
   const datum = d => { const t = Date.parse(d); return isNaN(t) ? esc(d || "") : new Date(t).toLocaleDateString(LOC); };
   const patches = LH.PATCHES || [];
   el.innerHTML = `<h1>Neu & Patches</h1><p class="unter">${LANG === "en" ? "Data as of" : "Datenstand"} ${esc(LH.STAND)}.</p>
@@ -1108,11 +1127,15 @@ RENDER.optionen = () => {
     <div class="karte-box" data-noi18n="1">${sprachSchalter()}<p class="hilfe" style="margin-bottom:0">Deutsch oder Englisch – Inhalte und Oberfläche. Haken und Spielstände bleiben erhalten. / German or English – content and interface. Your checkmarks and saves are kept.</p></div>
     <h2>Anzeige</h2>
     <div class="karte-box">
-      <label class="f-zeile"><span class="name">Story-Spoiler zeigen (Trophäen)</span><input type="checkbox" class="schalter" data-e="spoiler" ${S.einst.spoiler ? "checked" : ""}></label>
+      <label class="f-zeile"><span class="name">${say("Spätere Kapitel auch auf Karte und in der Suche ausblenden","Hide later chapters on map and in search")}</span><input type="checkbox" class="schalter" data-e="strict" ${S.einst.strict?"checked":""}></label>
+      <label class="f-zeile"><span class="name">${say("Story-Spoiler zeigen","Show story spoilers")}</span><input type="checkbox" class="schalter" data-e="spoiler" ${S.einst.spoiler ? "checked" : ""}></label>
       <label class="f-zeile"><span class="name">Gebietsnamen auf der Karte</span><input type="checkbox" class="schalter" data-e="gebiete" ${S.einst.gebiete ? "checked" : ""}></label>
       <label class="f-zeile"><span class="name">gtadb-Orte auf der Karte</span><input type="checkbox" class="schalter" data-e="gtadb" ${S.einst.gtadb ? "checked" : ""}></label>
     </div>
-    <h2>Über die Daten</h2>
+    <h2>${say("Daten und Grenzen","Data and limits")}</h2>
+    <div class="road-card" data-noi18n><b>Leonida 12 · Atlas</b>
+      <p>${say("Suchgebiete sind aus Kartenvergleichen abgeleitet. Community-Punkte können abweichen. Einige Einträge beschreiben Ereignisse oder Belohnungen ohne festen Ort.","Search areas are estimated from maps. Community pins can vary. Some entries describe events or rewards without a fixed location.")}</p>
+      <small>${Atlas.credit} · ${say("Auswahl und Umrechnung","Selection and conversion")} · <a href="https://github.com/Freadeax/leonida-guide/blob/main/docs/ATLAS.md" target="_blank" rel="noopener">${say("Methodik und Quellen","Methods and sources")}</a></small></div>
     <div class="karte-box">
       <p style="margin-top:0">Datenstand ${esc(LH.STAND)} (Spiel erschienen am 19.11.2026). Jeder Eintrag zeigt, ob mehrere Quellen übereinstimmen. „Lage ungefähr“ heißt: Gegend aus dem Guide, Punkt von Hand gesetzt – im Spiel genau hinsehen.</p>
       <p>Karte und Orte: <a href="https://map.gtadb.org" target="_blank" rel="noopener">map.gtadb.org</a> · Kacheln und Ortsdaten unter <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> (GTADB.ORG and contributors, <a href="https://github.com/rolux/gtadb.org" target="_blank" rel="noopener">GitHub</a>), für diese App in Pakete umgepackt. Karten-Bibliothek: Leaflet (BSD-2).</p>
@@ -1124,7 +1147,10 @@ RENDER.optionen = () => {
   el.onchange = async e => {
     const t = e.target;
     if (t.dataset.p) { S.aktiv = t.dataset.p; speichern(); allesNeu(); toast("Spielstand gewechselt"); RENDER.optionen(); }
-    if (t.dataset.e) { S.einst[t.dataset.e] = t.checked; speichern(); markerAktualisieren(); gebieteAktualisieren(); gtadbAktualisieren(); }
+    if (t.dataset.e) { S.einst[t.dataset.e] = t.checked;
+      if(t.checked&&["strict","spoiler"].includes(t.dataset.e)){
+        const other=t.dataset.e==="strict"?"spoiler":"strict";S.einst[other]=false;$('[data-e="'+other+'"]').checked=false;
+      } UI.aufgedeckt={};UI.mAuf={};KARTE.map?.closePopup();hideTour();$("#k-treffer").replaceChildren(); speichern(); markerAktualisieren(); gebieteAktualisieren(); gtadbAktualisieren(); }
     if (t.id === "o-file" && t.files[0]) { const txt = await t.files[0].text(); importieren(txt); }
   };
   el.onclick = async e => {
@@ -1147,7 +1173,7 @@ function importieren(txt) {
           typeof o.n === "string" && LeonidaXY.valid([o.x,o.y]) && !ORT[o.id])))) throw new Error("kein Spielstand");
     if (p.eigen && new Set(p.eigen.map(o=>o.id)).size!==p.eigen.length) throw new Error("Doppelte Punkt-ID");
     const id = "p" + Date.now().toString(36);
-    S.profile[id] = migriere({ name: (p.name || "Import") + " (Import)", done: p.done, eigen: Array.isArray(p.eigen) ? p.eigen : [], zahlen: p.zahlen || {}, tour: cleanTour(p.tour), ...placeData(p), notiz: typeof p.notiz==="string"?p.notiz:"", mv: p.mv || 1 });
+    S.profile[id] = migriere({ name: (p.name || "Import") + " (Import)", done: p.done, eigen: Array.isArray(p.eigen) ? p.eigen : [], zahlen: p.zahlen || {}, tour: cleanTour(p.tour), ...placeData(p), business:Business.clean(p.business), notiz: typeof p.notiz==="string"?p.notiz:"", mv: p.mv || 1 });
     const vorher = S.aktiv;
     S.aktiv = id;
     if (!speichern()) { S.aktiv = vorher; delete S.profile[id]; return; }
@@ -1163,11 +1189,13 @@ $("#k-lang").onclick = () => setzeSprache(LANG === "en" ? "de" : "en");
 <script src="symbole.js?v=e8a4d9d0bd"></script>
 <script src="legende.js?v=857e6b706c"></script>
 <script src="kartenwerkzeuge.js?v=879bd744bc"></script>
-<script src="karte2.js?v=6d8f64ebd5"></script>
-<script src="guide.js?v=c4bb898e11"></script>
-<script src="navigation.js?v=7d1ad5e9c7"></script>
-<script src="collections.js?v=d81472509d"></script>
+<script src="karte2.js?v=d737c134c5"></script>
+<script src="guide.js?v=2495cfb444"></script>
+<script src="navigation.js?v=9ac7835956"></script>
+<script src="collections.js?v=fdb3c3f8e8"></script>
 <script src="reports.js?v=9e409beb71"></script>
+<script src="atlas.js?v=241409441d"></script>
+<script src="business.js?v=7fa3a70c2b"></script>
 <script>
 navBauen(); zeige(location.hash.slice(1));
 const sharedPlace=new URLSearchParams(location.search).get("place");
