@@ -1,4 +1,3 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -209,13 +208,19 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
 .kap-geld .betrag{color:var(--gruen);font-weight:700;margin:4px 0}
 .kap-geld .karte-box.aktuell{border-color:var(--pink)}
 </style>
+<link rel="stylesheet" href="guide.css">
 </head>
 <body>
 <div class="app">
   <nav class="nav" id="nav">
-    <div class="logo"><b>LEONIDA</b>HELPER<div id="logo-sprache"></div></div>
+    <a class="brand" href="#start" aria-label="Leonida"><i> L </i>LEONIDA</a>
   </nav>
   <div class="main">
+    <header id="guide-bar" data-noi18n></header>
+    <section class="view" id="v-start"><div class="seite" id="s-start" data-noi18n></div></section>
+    <section class="view" id="v-suche"><div class="seite" id="s-suche" data-noi18n></div></section>
+    <section class="view" id="v-tour"><div class="seite" id="s-tour" data-noi18n></div></section>
+    <section class="view" id="v-bilanz"><div class="seite" id="s-bilanz" data-noi18n></div></section>
     <!-- KARTE -->
     <section class="view" id="v-karte">
       <div id="karte"></div>
@@ -330,7 +335,7 @@ function dialog({ titel, html = "", felder = [], ok = "OK", abbrechen = "Abbrech
         : `<input class="feld" data-i="${i}" placeholder="${esc(f.ph || "")}" value="${esc(f.wert || "")}">`).join("") +
       `<div class="aktionen">${abbrechen ? `<button class="btn" data-a="0">${esc(abbrechen)}</button>` : ""}<button class="btn primaer" data-a="1" ${gefahr ? 'style="background:#c0392b;border-color:#c0392b"' : ""}>${esc(ok)}</button></div>`;
     $("#dlg-hg").classList.add("on");
-    const f0 = box.querySelector(".feld"); if (f0) setTimeout(() => f0.focus(), 50);
+    const f0 = box.querySelector(".feld"); if (f0) f0.focus({preventScroll:true});
     box.onclick = e => {
       const b = e.target.closest("[data-a]"); if (!b) return;
       const werte = $$(".feld", box).map(x => x.value);
@@ -366,6 +371,13 @@ const gtadbLink = (x, y, z = 4) => `https://map.gtadb.org/#VI,${Math.round(x)},$
 
 /* ---------------------------------------------------------------- Navigation */
 const ICON = {
+  start:'<path d="M3 10 12 3 21 10V21H15V14H9V21H3Z"/>',
+  suche:'<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>',
+  tour:'<path d="M6 3H18V21L12 17L6 21Z"/>',
+  bilanz:'<path d="M4 20V12M10 20V5M16 20V9M22 20V2"/>',
+  arrow:'<path d="M4 12H20M14 6L20 12L14 18"/>',
+  up:'<path d="M6 15L12 9L18 15"/>', down:'<path d="M6 9L12 15L18 9"/>',
+  close:'<path d="M6 6L18 18M6 18L18 6"/>',
   karte: '<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/>',
   fundorte: '<path d="M8 6h13M8 12h13M8 18h13"/><circle cx="4" cy="6" r="1.3"/><circle cx="4" cy="12" r="1.3"/><circle cx="4" cy="18" r="1.3"/>',
   geld: '<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/>',
@@ -383,32 +395,38 @@ const ICON = {
   mehr: '<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>'
 };
 const VIEWS = [
-  ["karte", "Karte", ""], ["fundorte", "Fundorte", ""], ["missionen", "Missionen", ""], ["geld", "Geld", ""], ["fahndung", "Fahndung", "breit"],
-  ["autos", "Autos & Lager", "breit"], ["hundert", "100 %", "breit"],
-  ["codes", "Codes", "breit"], ["cheats", "Cheats", "breit"], ["trophaeen", "Trophäen", "breit"], ["tipps", "Tipps", "breit"],
-  ["jagd", "Jagd & Angeln", "breit"], ["neu", "Neu & Patches", "breit"], ["optionen", "Spielstand", "breit"], ["mehr", "Mehr", "schmal"]
+  ["start", "Start", ""], ["karte", "Karte", ""], ["suche", "Suche", ""], ["tour", "Meine Tour", ""],
+  ["bilanz", "Fortschritt", "breit"], ["missionen", "Missionen", "breit"], ["hundert", "100 %", "breit"],
+  ["trophaeen", "Trophäen", "breit"], ["fundorte", "Fundorte", "breit"], ["geld", "Geld", "breit"],
+  ["fahndung", "Fahndung", "breit"], ["autos", "Autos & Lager", "breit"], ["jagd", "Jagd & Angeln", "breit"],
+  ["codes", "Tresore & Codes", "breit"], ["cheats", "Cheats", "breit"], ["tipps", "Tipps & Glitches", "breit"],
+  ["neu", "Neu & Patches", "breit"], ["optionen", "Spielstand", "breit"], ["mehr", "Mehr", "schmal"]
 ];
-const MEHR_SEITEN = ["fahndung", "autos", "hundert", "codes", "cheats", "trophaeen", "tipps", "jagd", "neu", "optionen"];
-function navBauen() {
-  const nav = $("#nav");
-  nav.insertAdjacentHTML("beforeend", VIEWS.map(([id, name, kl]) =>
-    `<button data-v="${id}" class="${kl}" aria-label="${name}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[id]}</svg>${name}</button>`).join(""));
-  nav.addEventListener("click", e => { const b = e.target.closest("[data-v]"); if (b) gehe(b.dataset.v); });
-}
+const MEHR_SEITEN=VIEWS.filter(v=>v[2]==="breit").map(v=>v[0]);
 const gerendert = {};
 function gehe(v) { if (location.hash !== "#" + v) location.hash = v; else zeige(v); }
 function zeige(v) {
-  if (!VIEWS.some(x => x[0] === v)) v = "karte";
+  if (!VIEWS.some(x => x[0] === v)) v = new URLSearchParams(location.search).has("xy") ? "karte" : "start";
+  detailZu();
+  if(v!=="karte") hideTour();
+  guideBar(v);
   $$(".view").forEach(el => el.classList.toggle("on", el.id === "v-" + v));
-  $$("#nav button").forEach(b => b.classList.toggle("on", b.dataset.v === v || (b.dataset.v === "mehr" && MEHR_SEITEN.includes(v))));
+  $$("#nav [data-v]").forEach(b => {
+    const active=b.dataset.v===v || (b.dataset.v==="mehr" && MEHR_SEITEN.includes(v));
+    b.classList.toggle("on",active);
+    if(active) b.setAttribute("aria-current","page"); else b.removeAttribute("aria-current");
+  });
   if (v === "karte") {
     karteStart();
     setTimeout(() => {
       KARTE.map.invalidateSize();
+      if (KARTE.showTour) { KARTE.showTour=false; drawTour(); }
+      if (KARTE.pendingXY) { KARTE.tools.go(KARTE.pendingXY); KARTE.pendingXY=null; }
       if (KARTE.offenNach) { const id = KARTE.offenNach; KARTE.offenNach = null; zeigeAufKarte(id); }
     }, 40);
   }
-  else { (RENDER[v] || (() => {}))(); gerendert[v] = true; }
+  else { RENDER[v](); gerendert[v] = true; }
+  guideAfter(v);
 }
 window.addEventListener("hashchange", () => zeige(location.hash.slice(1)));
 
@@ -589,12 +607,12 @@ function detail(id) {
     ${o.waffen ? `<p><b>Einzigartige Waffe hier:</b> ${o.waffen.map(esc).join(", ")}</p>` : ""}
     ${o.codes ? `<div class="codes">${o.codes.map(([l, c]) => `<div class="code"><small>${esc(l)}</small><b>${esc(c)}</b></div>`).join("")}</div>` : ""}
     <div class="aktionen">
-      <button class="btn ${fertig ? "" : "primaer"}" data-a="done">${fertig ? "✓ Erledigt – zurücksetzen" : "Als erledigt markieren"}</button>
+      ${tourButton(o.id)}<button class="btn ${fertig ? "" : "primaer"}" data-a="done">${fertig ? "✓ Erledigt – zurücksetzen" : "Als erledigt markieren"}</button>
       ${ziel?.p ? `<button class="btn" data-a="karte">Auf der Karte zeigen</button>` : ""}
       ${ziel?.p ? `<a class="btn" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;color:inherit" href="${gtadbLink(ziel.p[0], ziel.p[1], 5)}" target="_blank" rel="noopener">Auf map.gtadb.org</a>` : ""}
       ${o.eigen ? `<button class="btn" data-a="edit">${LANG==="en"?"Edit pin":"Punkt bearbeiten"}</button><button class="btn" data-a="del">Punkt löschen</button>` : ""}
     </div>
-    ${ziel ? `<p class="hilfe">Koordinaten: x ${ziel.p[0]} · y ${ziel.p[1]}</p>` : ""}
+    ${ziel?.p ? `<p class="hilfe">Koordinaten: x ${ziel.p[0]} · y ${ziel.p[1]}</p>` : ""}
     ${quellenHtml(o.src)}`;
   b.classList.add("on"); $("#blatt-hg").classList.add("on"); b.scrollTop = 0;
 }
@@ -602,7 +620,7 @@ function detailZu() { $("#blatt").classList.remove("on"); $("#blatt-hg").classLi
 $("#blatt-hg").onclick = detailZu;
 document.addEventListener("keydown", e => {
   if (e.key === "Escape" && detailId) detailZu();
-  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); gehe("karte"); setTimeout(() => $("#k-suche").focus(), 80); }
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); gehe("suche"); }
 });
 $("#blatt").onclick = async e => {
   const a = e.target.closest("[data-a]"); if (!a) return;
@@ -624,14 +642,15 @@ $("#blatt").onclick = async e => {
   if (a.dataset.a === "del") {
     if (await dialog({ titel: "Punkt löschen?", html: `<p>„${esc(o.n)}“ wird aus diesem Spielstand entfernt.</p>`, ok: "Löschen", gefahr: true })) {
       P().eigen = P().eigen.filter(x => x.id !== o.id);
-      delete P().done["o:"+o.id]; speichern();
+      delete P().done["o:"+o.id]; P().tour=tourIds().filter(id=>id!==o.id); speichern();
       detailZu(); allesNeu();
     }
   }
 };
 function allesNeu() {
   markerAktualisieren();
-  const v = location.hash.slice(1); if (v && v !== "karte" && RENDER[v]) RENDER[v]();
+  hideTour();
+  const v = $(".view.on").id.slice(2); guideBar(v); if (v !== "karte" && RENDER[v]) RENDER[v]();
 }
 
 /* ================================================================= SEITEN */
@@ -658,11 +677,13 @@ RENDER.fundorte = () => {
     <button class="chip ${UI.fOffen ? "on" : ""}" data-fo="1">Nur offene</button></div>
     ${typen.length > 1 ? `<div class="chips" style="margin-top:-2px"><button class="chip ${!UI.fTyp ? "on" : ""}" data-ft="" style="min-height:34px;font-size:13px">Alle Typen</button>${typen.map(t => `<button class="chip ${UI.fTyp === t ? "on" : ""}" data-ft="${esc(t)}" style="min-height:34px;font-size:13px">${esc(t)}</button>`).join("")}</div>` : ""}`;
   const fokussiert = !!(UI.fKat || q || UI.fStadt);
+  const scope=JSON.stringify([UI.fKat,q,UI.fStadt,UI.fTyp]);
+  if(UI.scope!==scope){UI.fAuf={};UI.scope=scope;}
   LH.KATEGORIEN.forEach(k => {
     const liste = orte.filter(o => o.k === k.id && (!UI.fStadt || o.stadt === UI.fStadt)); if (!liste.length) return;
     const sicht = liste.filter(passt); if (!sicht.length) return;
     const d = liste.filter(o => istDone("o:" + o.id)).length;
-    const auf = fokussiert || sicht.length <= 12 || UI.fAuf[k.id];
+    const auf = UI.fAuf[k.id] ?? (fokussiert || sicht.length <= 12);
     h += `<div class="gruppe-kopf" data-auf="${k.id}" style="cursor:pointer"><span class="punkt" style="background:${k.farbe}"></span><h2>${auf ? "▾" : "▸"} ${esc(k.name)} <span class="hilfe">(${sicht.length})</span></h2><div class="fort"><i style="width:${Math.round(d / liste.length * 100)}%"></i></div><span class="hilfe">${d}/${liste.length}</span></div>`;
     if (!auf) return;
     const gruppen = {}; sicht.forEach(o => (gruppen[o.typ] = gruppen[o.typ] || []).push(o));
@@ -679,12 +700,13 @@ RENDER.fundorte = () => {
   $("#f-stadt-l", el).onchange = e => { UI.fStadt = e.target.value; RENDER.fundorte(); };
   el.onclick = e => {
     const t = e.target;
-    if (t.dataset.fk !== undefined) { UI.fKat = t.dataset.fk || null; UI.fTyp = null; RENDER.fundorte(); }
+    const fk=t.closest("[data-fk]");
+    if (fk) { UI.fKat = fk.dataset.fk || null; UI.fTyp = null; RENDER.fundorte(); }
     else if (t.dataset.ft !== undefined) { UI.fTyp = t.dataset.ft || null; RENDER.fundorte(); }
     else if (t.closest("[data-fo]")) { UI.fOffen = !UI.fOffen; RENDER.fundorte(); }
     else if (t.dataset.k) zeigeAufKarte(t.dataset.k);
     else if (t.closest("[data-o]")) detail(t.closest("[data-o]").dataset.o);
-    else if (t.closest("[data-auf]")) { const id = t.closest("[data-auf]").dataset.auf; UI.fAuf[id] = !UI.fAuf[id]; RENDER.fundorte(); }
+    else if (t.closest("[data-auf]")) { const id = t.closest("[data-auf]").dataset.auf; UI.fAuf[id] = !t.closest("[data-auf]").querySelector("h2").textContent.trim().startsWith("▾"); RENDER.fundorte(); }
   };
   el.onchange = e => { if (e.target.dataset.d) { setDone("o:" + e.target.dataset.d, e.target.checked); allesNeu(); } };
 };
@@ -838,9 +860,10 @@ RENDER.tipps = () => {
   const themen = [...new Set(LH.TIPPS.map(t => t[0]))];
   el.innerHTML = `<h1>Tipps & Glitches</h1><p class="unter">Was du nicht verpassen solltest, nützliche Kniffe und bekannte Glitches.</p>
     <div class="aktionen"><button class="btn" data-jump="glitches">Glitches</button><button class="btn" data-jump="bugs">Bugs</button><button class="btn" data-jump="profil">${LANG === "en" ? "Criminal profile" : "Verbrecherprofil"}</button></div>
-    <h2>Nicht verpassen</h2>
+    <details class="fold"><summary>${say("Nicht verpassen","Missables")}</summary>
     ${LH.VERPASSBAR.map(v => `<div class="karte-box warn"><b>${esc(v.n)}</b> ${neuBadge(v.neu)}<div>${esc(v.t)}</div>${v.at ? `<button class="btn klein" data-o="${v.at}" style="margin-top:8px">Details</button>` : ""}</div>`).join("")}
-    ${themen.map((th,i) => `<h2 id="tip-${i ? i : "profil"}">${esc(th)}</h2><div class="karte-box"><ul style="margin:0;padding-left:18px">${LH.TIPPS.filter(t => t[0] === th).map(t => `<li style="margin:6px 0">${neuBadge(t.neu)}${esc(t[1])}${quellenHtml(t.src)}</li>`).join("")}</ul></div>`).join("")}
+    </details>
+    <div class="advice-grid">${themen.map((th,i) => `<details class="fold" id="tip-${i ? i : "profil"}"><summary>${esc(th)}</summary><div class="karte-box"><ul style="margin:0;padding-left:18px">${LH.TIPPS.filter(t => t[0] === th).map(t => `<li data-advice="${LH.TIPPS.indexOf(t)}" style="margin:6px 0">${neuBadge(t.neu)}${esc(t[1])}${quellenHtml(t.src)}</li>`).join("")}</ul></div></details>`).join("")}</div>
     ${quellenHtml(["gm", "al"])}
     <h2 id="tip-glitches">Glitches</h2>
     <label>${LANG === "en" ? "Filter glitches and bugs" : "Glitches und Bugs filtern"} <input type="search" id="tip-filter" placeholder="Power Play, Thrax …"></label>
@@ -863,7 +886,9 @@ RENDER.tipps = () => {
     $("#tip-count").textContent = q ? count + (LANG === "en" ? " matches" : " Treffer") : "";
   };
   for (const b of $$("[data-jump]", el)) b.onclick = () => {
-    $("#tip-" + b.dataset.jump).scrollIntoView({block:"center"});
+    const section=$("#tip-" + b.dataset.jump);
+    if(section.tagName==="DETAILS") section.open=true;
+    section.scrollIntoView({block:"start"});
   };
   el.onclick = e => { if (e.target.dataset.o) detail(e.target.dataset.o); if (e.target.dataset.k) zeigeAufKarte(e.target.dataset.k); };
 };
@@ -875,13 +900,14 @@ RENDER.jagd = () => {
     <h2>Jagd</h2><div class="karte-box"><ul style="margin:0;padding-left:18px">${LH.JAGD_INFO.map(t => `<li style="margin:6px 0">${esc(t)}</li>`).join("")}</ul>${quellenHtml(["at", "n82caad", "pd"])}</div>
     <h2>Jagdbare Tiere (${LH.TIERE.length})</h2>
     <div class="tab-scroll"><table><thead><tr><th>Tier</th><th>Lebensraum</th><th>Empfohlene Waffe</th></tr></thead><tbody>
-    ${LH.TIERE.map(t => `<tr><td>${esc(t[0])} ${t[3] ? '<span class="badge b-e">selten</span>' : ""}</td><td>${esc(t[1])}</td><td>${esc(t[2])}</td></tr>`).join("")}
+    ${LH.TIERE.map((t,i) => `<tr data-animal="${i}"><td>${esc(t[0])} ${t[3] ? '<span class="badge b-e">selten</span>' : ""}</td><td>${esc(t[1])}</td><td>${esc(t[2])}</td></tr>`).join("")}
     </tbody></table></div>${quellenHtml(["pd"])}`;
 };
 
 /* ---- Autos & Lager ---- */
 RENDER.autos = () => {
-  const box = x => `<div class="karte-box"><b>${esc(x.titel)}</b> ${neuBadge(x.neu)}<span class="badge b-${x.q}">${QTXT[x.q]}</span><div style="margin-top:4px">${esc(x.text)}</div>${x.at ? `<button class="btn klein" data-k="${x.at}" style="margin-top:8px">Auf der Karte</button>` : ""}${quellenHtml(x.src)}</div>`;
+  let carIndex=0;
+  const box = x => `<div data-car="${carIndex++}" class="karte-box"><b>${esc(x.titel)}</b> ${neuBadge(x.neu)}<span class="badge b-${x.q}">${QTXT[x.q]}</span><div style="margin-top:4px">${esc(x.text)}</div>${x.at ? `<button class="btn klein" data-k="${x.at}" style="margin-top:8px">Auf der Karte</button>` : ""}${quellenHtml(x.src)}</div>`;
   const spray = LH.ORTE.filter(o => o.typ === "Pay 'n' Spray");
   const garagen = LH.ORTE.filter(o => o.k === "dienst" && (o.typ === "Garage" || o.typ === trS("Garage")));
   const el = $("#s-autos");
@@ -908,7 +934,7 @@ RENDER.missionen = () => {
   const naechste = alle.find(m => !m.opt && !istDone("m:" + m.id));
   const mitTipps = alle.filter(missionTipp).length;
   let h = `<div class="kopf-zeile"><div><h1>Missionen</h1><p class="unter">${d} von ${alle.length} erledigt · ${mitTipps} mit Tricks</p></div></div>
-    <div class="karte-box hinweis">${esc(TX(LH.MISSIONEN_INFO))}${quellenHtml(["gmm", "pp"])}</div>
+    <details class="fold"><summary>${say("Reihenfolge und Quellen","Order and sources")}</summary><p>${esc(TX(LH.MISSIONEN_INFO))}</p>${quellenHtml(["gmm", "pp"])}</details>
     <div class="karte-box"><label class="zeile" style="gap:10px"><span style="flex:1"><b>Ich bin in</b><div class="hilfe">Missionen späterer Kapitel bleiben unscharf (Spoiler-Schutz). Antippen deckt einzeln auf.</div></span>
       <select class="feld" id="m-kap" style="width:auto;min-width:170px">${[1, 2, 3, 4, 5, 6].map(k => `<option value="${k}" ${kapAkt === k ? "selected" : ""}>${k === 6 ? "Story beendet" : "Kapitel " + k}</option>`).join("")}</select></label></div>`;
   if (naechste && !q) {
@@ -1022,7 +1048,7 @@ RENDER.hundert = () => {
   const fertig = LH.HUNDERT.filter(r => (+z[r[0]] || 0) >= r[3]).length;
   const gruppen = [...new Set(LH.HUNDERT.map(r => r[2]))];
   el.innerHTML = `<h1>100 % Checkliste</h1><p class="unter">${fertig} von ${LH.HUNDERT.length} Punkten erfüllt · Spielstand „${esc(P().name)}“</p>
-    <div class="karte-box hinweis">${esc(LH.HUNDERT_INFO)}${quellenHtml(["pp100", "gm100"])}</div>
+    <details class="fold"><summary>${say("Hinweise zur Zählung","Counting rules")}</summary>${esc(LH.HUNDERT_INFO)}${quellenHtml(["pp100", "gm100"])}</details>
     ${gruppen.map(g => `<h2>${esc(g)}</h2>` + LH.HUNDERT.filter(r => r[2] === g).map(r => {
       const geld = r[5] === "$", ok = (+z[r[0]] || 0) >= r[3];
       return `<div class="eintrag ${ok ? "fertig" : ""}"><div class="txt"><div class="titel">${esc(r[1])}</div>
@@ -1048,7 +1074,7 @@ RENDER.neu = () => {
   const patches = LH.PATCHES || [];
   el.innerHTML = `<h1>Neu & Patches</h1><p class="unter">${LANG === "en" ? "Data as of" : "Datenstand"} ${esc(LH.STAND)}.</p>
     <h2>Patches & Updates</h2>
-    ${patches.length ? patches.map(p => `<div class="karte-box"><b>${esc(/^\d/.test(p.version || "") ? "Version " + p.version : (p.version || "Update").replace(/^[–-]\s*/, ""))}</b> ${neuBadge(p.neu)}<span class="badge">${datum(p.datum)}</span>${p.plattform ? ` <span class="badge">${esc(p.plattform)}</span>` : ""}<div style="margin-top:6px">${esc(p.inhalt)}</div>${quellenHtml(p.src)}</div>`).join("")
+    ${patches.length ? patches.map((p,i) => `<div data-patch="${i}" class="karte-box"><b>${esc(/^\d/.test(p.version || "") ? "Version " + p.version : (p.version || "Update").replace(/^[–-]\s*/, ""))}</b> ${neuBadge(p.neu)}<span class="badge">${datum(p.datum)}</span>${p.plattform ? ` <span class="badge">${esc(p.plattform)}</span>` : ""}<div style="margin-top:6px">${esc(p.inhalt)}</div>${quellenHtml(p.src)}</div>`).join("")
       : `<div class="karte-box hilfe">Noch keine Patch-Infos erfasst.</div>`}
     <h2>Änderungsprotokoll</h2>
     ${(LH.NEU_LOG || []).length ? `<div class="karte-box">${LH.NEU_LOG.map(l => `<div class="eintrag"><div class="txt"><div class="titel">${datum(l.datum)} · v${esc(l.version)}</div><div class="ort">${l.punkte.map(esc).join(" · ")}</div></div></div>`).join("")}</div>` : `<div class="karte-box hilfe">Noch keine Nachträge.</div>`}
@@ -1058,15 +1084,10 @@ RENDER.neu = () => {
 };
 
 /* ---- Mehr (schmale Ansicht) ---- */
-RENDER.mehr = () => {
-  const info = { fahndung: ["Fahndung", "Sterne, Heat, Hinweise löschen"], autos: ["Autos & Lager", "Verkaufen, Garagen, Werkzeuge"], hundert: ["100 %", "Checkliste mit Zählern"], codes: ["Codes", "Tresore, Türen, Passwörter"], cheats: ["Cheats", "Alle 61 mit Freischaltung"], trophaeen: ["Trophäen", "55 zum Abhaken"], tipps: ["Tipps & Glitches", "Verpassbares, Kniffe"], jagd: ["Jagd & Angeln", "Tiere, Regeln"], neu: ["Neu & Patches", "Was sich geändert hat"], optionen: ["Spielstand", "Speichern, Export, Quellen"] };
-  $("#s-mehr").innerHTML = `<div class="kopf-zeile"><h1>Mehr</h1>${sprachSchalter()}</div><div class="mehr-grid" style="margin-top:14px">${MEHR_SEITEN.map(v => `<button data-g="${v}"><b>${info[v][0]}</b><small>${info[v][1]}</small></button>`).join("")}</div>`;
-  $("#s-mehr").onclick = e => { const b = e.target.closest("[data-g]"); if (b) gehe(b.dataset.g); };
-};
-
 /* ---- Spielstand & Einstellungen ---- */
 RENDER.optionen = () => {
   const el = $("#s-optionen");
+  guideBar("optionen");
   const exp = JSON.stringify({ app: "leonida-helper", version: 3, profil: P() });
   el.innerHTML = `<h1>Spielstand & Einstellungen</h1><p class="unter">Gespeichert nur in diesem Browser. Für ein anderes Gerät: exportieren und dort importieren.</p>
     <h2>Spielstände</h2>
@@ -1093,10 +1114,10 @@ RENDER.optionen = () => {
     <div class="karte-box">
       <p style="margin-top:0">Datenstand ${esc(LH.STAND)} (Spiel erschienen am 19.11.2026). Jeder Eintrag zeigt, ob mehrere Quellen übereinstimmen. „Lage ungefähr“ heißt: Gegend aus dem Guide, Punkt von Hand gesetzt – im Spiel genau hinsehen.</p>
       <p>Karte und Orte: <a href="https://map.gtadb.org" target="_blank" rel="noopener">map.gtadb.org</a> · Kacheln und Ortsdaten unter <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> (GTADB.ORG and contributors, <a href="https://github.com/rolux/gtadb.org" target="_blank" rel="noopener">GitHub</a>), für diese App in Pakete umgepackt. Karten-Bibliothek: Leaflet (BSD-2).</p>
-      <p>Inhalte pflegen: alles steht in <code>data.js</code> (Anleitung oben in der Datei).</p>
+
       <p class="hilfe">Fan-Projekt, nicht von Rockstar Games. GTA VI ist eine Marke von Take-Two Interactive.</p>
-      <h3 style="font-size:14px;margin:14px 0 6px">Quellen</h3>
-      <ul style="margin:0;padding-left:18px">${Object.values(LH.QUELLEN).map(q => `<li><a href="${q.url}" target="_blank" rel="noopener">${esc(q.name)}</a></li>`).join("")}</ul>
+      <details class="fold"><summary>${say("Quellen","Sources")} · ${Object.keys(LH.QUELLEN).length}</summary>
+      <ul style="margin:0;padding-left:18px">${Object.values(LH.QUELLEN).map(q => `<li><a href="${q.url}" target="_blank" rel="noopener">${esc(q.name)}</a></li>`).join("")}</ul></details>
     </div>`;
   el.onchange = async e => {
     const t = e.target;
@@ -1124,7 +1145,7 @@ function importieren(txt) {
           typeof o.n === "string" && LeonidaXY.valid([o.x,o.y]) && !ORT[o.id])))) throw new Error("kein Spielstand");
     if (p.eigen && new Set(p.eigen.map(o=>o.id)).size!==p.eigen.length) throw new Error("Doppelte Punkt-ID");
     const id = "p" + Date.now().toString(36);
-    S.profile[id] = migriere({ name: (p.name || "Import") + " (Import)", done: p.done, eigen: Array.isArray(p.eigen) ? p.eigen : [], zahlen: p.zahlen || {}, mv: p.mv || 1 });
+    S.profile[id] = migriere({ name: (p.name || "Import") + " (Import)", done: p.done, eigen: Array.isArray(p.eigen) ? p.eigen : [], zahlen: p.zahlen || {}, tour: cleanTour(p.tour), notiz: typeof p.notiz==="string"?p.notiz:"", mv: p.mv || 1 });
     const vorher = S.aktiv;
     S.aktiv = id;
     if (!speichern()) { S.aktiv = vorher; delete S.profile[id]; return; }
@@ -1134,8 +1155,6 @@ function importieren(txt) {
 
 /* ================================================================= START */
 oberflaecheStarten();
-navBauen();
-$("#logo-sprache").innerHTML = sprachSchalter();
 $("#k-lang").textContent = LANG === "en" ? "🇬🇧" : "🇩🇪";
 $("#k-lang").onclick = () => setzeSprache(LANG === "en" ? "de" : "en");
 </script>
@@ -1143,8 +1162,7 @@ $("#k-lang").onclick = () => setzeSprache(LANG === "en" ? "de" : "en");
 <script src="legende.js?v=118"></script>
 <script src="kartenwerkzeuge.js"></script>
 <script src="karte2.js"></script>
-<script>zeige(location.hash.slice(1) || "karte");</script>
+<script src="guide.js"></script>
+<script>navBauen(); zeige(location.hash.slice(1));</script>
 </body>
 </html>
-
-</body></html>

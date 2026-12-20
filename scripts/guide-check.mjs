@@ -1,0 +1,40 @@
+import assert from "node:assert/strict";
+
+export async function checkGuide(page,url) {
+  const wait = selector=>page.waitForSelector(selector,{timeout:4500});
+  const click = selector=>page.locator(selector).first().click({timeout:4500});
+  const view = id=>wait("#v-"+id+".on");
+  await page.goto(url);
+  await view("start");
+  await click("[data-resume]");
+  await view("missionen");
+  await wait("[data-m].reached");
+  await click('[data-m="m0-1"]');
+  await click('#nav [data-v="start"]');
+  await view("start");
+  assert.match(await page.textContent(".metrics strong"),/^1\s/);
+  await click('#nav [data-v="suche"]');await view("suche");
+  await page.fill("#guide-search","flamingo");
+  await wait("#guide-hits [data-tour-id]");
+  await click("#guide-hits [data-tour-id]");
+  await page.fill("#guide-search","jason");
+  await click('#guide-hits [data-tour-id="jason-haus"]');
+  await click('#nav [data-v="tour"]');await view("tour");
+  assert.equal(await page.locator(".stops li").count(),2);
+  await click('[data-shift="down"]');
+  assert.equal(await page.evaluate(()=>tourIds()[0]),"jason-haus");
+  await page.fill("#tour-note","Test 123");
+  await page.reload();await view("tour");
+  assert.equal(await page.inputValue("#tour-note"),"Test 123");
+  await click("[data-draw]");await view("karte");await wait("#end-route");await wait(".waypoint");
+  await click("#end-route");
+  await click('#nav [data-v="suche"]');await view("suche");
+  await page.fill("#guide-search","-2354,-5532");await page.press("#guide-search","Enter");
+  await page.waitForFunction(()=>location.hash==="#karte" && LeonidaXY.point(KARTE.map.getCenter()).join()==="-2354,-5532",null,{timeout:4500});
+  await page.evaluate(()=>gehe("bilanz"));await view("bilanz");await click('[data-chapter="1"]');await view("missionen");
+  await page.evaluate(()=>gehe("optionen"));await view("optionen");
+  const saved=await page.inputValue("#o-exp");
+  await page.evaluate(text=>importieren(text),saved);
+  assert.deepEqual(await page.evaluate(()=>[tourIds().length,P().notiz]),[2,"Test 123"]);
+  await page.evaluate(()=>{localStorage.removeItem("leonida-helper-v3");});
+}
