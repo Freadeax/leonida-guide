@@ -13,7 +13,7 @@ const fail = (t) => { fehler.push(t); console.log(`  ✗ ${t}`); };
 const warn = (t) => { warnungen.push(t); console.log(`  ! ${t}`); };
 
 // Reihenfolge wie in index.html (nachtrag.js ergänzt Orte, lage.js setzt die geprüften Positionen)
-const DATEN = ["data.js", "gebiete.js", "funde.js", "community.js", "orte.js", "positionen.js", "data-en.js", "nachtrag.js", "lage.js", "sammelziele.js"];
+const DATEN = ["data.js", "gebiete.js", "funde.js", "community.js", "orte.js", "positionen.js", "data-en.js", "nachtrag.js", "lage.js", "sammelziele.js", "dezember.js"];
 const alleDateien = (dir) => readdirSync(dir).flatMap((f) => {
   const p = join(dir, f); return statSync(p).isDirectory() ? alleDateien(p) : [p];
 });
@@ -118,7 +118,7 @@ else {
   if (!nav) throw new Error("Navigation fehlt");
   const views = [...nav[1].matchAll(/\["(\w+)", "[^"]+", "[^"]*"\]/g)].map((m) => m[1]);
   const engine = process.argv.includes("--webkit") ? "webkit" : "chromium";
-  const browser = await pw[engine].launch();
+  const browser = await pw[engine].launch(engine === "chromium" && process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
   const geraete = [["PC", { viewport: { width: 1400, height: 900 } }], ["iPad", pw.devices["iPad Pro 11"]], ["iPhone", pw.devices["iPhone 14"]]];
 
   schritt("Browser · " + engine);
@@ -131,6 +131,25 @@ else {
     const sichtbar = await p.$$eval(".kx-pin, .marker-cluster", (x) => x.length);
     const pins = await p.evaluate(() => (window.LH && LH.ORTE || []).filter((o) => o.p).length);
     for (const v of views) { await p.evaluate((v) => { location.hash = v; }, v); await p.waitForTimeout(150); }
+    await p.evaluate(() => { location.hash = "tipps"; });
+    await p.waitForSelector("#tip-filter", {state:"attached",timeout:5000});
+    await p.fill("#tip-filter","Power Play");
+    const result = await p.evaluate(() => {
+      const shown = [...document.querySelectorAll("[data-report]")].filter(r => !r.hidden);
+      const old = JSON.stringify(S);
+      for (const done of [null, []]) importieren(JSON.stringify({done, mv:2}));
+      const intact = old === JSON.stringify(S);
+      const valid = {name:"Test",done:{"m:m4-6":1},eigen:[{id:"e123",n:"Test",x:1,y:2}]};
+      importieren(JSON.stringify({profil:valid}));
+      return {filter:shown.length===1 && shown[0].textContent.includes("Power Play"), intact,
+        migrated:!!P().done["m:m4-7"] && P().eigen.length===1,
+        sources: [...LH.GLITCHES,...LH.BUGS,...LH.TIPPS,...LH.PATCHES].every(o => (o.src||[]).every(k=>LH.QUELLEN[k])),
+        status:LH.GLITCHES.length === 23 && LH.GLITCHES.filter(g=>g.status==="behoben").length>=4,
+        profile:LH.TIPPS[0][0] === (LANG==="en" ? "Criminal profile" : "Verbrecherprofil"),
+        saves:LH.BUGS.some(b=>b.src?.includes("rs930") && /autosave|auto.save/i.test(b[0])),
+        old: !LH.TIPPS.some(t=>t.src?.includes("n92f6a4"))};
+    });
+    for (const [test,value] of Object.entries(result)) if (!value) fail(name+"/"+lang+": "+test);
     if (err.length) fail(`${name}/${lang}: JS-Fehler: ${err.slice(0, 3).join(" | ")}`);
     else if (pins < 50) fail(`${name}/${lang}: nur ${pins} Punkte auf der Karte`);
     else if (!sichtbar) fail(`${name}/${lang}: keine Pins/Cluster sichtbar`);

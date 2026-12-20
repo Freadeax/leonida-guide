@@ -82,6 +82,8 @@ function englischAnwenden() {
   if (E.STERNE) setze(L.STERNE, E.STERNE, ["n", "t"]);
   if (E.HEAT) setze(L.HEAT, E.HEAT, ["n", "bed", "fix"]);
   if (E.VERPASSBAR) setze(L.VERPASSBAR, E.VERPASSBAR, ["n", "t"]);
+  // nachtrag.js sucht zu ersetzende Einträge über ihren deutschen Namen.
+  const originalNames = L.GLITCHES.map(g => g.n);
   if (E.GLITCHES) setze(L.GLITCHES, E.GLITCHES, ["n", "t"]);
   if (E.AUTOS) setze(L.AUTOS, E.AUTOS, ["titel", "text"]);
   if (E.LAGER) setze(L.LAGER, E.LAGER, ["titel", "text"]);
@@ -96,6 +98,7 @@ function englischAnwenden() {
   if (E.STRANGERS) setze(L.STRANGERS, E.STRANGERS, [2, 3, 4]);
   if (E.HUNDERT) setze(L.HUNDERT, E.HUNDERT, [1, 2, 5]);
   if (E.ROADMAP) setze(L.ROADMAP, E.ROADMAP, [0, 1]);
+  L.GLITCHES.forEach((g,i) => { g.localizedName = g.n; g.n = originalNames[i]; });
   if (E.BUGS) setze(L.BUGS, E.BUGS, [0, 1, 2, 3]);
   ["CODES_HINWEIS", "CHEAT_EINGABE", "CHEAT_WARNUNG", "TROPHAEEN_INFO", "GLITCH_WARNUNG", "STRANGERS_INFO", "HUNDERT_INFO"].forEach(k => { if (E[k]) L[k] = E[k]; });
   ["ANGELN", "JAGD_INFO", "TAUCH_ANLEITUNG", "FAHNDUNG_TIPPS"].forEach(k => { if (E[k] && L[k]) E[k].forEach((t, i) => { if (typeof L[k][i] === "string") L[k][i] = t; else if (L[k][i]) L[k][i].t = t; }); });

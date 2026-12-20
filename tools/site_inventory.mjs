@@ -6,7 +6,7 @@ import vm from "node:vm";
 const site = process.argv[2] || "public";
 const html = readFileSync(join(site, "index.html"), "utf8");
 const sources = [...html.matchAll(/<script src="([\w.-]+\.js)(?:\?[^"]*)?"/g)].map(m => m[1]);
-const dataFiles = new Set(["data.js", "gebiete.js", "funde.js", "community.js", "orte.js", "positionen.js", "data-en.js", "nachtrag.js", "lage.js", "sammelziele.js"]);
+const dataFiles = new Set(["data.js", "gebiete.js", "funde.js", "community.js", "orte.js", "positionen.js", "data-en.js", "nachtrag.js", "lage.js", "sammelziele.js", "dezember.js"]);
 const ctx = vm.createContext({});
 ctx.window = ctx;
 for (const name of sources.filter(name => dataFiles.has(name))) {
