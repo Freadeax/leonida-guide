@@ -233,3 +233,13 @@ button:disabled{opacity:.42;cursor:default}
 .road-card .aktionen{margin:12px 0}
 #place-note{display:block;width:100%}
 .leaflet-container:has(#end-route) .leaflet-marker-pane .leaflet-marker-icon:not(.waypoint):not(:has(.ziel)):not(:hover):not(:focus){opacity:.22!important}
+.collection-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin:14px 0}
+.collection-grid label{min-width:0;color:var(--mut);font-size:14px}
+.collection-grid select{display:block;width:100%;margin-top:5px}
+#collection-progress strong,#collection-result b{color:var(--tuerkis)}
+#collection-progress .fort{margin:8px 0}
+#collections .primary{margin-top:8px}
+#collection-result:not(:empty){border-top:1px solid var(--line);margin-top:14px;padding-top:10px}
+.report-meta{display:block;font-size:12px;margin:6px 0}
+#s-tipps [hidden]{display:none!important}
+#report-reset{margin-bottom:10px}

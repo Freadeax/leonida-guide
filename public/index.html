@@ -872,7 +872,8 @@ RENDER.tipps = () => {
     </details>
     <div class="advice-grid">${themen.map((th,i) => `<details class="fold" id="tip-${i ? i : "profil"}"><summary>${esc(th)}</summary><div class="karte-box"><ul style="margin:0;padding-left:18px">${LH.TIPPS.filter(t => t[0] === th).map(t => `<li data-advice="${LH.TIPPS.indexOf(t)}" style="margin:6px 0">${neuBadge(t.neu)}${esc(t[1])}${quellenHtml(t.src)}</li>`).join("")}</ul></div></details>`).join("")}</div>
     ${quellenHtml(["gm", "al"])}
-    <h2 id="tip-glitches">Glitches</h2>
+    <h2 id="tip-glitches">${say("Glitches, Bugs und Patches","Glitches, bugs and patches")}</h2>
+    ${Reports.controls()}
     <label>${LANG === "en" ? "Filter glitches and bugs" : "Glitches und Bugs filtern"} <input type="search" id="tip-filter" placeholder="Power Play, Thrax …"></label>
     <p class="hilfe" id="tip-count" role="status"></p>
     <div class="karte-box hinweis">${esc(LH.GLITCH_WARNUNG)}</div>
@@ -880,19 +881,11 @@ RENDER.tipps = () => {
     <h2 id="tip-bugs">Bekannte Bugs & Lösungen</h2>
     <p class="hilfe">${LANG === "en" ? "Patch notes come first. Older reports and workarounds may be outdated." : "Oben stehen die Patchnotizen. Ältere Meldungen und Lösungsvorschläge können überholt sein."}</p>
     <div class="tab-scroll"><table><thead><tr><th>Problem</th><th>Schwere</th><th>Lösung</th></tr></thead><tbody>
-    ${LH.BUGS.map(b => `<tr data-report><td><b>${esc(b[0])}</b><div class="hilfe">${esc(b[2])}</div></td><td><span class="badge ${b[1] === "kritisch" ? "b-u" : b[1] === "mittel" ? "b-e" : ""}">${esc(b[1])}</span></td><td>${esc(b[3])}${quellenHtml(b.src)}</td></tr>`).join("")}
+    ${LH.BUGS.map(b => `<tr data-report><td><b>${esc(b[0])}</b><div class="hilfe">${esc(b[2])}</div></td><td><span class="badge ${/^(critical|kritisch)$/.test(b[1]) ? "b-u" : /^(medium|mittel)$/.test(b[1]) ? "b-e" : ""}">${esc(b[1])}</span></td><td>${esc(b[3])}${quellenHtml(b.src)}</td></tr>`).join("")}
     </tbody></table></div>${quellenHtml(["bc", "nd"])}`;
-  const filter = $("#tip-filter");
-  filter.oninput = () => {
-    const q = filter.value.trim().toLowerCase();
-    let count = 0;
-    for (const row of $$("[data-report]", el)) {
-      row.hidden = !row.textContent.toLowerCase().includes(q);
-      if (!row.hidden) count++;
-    }
-    $("#tip-count").textContent = q ? count + (LANG === "en" ? " matches" : " Treffer") : "";
-  };
+  Reports.mount(el);
   for (const b of $$("[data-jump]", el)) b.onclick = () => {
+    if(b.dataset.jump==="bugs")$("#report-reset").click();
     const section=$("#tip-" + b.dataset.jump);
     if(section.tagName==="DETAILS") section.open=true;
     section.scrollIntoView({block:"start"});
@@ -1025,7 +1018,7 @@ function sammelhilfe(id) {
         const nr = start + i;
         const url = LH.QUELLEN.cb85bcc.url + "#" + anker + "_county:~:text=" + encodeURIComponent("#" + nr + " –");
         const detail = id ? ` <button class="btn klein" data-ortdetail="${esc(id)}">${en ? "Guide entry" : "Fundort öffnen"}</button>` : "";
-        return `<li><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(ort)}</a>${detail}</li>`;
+        return `<li><input class="haken" type="checkbox" data-flamingo="${nr}" aria-label="Flamingo ${nr}" ${istDone(Collections.key(nr))?"checked":""}> <a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(ort)}</a>${detail}</li>`;
       }).join("");
       return `<details><summary>${name} County · ${nummer}</summary><ol start="${start}">${eintraege}</ol></details>`;
     }).join("");
@@ -1055,6 +1048,7 @@ RENDER.hundert = () => {
   const fertig = LH.HUNDERT.filter(r => (+z[r[0]] || 0) >= r[3]).length;
   const gruppen = [...new Set(LH.HUNDERT.map(r => r[2]))];
   el.innerHTML = `<h1>100 % Checkliste</h1><p class="unter">${fertig} von ${LH.HUNDERT.length} Punkten erfüllt · Spielstand „${esc(P().name)}“</p>
+    ${Collections.html()}
     <details class="fold"><summary>${say("Hinweise zur Zählung","Counting rules")}</summary>${esc(LH.HUNDERT_INFO)}${quellenHtml(["pp100", "gm100"])}</details>
     ${gruppen.map(g => `<h2>${esc(g)}</h2>` + LH.HUNDERT.filter(r => r[2] === g).map(r => {
       const geld = r[5] === "$", ok = (+z[r[0]] || 0) >= r[3];
@@ -1065,6 +1059,7 @@ RENDER.hundert = () => {
         <input class="feld" data-z="${r[0]}" aria-label="${esc(r[1])}" inputmode="numeric" value="${+z[r[0]] || 0}" style="width:${geld ? 110 : 64}px;min-height:36px;padding:6px 8px;text-align:center">
         ${geld ? "" : `<button class="btn klein" data-dz="${r[0]}" data-d="1" aria-label="mehr">+</button>`}</div></div>${sammelhilfe(r[0])}`;
     }).join("")).join("")}`;
+  Collections.mount();
   el.onclick = e => {
     const ort = e.target.closest("[data-ortdetail]");
     if (ort) return detail(ort.dataset.ortdetail);
@@ -1171,6 +1166,8 @@ $("#k-lang").onclick = () => setzeSprache(LANG === "en" ? "de" : "en");
 <script src="karte2.js"></script>
 <script src="guide.js"></script>
 <script src="navigation.js"></script>
+<script src="collections.js"></script>
+<script src="reports.js"></script>
 <script>
 navBauen(); zeige(location.hash.slice(1));
 const sharedPlace=new URLSearchParams(location.search).get("place");

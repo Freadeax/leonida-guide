@@ -58,5 +58,26 @@ export async function checkGuide(page,url) {
   assert.equal(await page.inputValue("#place-note"),"Pier 42");
   await click('[data-a="zu"]');await click("[data-saved]");
   assert.equal(await page.locator("#s-fundorte [data-o]").count(),1);
+  await page.evaluate(()=>gehe("hundert"));await view("hundert");
+  assert.equal(await page.locator("[data-flamingo]").count(),125);
+  await page.evaluate(()=>document.querySelector('[data-flamingo="2"]').click());
+  assert.equal(await page.evaluate(()=>Collections.count("h14")),1);
+  await page.selectOption("#collection-goal","h14");
+  await click("#collection-sync");
+  assert.equal(await page.evaluate(()=>P().zahlen.h14),1);
+  await page.selectOption("#collection-goal","h15");
+  await page.selectOption("#collection-start","jason-haus");
+  await page.selectOption("#collection-size","3");
+  await click("#collection-run");await page.waitForSelector("#collection-apply",{timeout:12000});
+  assert.equal(await page.evaluate(()=>tourIds().length),3);
+  await click("#collection-apply");await view("tour");
+  assert.equal(await page.evaluate(()=>tourIds().length),4);
+  await page.evaluate(()=>gehe("tipps"));await view("tipps");
+  await page.selectOption("#report-kind","patch");
+  await page.selectOption("#report-platform","ps5");
+  assert.ok(await page.locator("tr[data-report]:not([hidden])").count()>0);
+  assert.equal(await page.locator("div[data-report]:not([hidden])").count(),0);
+  await click("#report-reset");
+  assert.equal(await page.locator("[data-report]:not([hidden])").count(),82);
   await page.evaluate(()=>{localStorage.removeItem("leonida-helper-v3");});
 }

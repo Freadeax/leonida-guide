@@ -43,3 +43,9 @@ for(const opt of [{},{short:true},{noHighway:true}]){
 }
 assert.equal(plan(graph,[a,b,null,a]).legs.filter(l=>l.error).length,2);
 console.log("Routing OK · 65 483 Knoten · 72 902 Straßenabschnitte");
+const batch=plan(road,[[0,0],[90,0],[15,0],null,[50,35],[35,0]],{collect:2});
+assert.equal(batch.order.join(),"0,2,5");
+assert.equal(batch.unavailable,1);
+assert.equal(batch.unselected,2);
+assert.equal(plan(road,[null,[10,0]],{collect:3}).error,"origin");
+assert.equal(plan(road,[[90,0],[10,0]],{collect:3}).legs.length,0);
