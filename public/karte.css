@@ -1,0 +1,51 @@
+#karte #k-koord,#xy-panel {
+  position:absolute;z-index:480;left:10px;bottom:27px;background:#111720f5;
+  color:#eef6fa;border:1px solid #475362;border-radius:13px;
+  box-shadow:0 6px 26px #08112255;pointer-events:auto;
+}
+#karte #k-koord,#xy-pos {font:600 13px/1.35 ui-monospace,monospace;letter-spacing:.01em}
+#karte #k-koord {min-height:44px;padding:8px 12px;color:#87f1df}
+#karte [hidden]{display:none!important}
+#xy-grid,#xy-cross {position:absolute;pointer-events:none}
+#xy-grid {inset:0;width:100%;height:100%;z-index:390}
+#xy-cross {z-index:470;left:50%;top:50%;transform:translate(-50%,-50%);width:24px;height:24px;border:2px solid white;box-shadow:0 0 0 2px #12151c,inset 0 0 0 2px #12151c;border-radius:100%}
+#xy-cross:after {content:"";position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#ff347c;box-shadow:0 0 0 2px #fff;width:5px;height:5px;border-radius:50%}
+#xy-panel {width:min(325px,calc(100% - 20px));max-height:44%;overflow:auto;overscroll-behavior:contain;padding:10px;font:13px/1.4 system-ui;scrollbar-width:thin}
+#xy-panel button,#xy-input,#xy-near summary {color:#f7fbff;background:#232c38;border:1px solid #394451;border-radius:8px;min-height:39px;font:600 12px system-ui;padding:5px;cursor:pointer}
+#xy-panel button:disabled{opacity:.42;cursor:default}
+#xy-panel button[aria-pressed=true],#xy-panel form button {color:#10202a;background:#74e4d1}
+#xy-panel button:hover:not(:disabled),#k-koord:hover{border-color:#74e4d1}
+.xy-title,#xy-form,.xy-actions {display:flex;align-items:center;justify-content:space-between;gap:5px}
+#xy-form,.xy-actions,#xy-near {margin-top:6px}
+#xy-input {flex:1;min-width:0;font:16px monospace;background:#0d131b;padding-left:9px}
+#xy-form button {width:52px}
+#xy-pos {display:block;color:#86f1df;margin-top:3px}
+#xy-panel .xy-actions {display:grid;grid-template-columns:repeat(3,1fr)}
+#xy-note:not(:empty) {padding:8px 1px 2px;color:#ffd378}
+#xy-near summary,#xy-near button {padding:9px;text-align:left;width:100%}
+#xy-near button {margin-top:3px}
+#v-karte .treffer{width:min(420px,calc(100vw - 90px));min-width:100%}
+#v-karte .suche-wrap{min-width:0}
+#v-karte .suche-wrap input{min-width:0;width:100%}
+#v-karte .kx-p-lage{font-variant-numeric:tabular-nums}
+#v-karte .kx-pos{display:block;color:#80e4d7;font:600 12px monospace;margin:7px 0}
+#v-karte .kx-pop .leaflet-popup-content{max-height:48vh;overflow:auto;max-width:calc(100vw - 86px)}
+#v-karte .leaflet-bottom.leaflet-right{z-index:450}
+@media(min-width:1000px){#v-karte.kx-fest.kx-auf .treffer{max-width:calc(100vw - 505px)}}
+@media(max-width:600px){
+  #v-karte .oben{gap:5px}
+  #v-karte #k-lang{width:37px;flex-basis:37px}
+  #v-karte #k-suche:focus{position:absolute;left:0;width:calc(100vw - 72px);z-index:3}
+  #v-karte .suche-wrap:focus-within{z-index:4}
+  #v-karte .treffer{left:-51px;width:calc(100vw - 20px)}
+  #v-karte .suche-wrap input{font-size:16px}
+  #karte #k-koord{font-size:11px;padding:6px 8px}
+  #xy-panel{bottom:22px}
+}
+#xy-pointer{position:absolute;right:12px;top:75px;border-radius:7px;background:#111720df;color:#fff;z-index:455;pointer-events:none;padding:6px 9px;font:12px monospace}
+#xy-pointer:empty{display:none}
+#karte:has(#xy-panel:not([hidden])) #xy-pointer{display:none}
+#kx-seite:not(.auf){visibility:hidden}
+#kx-schalter .xy-level{width:100%;margin-bottom:6px;height:36px;border-radius:9px;color:var(--txt);background:var(--bg2);border:1px solid var(--line);padding:0 6px}
+#karte .leaflet-marker-pane .ziel{pointer-events:none}
+@media (max-height:510px){#xy-panel{max-height:calc(100% - 93px);width:min(310px,46%);left:6px;bottom:18px}}

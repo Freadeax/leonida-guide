@@ -226,12 +226,10 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
           <div class="treffer" id="k-treffer"></div>
         </div>
         <button class="rund" id="k-plus" title="Eigenen Punkt setzen" aria-label="Eigenen Punkt setzen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
-        <button class="rund" id="k-filter" title="Filter" aria-label="Filter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M7 12h10M10 18h4"/></svg></button>
         <button class="rund" id="k-lang" title="Sprache / Language" aria-label="Sprache / Language" data-noi18n="1" style="font-size:20px"></button>
       </div>
       <div class="modus" id="k-modus">Tippe auf die Karte, um den Punkt zu setzen</div>
-      <div class="filter-panel" id="k-panel"></div>
-      <div class="koord" id="k-koord"></div>
+      <button id="k-koord" aria-controls="xy-panel" aria-expanded="false"></button>
     </section>
     <section class="view" id="v-fundorte"><div class="seite" id="s-fundorte"></div></section>
     <section class="view" id="v-geld"><div class="seite" id="s-geld"></div></section>
@@ -255,6 +253,8 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
 <div class="dlg-hg" id="dlg-hg"><div class="dlg" id="dlg"></div></div>
 <div class="toast" id="toast"></div>
 
+<link rel="stylesheet" href="karte.css">
+<script src="koordinaten.js"></script>
 <script src="leaflet.js"></script>
 <script src="leaflet.markercluster.js"></script>
 <script src="data.js?v=118"></script>
@@ -353,7 +353,7 @@ function badges(o) {
   if (o.v) h += `<span class="badge b-v">Verpassbar</span> `;
   if (o.c) h += `<span class="badge b-k">Ab Kapitel ${esc(o.c)}</span> `;
   if (o.q) h += `<span class="badge b-${o.q}">${QTXT[o.q]}</span> `;
-  if (o.p) h += `<span class="badge">${GTXT[o.g ?? 0]}</span>`;
+  if (o.p) h += `<span class="badge">${o.eigen ? (LANG==="en"?"Own pin":"Eigener Punkt") : GTXT[o.g ?? 0]}</span> <span class="badge">${LeonidaXY.label(o.p)}</span>`;
   else if (o.at && ORT[o.at]) h += `<span class="badge">Ort: ${esc(ORT[o.at].n)}</span>`;
   else if (o.k !== "eigen") h += `<span class="badge">nicht auf der Karte</span>`;
   return h;
@@ -413,8 +413,8 @@ function zeige(v) {
 window.addEventListener("hashchange", () => zeige(location.hash.slice(1)));
 
 /* =================================================================== KARTE */
-const KARTE = { map: null, marker: {}, gebiete: [], gtadbLayer: null, ziel: null, plus: false };
-const CRS = L.extend({}, L.CRS.Simple, { transformation: new L.Transformation(1 / 32, 512, -1 / 32, 512) });
+const KARTE = { map: null, gebiete: [], gtadbLayer: null, ziel: null, plus: false };
+const CRS = LeonidaXY.crs(L);
 const ll = (x, y) => L.latLng(y, x);
 
 /* Kachel-Pakete */
@@ -465,77 +465,41 @@ const PaketLayer = L.GridLayer.extend({
   }
 });
 
-function pinIcon(o) {
-  const k = KAT[o.k] || KAT.eigen;
-  const fertig = istDone("o:" + o.id);
-  const cls = ["pin", fertig ? "erledigt" : "", (o.g ?? 2) === 0 ? "ungefaehr" : ""].join(" ");
-  const z = (["dienst", "raub", "aktiv"].includes(o.k) && LH.TYP_ZEICHEN[o.typ]) || k.zeichen;
-  return L.divIcon({ className: "", html: `<div class="${cls}" style="--c:${k.farbe}"><span>${esc(z)}</span></div>`, iconSize: [30, 30], iconAnchor: [15, 15] });
-}
 function alleOrte() { return LH.ORTE.concat((P().eigen || []).map(e => { const o = { id: e.id, k: "eigen", typ: "Eigener Punkt", n: e.n, t: e.t, p: [e.x, e.y], g: 2, eigen: true }; o.stadt = stadtVon(o); return o; })); }
 function ortById(id) { return ORT[id] || alleOrte().find(o => o.id === id); }
 
 function karteStart() {
   if (KARTE.map) return;
   const map = L.map("karte", {
-    crs: CRS, minZoom: 0, maxZoom: 8, zoomSnap: 0.25, zoomDelta: 0.5, wheelPxPerZoomLevel: 100,
-    maxBounds: L.latLngBounds(ll(-11500, -10500), ll(5500, 12000)), maxBoundsViscosity: 0.8,
+    crs: CRS, minZoom: -2, maxZoom: 8, zoomSnap: 0.25, zoomDelta: 0.5, wheelPxPerZoomLevel: 100,
+    maxBounds: L.latLngBounds(ll(...LeonidaXY.limits.slice(0,2)), ll(...LeonidaXY.limits.slice(2))), maxBoundsViscosity: 0.8,
     zoomControl: false, attributionControl: true, tap: false
   });
   KARTE.map = map;
+  map.setView(ll(-3300,600),0,{animate:false});
   L.control.zoom({ position: "bottomright" }).addTo(map);
   map.attributionControl.setPrefix(false);
-  new PaketLayer({ tileSize: 256, minZoom: 0, maxZoom: 8, maxNativeZoom: 6, keepBuffer: 3, updateWhenZooming: false,
+  new PaketLayer({ tileSize: 256, minZoom: -2, maxZoom: 8, minNativeZoom: 0, maxNativeZoom: 6, keepBuffer: 3, updateWhenZooming: false,
     attribution: 'Karte & Orte: <a href="https://map.gtadb.org" target="_blank" rel="noopener">map.gtadb.org</a> (CC BY 4.0)' }).addTo(map);
-  map.fitBounds(L.latLngBounds(ll(-8300, -7600), ll(2600, 9200)), { animate: false });
+  KARTE.overview = () => map.fitBounds(L.latLngBounds(ll(-9900,-8050),ll(3200,9300)), {paddingTopLeft:[16,79],paddingBottomRight:[16,75],animate:false});
 
   LH.GEBIETE.forEach(([n, x, y, z]) => {
     const m = L.marker(ll(x, y), { interactive: false, keyboard: false, icon: L.divIcon({ className: "", html: `<div class="gebiet ${z === 0 ? "gross" : ""}">${esc(n)}</div>`, iconSize: [0, 0] }) });
     KARTE.gebiete.push([m, z]);
   });
   map.on("zoomend", gebieteAktualisieren);
-  map.on("zoomend", () => markerAktualisieren());
+
   map.on("zoomend", gtadbAktualisieren);
-  map.on("mousemove", e => { $("#k-koord").textContent = `x ${Math.round(e.latlng.lng)} · y ${Math.round(e.latlng.lat)}`; });
   map.on("click", e => {
     if (KARTE.plus) { KARTE.plus = false; $("#k-plus").classList.remove("on"); $("#k-modus").classList.remove("on"); eigenAnlegen(e.latlng.lng, e.latlng.lat); return; }
     $("#k-treffer").classList.remove("on");
-    $("#k-panel").classList.remove("on"); $("#k-filter").classList.remove("on");
+    KARTE.ziel?.remove();
   });
   map.on("contextmenu", e => punktMenue(e.latlng.lng, e.latlng.lat));
-  markerAktualisieren(); gebieteAktualisieren(); gtadbAktualisieren();
-  filterPanelBauen();
-  $("#k-filter").onclick = () => { const on = $("#k-panel").classList.toggle("on"); $("#k-filter").classList.toggle("on", on); if (on) filterPanelBauen(); };
+  gebieteAktualisieren(); gtadbAktualisieren();
   $("#k-plus").onclick = () => { KARTE.plus = !KARTE.plus; $("#k-plus").classList.toggle("on", KARTE.plus); $("#k-modus").classList.toggle("on", KARTE.plus); };
   sucheEinrichten();
-}
-function passtFilter(o) {
-  if (S.einst.aus[o.k]) return false;
-  if (S.einst.ausTyp[o.k + "|" + o.typ]) return false;
-  if (S.einst.stadt && o.stadt !== S.einst.stadt) return false;
-  return true;
-}
-function sichtbar(o) {
-  if (!o.p) return false;
-  if (o.id === KARTE.fokus) return true;
-  if (!passtFilter(o)) return false;
-  if (S.einst.nurOffen && istDone("o:" + o.id)) return false;
-  const mz = (KAT[o.k] || {}).minZoom || 0;
-  if (!S.einst.stadt && KARTE.map && KARTE.map.getZoom() < mz) return false;
-  return true;
-}
-function markerAktualisieren() {
-  if (!KARTE.map) return;
-  const map = KARTE.map, sollen = new Set();
-  alleOrte().forEach(o => {
-    if (!sichtbar(o)) return;
-    sollen.add(o.id);
-    let m = KARTE.marker[o.id];
-    if (!m) { m = L.marker(ll(o.p[0], o.p[1]), { icon: pinIcon(o), title: o.n, riseOnHover: true }); m.on("click", ev => { L.DomEvent.stop(ev); detail(o.id); }); KARTE.marker[o.id] = m; }
-    else m.setIcon(pinIcon(o));
-    if (!map.hasLayer(m)) m.addTo(map);
-  });
-  Object.entries(KARTE.marker).forEach(([id, m]) => { if (!sollen.has(id) && map.hasLayer(m)) map.removeLayer(m); });
+  KARTE.start();
 }
 function gebieteAktualisieren() {
   if (!KARTE.map) return;
@@ -552,64 +516,11 @@ function gtadbAktualisieren() {
   }
   if (KARTE.gtadbLayer) { if (an && !map.hasLayer(KARTE.gtadbLayer)) KARTE.gtadbLayer.addTo(map); if (!an && map.hasLayer(KARTE.gtadbLayer)) map.removeLayer(KARTE.gtadbLayer); }
 }
-function zaehle(kid) {
-  const liste = alleOrte().filter(o => o.k === kid && (!S.einst.stadt || o.stadt === S.einst.stadt));
-  return [liste.filter(o => istDone("o:" + o.id)).length, liste.length];
-}
-const UI_K = { offen: {} };
-function filterPanelBauen() {
-  const pnl = $("#k-panel");
-  const orte = alleOrte().filter(o => !S.einst.stadt || o.stadt === S.einst.stadt);
-  pnl.innerHTML = `<h3>Stadt / Gebiet</h3>
-    <select class="feld" id="f-stadt" style="margin:0 0 10px"><option value="">Ganz Leonida</option>${LH.STAEDTE.map(st => `<option ${S.einst.stadt === st ? "selected" : ""}>${esc(st)}</option>`).join("")}</select>
-    <h3>Kategorien <span style="text-transform:none;letter-spacing:0">– Name antippen für Untertypen</span></h3>` + LH.KATEGORIEN.map(k => {
-    const [d, n] = zaehle(k.id); if (!n) return "";
-    const offen = UI_K.offen[k.id];
-    const typen = {}; orte.filter(o => o.k === k.id).forEach(o => typen[o.typ] = (typen[o.typ] || 0) + 1);
-    const tl = Object.entries(typen).sort((a, b) => b[1] - a[1]);
-    return `<div class="f-zeile ${S.einst.aus[k.id] ? "aus" : ""}"><span class="punkt" style="background:${k.farbe}"></span><span class="name" data-x="${k.id}" style="cursor:pointer">${esc(k.name)} ${tl.length > 1 ? (offen ? "▾" : "▸") : ""}</span><span class="zahl">${d}/${n}</span><input type="checkbox" class="schalter" data-kc="${k.id}" ${S.einst.aus[k.id] ? "" : "checked"} aria-label="${esc(k.name)}"></div>` +
-      (offen && tl.length > 1 ? `<div class="chips" style="margin:0 6px 10px 28px">${tl.map(([t, c]) => `<button class="chip ${S.einst.ausTyp[k.id + "|" + t] ? "" : "on"}" data-t="${esc(k.id + "|" + t)}" style="min-height:34px;padding:5px 10px;font-size:13px">${esc(t)} <span class="hilfe">${c}</span></button>`).join("")}</div>` : "");
-  }).join("") +
-  `<div class="zeile" style="margin:6px 4px 10px;gap:8px"><button class="btn klein" data-alle="1">Alle an</button><button class="btn klein" data-alle="0">Alle aus</button></div>
-   <h3>Anzeige</h3>
-   <label class="f-zeile"><span class="name">Nur offene Punkte</span><input type="checkbox" class="schalter" data-e="nurOffen" ${S.einst.nurOffen ? "checked" : ""}></label>
-   <label class="f-zeile"><span class="name">Gebietsnamen</span><input type="checkbox" class="schalter" data-e="gebiete" ${S.einst.gebiete ? "checked" : ""}></label>
-   <label class="f-zeile"><span class="name">gtadb-Orte (ab Zoom 3)</span><input type="checkbox" class="schalter" data-e="gtadb" ${S.einst.gtadb ? "checked" : ""}></label>
-   <p class="hilfe" style="margin:8px 6px">Läden & Dienste erscheinen ab Zoomstufe 3, Banken ab 2 – oder sofort, wenn du eine Stadt wählst. Gestrichelter Ring = Lage ungefähr. Lange drücken auf die Karte zeigt die Koordinaten.</p>`;
-  pnl.onchange = e => {
-    const t = e.target;
-    if (t.id === "f-stadt") { S.einst.stadt = t.value; speichern(); markerAktualisieren(); stadtZeigen(); filterPanelBauen(); return; }
-    if (t.dataset.kc) { S.einst.aus[t.dataset.kc] = !t.checked; t.closest(".f-zeile").classList.toggle("aus", !t.checked); }
-    if (t.dataset.e) S.einst[t.dataset.e] = t.checked;
-    speichern(); markerAktualisieren(); gebieteAktualisieren(); gtadbAktualisieren();
-  };
-  pnl.onclick = e => {
-    const x = e.target.closest("[data-x]"); if (x) { UI_K.offen[x.dataset.x] = !UI_K.offen[x.dataset.x]; filterPanelBauen(); return; }
-    const tb = e.target.closest("[data-t]"); if (tb) { const key = tb.dataset.t; if (S.einst.ausTyp[key]) delete S.einst.ausTyp[key]; else S.einst.ausTyp[key] = 1; speichern(); markerAktualisieren(); filterPanelBauen(); return; }
-    const b = e.target.closest("[data-alle]"); if (!b) return;
-    LH.KATEGORIEN.forEach(k => S.einst.aus[k.id] = b.dataset.alle !== "1"); if (b.dataset.alle === "1") S.einst.ausTyp = {};
-    speichern(); markerAktualisieren(); filterPanelBauen();
-  };
-}
 function stadtZeigen() {
   if (!KARTE.map) return;
-  if (!S.einst.stadt) { KARTE.map.fitBounds(L.latLngBounds(ll(-8300, -7600), ll(2600, 9200))); return; }
+  if (!S.einst.stadt) { KARTE.overview(); return; }
   const pts = alleOrte().filter(o => o.p && o.stadt === S.einst.stadt).map(o => ll(o.p[0], o.p[1]));
   if (pts.length) KARTE.map.fitBounds(L.latLngBounds(pts).pad(0.15), { maxZoom: 5 });
-}
-function zeigeAufKarte(id) {
-  const o = ortById(id); if (!o) return;
-  const ziel = o.p ? o : (o.at ? ortById(o.at) : null);
-  if (!KARTE.map) { KARTE.offenNach = id; gehe("karte"); return; }
-  if (location.hash !== "#karte") { KARTE.offenNach = id; gehe("karte"); return; }
-  if (ziel) {
-    KARTE.fokus = ziel.id;
-    markerAktualisieren();
-    KARTE.map.setView(ll(ziel.p[0], ziel.p[1]), Math.max(KARTE.map.getZoom(), 4.5));
-    $$(".pin.aktiv").forEach(p => p.classList.remove("aktiv"));
-    const m = KARTE.marker[ziel.id]; if (m && m._icon) m._icon.firstChild.classList.add("aktiv");
-  }
-  detail(id);
 }
 function zielSetzen(x, y) {
   if (KARTE.ziel) KARTE.map.removeLayer(KARTE.ziel);
@@ -624,9 +535,10 @@ async function punktMenue(x, y, name) {
 async function eigenAnlegen(x, y, vorschlag) {
   const r = await dialog({ titel: "Eigener Punkt", felder: [{ ph: "Name", wert: vorschlag || "" }, { ph: "Notiz (optional)", typ: "textarea" }], ok: "Speichern" });
   if (!r || !r[0].trim()) return;
+  if (!LeonidaXY.valid(LeonidaXY.rounded([x,y]))) return toast(LANG==="en"?"Outside map":"Außerhalb der Karte");
   const e = { id: "e" + Date.now().toString(36), n: r[0].trim(), t: r[1].trim(), x: Math.round(x), y: Math.round(y) };
-  (P().eigen = P().eigen || []).push(e); S.einst.aus.eigen = false; speichern();
-  markerAktualisieren(); toast("Punkt gespeichert");
+  (P().eigen = P().eigen || []).push(e); if (!speichern()) { P().eigen.pop(); return; }
+  markerAktualisieren(); zeigeAufKarte(e.id); toast("Punkt gespeichert");
 }
 
 /* Suche */
@@ -636,22 +548,26 @@ function sucheEinrichten() {
   inp.addEventListener("input", () => {
     const q = norm(inp.value.trim());
     if (q.length < 2) { box.classList.remove("on"); return; }
+    const xy = LeonidaXY.parse(inp.value);
     const eigene = alleOrte().filter(o => norm([o.n, o.r, o.t, o.typ, o.stadt, (o.waffen || []).join(" "), (o.codes || []).map(c => c.join(" ")).join(" ")].join(" ")).includes(q)).slice(0, 25);
     const geb = LH.GEBIETE.filter(g => norm(g[0]).includes(q)).slice(0, 5);
     const gt = window.GTADB_ORTE.filter(g => norm(g[0]).includes(q)).slice(0, 15);
     let h = eigene.map(o => `<button data-o="${o.id}"><span class="punkt" style="background:${(KAT[o.k] || KAT.eigen).farbe}"></span><span>${esc(o.n)}<small>${esc([o.typ, o.stadt || o.r].filter(Boolean).join(" · ") || KAT[o.k]?.name || "")}${o.p || o.at ? "" : " · nicht auf der Karte"}</small></span></button>`).join("");
     h += geb.map(g => `<button data-x="${g[1]}" data-y="${g[2]}" data-z="${Math.max(3, g[3] + 1.5)}"><span class="punkt" style="background:#fff"></span><span>${esc(g[0])}<small>Gebiet</small></span></button>`).join("");
     h += gt.map(g => `<button data-x="${g[1]}" data-y="${g[2]}" data-z="5.5" data-n="${esc(g[0])}"><span class="punkt" style="background:#ddd;border:2px solid #333"></span><span>${esc(g[0])}<small>gtadb-Ort</small></span></button>`).join("");
+    if(xy) h = (xy.error ? '<div class="leer">'+(LANG==="en"?"Outside map":"Außerhalb der Karte")+'</div>' :
+      '<button data-xy="1">⌖ '+LeonidaXY.label(xy.p)+'</button>')+h;
     box.innerHTML = h || `<div class="leer">Nichts gefunden</div>`;
     box.classList.add("on");
   });
-  inp.addEventListener("keydown", e => { if (e.key === "Escape") { inp.value = ""; box.classList.remove("on"); } });
+  inp.addEventListener("keydown", e => { if(e.key==="Enter" && box.classList.contains("on")) box.querySelector("button")?.click(); if (e.key === "Escape") { inp.value = ""; box.classList.remove("on"); } });
   box.addEventListener("click", e => {
     const b = e.target.closest("button"); if (!b) return;
     box.classList.remove("on"); inp.blur();
+    if (b.dataset.xy) return KARTE.tools.go(LeonidaXY.parse(inp.value));
     if (b.dataset.o) return zeigeAufKarte(b.dataset.o);
     const x = +b.dataset.x, y = +b.dataset.y;
-    KARTE.map.setView(ll(x, y), +b.dataset.z); zielSetzen(x, y);
+    KARTE.tools.go({p:[x,y],z:+b.dataset.z});
     if (b.dataset.n) toast(b.dataset.n);
   });
 }
@@ -674,15 +590,15 @@ function detail(id) {
     ${o.codes ? `<div class="codes">${o.codes.map(([l, c]) => `<div class="code"><small>${esc(l)}</small><b>${esc(c)}</b></div>`).join("")}</div>` : ""}
     <div class="aktionen">
       <button class="btn ${fertig ? "" : "primaer"}" data-a="done">${fertig ? "✓ Erledigt – zurücksetzen" : "Als erledigt markieren"}</button>
-      ${ziel && location.hash !== "#karte" ? `<button class="btn" data-a="karte">Auf der Karte zeigen</button>` : ""}
-      ${ziel ? `<a class="btn" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;color:inherit" href="${gtadbLink(ziel.p[0], ziel.p[1], 5)}" target="_blank" rel="noopener">Auf map.gtadb.org</a>` : ""}
-      ${o.eigen ? `<button class="btn" data-a="del">Punkt löschen</button>` : ""}
+      ${ziel?.p ? `<button class="btn" data-a="karte">Auf der Karte zeigen</button>` : ""}
+      ${ziel?.p ? `<a class="btn" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;color:inherit" href="${gtadbLink(ziel.p[0], ziel.p[1], 5)}" target="_blank" rel="noopener">Auf map.gtadb.org</a>` : ""}
+      ${o.eigen ? `<button class="btn" data-a="edit">${LANG==="en"?"Edit pin":"Punkt bearbeiten"}</button><button class="btn" data-a="del">Punkt löschen</button>` : ""}
     </div>
     ${ziel ? `<p class="hilfe">Koordinaten: x ${ziel.p[0]} · y ${ziel.p[1]}</p>` : ""}
     ${quellenHtml(o.src)}`;
   b.classList.add("on"); $("#blatt-hg").classList.add("on"); b.scrollTop = 0;
 }
-function detailZu() { $("#blatt").classList.remove("on"); $("#blatt-hg").classList.remove("on"); detailId = null; if (KARTE.fokus) { KARTE.fokus = null; markerAktualisieren(); } $$(".pin.aktiv").forEach(p => p.classList.remove("aktiv")); }
+function detailZu() { $("#blatt").classList.remove("on"); $("#blatt-hg").classList.remove("on"); detailId = null;  }
 $("#blatt-hg").onclick = detailZu;
 document.addEventListener("keydown", e => {
   if (e.key === "Escape" && detailId) detailZu();
@@ -694,17 +610,27 @@ $("#blatt").onclick = async e => {
   if (a.dataset.a === "zu") detailZu();
   if (a.dataset.a === "done") { setDone("o:" + o.id, !istDone("o:" + o.id)); allesNeu(); detail(o.id); }
   if (a.dataset.a === "karte") { const id = o.id; detailZu(); zeigeAufKarte(id); }
+  if(a.dataset.a==="edit" && o.eigen){
+    const own=P().eigen.find(item=>item.id===o.id);
+    const r=await dialog({titel:o.n,felder:[{ph:"Name",wert:o.n},{ph:"X, Y",wert:o.p.join(", ")},{ph:LANG==="en"?"Note":"Notiz",typ:"textarea",wert:o.t}],ok:"Speichern"});
+    if(!r)return;
+    const target=LeonidaXY.parse(r[1]);
+    if(!r[0].trim() || !target?.p) return toast(LANG==="en"?"Check name and position":"Name und Position prüfen");
+    const previous={...own};
+    Object.assign(own,{n:r[0].trim(),x:target.p[0],y:target.p[1],t:r[2].trim()});
+    if(!speichern()){Object.assign(own,previous);return;}
+    allesNeu();detail(o.id);
+  }
   if (a.dataset.a === "del") {
     if (await dialog({ titel: "Punkt löschen?", html: `<p>„${esc(o.n)}“ wird aus diesem Spielstand entfernt.</p>`, ok: "Löschen", gefahr: true })) {
-      P().eigen = P().eigen.filter(x => x.id !== o.id); speichern();
-      if (KARTE.marker[o.id]) { KARTE.map.removeLayer(KARTE.marker[o.id]); delete KARTE.marker[o.id]; }
+      P().eigen = P().eigen.filter(x => x.id !== o.id);
+      delete P().done["o:"+o.id]; speichern();
       detailZu(); allesNeu();
     }
   }
 };
 function allesNeu() {
   markerAktualisieren();
-  if ($("#k-panel").classList.contains("on")) filterPanelBauen();
   const v = location.hash.slice(1); if (v && v !== "karte" && RENDER[v]) RENDER[v]();
 }
 
@@ -1195,7 +1121,8 @@ function importieren(txt) {
     if (!record(p) || !record(p.done) || (p.zahlen != null && !record(p.zahlen)) ||
         (p.eigen != null && (!Array.isArray(p.eigen) || !p.eigen.every(o =>
           record(o) && typeof o.id === "string" && /^e[a-z0-9_-]+$/i.test(o.id) &&
-          typeof o.n === "string" && Number.isFinite(o.x) && Number.isFinite(o.y))))) throw new Error("kein Spielstand");
+          typeof o.n === "string" && LeonidaXY.valid([o.x,o.y]) && !ORT[o.id])))) throw new Error("kein Spielstand");
+    if (p.eigen && new Set(p.eigen.map(o=>o.id)).size!==p.eigen.length) throw new Error("Doppelte Punkt-ID");
     const id = "p" + Date.now().toString(36);
     S.profile[id] = migriere({ name: (p.name || "Import") + " (Import)", done: p.done, eigen: Array.isArray(p.eigen) ? p.eigen : [], zahlen: p.zahlen || {}, mv: p.mv || 1 });
     const vorher = S.aktiv;
@@ -1211,11 +1138,12 @@ navBauen();
 $("#logo-sprache").innerHTML = sprachSchalter();
 $("#k-lang").textContent = LANG === "en" ? "🇬🇧" : "🇩🇪";
 $("#k-lang").onclick = () => setzeSprache(LANG === "en" ? "de" : "en");
-zeige(location.hash.slice(1) || "karte");
 </script>
 <script src="symbole.js?v=118"></script>
 <script src="legende.js?v=118"></script>
-<script src="karte2.js?v=118"></script>
+<script src="kartenwerkzeuge.js"></script>
+<script src="karte2.js"></script>
+<script>zeige(location.hash.slice(1) || "karte");</script>
 </body>
 </html>
 

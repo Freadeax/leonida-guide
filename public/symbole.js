@@ -145,55 +145,5 @@
   }
   function svg(name) { return `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">${S[name] || S.funke}</svg>`; }
 
-  /* ---------- Darstellung ---------- */
-  const css = document.createElement("style");
-  css.textContent = `
-.pin.sym{width:30px;height:30px;background:#12151c;border:2px solid var(--c);color:var(--c);box-shadow:0 0 0 1.5px #0d0f14,0 1px 5px rgba(0,0,0,.6);display:grid;place-items:center;padding:0}
-.pin.sym svg{width:18px;height:18px;display:block;filter:drop-shadow(0 0 1px rgba(0,0,0,.5))}
-.pin.sym.erledigt svg{display:none}
-.pin.sym.erledigt::after{color:var(--c)}
-.pin.sym.aktiv{border-color:#fff;color:#fff}
-.sym-punkt{width:22px;height:22px;flex:0 0 22px;border-radius:50%;background:#12151c;border:2px solid var(--c);color:var(--c);display:inline-grid;place-items:center}
-.sym-punkt svg{width:13px;height:13px;display:block}
-.chip .sym-mini{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:4px;color:var(--c)}
-.chip .sym-mini svg{width:14px;height:14px;display:block}`;
-  document.head.appendChild(css);
-
   window.LH_SYMBOL = { svg, symbolName, S, SYM_TYP };
-
-  /* Kartenpunkt */
-  window.pinIcon = function (o) {
-    const k = KAT[o.k] || KAT.eigen;
-    const fertig = istDone("o:" + o.id);
-    const cls = ["pin", "sym", fertig ? "erledigt" : "", (o.g ?? 2) === 0 ? "ungefaehr" : ""].join(" ");
-    return L.divIcon({ className: "", html: `<div class="${cls}" style="--c:${k.farbe}" title="${esc(o.typ || k.name)}">${svg(symbolName(o))}</div>`, iconSize: [30, 30], iconAnchor: [15, 15] });
-  };
-
-  /* Filter: Farbpunkte → Kategoriesymbole, Untertyp-Chips mit kleinem Symbol */
-  const altFilter = window.filterPanelBauen;
-  if (typeof altFilter === "function") {
-    window.filterPanelBauen = function () {
-      altFilter.apply(this, arguments);
-      const pnl = document.getElementById("k-panel"); if (!pnl) return;
-      pnl.querySelectorAll(".f-zeile").forEach(z => {
-        const p = z.querySelector(".punkt"), n = z.querySelector("[data-x]");
-        if (!p || !n) return;
-        const id = n.dataset.x, k = KAT[id]; if (!k) return;
-        const s = document.createElement("span"); s.className = "sym-punkt"; s.style.setProperty("--c", k.farbe); s.innerHTML = svg(SYM_KAT[id]);
-        p.replaceWith(s);
-      });
-      pnl.querySelectorAll(".chip[data-t]").forEach(c => {
-        if (c.querySelector(".sym-mini")) return;
-        const [kid, ...rest] = c.dataset.t.split("|"); const typ = rest.join("|"); const k = KAT[kid]; if (!k) return;
-        const s = document.createElement("span"); s.className = "sym-mini"; s.style.setProperty("--c", k.farbe); s.innerHTML = svg(symbolName({ k: kid, typ }));
-        c.prepend(s);
-      });
-    };
-  }
-
-  /* Bereits gezeichnete Punkte und Filter neu aufbauen */
-  try {
-    if (typeof KARTE !== "undefined" && KARTE.map) { markerAktualisieren(); }
-    if (document.querySelector("#k-panel .f-zeile")) window.filterPanelBauen();
-  } catch (e) { /* Karte noch nicht gestartet – dann greifen die neuen Funktionen beim Start */ }
 })();
