@@ -3,6 +3,8 @@
 GTA-6-Helfer für Leonida: interaktive Karte (Legende wie im Spiel, Pins, Cluster, „gefunden“-Haken) mit Fundorten, Geld, Missionen, Codes, Cheats und 100-%-Checkliste. Deutsch/Englisch. Läuft am PC, iPad und iPhone (Safari/Chrome).
 
 **Live:** https://freadeax.github.io/leonida-guide/
+Anleitung zur [Karte, Koordinatensuche und Streckenmessung](docs/KARTE.md).
+
 
 ## Entwicklung
 ```

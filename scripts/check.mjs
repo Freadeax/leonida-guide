@@ -1,3 +1,4 @@
+import {checkMap} from "./map-check.mjs";
 // npm run check – läuft vor jedem Merge.
 // 1 Syntax  2 Datentests  3 Build  4 Größenbudget  5 Browser  6 Offline  7 Barrierefreiheit
 import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
@@ -76,6 +77,27 @@ const idx = JSON.parse(readFileSync("public/tiles/index.json", "utf8"));
 const fehlend = idx.packs.filter((p) => !existsSync(`public/tiles/${p}.json`));
 fehlend.forEach((p) => fail(`Kachelpaket fehlt: ${p}`));
 if (!fehlend.length) ok(`${idx.packs.length} Kachelpakete vollständig`);
+// Positionen müssen in allen nativen Zoomstufen ein lokales Bild erreichen.
+const keys = new Map();
+let checked = 0;
+for (const o of LH.ORTE.filter(o => o.p)) {
+  const [x,y] = o.p;
+  for(let z=0;z<=6;z++) {
+    const u=Math.floor((512+x/32)*2**z/256), v=Math.floor((512-y/32)*2**z/256);
+    const pack=z<=3 ? "base" : "z"+z+"_"+(u>>4)+"_"+(v>>4);
+    if(!keys.has(pack)){
+      const path="public/tiles/"+pack+".json";
+      const tiles=existsSync(path)?JSON.parse(readFileSync(path,"utf8")):{};
+      keys.set(pack,new Set(Object.keys(tiles).filter(k=>{
+        const value=tiles[k];
+        return value && (value[0]!=="@" || tiles[value.slice(1)]);
+      })));
+    }
+    if(!keys.get(pack).has([z,u,v].join())) fail(o.id+" Kachel fehlt bei Zoom "+z);
+    else checked++;
+  }
+}
+ok(checked+" Zuordnungen zu lokalen Kacheln");
 const html = readFileSync("public/index.html", "utf8");
 if (!/CC BY 4\.0/.test(html + readFileSync("public/tiles/index.json", "utf8"))) fail("Lizenzhinweis gtadb (CC BY 4.0) fehlt");
 
@@ -130,6 +152,7 @@ else {
     // v11: Pins (.kx-pin) und Zahl-Cluster (.marker-cluster) aus karte2.js; dazu alle Einträge mit Kartenposition
     const sichtbar = await p.$$eval(".kx-pin, .marker-cluster", (x) => x.length);
     const pins = await p.evaluate(() => (window.LH && LH.ORTE || []).filter((o) => o.p).length);
+    try { await checkMap(p,URL); } catch(e) { fail(name+"/"+lang+" Karte "+e.stack.slice(0,550)); }
     for (const v of views) { await p.evaluate((v) => { location.hash = v; }, v); await p.waitForTimeout(150); }
     await p.evaluate(() => { location.hash = "tipps"; });
     await p.waitForSelector("#tip-filter", {state:"attached",timeout:5000});

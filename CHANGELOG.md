@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-20
+- Karte v12 mit zentraler X/Y-Projektion, Raster, Ortslinks, Messwerkzeugen und bearbeitbaren Markierungen. Getrennte Genauigkeitsstufen, überlagerte Treffer und Profilwechsel werden geprüft.
 - Patch vom 8. Dezember, Verbrecherprofil, Glitch-Status, Quellen und Suche ergänzt. Englische Doppelungen und Import ungültiger Spielstände korrigiert. Browserprüfungen erweitert.
 
 ## 2026-12-08
