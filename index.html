@@ -264,11 +264,12 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
 <script src="orte.js?v=7ce8a234ca"></script>
 <script src="positionen.js?v=65c8875ce4"></script>
 <script src="data-en.js?v=3cfeaa774d"></script>
-<script src="i18n.js?v=a5e9ce1b64"></script>
+<script src="i18n.js?v=e15971d700"></script>
 <script src="i18n-en.js?v=63d11a4960"></script>
 <script src="nachtrag.js?v=996af953e1"></script>
 <script src="lage.js?v=34c775e43d"></script>
 <script src="sammelziele.js?v=60629cd3cd"></script>
+<script src="dezember.js?v=1b129e92ef"></script>
 <script>
 "use strict";
 /* =========================================================================
@@ -310,7 +311,10 @@ function migriere(p) {
   p.mv = 2; return p;
 }
 let S = laden();
-function speichern() { try { localStorage.setItem(SKEY, JSON.stringify(S)); } catch (e) {} }
+function speichern() {
+  try { localStorage.setItem(SKEY, JSON.stringify(S)); return true; }
+  catch { toast(LANG === "en" ? "Save failed. Export your progress." : "Speichern fehlgeschlagen. Bitte Spielstand exportieren."); return false; }
+}
 const P = () => S.profile[S.aktiv];
 const istDone = key => !!P().done[key];
 function setDone(key, val) { if (val) P().done[key] = 1; else delete P().done[key]; speichern(); }
@@ -907,18 +911,34 @@ RENDER.tipps = () => {
   const el = $("#s-tipps");
   const themen = [...new Set(LH.TIPPS.map(t => t[0]))];
   el.innerHTML = `<h1>Tipps & Glitches</h1><p class="unter">Was du nicht verpassen solltest, nützliche Kniffe und bekannte Glitches.</p>
+    <div class="aktionen"><button class="btn" data-jump="glitches">Glitches</button><button class="btn" data-jump="bugs">Bugs</button><button class="btn" data-jump="profil">${LANG === "en" ? "Criminal profile" : "Verbrecherprofil"}</button></div>
     <h2>Nicht verpassen</h2>
     ${LH.VERPASSBAR.map(v => `<div class="karte-box warn"><b>${esc(v.n)}</b> ${neuBadge(v.neu)}<div>${esc(v.t)}</div>${v.at ? `<button class="btn klein" data-o="${v.at}" style="margin-top:8px">Details</button>` : ""}</div>`).join("")}
-    ${themen.map(th => `<h2>${esc(th)}</h2><div class="karte-box"><ul style="margin:0;padding-left:18px">${LH.TIPPS.filter(t => t[0] === th).map(t => `<li style="margin:6px 0">${neuBadge(t.neu)}${esc(t[1])}</li>`).join("")}</ul></div>`).join("")}
+    ${themen.map((th,i) => `<h2 id="tip-${i ? i : "profil"}">${esc(th)}</h2><div class="karte-box"><ul style="margin:0;padding-left:18px">${LH.TIPPS.filter(t => t[0] === th).map(t => `<li style="margin:6px 0">${neuBadge(t.neu)}${esc(t[1])}${quellenHtml(t.src)}</li>`).join("")}</ul></div>`).join("")}
     ${quellenHtml(["gm", "al"])}
-    <h2>Glitches</h2>
-    <div class="karte-box hinweis">${esc(LH.GLITCH_WARNUNG)}${quellenHtml(["ggm"])}</div>
-    ${LH.GLITCHES.map(g => `<div class="karte-box"><b>${esc(g.n)}</b> ${neuBadge(g.neu)}<span class="badge b-${g.q}">${QTXT[g.q]}</span>${g.status ? ` <span class="badge ${g.status === "behoben" ? "b-u" : g.status === "aktiv" ? "b-m" : "b-e"}">${g.status === "behoben" ? "Behoben" : g.status === "aktiv" ? "Funktioniert noch" : "Status unklar"}</span>` : ""}${g.hinweis ? `<div class="hilfe" style="margin-top:6px">${esc(g.hinweis)}</div>` : ""}<div style="margin-top:6px">${esc(g.t)}</div>${g.at ? `<button class="btn klein" data-k="${g.at}" style="margin-top:8px">Auf der Karte</button>` : ""}${quellenHtml(g.src)}</div>`).join("")}
-    <h2>Bekannte Bugs & Lösungen</h2>
-    <p class="hilfe">Rockstar hat noch keine offizielle Liste bekannter Probleme veröffentlicht. Diese Einträge stammen von Spielerberichten.</p>
+    <h2 id="tip-glitches">Glitches</h2>
+    <label>${LANG === "en" ? "Filter glitches and bugs" : "Glitches und Bugs filtern"} <input type="search" id="tip-filter" placeholder="Power Play, Thrax …"></label>
+    <p class="hilfe" id="tip-count" role="status"></p>
+    <div class="karte-box hinweis">${esc(LH.GLITCH_WARNUNG)}</div>
+    ${LH.GLITCHES.map(g => `<div data-report class="karte-box"><b>${esc(g.n)}</b> ${neuBadge(g.neu)}<span class="badge b-${g.q}">${QTXT[g.q]}</span>${g.status ? ` <span class="badge ${g.status === "behoben" ? "b-u" : g.status === "aktiv" ? "b-m" : "b-e"}">${g.status === "behoben" ? "Behoben" : g.status === "aktiv" ? "Funktioniert noch" : "Status unklar"}</span>` : ""}${g.hinweis ? `<div class="hilfe" style="margin-top:6px">${esc(g.hinweis)}</div>` : ""}<div style="margin-top:6px">${esc(g.t)}</div>${g.at ? `<button class="btn klein" data-k="${g.at}" style="margin-top:8px">Auf der Karte</button>` : ""}${quellenHtml(g.src)}</div>`).join("")}
+    <h2 id="tip-bugs">Bekannte Bugs & Lösungen</h2>
+    <p class="hilfe">${LANG === "en" ? "Patch notes come first. Older reports and workarounds may be outdated." : "Oben stehen die Patchnotizen. Ältere Meldungen und Lösungsvorschläge können überholt sein."}</p>
     <div class="tab-scroll"><table><thead><tr><th>Problem</th><th>Schwere</th><th>Lösung</th></tr></thead><tbody>
-    ${LH.BUGS.map(b => `<tr><td><b>${esc(b[0])}</b><div class="hilfe">${esc(b[2])}</div></td><td><span class="badge ${b[1] === "kritisch" ? "b-u" : b[1] === "mittel" ? "b-e" : ""}">${esc(b[1])}</span></td><td>${esc(b[3])}</td></tr>`).join("")}
+    ${LH.BUGS.map(b => `<tr data-report><td><b>${esc(b[0])}</b><div class="hilfe">${esc(b[2])}</div></td><td><span class="badge ${b[1] === "kritisch" ? "b-u" : b[1] === "mittel" ? "b-e" : ""}">${esc(b[1])}</span></td><td>${esc(b[3])}${quellenHtml(b.src)}</td></tr>`).join("")}
     </tbody></table></div>${quellenHtml(["bc", "nd"])}`;
+  const filter = $("#tip-filter");
+  filter.oninput = () => {
+    const q = filter.value.trim().toLowerCase();
+    let count = 0;
+    for (const row of $$("[data-report]", el)) {
+      row.hidden = !row.textContent.toLowerCase().includes(q);
+      if (!row.hidden) count++;
+    }
+    $("#tip-count").textContent = q ? count + (LANG === "en" ? " matches" : " Treffer") : "";
+  };
+  for (const b of $$("[data-jump]", el)) b.onclick = () => {
+    $("#tip-" + b.dataset.jump).scrollIntoView({block:"center"});
+  };
   el.onclick = e => { if (e.target.dataset.o) detail(e.target.dataset.o); if (e.target.dataset.k) zeigeAufKarte(e.target.dataset.k); };
 };
 
@@ -1100,7 +1120,7 @@ RENDER.neu = () => {
   const neueOrte = Object.keys(ids).map(ortById).filter(Boolean).sort((a, b) => String(ids[b.id]).localeCompare(String(ids[a.id])) || a.n.localeCompare(b.n));
   const datum = d => { const t = Date.parse(d); return isNaN(t) ? esc(d || "") : new Date(t).toLocaleDateString(LOC); };
   const patches = LH.PATCHES || [];
-  el.innerHTML = `<h1>Neu & Patches</h1><p class="unter">Datenstand ${esc(LH.STAND)}. Die Hilfe wird täglich mit neuen Funden, Tipps und Patch-Infos ergänzt.</p>
+  el.innerHTML = `<h1>Neu & Patches</h1><p class="unter">${LANG === "en" ? "Data as of" : "Datenstand"} ${esc(LH.STAND)}.</p>
     <h2>Patches & Updates</h2>
     ${patches.length ? patches.map(p => `<div class="karte-box"><b>${esc(/^\d/.test(p.version || "") ? "Version " + p.version : (p.version || "Update").replace(/^[–-]\s*/, ""))}</b> ${neuBadge(p.neu)}<span class="badge">${datum(p.datum)}</span>${p.plattform ? ` <span class="badge">${esc(p.plattform)}</span>` : ""}<div style="margin-top:6px">${esc(p.inhalt)}</div>${quellenHtml(p.src)}</div>`).join("")
       : `<div class="karte-box hilfe">Noch keine Patch-Infos erfasst.</div>`}
@@ -1171,10 +1191,17 @@ RENDER.optionen = () => {
 function importieren(txt) {
   try {
     const j = JSON.parse(txt); const p = j.profil || j;
-    if (!p || typeof p.done !== "object") throw new Error("kein Spielstand");
+    const record = v => v && typeof v === "object" && !Array.isArray(v);
+    if (!record(p) || !record(p.done) || (p.zahlen != null && !record(p.zahlen)) ||
+        (p.eigen != null && (!Array.isArray(p.eigen) || !p.eigen.every(o =>
+          record(o) && typeof o.id === "string" && /^e[a-z0-9_-]+$/i.test(o.id) &&
+          typeof o.n === "string" && Number.isFinite(o.x) && Number.isFinite(o.y))))) throw new Error("kein Spielstand");
     const id = "p" + Date.now().toString(36);
     S.profile[id] = migriere({ name: (p.name || "Import") + " (Import)", done: p.done, eigen: Array.isArray(p.eigen) ? p.eigen : [], zahlen: p.zahlen || {}, mv: p.mv || 1 });
-    S.aktiv = id; speichern(); allesNeu(); RENDER.optionen(); toast("Importiert und aktiviert");
+    const vorher = S.aktiv;
+    S.aktiv = id;
+    if (!speichern()) { S.aktiv = vorher; delete S.profile[id]; return; }
+    allesNeu(); RENDER.optionen(); toast("Importiert und aktiviert");
   } catch (e) { toast("Import fehlgeschlagen: Text ist kein gültiger Export"); }
 }
 
