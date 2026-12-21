@@ -617,7 +617,7 @@ function detail(id, reveal=false) {
     <div class="blatt-kopf"><h2>${esc(o.n)}</h2><button class="x" data-a="zu" aria-label="Schließen">✕</button></div>
     <div class="kat-zeile"><span class="punkt" style="background:${k.farbe}"></span>${esc(k.name)}${o.typ && o.typ !== (LH.TYP_STANDARD || {})[o.k] ? " · " + esc(o.typ) : ""}${o.r ? " · " + esc(o.r) : ""}${o.stadt && !(o.r || "").includes(o.stadt) ? " · " + esc(o.stadt) : ""}</div>
     <div class="zeile" style="gap:6px">${badges(o)}</div>
-    ${Atlas.illustration(o)}
+    ${Atlas.illustration(o)}${Compass.field(o)}
     ${o.t && !o.field ? `<p>${esc(o.t)}</p>` : ""}
     ${o.s ? `<ol>${o.s.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
     ${o.waffen ? `<p><b>Einzigartige Waffe hier:</b> ${o.waffen.map(esc).join(", ")}</p>` : ""}
@@ -630,7 +630,7 @@ function detail(id, reveal=false) {
     </div>
     ${ziel?.p ? `<p class="hilfe">Koordinaten: x ${ziel.p[0]} · y ${ziel.p[1]}</p>` : ""}
     ${quellenHtml(o.src)}${placeTools(o)}${Atlas.related(o)}`;
-  mountPlace(o);Atlas.mount(o);
+  mountPlace(o);Atlas.mount(o);Compass.bind(o);
   b.classList.add("on"); $("#blatt-hg").classList.add("on"); b.scrollTop = 0;
 }
 function detailZu() { $("#blatt").classList.remove("on"); $("#blatt-hg").classList.remove("on"); detailId = null;  }
@@ -1175,7 +1175,7 @@ function importieren(txt) {
           typeof o.n === "string" && LeonidaXY.valid([o.x,o.y]) && !ORT[o.id])))) throw new Error("kein Spielstand");
     if (p.eigen && new Set(p.eigen.map(o=>o.id)).size!==p.eigen.length) throw new Error("Doppelte Punkt-ID");
     const id = "p" + Date.now().toString(36);
-    S.profile[id] = migriere({ name: (p.name || "Import") + " (Import)", done: p.done, eigen: Array.isArray(p.eigen) ? p.eigen : [], zahlen: p.zahlen || {}, tour: cleanTour(p.tour), ...placeData(p), business:Business.clean(p.business), notiz: typeof p.notiz==="string"?p.notiz:"", mv: p.mv || 1 });
+    S.profile[id] = migriere({ name: (p.name || "Import") + " (Import)", done: p.done, eigen: Array.isArray(p.eigen) ? p.eigen : [], zahlen: p.zahlen || {}, tour: cleanTour(p.tour), ...placeData(p), checks:Compass.clean(p), business:Business.clean(p.business), notiz: typeof p.notiz==="string"?p.notiz:"", mv: p.mv || 1 });
     const vorher = S.aktiv;
     S.aktiv = id;
     if (!speichern()) { S.aktiv = vorher; delete S.profile[id]; return; }
@@ -1198,6 +1198,7 @@ $("#k-lang").onclick = () => setzeSprache(LANG === "en" ? "de" : "en");
 <script src="reports.js"></script>
 <script src="atlas.js"></script>
 <script src="business.js"></script>
+<script src="compass.js"></script>
 <script>
 navBauen(); zeige(location.hash.slice(1));
 const sharedPlace=new URLSearchParams(location.search).get("place");

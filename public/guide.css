@@ -290,3 +290,28 @@ button:disabled{opacity:.42;cursor:default}
 @media(max-width:540px){.atlas-shortcuts{gap:5px}.atlas-shortcuts button{font-size:12px;padding:7px 9px}.atlas-entry .atlas-band a{padding:11px 9px;font-size:12px}.atlas-entry .atlas-band b{font-size:16px}.atlas-frame>span{max-width:85%}}
 .unlock{background:#152a30;border:1px solid #335953;border-radius:12px;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;color:var(--txt);font-weight:600;min-height:44px}
 .unlock small{color:var(--tuerkis);margin:0;flex-shrink:0}
+
+/* Compass · shared surfaces and touch controls */
+:root{--bg:#08141c;--bg2:#112330;--bg3:#1a3240;--line:#294351;--mut:#b2c7d4;--tuerkis:#6ee6cc;--accent:#ffba86}
+.main{background:radial-gradient(ellipse at 82% -12%,#19405090,transparent 58%),var(--bg)}
+.nav,#guide-bar{background:#0b1924f7}
+.nav button.on{color:#8dfadc;background:#163a3c;box-shadow:inset 0 -3px #68dfc5}
+.seite h1:not(.mission-lead h1){text-wrap:balance}
+.seite h2{margin-top:1.55em}
+.seite .karte-box:not(.warn,.hinweis),.road-card{border:1px solid var(--line);background:var(--bg2);box-shadow:0 6px 24px #02080c20}
+.seite .feld,.compass .feld,.business .feld{border-radius:11px;background:var(--bg);color:var(--txt);min-height:44px;border:1px solid #406070;padding:9px}
+.seite .btn,.compass .btn{min-height:42px}
+.seite .primary{background:linear-gradient(112deg,#ffc483,#ff997d);color:#231719}
+.seite table{font-variant-numeric:tabular-nums}
+.seite th{color:#a7e7db;background:#122d39}
+.seite tr:nth-child(even){background:#79bada09}
+.compass{border-left:3px solid var(--tuerkis);background:linear-gradient(115deg,#113538,#112330 72%)}
+.compass .feld{display:block;width:100%;margin-top:6px}
+.compass summary,.model summary{color:var(--tuerkis);cursor:pointer;padding:12px 0;font-weight:650}
+.compass .aktionen .btn{white-space:normal;text-align:left;overflow-wrap:anywhere;max-width:100%}
+.compass ol{padding-left:22px;font-size:14px}
+.compass li{margin-block:5px}
+.scenario{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;font-variant-numeric:tabular-nums}
+.scenario b{color:var(--tuerkis)}
+@media(max-width:600px){.compass .aktionen{display:grid;grid-template-columns:1fr}.compass .btn{justify-content:flex-start}.road-head{flex-wrap:wrap}.atlas-links button{flex-wrap:wrap}.seite .road-card{padding:14px}}
+@media(prefers-reduced-motion:reduce){.app *{scroll-behavior:auto!important;transition:none!important}}

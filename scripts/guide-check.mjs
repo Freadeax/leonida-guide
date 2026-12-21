@@ -68,11 +68,17 @@ export async function checkGuide(page,url) {
   await page.selectOption("#collection-goal","h15");
   await page.selectOption("#collection-start","jason-haus");
   await page.selectOption("#collection-size","3");
+  await page.selectOption("#trip-minutes","120");
+  await page.check("#trip-return");
   await click("#collection-run");await page.waitForSelector("#collection-apply",{timeout:12000});
   assert.equal(await page.evaluate(()=>tourIds().length),3);
   await click("#collection-apply");await view("tour");
   assert.equal(await page.evaluate(()=>tourIds().length),4);
+  assert.equal(await page.evaluate(()=>Roads.selected().at(-1).id===Roads.selected()[0].id),true);
   await page.evaluate(()=>gehe("tipps"));await view("tipps");
+  await page.selectOption("#report-build","rs");
+  assert.ok(await page.locator("tr[data-report]:not([hidden])").count()>=6);
+  await click("#report-reset");
   await page.selectOption("#report-kind","patch");
   await page.selectOption("#report-platform","ps5");
   assert.ok(await page.locator("tr[data-report]:not([hidden])").count()>0);
@@ -84,10 +90,14 @@ export async function checkGuide(page,url) {
     await page.fill('#biz-cars [data-biz="'+k+'"]',String(v));
   }
   assert.equal(await page.evaluate(()=>Business.calc(P().business).net),15250);
+  assert.equal(await page.locator("#biz-cars .scenario").count(),3);
   await click("#biz-cars [data-sold]");
   await page.reload();await view("autos");
   assert.equal(await page.evaluate(()=>P().business.sold.length),1);
   await page.evaluate(()=>detail("pns-12"));await wait(".atlas-frame canvas");
+  await page.selectOption("#field-check","2");
+  assert.equal(await page.evaluate(()=>P().checks["pns-12"]),2);
+  assert.equal(await page.evaluate(()=>Compass.clean(JSON.parse(JSON.stringify(P())) )["pns-12"]),2);
   await click("#atlas-zoom");
   assert.equal(await page.getAttribute(".atlas-frame canvas","data-zoom"),"3");
   await click('[data-a="zu"]');
