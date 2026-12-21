@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-21
+- [Kompass 13](docs/COMPASS.md) mit 40 zusätzlichen Positionen, Straßen- und Quellenvergleich, Tagestouren mit Rückfahrt, persönlichen Ortsprüfungen, neuen Fundhinweisen, Wirtschaftsszenarien, Versionsfilter und aktualisierter Oberfläche.
+
 ## 2026-12-20
 - Atlas 12 mit direkter Startsuche, 125 nummerierten Flamingo-Gebieten, 224 ergänzten Ortspositionen, Kartenausschnitten, Bildverweisen, Freischaltmissionen, Verkaufs- und Budgetplanung, erweitertem Spoilerschutz und vier weiteren Reiseprofilen. [Methodik](docs/ATLAS.md).
 - 100-Prozent-Checkliste um Sammeltouren mit Straßenzugang und einzelne Flamingo-Haken erweitert. Fehlerberichte nach Plattform, Patchhinweisen und Einzelbelegen filterbar.

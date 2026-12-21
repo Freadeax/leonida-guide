@@ -128,13 +128,13 @@ RENDER.start=()=>{
   $("#s-start").innerHTML=`<div class="panorama">${art}<div class="mission-lead"><small>${m?say("Nächste Mission","Next mission"):say("Alle Pflichtmissionen","All required missions")}</small>
     <h1>${esc(title)}</h1>
     <button class="primary" data-resume>${say("Missionen öffnen","Open missions")}${glyph("arrow")}</button></div></div>
-    ${Atlas.dashboard()}
+    ${Atlas.dashboard()}${Compass.panel()}
     ${heading(say("Dein Spielstand","Your save"),"bilanz")}${metricCards()}
     ${heading(say("Schnellzugriff","Quick access"),"mehr")}
     <div class="quick">${[["karte",say("Orte und Koordinaten","Locations and coordinates")],["tour",(Atlas.canSee(next)&&next?.n)||say("Orte vormerken","Save locations")],["codes",say("Zugänge finden","Find access codes")],["tipps",say("Bugs und Lösungen","Bugs and fixes")]].map(([v,h])=>`<a href="#${v}">${glyph(v)}<span><b>${nameOf(v)}</b><small>${esc(h)}</small></span>${glyph("arrow")}</a>`).join("")}</div>
     ${heading(say("Zuletzt ergänzt","Latest additions"),"neu")}
     <a class="news-line" href="#neu"><b>${esc(LH.STAND)}</b> ${esc(LH.NEU_LOG[0].punkte.join(" · "))}</a>`;
-  Atlas.home();
+  Atlas.home();Compass.mount();
   $("[data-resume]").onclick=()=>m&&canReveal(m)?visitMission(m):gehe("missionen");
 };
 RENDER.mehr=()=>{

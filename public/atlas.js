@@ -3,7 +3,10 @@ const Atlas=(()=>{
   const T=say;
   const canSee=o=>!S.einst.strict||!o?.c||S.einst.spoiler||+o.c<=+S.einst.kapitel;
   const credit='<a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Open GTA 6 Map · fbritoferreira</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>';
-  const source=(ref,image)=>`<a href="https://gta6.fbritoferreira.com/l/${encodeURIComponent(ref)}/" target="_blank" rel="noopener">${image?T("Spielbild beim Anbieter öffnen","View in-game image at source"):T("Originaleintrag","Source entry")} ↗</a>`;
+  const alternatives=new Set(["under-the-bridge-096", "under-the-bridge-017", "under-the-bridge-062", "under-the-bridge-175", "under-the-bridge-087", "under-the-bridge-163", "under-the-bridge-176", "convenience-store-074", "under-the-bridge-194", "under-the-bridge-160", "under-the-bridge-178", "under-the-bridge-018", "under-the-bridge-066", "race-002", "under-the-bridge-188", "under-the-bridge-125", "convenience-store-037", "gas-station-057", "gas-station-050", "race-006"]);
+  const unavailable=new Set(["under-the-bridge-139", "under-the-bridge-180"]);
+  const source=(ref,image)=>unavailable.has(ref)?T("Ortslink derzeit nicht erreichbar","Place link currently unavailable"):
+    alternatives.has(ref)?`<a href="https://gtajim.com/locations/place/${encodeURIComponent(ref)}/" target="_blank" rel="noopener">GTA Jim · ${T("Ersatzlink","Alternative")} ↗</a>`:`<a href="https://gta6.fbritoferreira.com/l/${encodeURIComponent(ref)}/" target="_blank" rel="noopener">${image?T("Spielbild beim Anbieter öffnen","View in-game image at source"):T("Originaleintrag","Source entry")} ↗</a>`;
   const goalMap=new Map();
   for(const [id,ids] of Object.entries({...LH.SAMMELZIELE,h14:LH.FLAMINGO_ROUTE.map(x=>x[1]),h15:Object.values(LH.SCAN_GRUPPEN).flat()})){
     ids.forEach((v,i)=>{if(v)goalMap.set(v,[id,i+1]);});
@@ -62,7 +65,7 @@ const Atlas=(()=>{
     }
     const p=o.p||ORT[o.at]?.p;
     if(p&&goal){
-      const next=LH.ORTE.filter(x=>x!==o&&x.p&&goalMap.get(x.id)?.[0]===goal[0]&&canSee(x)&&!istDone("o:"+x.id))
+      const next=LH.ORTE.filter(x=>x!==o&&x.p&&goalMap.get(x.id)?.[0]===goal[0]&&canSee(x)&&Compass.usable(x.id)&&!istDone("o:"+x.id))
         .map(x=>[x,LeonidaXY.distance(p,x.p)]).sort((a,b)=>a[1]-b[1])[0];
       if(next)rows.push(`<button data-relation="${next[0].id}"><span>${T("Nächster offener Fund","Nearest remaining find")} · ${esc(next[0].n)}</span><small>${Math.round(next[1])} m · ${T("direkt","direct")}</small></button>`);
     }

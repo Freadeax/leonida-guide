@@ -16,7 +16,7 @@ const fail = (t) => { fehler.push(t); console.log(`  ✗ ${t}`); };
 const warn = (t) => { warnungen.push(t); console.log(`  ! ${t}`); };
 
 // Reihenfolge wie in index.html (nachtrag.js ergänzt Orte, lage.js setzt die geprüften Positionen)
-const DATEN = ["data.js", "gebiete.js", "funde.js", "community.js", "orte.js", "positionen.js", "data-en.js", "nachtrag.js", "lage.js", "sammelziele.js", "dezember.js","atlas-data.js","field-notes.js"];
+const DATEN = ["data.js", "gebiete.js", "funde.js", "community.js", "orte.js", "positionen.js", "data-en.js", "nachtrag.js", "lage.js", "sammelziele.js", "dezember.js","atlas-data.js","field-notes.js","compass-data.js","access.js"];
 const alleDateien = (dir) => readdirSync(dir).flatMap((f) => {
   const p = join(dir, f); return statSync(p).isDirectory() ? alleDateien(p) : [p];
 });

@@ -6,7 +6,9 @@ const Roads=(()=>{
   const time=s=>s<60?Math.round(s)+" s":Math.round(s/60)+" min";
   const credit='<a target="_blank" rel="noopener" href="https://github.com/rolux/gtageolib">gtadb.org and all contributors</a> · <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>';
   const settings=()=>S.einst.routing||{};
-  const selected=()=>tourIds().map(ortById).filter(o=>Atlas.canSee(o)&&(!settings().remaining||!istDone("o:"+o.id)));
+  const selected=()=>{const stops=tourIds().map(ortById).filter(o=>Atlas.canSee(o)&&(!settings().remaining||!istDone("o:"+o.id)));
+    return settings().roundTrip&&stops.length>1?[...stops,stops[0]]:stops;
+  };
   const anchor=o=>o.p?o:ORT[o.at];
   const options=()=>({...settings(),short:settings().mode==="short"});
   function request(stops,opt){
@@ -16,7 +18,7 @@ const Roads=(()=>{
     cache=new Promise(resolve=>{
       try{
         if(!worker){
-          worker=new Worker("road-worker.js?v=20261220c");
+          worker=new Worker("road-worker.js?v=20261221a");
           worker.onmessage=({data})=>{
             if(data.result.error)cacheKey=null;
             jobs.get(data.id)?.(data.result);jobs.delete(data.id);
@@ -79,7 +81,7 @@ const Roads=(()=>{
       <select class="feld" data-road="mode" aria-label="${T("Berechnung","Mode")}">
         ${[["fast",T("Schnellste Fahrt","Fastest drive")],["short",T("Kürzeste Strecke","Shortest drive")],["walk",T("Zu Fuß","Walk")],["cycle",T("Fahrrad","Bicycle")],["boat",T("Boot · Wasserraster","Boat · water grid")],["air",T("Helikopter · Direktflug","Helicopter · direct")],["direct",T("Luftlinie","Straight line")]].map(([k,v])=>`<option value="${k}" ${opt.mode===k?"selected":""}>${v}</option>`).join("")}
       </select></div>
-      <div class="road-choices">${toggle("remaining","Nur offene Stopps","Unfinished only")}${["direct","boat","air"].includes(opt.mode)?"":(["walk","cycle"].includes(opt.mode)?"":toggle("noHighway","Ohne Schnellstraßen","No highways"))+toggle("paved","Ohne Feldwege","No dirt roads")+toggle("publicOnly","Ohne Privatwege","No private roads")}</div>
+      <div class="road-choices">${toggle("roundTrip","Zurück zum Start","Return to start")}${toggle("remaining","Nur offene Stopps","Unfinished only")}${["direct","boat","air"].includes(opt.mode)?"":(["walk","cycle"].includes(opt.mode)?"":toggle("noHighway","Ohne Schnellstraßen","No highways"))+toggle("paved","Ohne Feldwege","No dirt roads")+toggle("publicOnly","Ohne Privatwege","No private roads")}</div>
       <small>${({walk:T("5 km/h auf Straßen in beide Richtungen. Keine Gehwegdaten.","5 km/h on roads in both directions. No sidewalk data."),cycle:T("18 km/h, auf Feldwegen 10,8. Keine Schnellstraßen. Radwege fehlen.","18 km/h, dirt 10.8. No highways. Bike paths omitted."),boat:T("43,2 km/h auf 10-m-Wasserraster. Brücken, Wassertiefe und Hindernisse vor Ort prüfen.","43.2 km/h on a 10 m water grid. Check bridges, depth and obstacles."),air:T("162 km/h Luftlinie. Höhe, Landeplätze und Hindernisse ungeprüft.","162 km/h straight line. Terrain, landing and obstacles unchecked.")})[opt.mode]||""}</small>
       <div id="road-report" aria-live="polite"></div>
       <div class="aktionen">${n>=4&&n<=25&&!opt.remaining&&!["direct","air","boat"].includes(opt.mode)&&n===tourIds().length?`<button class="btn klein" id="road-opt">${T("Zwischenstopps optimieren","Optimize intermediate stops")}</button>`:""}
