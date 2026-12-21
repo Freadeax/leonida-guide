@@ -6,6 +6,12 @@ const Compass=(()=>{
   const usable=id=>![2,3].includes(P().checks?.[id]);
   function hint(o){
     return ({
+      "card-americas-next-top-hooker-002":T("Auf der kleinen Insel südöstlich von Key Lento das Zeltlager suchen. Beim Klappstuhl neben dem Feuer nachsehen.","Find the camp on the small island southeast of Key Lento. Look by the chair beside the fire."),
+      "collectible-card-120":T("In Waning Sands die Garage am Mamey Circle betreten. Die Couch prüfen.","Enter the garage on Mamey Circle in Waning Sands and check the couch."),
+      "card-vice-city-manatees-016":T("Im Hauptgebäude der Werft Overkeel die Pinnwand an der Eingangstür prüfen.","Check the noticeboard just inside the main Overkeel boatyard entrance."),
+      "card-liberty-city-penetrators-009":T("An der Ostküste von Vespucci in die Garage der gelben Villa gehen. Auf dem Billardtisch die Mappe prüfen.","Enter the yellow villa’s garage on the east coast of Vespucci. Check the folder on the pool table."),
+      "card-los-santos-pounders-014":T("In der weißen Villa im Obergeschoss zuerst am Fernseher im Fitnessraum suchen. Open GTA 6 Map nennt das Schlafzimmer, GTA Jim den Fitnessraum.","In the white villa check the TV stand in the upstairs gym first. Open GTA 6 Map lists the bedroom, GTA Jim the gym."),
+      "race-006":T("Bei Millport den Rennstart suchen. Golf Tour und Log Jam werden separat gewertet.","Find the start near Millport. Golf Tour and Log Jam count separately."),
       "wyman-car-010":T("Im Teich an der Rennstrecke nachsehen. Die Nummer variiert (bisher 2, PowerPyx 3, Open GTA 6 Map 4).","Search the pond by the track. Order varies (previously 2, PowerPyx 3, Open GTA 6 Map 4)."),
       "wyman-car-012":T("Auf Nord-Casanova am Haus hinter das Holztor schauen.","Look behind the wooden gate at the house in northern Casanova."),
       "wyman-car-013":T("An der Küste von Wild Hog Point den SCOOP-Container öffnen.","Open the SCOOP container on the Wild Hog Point coast."),

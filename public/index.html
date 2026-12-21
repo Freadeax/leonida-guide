@@ -374,7 +374,7 @@ function badges(o) {
 }
 function quellenHtml(src) {
   if (!src || !src.length) return "";
-  return `<div class="quellen">Quellen: ${src.map(k => LH.QUELLEN[k] ? `<a href="${LH.QUELLEN[k].url}" target="_blank" rel="noopener">${esc(LH.QUELLEN[k].name)}</a>` : esc(k)).join(" · ")}</div>`;
+  return `<div class="quellen">Quellen: ${src.map(k => LH.QUELLEN[k] ? `<a href="${LH.QUELLEN[k].url}" target="_blank" rel="noopener">${esc(LH.QUELLEN[k].name)}</a>${LH.QUELLEN[k].audit?` <small>${LANG==="en"?"(retrieval inconclusive)":"(Abruf unklar)"}</small>`:""}` : esc(k)).join(" · ")}</div>`;
 }
 const gtadbLink = (x, y, z = 4) => `https://map.gtadb.org/#VI,${Math.round(x)},${Math.round(y)},${z}`;
 
