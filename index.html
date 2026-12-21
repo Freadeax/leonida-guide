@@ -208,7 +208,7 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
 .kap-geld .betrag{color:var(--gruen);font-weight:700;margin:4px 0}
 .kap-geld .karte-box.aktuell{border-color:var(--pink)}
 </style>
-<link rel="stylesheet" href="guide.css?v=7be614bb2c">
+<link rel="stylesheet" href="guide.css?v=c2850efdf5">
 </head>
 <body>
 <div class="app">
@@ -277,6 +277,8 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
 <script src="dezember.js?v=1b129e92ef"></script>
 <script src="atlas-data.js?v=49ac428006"></script>
 <script src="field-notes.js?v=25a247d6e3"></script>
+<script src="compass-data.js?v=eff45dbad3"></script>
+<script src="access.js?v=512b9886f7"></script>
 <script>
 "use strict";
 /* =========================================================================
@@ -372,7 +374,7 @@ function badges(o) {
 }
 function quellenHtml(src) {
   if (!src || !src.length) return "";
-  return `<div class="quellen">Quellen: ${src.map(k => LH.QUELLEN[k] ? `<a href="${LH.QUELLEN[k].url}" target="_blank" rel="noopener">${esc(LH.QUELLEN[k].name)}</a>` : esc(k)).join(" · ")}</div>`;
+  return `<div class="quellen">Quellen: ${src.map(k => LH.QUELLEN[k] ? `<a href="${LH.QUELLEN[k].url}" target="_blank" rel="noopener">${esc(LH.QUELLEN[k].name)}</a>${LH.QUELLEN[k].audit?` <small>${LANG==="en"?"(retrieval inconclusive)":"(Abruf unklar)"}</small>`:""}` : esc(k)).join(" · ")}</div>`;
 }
 const gtadbLink = (x, y, z = 4) => `https://map.gtadb.org/#VI,${Math.round(x)},${Math.round(y)},${z}`;
 
@@ -615,7 +617,7 @@ function detail(id, reveal=false) {
     <div class="blatt-kopf"><h2>${esc(o.n)}</h2><button class="x" data-a="zu" aria-label="Schließen">✕</button></div>
     <div class="kat-zeile"><span class="punkt" style="background:${k.farbe}"></span>${esc(k.name)}${o.typ && o.typ !== (LH.TYP_STANDARD || {})[o.k] ? " · " + esc(o.typ) : ""}${o.r ? " · " + esc(o.r) : ""}${o.stadt && !(o.r || "").includes(o.stadt) ? " · " + esc(o.stadt) : ""}</div>
     <div class="zeile" style="gap:6px">${badges(o)}</div>
-    ${Atlas.illustration(o)}
+    ${Atlas.illustration(o)}${Compass.field(o)}
     ${o.t && !o.field ? `<p>${esc(o.t)}</p>` : ""}
     ${o.s ? `<ol>${o.s.map(x => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
     ${o.waffen ? `<p><b>Einzigartige Waffe hier:</b> ${o.waffen.map(esc).join(", ")}</p>` : ""}
@@ -628,7 +630,7 @@ function detail(id, reveal=false) {
     </div>
     ${ziel?.p ? `<p class="hilfe">Koordinaten: x ${ziel.p[0]} · y ${ziel.p[1]}</p>` : ""}
     ${quellenHtml(o.src)}${placeTools(o)}${Atlas.related(o)}`;
-  mountPlace(o);Atlas.mount(o);
+  mountPlace(o);Atlas.mount(o);Compass.bind(o);
   b.classList.add("on"); $("#blatt-hg").classList.add("on"); b.scrollTop = 0;
 }
 function detailZu() { $("#blatt").classList.remove("on"); $("#blatt-hg").classList.remove("on"); detailId = null;  }
@@ -1173,7 +1175,7 @@ function importieren(txt) {
           typeof o.n === "string" && LeonidaXY.valid([o.x,o.y]) && !ORT[o.id])))) throw new Error("kein Spielstand");
     if (p.eigen && new Set(p.eigen.map(o=>o.id)).size!==p.eigen.length) throw new Error("Doppelte Punkt-ID");
     const id = "p" + Date.now().toString(36);
-    S.profile[id] = migriere({ name: (p.name || "Import") + " (Import)", done: p.done, eigen: Array.isArray(p.eigen) ? p.eigen : [], zahlen: p.zahlen || {}, tour: cleanTour(p.tour), ...placeData(p), business:Business.clean(p.business), notiz: typeof p.notiz==="string"?p.notiz:"", mv: p.mv || 1 });
+    S.profile[id] = migriere({ name: (p.name || "Import") + " (Import)", done: p.done, eigen: Array.isArray(p.eigen) ? p.eigen : [], zahlen: p.zahlen || {}, tour: cleanTour(p.tour), ...placeData(p), checks:Compass.clean(p), business:Business.clean(p.business), notiz: typeof p.notiz==="string"?p.notiz:"", mv: p.mv || 1 });
     const vorher = S.aktiv;
     S.aktiv = id;
     if (!speichern()) { S.aktiv = vorher; delete S.profile[id]; return; }
@@ -1190,12 +1192,13 @@ $("#k-lang").onclick = () => setzeSprache(LANG === "en" ? "de" : "en");
 <script src="legende.js?v=857e6b706c"></script>
 <script src="kartenwerkzeuge.js?v=879bd744bc"></script>
 <script src="karte2.js?v=d737c134c5"></script>
-<script src="guide.js?v=2495cfb444"></script>
-<script src="navigation.js?v=9ac7835956"></script>
-<script src="collections.js?v=fdb3c3f8e8"></script>
-<script src="reports.js?v=9e409beb71"></script>
-<script src="atlas.js?v=241409441d"></script>
-<script src="business.js?v=7fa3a70c2b"></script>
+<script src="guide.js?v=6ffee23613"></script>
+<script src="navigation.js?v=ab6bfd3c20"></script>
+<script src="collections.js?v=ded1580950"></script>
+<script src="reports.js?v=b99fe6b380"></script>
+<script src="atlas.js?v=ba5eccfe5b"></script>
+<script src="business.js?v=1467c33370"></script>
+<script src="compass.js?v=734e061b22"></script>
 <script>
 navBauen(); zeige(location.hash.slice(1));
 const sharedPlace=new URLSearchParams(location.search).get("place");

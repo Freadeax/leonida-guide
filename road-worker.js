@@ -215,6 +215,7 @@ function solve(g,src,dst,opt){
   return path.reverse();
 }
 function describe(g,start,path,opt){
+  let prior=null;
   const line=[g.nodes[start]],steps=[],warnings=new Set();
   let meters=0,seconds=0,previous=null,from=start;
   for(const arc of path){
@@ -226,12 +227,13 @@ function describe(g,start,path,opt){
     const angle=previous===null?0:delta(previous,heading);
     const action=e.flags&8?"circle":e.flags&4?"ramp":"road";
     const last=steps.at(-1);
-    const turn=Math.abs(angle)>=36 && g.adj[from]?.length>2;
+    // Directed forks can have just two exits. Ignore a reverse arc and filtered roads.
+    const turn=Math.abs(angle)>=36 && new Set(g.adj[from].filter(a=>allowed(a.edge,opt)&&a.to!==prior).map(a=>a.to)).size>1;
     if(!last||last.action!==action||last.name!==e.name||turn&&action!=="circle"){
       steps.push({at:line.length-1,action,name:e.name,kind:e.kind,angle,m:0});
     }
     steps.at(-1).m+=arc.m;meters+=arc.m;seconds+=arc.m/speed(e,opt);
-    previous=heading;from=arc.to;line.push(next);
+    prior=from;previous=heading;from=arc.to;line.push(next);
   }
   return {meters,seconds,line:line.map(p=>p.slice(0,2)),steps,warnings:[...warnings]};
 }
