@@ -36,3 +36,76 @@ Vor dem Merge: Python-Tests sowie Browserprüfungen mit Chromium und WebKit,
 Entwurf. Veröffentlichungen nur vom geprüften `main` mit `npm run publish`,
 anschließend mit `npm run verify-deploy` verifizieren. Kein Force-Push,
 keine GitHub Actions, kein Cloudflare.
+
+
+## Gesamtprüfung 27. Dezember 2026 · Kompass 13
+
+Geprüfter Ausgangspunkt: `840dcaba5062f78e9d4954586da57970dd8ea375` (main),
+`ed0b0830fcb926a16b2e2eafa9af7cc294725a66` (gh-pages). Der GitHub-Build
+nennt den richtigen main-Commit; alle 170 anderen public-Dateien sind
+blob-identisch, index.html unterscheidet sich nur durch Build-Hash-Parameter.
+Der öffentliche HTTP-Endpunkt und die vollständige Browserabnahme konnten in
+diesem Lauf nicht erreicht bzw. gestartet werden.
+
+**Prüfergebnis (nicht mit einer vollständigen npm-Abnahme verwechseln):**
+- Alle öffentlichen JS-Dateien und Inline-Skripte syntaktisch in einer
+  isolierten ECMAScript-Laufzeit geprüft; Datenskripte in echter Ladefolge
+  mit minimalen DOM-/Speicher-Stubs in DE und EN ausgeführt.
+- 1.723 eindeutige Orts-IDs, 81 gültige Ortsverweise, keine fehlenden
+  Quellenreferenzen an Orten. Alle 1.723 Zeilen des Kompass-Ortsregisters
+  stimmen bei Koordinaten, Genauigkeit und Straßenstatus mit der Laufzeit überein.
+- 131 Kachelpakete direkt von GitHub gelesen und geparst; 18.245 Kachelschlüssel,
+  11.774 Orts-/Zoom-Zuordnungen (Zoom 0–6), keine fehlenden Zuordnungen oder
+  ungültigen Aliasziele. Keine Kacheln verändert.
+- Alle 36 Assertions der vorhandenen Routing-Prüfung in isolierter JS-Laufzeit
+  mit dem Original-Straßengraphen durchlaufen (65.483 Knoten, 72.902 Abschnitte).
+  1.544 Ortspositionen mit Autozugang, 1.508 mit Rundweg ab Jasons Haus;
+  Fuß- und Radrundwege nur bei 108 bzw. 100.
+- Vor der Korrektur: 106 Abweichungen zwischen den Sprachversionen der
+  Kartenlegende (104 nachträglich erzeugte Flamingos und 2 Fahrzeughehler).
+  Mit der Korrektur: 0 Abweichungen im Vergleich aller 1.723 Orte; alle 125
+  Flamingos verwenden in DE/EN dieselbe Legendenzeile. Neuer Browser-
+  Regressionstest in scripts/map-check.mjs; ausstehende Playwright-Abnahme.
+
+**Inhaltliche Lücken (Priorität für Folgearbeiten):**
+1. 41 Datensätze ohne eigene Koordinate (40 ohne Ortsverweis), darunter drei
+   Waffen, alte Flamingo-Hinweise und einzelne Stunts. Nicht pauschal Pins
+   setzen. Von 1.682 Positionen sind 1.458 ungefähr, 44 in Ankernähe und 180
+   Kartenanker; keine Ingame-Bestätigung. 125 nummerierte Flamingos sind
+   vollständig verknüpft, aber weiterhin Suchgebiete (115 Koordinatenpaare).
+2. 100-%-Checkliste: 35 Ziele vorhanden. 33 Unterwasserfunde, 15 Bret-Decks
+   und 108 WAiNK-Orte sind verknüpft. Andere Gruppen fehlen als vollständige
+   Einzelregister: 106 Datensätze vom Typ Sammelkarte (480 im Spiel,
+   Gruppenhinweise zusätzlich), drei Basketballkorb-Einträge (100 im Spiel),
+   zehn einzeln verortete Stuntsprünge (130 im Spiel), neben 202
+   Unter-Brücken-, 40 Messerflug- und 25 BASE-Sprung-Einträgen. Die
+   Kartenzählungen allein belegen keine vollständige Abdeckung. Abgleich:
+   [PowerPyx 100-%-Checkliste](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/),
+   [Stuntsprünge](https://www.powerpyx.com/gta-6-all-stunt-jump-locations/).
+3. 173 Orte ohne eigenes Beschreibungsfeld, alle mit Lagebeschreibung;
+   1.382 Orte als Einzelquelle, 321 als mehrere Quellen, 20 als Quellen
+   uneins markiert. 752 Quellenschlüssel (684 verschiedene URL ohne
+   Fragmente); das vorhandene Quellenregister vom 21.12. enthält 1.260
+   URLs, 96 ohne HTTP 200, darunter 21 HTTP 404. Alte Abrufdaten sind keine
+   neue Link- oder Inhaltsprüfung. Nachvollziehbaren Beleg pro Aussage
+   ergänzen, insbesondere bei Cheats, Trophäen, Jagd, Missionen und
+   Fortschrittsregeln; manche davon haben nur Sammelquellen.
+4. 12 Patch-/Berichtzeilen, 7 ohne Versionsnummer; 4 von 23 Glitches
+   als behoben, 19 unklar. [Rockstar-Hinweis vom 8.12.](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s)
+   ist am Prüftag weiterhin der neueste auffindbare offizielle Hinweis.
+   Patch-Versionen und redaktionelle Meldungen getrennt führen. Die alte
+   19er-Community-Fahrzeugliste nicht als bestätigte Randy-Liste nutzen:
+   [PowerPyx-Video vom 6.12.](https://www.youtube.com/watch?v=69ejzwBQ070)
+   führt 16 Pflichtfahrzeuge auf; weitere Kandidaten separat prüfen.
+5. Wartungskern v0.2 blockiert neue Orte, Koordinaten und Bestandskorrekturen.
+   Die 38 Importkennungen im Nachtrag sind nicht vollständig durch
+   originale Recherche-JSONs im Repository reproduzierbar. Ältere
+   Generatoren (nachtrag.py, lage_ergaenzen.py u. a.) fehlen. Neue
+   Werkzeugversion mit Gesamtdaten-Migration, dauerhafter Belegablage,
+   Schema-/Dubletten-/Positionsvalidierung und Staging entwickeln.
+   Keine fremde Kartendatenbank neu abgreifen oder Koordinaten erfinden.
+
+**Freigabe:** Python-Tests, `npm run check` (Chromium), `npm run check:webkit`,
+Build und Live-HTTP-Prüfung bleiben Pflicht. Die ausgewählte Ausführungsumgebung
+ist beim Start gescheitert. Keine Behauptung einer vollständigen Abnahme.
+Keine Veröffentlichung, solange diese Checks ausstehen.

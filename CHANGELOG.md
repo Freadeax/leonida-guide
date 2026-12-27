@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-27
+- Kartenlegende sprachneutral korrigiert: alle 125 nummerierten Flamingos und Fahrzeughehler erscheinen in DE/EN in derselben Gruppe. Regressionstest ergänzt; Gesamtaudit im Wartungshandbuch festgehalten.
+
 ## 2026-12-21
 - [Kompass 13](docs/COMPASS.md) mit 40 zusätzlichen Positionen, Straßen- und Quellenvergleich, Tagestouren mit Rückfahrt, persönlichen Ortsprüfungen, neuen Fundhinweisen, Wirtschaftsszenarien, Versionsfilter und aktualisierter Oberfläche.
 
