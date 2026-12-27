@@ -106,6 +106,18 @@ ok(checked+" Zuordnungen zu lokalen Kacheln");
 const html = readFileSync("public/index.html", "utf8");
 if (!/CC BY 4\.0/.test(html + readFileSync("public/tiles/index.json", "utf8"))) fail("Lizenzhinweis gtadb (CC BY 4.0) fehlt");
 
+/* 2b ─ Bilinguale Inventur, Roadmap und Recherche-Register */
+schritt("Wartung, Orchestrator und Recherche");
+for (const [file,args] of [["tools/site_inventory.mjs",[]],["tools/orchestrator.mjs",["check"]],["tools/coverage.mjs",[]]]) {
+  try { execFileSync(process.execPath,[file,...args],{stdio:"pipe"}); ok(file); }
+  catch(e) { fail(file+": "+String(e.stderr||e.message).slice(0,600)); }
+}
+try {
+  const scriptTags=[...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
+  for(const [,attrs,code] of scriptTags) if(!/\bsrc=/.test(attrs)) new vm.Script(code,{filename:"index.html"});
+  ok("Inline-JavaScript gültig");
+} catch(e){fail("index.html: "+e.message);}
+
 /* 3 ─ Build */
 schritt("Build");
 try { execFileSync(process.execPath, ["scripts/build.mjs"], { stdio: "inherit" }); ok("dist/ erzeugt"); }
@@ -145,7 +157,14 @@ else {
   if (!nav) throw new Error("Navigation fehlt");
   const views = [...nav[1].matchAll(/\["(\w+)", "[^"]+", "[^"]*"\]/g)].map((m) => m[1]);
   const engine = process.argv.includes("--webkit") ? "webkit" : "chromium";
-  const browser = await pw[engine].launch(engine === "chromium" && process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
+  let browser;
+  try { browser = await pw[engine].launch(engine === "chromium" && process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {}); }
+  catch (e) {
+    fail(engine + " konnte nicht starten: " + e.message.split("\n")[0]);
+    server.close();
+    console.log(`\n✗ ${fehler.length} Fehler, ${warnungen.length} Warnungen · Browser/Offline/Barrierefreiheit nicht geprüft`);
+    process.exit(1);
+  }
   const geraete = [["PC", { viewport: { width: 1400, height: 900 } }], ["iPad", pw.devices["iPad Pro 11"]], ["iPhone", pw.devices["iPhone 14"]]];
 
   schritt("Browser · " + engine);

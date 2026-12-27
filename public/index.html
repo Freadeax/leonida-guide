@@ -259,6 +259,7 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
 <div class="toast" id="toast"></div>
 
 <link rel="stylesheet" href="karte.css">
+<script src="domain-core.js"></script>
 <script src="koordinaten.js"></script>
 <script src="leaflet.js"></script>
 <script src="leaflet.markercluster.js"></script>
@@ -1124,6 +1125,10 @@ RENDER.optionen = () => {
       <div class="aktionen"><button class="btn" data-cp="1">Kopieren</button></div>
       <textarea class="feld" id="o-imp" placeholder="Exportierten Text hier einfügen…" style="margin-top:12px"></textarea>
       <div class="aktionen"><button class="btn primaer" data-imp="1">Als neuen Spielstand importieren</button><label class="btn" style="display:inline-flex;align-items:center;justify-content:center">Datei wählen<input type="file" id="o-file" accept=".json,application/json,text/plain" hidden></label></div>
+    </div>
+    <h2 data-noi18n>${say("Spielmodi","Game modes")}</h2>
+    <div class="karte-box" data-noi18n id="domain-status">
+      ${LeonidaDomains.createRegistry().summary(LANG).map(m => `<div class="eintrag" data-domain="${esc(m.mode)}" data-active="${m.active}"><div class="txt"><div class="titel">${esc(m.title)}</div><div class="ort">${esc(m.detail)}</div></div><span class="badge">${m.active ? say("Aktiv","Active") : say("Nicht aktiv","Inactive")}</span></div>`).join("")}
     </div>
     <h2>Sprache / Language</h2>
     <div class="karte-box" data-noi18n="1">${sprachSchalter()}<p class="hilfe" style="margin-bottom:0">Deutsch oder Englisch – Inhalte und Oberfläche. Haken und Spielstände bleiben erhalten. / German or English – content and interface. Your checkmarks and saves are kept.</p></div>

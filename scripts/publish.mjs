@@ -15,7 +15,7 @@ if (zweig !== "main" && !process.argv.includes("--zweig-ok")) {
   console.error(`✗ Veröffentlicht wird nur von main (aktuell: ${zweig}). Ausnahme: --zweig-ok`); process.exit(1);
 }
 
-laut("python3 -m unittest discover -s tests");
+laut("npm run test:unit");
 laut("node scripts/check.mjs --webkit");
 laut("node scripts/check.mjs");          // bricht bei Fehlern ab, baut dist/
 

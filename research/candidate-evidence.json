@@ -1,0 +1,202 @@
+{
+  "schema": "leonida.research.candidate/v1-proposal",
+  "mode": "story",
+  "batch_id": "story-p1-2026-12-27-pilot",
+  "date": "2026-12-27",
+  "status": "review-required",
+  "notice": "No publication or map import; no positions; not compatible with legacy v0.2 import. Source grades are review proposals, not game confirmation. Cross-check all current data IDs and mode namespace before staging.",
+  "sources": {
+    "pp-basket": {
+      "name": "PowerPyx: Basketball Hoops",
+      "url": "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/",
+      "published_at": "2026-11-23",
+      "accessed_at": "2026-12-27",
+      "platform": "unknown",
+      "version": "unknown",
+      "kind": "editorial-guide",
+      "grade": "B",
+      "evidence": "100 physical hoops, 90 completed for 100%; county subtotals; its #8 is at Jason’s home."
+    },
+    "pp-stunts": {
+      "name": "PowerPyx: Stunt Jumps",
+      "url": "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/",
+      "published_at": "2026-11-23",
+      "accessed_at": "2026-12-27",
+      "platform": "unknown",
+      "version": "unknown",
+      "kind": "editorial-guide",
+      "grade": "B",
+      "evidence": "130 stunt jumps; 397 total stunts, 300 for 100%; county subtotals; first item is Mile Zero Air Station South."
+    },
+    "ps-basket": {
+      "name": "Push Square: Basketball Hoops WIP",
+      "url": "https://www.pushsquare.com/guides/gta-6-basketball-hoop-locations",
+      "published_at": "2026-11-19",
+      "accessed_at": "2026-12-27",
+      "platform": "PS5",
+      "version": "unknown",
+      "kind": "editorial-guide",
+      "grade": "B",
+      "evidence": "Mariana #3: hoop at the lower end of Jason’s house stairs on Peach Palm Drive; ordinal differs from PowerPyx."
+    },
+    "gr-jason": {
+      "name": "GamesRadar+: Repair Jason’s House",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/4/",
+      "published_at": null,
+      "accessed_at": "2026-12-27",
+      "platform": "unknown",
+      "version": "unknown",
+      "kind": "editorial-guide",
+      "grade": "B",
+      "evidence": "Chapter 1 walkthrough confirms a hoop near the stairway outside Jason’s house."
+    },
+    "nrm-stunts": {
+      "name": "NRMgamingHD: 130 Stunt Jumps",
+      "url": "https://www.youtube.com/watch?v=oqw_OkUlTvE",
+      "published_at": "2026-12-09",
+      "accessed_at": "2026-12-27",
+      "platform": "unknown",
+      "version": "unknown",
+      "kind": "video-chapter-metadata",
+      "grade": "C",
+      "video_timestamp_seconds": 0,
+      "evidence": "Index of public video description lists Mile Zero Air Station South first and separately lists Southeast at 0:31. No video frames viewed."
+    },
+    "pp-panic": {
+      "name": "PowerPyx: Los Santos Panic",
+      "url": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/",
+      "published_at": "2026-12-01",
+      "accessed_at": "2026-12-27",
+      "platform": "unknown",
+      "version": "unknown",
+      "kind": "editorial-guide",
+      "grade": "B",
+      "evidence": "Card 21 is Terrance Ericks, on a high roof edge near a chair in Salton; the excerpt does not label the variant color."
+    },
+    "gsv-panic": {
+      "name": "GTA Series Videos: Los Santos Panic",
+      "url": "https://www.youtube.com/watch?v=ZF875hxYxDE",
+      "published_at": "2026-12-24",
+      "accessed_at": "2026-12-27",
+      "platform": "PS5 Pro",
+      "version": "unknown",
+      "kind": "video-chapter-metadata",
+      "grade": "C",
+      "video_timestamp_seconds": 292,
+      "evidence": "Video description labels Terrance Ericks Gold at 4:52; the video itself was not inspected."
+    },
+    "sunset-panic": {
+      "name": "Sunset Guides: Terrance Ericks Gold",
+      "url": "https://sunsetguides.com/gta-6/guides/find-terrance-ericks-gold-card/",
+      "published_at": null,
+      "accessed_at": "2026-12-27",
+      "platform": "unknown",
+      "version": "unknown",
+      "kind": "editorial-guide",
+      "grade": "B",
+      "evidence": "Identifies card 21 as Gold and locates it on a high Salton roof wall beside a folding chair. Source independence not demonstrated."
+    }
+  },
+  "items": [
+    {
+      "id": "story.basketball.mariana.jasons-house",
+      "type": "basketball",
+      "title": {
+        "de": "Basketballkorb bei Jasons Haus",
+        "en": "Basketball hoop at Jason’s house"
+      },
+      "description": {
+        "de": "Am unteren Ende der Außentreppe auf Peach Palm Drive in Key Lento nach dem Korb suchen. Für den Fortschritt zählt ein erfolgreicher Wurf.",
+        "en": "Look for the hoop beside the foot of the outdoor steps on Peach Palm Drive in Key Lento. Progress requires scoring a basket."
+      },
+      "county_id": "mariana",
+      "status": "identity-corroborated",
+      "position_status": "unverified",
+      "position": null,
+      "source_refs": [
+        "pp-basket",
+        "ps-basket",
+        "gr-jason"
+      ],
+      "source_ordinals": [
+        {
+          "source_id": "pp-basket",
+          "ordinal": 8
+        },
+        {
+          "source_id": "ps-basket",
+          "ordinal": 3,
+          "scope": "mariana"
+        }
+      ],
+      "known_duplicate_risk": "Existing general Jason house entry/activities may mention hoop; no dedicated match found in searched main texts."
+    },
+    {
+      "id": "story.stunt.jump.mariana.mile-zero-air-station-south",
+      "type": "stunt-jump",
+      "title": {
+        "de": "Stuntsprung: Mile Zero Air Station South",
+        "en": "Stunt jump: Mile Zero Air Station South"
+      },
+      "description": {
+        "de": "Ein eigener Sprung im südlichen Bereich der Mile Zero Air Station. Nicht mit dem separat bezeichneten Sprung Southeast verwechseln. Start, Richtung, Landung und Zugang sind noch zu prüfen.",
+        "en": "A separately named jump in the southern part of Mile Zero Air Station. Do not confuse it with the Southeast jump. Start, direction, landing point and access still need verification."
+      },
+      "county_id": "mariana",
+      "status": "identity-corroborated",
+      "position_status": "unverified",
+      "position": null,
+      "source_refs": [
+        "pp-stunts",
+        "nrm-stunts"
+      ],
+      "source_ordinals": [
+        {
+          "source_id": "pp-stunts",
+          "ordinal": 1
+        },
+        {
+          "source_id": "nrm-stunts",
+          "ordinal": 1
+        }
+      ],
+      "known_duplicate_risk": "Existing group note names Southeast; verify dedicated South identity against all current data. Video chapter metadata only."
+    },
+    {
+      "id": "story.card.los-santos-panic.terrance-ericks.gold",
+      "type": "collectible-card",
+      "set_id": "los-santos-panic",
+      "variant": "gold",
+      "title": {
+        "de": "Terrance Ericks – Gold (Los Santos Panic)",
+        "en": "Terrance Ericks – Gold (Los Santos Panic)"
+      },
+      "description": {
+        "de": "Für die Goldkarte in Salton die obere Dachkante des Gebäudes in der Nähe eines Klappstuhls prüfen. Standort und Zugangsweg noch vor Ort verifizieren.",
+        "en": "For the Gold card, search the upper roof ledge near a folding chair in Salton. The spot and access route still need in-game verification."
+      },
+      "county_id": "vice-dale",
+      "status": "identity-corroborated",
+      "position_status": "unverified",
+      "position": null,
+      "source_refs": [
+        "pp-panic",
+        "gsv-panic",
+        "sunset-panic"
+      ],
+      "source_ordinals": [
+        {
+          "source_id": "pp-panic",
+          "ordinal": 21,
+          "scope": "in-game card index"
+        },
+        {
+          "source_id": "sunset-panic",
+          "ordinal": 21,
+          "scope": "set"
+        }
+      ],
+      "known_duplicate_risk": "Bronze and silver appear in community.js under old IDs; no gold match found in searched text. Color/route not taken from a map; no exact location marker."
+    }
+  ]
+}

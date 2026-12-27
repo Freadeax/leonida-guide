@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-27
+- Wartungsentwurf: Orchestrator mit 15 Aufgaben und Abnahme-Gates, isolierte Story-/Online-/RP-Datenmodelle, Wartungskern v0.3, vollständige DE/EN-Inventur und Recherche-Zielregister. Keine neuen ungeprüften Spielinhalte oder Kartenpins.
 - Kartenlegende sprachneutral korrigiert: alle 125 nummerierten Flamingos und Fahrzeughehler erscheinen in DE/EN in derselben Gruppe. Regressionstest ergänzt; Gesamtaudit im Wartungshandbuch festgehalten.
 
 ## 2026-12-21

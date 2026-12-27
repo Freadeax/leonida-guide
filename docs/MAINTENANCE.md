@@ -109,3 +109,12 @@ diesem Lauf nicht erreicht bzw. gestartet werden.
 Build und Live-HTTP-Prüfung bleiben Pflicht. Die ausgewählte Ausführungsumgebung
 ist beim Start gescheitert. Keine Behauptung einer vollständigen Abnahme.
 Keine Veröffentlichung, solange diese Checks ausstehen.
+
+## 27.12.2026 – Entwicklungsrunde (weiterhin Draft PR #22)
+
+- Lokaler Checkout von Draft-Head auf Basis `main` 840dcaba; Live-Build-ID entsprach am Prüftag weiterhin 840dcaba. Die veröffentlichte Karte wurde tatsächlich geöffnet (1682 Kartenpositionen); der Legendefix dieses PRs ist dort noch nicht live.
+- [Orchestrator](ORCHESTRATOR.md), [Wartungskern v0.3](MAINTENANCE_V3.md), [Modusarchitektur](DOMAIN_ARCHITECTURE.md) und [Recherche-Backlog](RESEARCH_BACKLOG.md) ergänzen die alte v0.2-Wartung. Keine Karten- oder Spielstandmigration; Lesestatus für die drei Spielmodi in Einstellungen, Online und RP deaktiviert.
+- Vollständige Inventur nutzt jetzt die tatsächliche bilinguale Ladefolge (vorher unterzählte das alte Inventurwerkzeug 104 Orte). 1723 Orte, 1682 mit Position, 41 ohne; 752 Quellenschlüssel; 0 DE/EN-Legendendifferenzen im Entwurf. Die genauere Typinventur zeigt 11 Stuntsprung-Zeilen, davon 9 mit Position, einschließlich separater Gruppennotiz und eines punktlosen Orts. Frühere Zählung mit zehn verorteten Sprüngen korrigiert.
+- `npm run test:unit`: 27 Node- und 29 Python-Tests bestanden. `npm run check` und `npm run check:webkit`: Routing, Syntax, DE/EN-Inventur, 131 Kachelpakete, 11774 Zoomzuordnungen, Roadmap, Recherche, Build und Größenbudget bestanden. Die ersten beiden Prüfungen endeten jeweils mit 1 Fehler, 0 Warnungen wegen fehlender Browser-Executables. Danach Chromium 152.0.7977.0 aus dem Paket `@sparticuz/chromium@152.0.0` über die konfigurierte npm-Registry isoliert verfügbar gemacht. `CHROMIUM_PATH=/tmp/chromium npm run check`: **0 Fehler, 0 Warnungen** (Exit 0), PC/iPad/iPhone DE+EN, 19 Ansichten, Karten-/Guide-Regression, Offline und Barrierefreiheit bestanden. WebKit fehlt weiterhin (1 Fehler, 0 Warnungen), auch nach Downloadversuch. Keine Veröffentlichung.
+- Recherche: 3 Kandidaten ohne Koordinate, 0 neue veröffentlichte Orte/Pins. Keine Änderung an Kacheln, bestehenden Spielstands-IDs, `nachtrag.js` oder `lage.js`.
+- P2-Routinganalyse nur vorbereitet (nicht im ausgelieferten Worker): [Audit und Kandidat](../research/routing/), weitere Abnahme nach den P1-Story-Registern.

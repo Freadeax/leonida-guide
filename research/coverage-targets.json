@@ -1,0 +1,401 @@
+{
+  "schema": "leonida.story.coverage-targets/v1-proposal",
+  "mode": "story",
+  "as_of": "2026-12-27",
+  "status": "editorial-targets-not-item-register",
+  "sources": {
+    "pp-cards": {
+      "name": "PowerPyx: Collectible Card Sets",
+      "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/",
+      "published_at": "2026-11-18",
+      "accessed_at": "2026-12-27",
+      "platform": "unknown",
+      "version": "unknown",
+      "kind": "editorial-guide",
+      "grade": "B",
+      "evidence": "18 named sets with 480 unique variants; 15 complete sets required; multiple locations may give the same card."
+    },
+    "pp-basket": {
+      "name": "PowerPyx: Basketball Hoops",
+      "url": "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/",
+      "published_at": "2026-11-23",
+      "accessed_at": "2026-12-27",
+      "platform": "unknown",
+      "version": "unknown",
+      "kind": "editorial-guide",
+      "grade": "B",
+      "evidence": "100 physical hoops, 90 completed for 100%; county subtotals; its #8 is at Jason’s home."
+    },
+    "pp-stunts": {
+      "name": "PowerPyx: Stunt Jumps",
+      "url": "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/",
+      "published_at": "2026-11-23",
+      "accessed_at": "2026-12-27",
+      "platform": "unknown",
+      "version": "unknown",
+      "kind": "editorial-guide",
+      "grade": "B",
+      "evidence": "130 stunt jumps; 397 total stunts, 300 for 100%; county subtotals; first item is Mile Zero Air Station South."
+    },
+    "pp-weapons": {
+      "name": "PowerPyx: Weapons",
+      "url": "https://www.powerpyx.com/gta-6-all-weapons",
+      "published_at": "2026-11-26",
+      "accessed_at": "2026-12-27",
+      "platform": "unknown",
+      "version": "unknown",
+      "kind": "editorial-guide",
+      "grade": "B",
+      "evidence": "66 standard weapons and 130 variants; 50 standard types needed."
+    }
+  },
+  "categories": [
+    {
+      "id": "story.card",
+      "name": {
+        "de": "Sammelkarten",
+        "en": "Collectible cards"
+      },
+      "expected": 480,
+      "source_refs": [
+        "pp-cards"
+      ],
+      "progress_rule": {
+        "kind": "complete_sets",
+        "sets_expected": 18,
+        "min_for_100_percent": 15,
+        "min_possible_unique_cards": 372,
+        "trophy_set_count": 3
+      },
+      "sets": [
+        {
+          "set_id": "vice-city-flamingos",
+          "name": {
+            "de": "Vice City Flamingos",
+            "en": "Vice City Flamingos"
+          },
+          "expected": 24
+        },
+        {
+          "set_id": "vice-city-narcos",
+          "name": {
+            "de": "Vice City Narcos",
+            "en": "Vice City Narcos"
+          },
+          "expected": 24
+        },
+        {
+          "set_id": "vice-city-manatees",
+          "name": {
+            "de": "Vice City Manatees",
+            "en": "Vice City Manatees"
+          },
+          "expected": 24
+        },
+        {
+          "set_id": "vice-city-club-de-futbol",
+          "name": {
+            "de": "Vice City Club de Fútbol",
+            "en": "Vice City Club de Fútbol"
+          },
+          "expected": 30
+        },
+        {
+          "set_id": "liberty-city-swingers",
+          "name": {
+            "de": "Liberty City Swingers",
+            "en": "Liberty City Swingers"
+          },
+          "expected": 24
+        },
+        {
+          "set_id": "liberty-city-penetrators",
+          "name": {
+            "de": "Liberty City Penetrators",
+            "en": "Liberty City Penetrators"
+          },
+          "expected": 24
+        },
+        {
+          "set_id": "liberty-city-wrath",
+          "name": {
+            "de": "Liberty City Wrath",
+            "en": "Liberty City Wrath"
+          },
+          "expected": 24
+        },
+        {
+          "set_id": "los-santos-corkers",
+          "name": {
+            "de": "Los Santos Corkers",
+            "en": "Los Santos Corkers"
+          },
+          "expected": 24
+        },
+        {
+          "set_id": "los-santos-panic",
+          "name": {
+            "de": "Los Santos Panic",
+            "en": "Los Santos Panic"
+          },
+          "expected": 24
+        },
+        {
+          "set_id": "los-santos-pounders",
+          "name": {
+            "de": "Los Santos Pounders",
+            "en": "Los Santos Pounders"
+          },
+          "expected": 24
+        },
+        {
+          "set_id": "backyard-wrestling",
+          "name": {
+            "de": "Backyard Wrestling",
+            "en": "Backyard Wrestling"
+          },
+          "expected": 12
+        },
+        {
+          "set_id": "americas-next-top-hooker",
+          "name": {
+            "de": "America’s Next Top Hooker",
+            "en": "America’s Next Top Hooker"
+          },
+          "expected": 24
+        },
+        {
+          "set_id": "delights-dancers",
+          "name": {
+            "de": "Delights Dancers",
+            "en": "Delights Dancers"
+          },
+          "expected": 18
+        },
+        {
+          "set_id": "jack-of-hearts-dancers",
+          "name": {
+            "de": "Jack of Hearts Dancers",
+            "en": "Jack of Hearts Dancers"
+          },
+          "expected": 36
+        },
+        {
+          "set_id": "nine1nine-dancers",
+          "name": {
+            "de": "Nine1Nine Dancers",
+            "en": "Nine1Nine Dancers"
+          },
+          "expected": 36
+        },
+        {
+          "set_id": "legends-of-ratface",
+          "name": {
+            "de": "The Legends of Ratface",
+            "en": "The Legends of Ratface"
+          },
+          "expected": 36
+        },
+        {
+          "set_id": "right-wing-americas-hero",
+          "name": {
+            "de": "Right Wing: America’s Hero",
+            "en": "Right Wing: America’s Hero"
+          },
+          "expected": 36
+        },
+        {
+          "set_id": "ed-comics-universe",
+          "name": {
+            "de": "Ed Comics Universe",
+            "en": "Ed Comics Universe"
+          },
+          "expected": 36
+        }
+      ]
+    },
+    {
+      "id": "story.basketball",
+      "name": {
+        "de": "Basketballkörbe",
+        "en": "Basketball hoops"
+      },
+      "expected": 100,
+      "source_refs": [
+        "pp-basket"
+      ],
+      "progress_rule": {
+        "kind": "scored_unique_hoops",
+        "min_for_100_percent": 90,
+        "challenge_complete": 100
+      },
+      "counties": [
+        {
+          "county_id": "mariana",
+          "label": {
+            "de": "Mariana County",
+            "en": "Mariana County"
+          },
+          "expected": 18
+        },
+        {
+          "county_id": "vice-dale",
+          "label": {
+            "de": "Vice-Dale County",
+            "en": "Vice-Dale County"
+          },
+          "expected": 49
+        },
+        {
+          "county_id": "leonard",
+          "label": {
+            "de": "Leonard County",
+            "en": "Leonard County"
+          },
+          "expected": 14
+        },
+        {
+          "county_id": "kelly",
+          "label": {
+            "de": "Kelly County",
+            "en": "Kelly County"
+          },
+          "expected": 14
+        },
+        {
+          "county_id": "lummox",
+          "label": {
+            "de": "Lummox County",
+            "en": "Lummox County"
+          },
+          "expected": 5
+        }
+      ]
+    },
+    {
+      "id": "story.stunt.jump",
+      "name": {
+        "de": "Stuntsprünge",
+        "en": "Stunt jumps"
+      },
+      "expected": 130,
+      "source_refs": [
+        "pp-stunts"
+      ],
+      "progress_rule": {
+        "kind": "shared_total",
+        "pool": "story.stunt",
+        "min_for_100_percent": 300,
+        "pool_expected": 397,
+        "trophy_count": 250
+      },
+      "counties": [
+        {
+          "county_id": "mariana",
+          "label": {
+            "de": "Mariana County",
+            "en": "Mariana County"
+          },
+          "expected": 17
+        },
+        {
+          "county_id": "vice-dale",
+          "label": {
+            "de": "Vice-Dale County",
+            "en": "Vice-Dale County"
+          },
+          "expected": 55
+        },
+        {
+          "county_id": "leonard",
+          "label": {
+            "de": "Leonard County",
+            "en": "Leonard County"
+          },
+          "expected": 13
+        },
+        {
+          "county_id": "kelly",
+          "label": {
+            "de": "Kelly County",
+            "en": "Kelly County"
+          },
+          "expected": 29
+        },
+        {
+          "county_id": "lummox",
+          "label": {
+            "de": "Lummox County",
+            "en": "Lummox County"
+          },
+          "expected": 16
+        }
+      ]
+    },
+    {
+      "id": "story.stunt.under-bridge",
+      "expected": 202,
+      "source_refs": [
+        "pp-stunts"
+      ]
+    },
+    {
+      "id": "story.stunt.knife-flight",
+      "expected": 40,
+      "source_refs": [
+        "pp-stunts"
+      ]
+    },
+    {
+      "id": "story.stunt.base-jump",
+      "expected": 25,
+      "source_refs": [
+        "pp-stunts"
+      ]
+    },
+    {
+      "id": "story.weapon.standard",
+      "name": {
+        "de": "Grundwaffen",
+        "en": "Standard weapons"
+      },
+      "expected": 66,
+      "source_refs": [
+        "pp-weapons"
+      ],
+      "progress_rule": {
+        "kind": "unique_standard_types",
+        "min_for_100_percent": 50
+      },
+      "types": [
+        {
+          "id": "firearm",
+          "expected": 53
+        },
+        {
+          "id": "melee",
+          "expected": 9
+        },
+        {
+          "id": "explosive",
+          "expected": 4
+        }
+      ]
+    },
+    {
+      "id": "story.weapon.variant",
+      "name": {
+        "de": "Waffenvarianten",
+        "en": "Weapon variants"
+      },
+      "expected": 130,
+      "source_refs": [
+        "pp-weapons"
+      ],
+      "progress_rule": {
+        "kind": "optional_variant_discovery",
+        "separate_from_standard_count": true
+      }
+    }
+  ]
+}

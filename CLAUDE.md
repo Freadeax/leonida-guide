@@ -4,7 +4,7 @@ Projektsprache ist Deutsch. Statische Web-App (Karte + Ratgeber zu GTA VI / Leon
 
 ## 1. Aufbau
 - `public/` – die Seite selbst (wird unverändert ausgeliefert): `index.html`, Karte (`karte2.js`, `legende.js`, `symbole.js`, `lage.js`, `positionen.js`), Inhalte (`data.js`, `gebiete.js`, `funde.js`, `community.js`, `orte.js`, `nachtrag.js`), Englisch (`data-en.js`, `i18n.js`, `i18n-en.js`), Leaflet + markercluster, `tiles/`, `_headers`.
-- `nachtrag.js` und `lage.js` werden von Werkzeugen erzeugt (siehe Projekt-Doku `werkzeug-nachtrag.md`, `werkzeug-lage*.md`) – nicht von Hand ändern. Nach Nachträgen `lage.js` neu bauen.
+- `nachtrag.js` und `lage.js` werden von Werkzeugen erzeugt (eigene Werkzeuge und Schema im GitHub-Repo, siehe `docs/MAINTENANCE.md`) – nicht von Hand ändern. Nach Nachträgen `lage.js` neu bauen.
 - `scripts/build.mjs` – baut `public/` → `dist/`, hängt Inhalts-Hashes an Skripte/Styles (`?v=…`) und schreibt `dist/build.json` (Commit + Zeit).
 - `scripts/check.mjs` – alle Prüfungen (siehe 2).
 - `scripts/verify-deploy.mjs` – vergleicht nach dem Deploy die Build-ID der Live-Seite mit dem Commit.
@@ -24,6 +24,7 @@ Projektsprache ist Deutsch. Statische Web-App (Karte + Ratgeber zu GTA VI / Leon
 - Kachelpakete nie überschreiben, geänderte Kacheln nur unter neuem Pfad (z. B. `tiles/v2/`). `public/_headers` wirkt nur bei Cloudflare Pages (früheres Projekt `leonida-helfer`, nicht mehr Hauptweg).
 
 ## 4. Git
+- Roadmap und Rollen: `docs/ORCHESTRATOR.md`, `research/roadmap.json`. Vor Merge zusätzlich `npm run test:unit`; bei fehlenden Pflichtprüfungen Draft erhalten.
 - `main` ist der einzige dauerhafte Zweig und immer startbar.
 - Ablauf: kurzer Zweig von `origin/main` → Änderung → `npm run check` → PR → Merge → Zweig sofort löschen → `npm run publish` von `main`.
 - `gh-pages` ist ein reiner Auslieferungszweig (kein Arbeitszweig).
@@ -31,6 +32,6 @@ Projektsprache ist Deutsch. Statische Web-App (Karte + Ratgeber zu GTA VI / Leon
 - Originalmaterial (Rohrecherche, Screenshots, fremde Texte) kommt nie in den Build und nicht in dieses Repo.
 
 ## 5. Inhalte
-- Neue Orte: `public/funde.js` (Format siehe Kopfkommentar), englischer Text im Feld `en`.
+- Neue Orte und Korrekturen: geprüfter Wartungskern v0.3 mit Staging; DE/EN, Beleg und stabile ID. `community.js`, `funde.js`, `positionen.js` bleiben außer begründeten Korrekturen unverändert. Kein direktes Editieren von `nachtrag.js` oder `lage.js`.
 - Jede Angabe mit Quelle (`src` → Schlüssel in `LH.QUELLEN`) und Sicherheit (`q`: `m` mehrere Quellen, `e` eine Quelle, `u` uneins).
 - Lizenzhinweis zu gtadb (CC BY 4.0) in der App nie entfernen.

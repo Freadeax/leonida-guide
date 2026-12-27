@@ -33,6 +33,7 @@ export async function checkGuide(page,url) {
   await page.waitForFunction(()=>location.hash==="#karte" && LeonidaXY.point(KARTE.map.getCenter()).join()==="-2354,-5532",null,{timeout:4500});
   await page.evaluate(()=>gehe("bilanz"));await view("bilanz");await click('[data-chapter="1"]');await view("missionen");
   await page.evaluate(()=>gehe("optionen"));await view("optionen");
+  assert.deepEqual(await page.locator("#domain-status [data-domain]").evaluateAll(rows=>rows.map(r=>[r.dataset.domain,r.dataset.active])),[["story","true"],["online","false"],["rp","false"]]);
   await page.evaluate(()=>detail("jason-haus"));
   await click("#bookmark");
   await page.fill("#place-note","Pier 42");
