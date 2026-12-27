@@ -16,6 +16,7 @@ npm run build          # public/ → dist/
 npm run inventory      # Vollständiger DE/EN-Bestand, Typen, Routen, Tile-Zuordnung
 npm run inventory:v3   # Wartungskern, Bestandsfingerabdruck
 npm run coverage       # Editoriale Sollwerte und technische Ortszählung
+npm run devkit -- --check  # Developer Kit: geprüftes Referenzexportformat
 npm run orchestrate -- plan --max 4 --prepare
 npm run test:unit      # Node + Python
 npm run check          # Chromium und Datenprüfungen
@@ -25,7 +26,7 @@ npm run verify-deploy  # Live-Build-ID mit main vergleichen
 ```
 Node 22. Keine Abhängigkeiten zur Laufzeit; Playwright lokal für die Browserprüfungen (Chromium und WebKit). Installation mit `npm install --no-save playwright` und `npx playwright install --with-deps chromium webkit`.
 
-[Orchestrator und Roadmap](docs/ORCHESTRATOR.md) · [Story-Recherche und offene Register](docs/RESEARCH_BACKLOG.md) · [Story/Online/RP-Datenmodelle](docs/DOMAIN_ARCHITECTURE.md)
+[Orchestrator und Roadmap](docs/ORCHESTRATOR.md) · [Story-Recherche und offene Register](docs/RESEARCH_BACKLOG.md) · [Spielkontext und Developer Kit](docs/DOMAIN_ARCHITECTURE.md) · [Datenexport und Modulvertrag](docs/DEVELOPER_KIT.md)
 
 ## Bereitstellung (GitHub Pages, ohne Actions)
 - GitHub Pages liefert den Zweig **`gh-pages`** aus. Einmalig: *Settings → Pages → Source: Deploy from a branch → `gh-pages` / (root)*.

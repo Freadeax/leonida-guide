@@ -28,21 +28,59 @@
       "id": "domain-boundaries",
       "priority": "P0",
       "role": "architecture",
-      "title": "Story, Online und RP isolieren",
+      "title": "Story-/Online-Quellgrenzen und unabhängige Entwicklerdaten",
       "status": "done",
       "dependencies": [],
       "gates": [
         "unit"
       ],
       "criteria": [
-        "Modus, Plattform, Profil, Server und Version getrennt; Online/RP nicht ohne modusspezifische offizielle Quelle aktivieren; Altspielstand nicht verändern."
+        "Story- und Online-Verfügbarkeit getrennt belegen; Developer Kit ist spielunabhängig; keine RP-Verwaltungssoftware oder neue persönliche Datenspeicher."
       ],
       "evidence": [
         {
           "gate": "unit",
           "result": "pass",
           "date": "2026-12-27",
-          "proof": "tests/domain-core.test.mjs: 19/19 am 27.12.; UI separat abzunehmen."
+          "proof": "tests/domain-core.test.mjs: 7/7 in korrigierter Architektur; kein Einfluss auf alte Story-Speicher."
+        }
+      ]
+    },
+    {
+      "id": "developer-export",
+      "priority": "P0",
+      "role": "architecture",
+      "title": "Developer Kit: geprüfter JSON-Referenzexport",
+      "status": "done",
+      "dependencies": [
+        "domain-boundaries"
+      ],
+      "gates": [
+        "unit",
+        "inventory"
+      ],
+      "criteria": [
+        "Stabile IDs, DE/EN, Position und Qualität, Quellen, Modusgrenze; keine nativen IDs/Engine-Koordinaten erfinden; Version und Exportfingerabdruck; keine fremden Assets.",
+        "Modulvertrag und Kompatibilitätsprüfung für unabhängige Consumer, Runtime-Adapter nicht als lauffähig ausgeben."
+      ],
+      "evidence": [
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "tests/developer-export.test.mjs: 7/7"
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "node tools/developer_export.mjs --check: 1723 Guide-Orte, 1682 Positionen und 390 referenzierte Quellen; Ausgabe überprüft."
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "7 Export- und 6 Modulvertragstests bestanden; beide JSON-Schemata per Draft202012Validator mit realem 1723-Orte-Bundle und Sample-Manifest geprüft; CLI-Consumer kompatibel."
         }
       ]
     },
@@ -91,7 +129,8 @@
       "dependencies": [
         "orchestrator-core",
         "domain-boundaries",
-        "maintenance-kernel"
+        "maintenance-kernel",
+        "developer-export"
       ],
       "gates": [
         "unit",
@@ -165,9 +204,57 @@
           "result": "pass",
           "date": "2026-12-27",
           "proof": "CHROMIUM_PATH=/tmp/chromium npm run check (Chromium 152.0.7977.0): PC/iPad/iPhone DE+EN, 19 Ansichten, Map/Guide/Offline/Barrierefreiheit, 0 Fehler, 0 Warnungen; Exit 0."
+        },
+        {
+          "gate": "chromium",
+          "result": "not-run",
+          "date": "2026-12-27",
+          "proof": "Nach Zielkorrektur Domain-UI neu geändert; vorheriger Chromium-Check betrifft älteren Draft."
+        },
+        {
+          "gate": "webkit",
+          "result": "fail",
+          "date": "2026-12-27",
+          "proof": "WebKit weiterhin im bisherigen Test nicht verfügbar; neue vollständige Abnahme Pflicht."
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "Korrigierter Entwurf: 28 Node + 29 Python = 57/57"
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "Developer Kit: 1723 Orte, 1682 Positionen, 390 referenzierte Quellen; Schema/Modulvertrag und Bestand geprüft; 131 Kachelpakete, 11774 Pin-Zoom-Zuordnungen"
+        },
+        {
+          "gate": "chromium",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "CHROMIUM_PATH=/tmp/chromium npm run check: 0 Fehler, 0 Warnungen; PC/iPad/iPhone DE+EN jeweils 19 Ansichten, Offline, Barrierefreiheit"
+        },
+        {
+          "gate": "webkit",
+          "result": "fail",
+          "date": "2026-12-27",
+          "proof": "npm run check:webkit: fehlende WebKit-Binary; Exit 1, 1 Fehler/0 Warnungen"
+        },
+        {
+          "gate": "build",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "Build: 173 Dateien, 87.4 MiB; Programm + Daten 1924 KiB"
+        },
+        {
+          "gate": "tile-integrity",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "Kein Diff geschützter Daten/Tile-Dateien, 11774 Pin-Zoom-Zuordnungen"
         }
       ],
-      "blocker": "WebKit-Playwright-Binary fehlt; Browser-CDN-Installationsversuch HTTP 403/Verbindungsabbruch. Chromium 152 über konfigurierte npm-Registry vollständig grün. Draft, keine Veröffentlichung."
+      "blocker": "Playwright-WebKit-Binary fehlt; npm run check:webkit endet mit 1 Fehler, 0 Warnungen. Korrigierter Entwurf vollständig Chromium-grün. Kein Merge/Publish vor WebKit-Abnahme."
     },
     {
       "id": "source-audit",
@@ -310,6 +397,27 @@
       "preparable": true
     },
     {
+      "id": "developer-catalog",
+      "priority": "P2",
+      "role": "architecture",
+      "title": "Wiederverwendbare Entitäten-, Modelreferenz- und Modulregister",
+      "status": "todo",
+      "dependencies": [
+        "economy-catalog",
+        "developer-export"
+      ],
+      "gates": [
+        "research-evidence",
+        "inventory",
+        "unit"
+      ],
+      "criteria": [
+        "Fahrzeuge, Gegenstände, Orte und Gebäude als separate Entitäten/Vorkommen; nur belegte technische Namen/Hashes, pro Feld Quellen, Lizenz und Version; unbekannt bleibt null; Filter-/Exportformate und unabhängige Consumer."
+      ],
+      "evidence": [],
+      "preparable": true
+    },
+    {
       "id": "routing-ui",
       "priority": "P2",
       "role": "map-routing",
@@ -351,10 +459,10 @@
       "evidence": []
     },
     {
-      "id": "online-activation",
+      "id": "online-data-compatibility",
       "priority": "P3",
       "role": "architecture",
-      "title": "Online nach offizieller Modusfreigabe implementieren",
+      "title": "Online: Datenkompatibilität nach bestätigter Veröffentlichung",
       "status": "blocked",
       "dependencies": [
         "ingame-verification"
@@ -366,19 +474,21 @@
         "webkit"
       ],
       "criteria": [
-        "Offizielle separate Online-Veröffentlichung, Plattformen, Versionsregeln; getrennte Profile, Features, kein Story-Import."
+        "Modusspezifische Veröffentlichung; belegte Plattform/Version; Daten getrennt vom Story-Katalog erfassen, kein persönliches Online-Verwaltungssystem."
       ],
       "evidence": [],
-      "blocker": "Keine modusspezifische offizielle Freigabe und Implementierung belegt."
+      "blocker": "Keine modusspezifische offizielle Veröffentlichung belegt."
     },
     {
-      "id": "rp-activation",
+      "id": "runtime-adapters",
       "priority": "P3",
       "role": "architecture",
-      "title": "RP-Serverprofile und Rollen nach Basisfreigabe",
+      "title": "Zulässige Runtime-Adapter für spätere Module/Mods vorbereiten",
       "status": "blocked",
       "dependencies": [
-        "online-activation"
+        "ingame-verification",
+        "developer-catalog",
+        "developer-export"
       ],
       "gates": [
         "research-evidence",
@@ -387,10 +497,10 @@
         "webkit"
       ],
       "criteria": [
-        "Freigegebene RP-Plattform; Regeln/Charaktere/Rollen pro Server, separate Währungen/Versionen; kein erfundener Serverinhalt."
+        "Tatsächlich dokumentierte zulässige Plattform/Runtime, Version und Schnittstelle; eigene oder autorisierte Assets; getrennte native IDs/Koordinaten mit Belegen, nie Story-Guide-Koordinaten als Spawnkoordinaten übernehmen. Keine RP-Verwaltung."
       ],
       "evidence": [],
-      "blocker": "GTA-VI-RP-Verfügbarkeit und Serverregeln nicht belegt."
+      "blocker": "Keine belegte geeignete GTA-VI-Modding-Runtime/API für die geplanten Adapter; unabhängig von Online-Releasedatum."
     }
   ]
 }

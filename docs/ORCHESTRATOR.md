@@ -8,10 +8,10 @@ GitHub bleibt die verbindliche Daten- und Codequelle. Der Orchestrator plant und
 - Wartung: bilinguale Bestandsprüfung, Quellennachweise, Staging, stabile IDs, keine Kacheländerungen.
 - Recherche: Rockstar zuerst; Guides, Videos, Community-Belege; Quellenqualität und Status pro Behauptung.
 - Karte/Routing: Position, Unsicherheit, Zugang, Straßengraph, Offlinequalität. Keine Fremdkartenbank neu abgreifen.
-- Architektur: Story, Online, RP, getrennte Datenmodelle, versionierte Schnittstellen, kompatible Spielstände.
+- Architektur: Story-/Online-Kontexte, unabhängiger Developer Kit, versionierte Entitäten und Exportverträge, kompatible Spielstände; keine RP-Verwaltung.
 - QA/Release: unabhängige Prüfung, Chromium und WebKit, Build, PR und Live-Verifikation. Keine Freigabe bei roten oder fehlenden Pflichtprüfungen.
 
-Roadmap: P0 technische Freigabe → P1 vollständige Story-Register → P2 Wirtschaft, Routen, Oberfläche → P3 Ingame-Verifikation und offiziell freigegebene weitere Spielmodi. Unabhängige Vorbereitungen sind zulässig, überspringen aber keine Abnahme.
+Roadmap: P0 technische Freigabe → P1 vollständige Story-Register → P2 Story-Wirtschaft, Developer Catalog, Routen und Oberfläche → P3 Ingame-Verifikation und belegte Online-Daten-/Runtime-Adapter. Unabhängige Vorbereitungen sind zulässig, überspringen aber keine Abnahme.
 
 ## Werkzeuge
 ```sh

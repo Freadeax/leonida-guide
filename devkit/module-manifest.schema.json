@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Leonida external module manifest (planning contract v1)",
+  "description": "A data consumer contract, not an actual GTA VI mod API or loader.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "id",
+    "version",
+    "inputs",
+    "target",
+    "status"
+  ],
+  "properties": {
+    "schema": {
+      "const": "leonida.module/v1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{1,63}$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "categories",
+        "requiresNativeCoordinates"
+      ],
+      "properties": {
+        "schema": {
+          "const": "leonida.guide-export/v1"
+        },
+        "categories": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "requiresNativeCoordinates": {
+          "type": "boolean"
+        }
+      }
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "runtime",
+        "verifiedVersion",
+        "platform",
+        "evidenceUrls"
+      ],
+      "properties": {
+        "runtime": {
+          "type": "string"
+        },
+        "verifiedVersion": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "platform": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidenceUrls": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          }
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "data-only",
+        "draft-runtime-adapter"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "data-only"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "inputs": {
+            "properties": {
+              "requiresNativeCoordinates": {
+                "const": false
+              }
+            }
+          },
+          "target": {
+            "properties": {
+              "runtime": {
+                "const": "standalone-json"
+              },
+              "verifiedVersion": {
+                "type": "null"
+              },
+              "platform": {
+                "type": "null"
+              },
+              "evidenceUrls": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

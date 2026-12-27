@@ -1,7 +1,8 @@
 # Changelog
 
 ## 2026-12-27
-- Wartungsentwurf: Orchestrator mit 15 Aufgaben und Abnahme-Gates, isolierte Story-/Online-/RP-Datenmodelle, Wartungskern v0.3, vollständige DE/EN-Inventur und Recherche-Zielregister. Keine neuen ungeprüften Spielinhalte oder Kartenpins.
+- Zielkorrektur im Draft: statt persönlicher RP-Verwaltung ein unabhängiger Developer Kit mit selektivem, versioniertem DE/EN-JSON-Referenzexport, Schema, Modulmanifest und getestete Kompatibilitätsprüfung; keine nativen Engine-IDs, Koordinaten oder fremden Assets erfinden.
+- Wartungsentwurf: Orchestrator und Abnahme-Gates, zunächst entworfene RP-Verwaltungsmodelle (in der Zielkorrektur ersetzt), Wartungskern v0.3, vollständige DE/EN-Inventur und Recherche-Zielregister. Keine neuen ungeprüften Spielinhalte oder Kartenpins.
 - Kartenlegende sprachneutral korrigiert: alle 125 nummerierten Flamingos und Fahrzeughehler erscheinen in DE/EN in derselben Gruppe. Regressionstest ergänzt; Gesamtaudit im Wartungshandbuch festgehalten.
 
 ## 2026-12-21
