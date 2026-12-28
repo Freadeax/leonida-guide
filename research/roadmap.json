@@ -1,0 +1,556 @@
+{
+  "schema": 1,
+  "updatedOn": "2026-12-28",
+  "tasks": [
+    {
+      "id": "orchestrator-core",
+      "priority": "P0",
+      "role": "orchestrator",
+      "title": "Prioritäten, Rollen und Abnahme koordinieren",
+      "status": "done",
+      "dependencies": [],
+      "gates": [
+        "unit"
+      ],
+      "criteria": [
+        "Abhängigkeiten und Pflichtbelege prüfen; maximal fünf Helfer; keine automatische Veröffentlichung."
+      ],
+      "evidence": [
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "tests/orchestrator.test.mjs: 5/5 am 27.12."
+        }
+      ]
+    },
+    {
+      "id": "domain-boundaries",
+      "priority": "P0",
+      "role": "architecture",
+      "title": "Story-/Online-Quellgrenzen und unabhängige Entwicklerdaten",
+      "status": "done",
+      "dependencies": [],
+      "gates": [
+        "unit"
+      ],
+      "criteria": [
+        "Story- und Online-Verfügbarkeit getrennt belegen; Developer Kit ist spielunabhängig; keine RP-Verwaltungssoftware oder neue persönliche Datenspeicher."
+      ],
+      "evidence": [
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "tests/domain-core.test.mjs: 7/7 in korrigierter Architektur; kein Einfluss auf alte Story-Speicher."
+        }
+      ]
+    },
+    {
+      "id": "developer-export",
+      "priority": "P0",
+      "role": "architecture",
+      "title": "Developer Kit: geprüfter JSON-Referenzexport",
+      "status": "done",
+      "dependencies": [
+        "domain-boundaries"
+      ],
+      "gates": [
+        "unit",
+        "inventory"
+      ],
+      "criteria": [
+        "Stabile IDs, DE/EN, Position und Qualität, Quellen, Modusgrenze; keine nativen IDs/Engine-Koordinaten erfinden; Version und Exportfingerabdruck; keine fremden Assets.",
+        "Modulvertrag und Kompatibilitätsprüfung für unabhängige Consumer, Runtime-Adapter nicht als lauffähig ausgeben."
+      ],
+      "evidence": [
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "tests/developer-export.test.mjs: 7/7"
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "node tools/developer_export.mjs --check: 1723 Guide-Orte, 1682 Positionen und 390 referenzierte Quellen; Ausgabe überprüft."
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "7 Export- und 6 Modulvertragstests bestanden; beide JSON-Schemata per Draft202012Validator mit realem 1723-Orte-Bundle und Sample-Manifest geprüft; CLI-Consumer kompatibel."
+        }
+      ]
+    },
+    {
+      "id": "maintenance-kernel",
+      "priority": "P0",
+      "role": "maintenance",
+      "title": "Bilingualer Wartungskern, Bestandskorrektur und Positionsbeleg",
+      "status": "done",
+      "dependencies": [],
+      "gates": [
+        "unit",
+        "inventory",
+        "tile-integrity"
+      ],
+      "criteria": [
+        "Vorschau, IDs und Quellen, bestehende Daten erhalten; nur geprüfte Werkzeugausgaben; keine Kacheländerung."
+      ],
+      "evidence": [
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "18 neue Python-Tests; gesamte npm run test:unit: 29 Python und 27 Node bestanden."
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "npm run inventory / v3 snapshot: DE+EN 1723 Orte, 752 Quellen, 1682 Positionen."
+        },
+        {
+          "gate": "tile-integrity",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "131 Pakete, 11774 Pin-Zoom-Zuordnungen; keine Tiles im Diff."
+        }
+      ]
+    },
+    {
+      "id": "release-acceptance",
+      "priority": "P0",
+      "role": "qa-release",
+      "title": "Draft PR 22 vollständig abnehmen und veröffentlichen",
+      "status": "review",
+      "dependencies": [
+        "orchestrator-core",
+        "domain-boundaries",
+        "maintenance-kernel",
+        "developer-export"
+      ],
+      "gates": [
+        "unit",
+        "inventory",
+        "chromium",
+        "webkit",
+        "build",
+        "tile-integrity",
+        "live-deploy"
+      ],
+      "criteria": [
+        "Beide Browser auf PC, iPad, iPhone DE/EN; 0 Fehler/0 Warnungen; main erneut prüfen, squash-merge, publish und Live-Build-ID prüfen."
+      ],
+      "evidence": [
+        {
+          "gate": "chromium",
+          "result": "fail",
+          "date": "2026-12-27",
+          "proof": "npm run check: Playwright executable fehlt"
+        },
+        {
+          "gate": "webkit",
+          "result": "fail",
+          "date": "2026-12-27",
+          "proof": "npm run check:webkit: Playwright executable fehlt"
+        },
+        {
+          "gate": "live-deploy",
+          "result": "not-run",
+          "date": "2026-12-27",
+          "proof": "Live ist weiterhin main 840dcaba; Draft wurde nicht veröffentlicht."
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "npm run test:unit: 56/56"
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "DE+EN-Inventur, Quellenverweise und Kacheln in beiden npm checks bestanden"
+        },
+        {
+          "gate": "build",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "Beide npm checks: dist, 173 Dateien, 87.4 MiB"
+        },
+        {
+          "gate": "tile-integrity",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "Git-Diff ohne public/tiles; 11774 Zuordnungen"
+        },
+        {
+          "gate": "chromium",
+          "result": "fail",
+          "date": "2026-12-27",
+          "proof": "npm run check: 1 Fehler, 0 Warnungen; Chromium-Headless-Shell fehlt"
+        },
+        {
+          "gate": "webkit",
+          "result": "fail",
+          "date": "2026-12-27",
+          "proof": "npm run check:webkit: 1 Fehler, 0 Warnungen; WebKit-Binary fehlt"
+        },
+        {
+          "gate": "chromium",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "CHROMIUM_PATH=/tmp/chromium npm run check (Chromium 152.0.7977.0): PC/iPad/iPhone DE+EN, 19 Ansichten, Map/Guide/Offline/Barrierefreiheit, 0 Fehler, 0 Warnungen; Exit 0."
+        },
+        {
+          "gate": "chromium",
+          "result": "not-run",
+          "date": "2026-12-27",
+          "proof": "Nach Zielkorrektur Domain-UI neu geändert; vorheriger Chromium-Check betrifft älteren Draft."
+        },
+        {
+          "gate": "webkit",
+          "result": "fail",
+          "date": "2026-12-27",
+          "proof": "WebKit weiterhin im bisherigen Test nicht verfügbar; neue vollständige Abnahme Pflicht."
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "Korrigierter Entwurf: 28 Node + 29 Python = 57/57"
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "Developer Kit: 1723 Orte, 1682 Positionen, 390 referenzierte Quellen; Schema/Modulvertrag und Bestand geprüft; 131 Kachelpakete, 11774 Pin-Zoom-Zuordnungen"
+        },
+        {
+          "gate": "chromium",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "CHROMIUM_PATH=/tmp/chromium npm run check: 0 Fehler, 0 Warnungen; PC/iPad/iPhone DE+EN jeweils 19 Ansichten, Offline, Barrierefreiheit"
+        },
+        {
+          "gate": "webkit",
+          "result": "fail",
+          "date": "2026-12-27",
+          "proof": "npm run check:webkit: fehlende WebKit-Binary; Exit 1, 1 Fehler/0 Warnungen"
+        },
+        {
+          "gate": "build",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "Build: 173 Dateien, 87.4 MiB; Programm + Daten 1924 KiB"
+        },
+        {
+          "gate": "tile-integrity",
+          "result": "pass",
+          "date": "2026-12-27",
+          "proof": "Kein Diff geschützter Daten/Tile-Dateien, 11774 Pin-Zoom-Zuordnungen"
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "npm run test:unit: 35 Node + 29 Python grün; neuer Katalog und Release-Guard."
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "Inventur v3: 1723 Orte, 1682 Positionen, 752 Quellen, 81 Links; Katalog 3 Legacy-Entitäten/4 explizite Verknüpfungen."
+        },
+        {
+          "gate": "chromium",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "CHROMIUM_PATH=/tmp/chromium npm run check auf 1bba77e: Chromium 158.0.8127.0; 0 Fehler/0 Warnungen, sechs Geräte-/Sprachprofile, 19 Ansichten, Offline/A11y."
+        },
+        {
+          "gate": "webkit",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "npm run check:webkit auf 1bba77e: WebKit 26.5, 0 Fehler/0 Warnungen, sechs Geräte-/Sprachprofile, 19 Ansichten, Offline/A11y."
+        },
+        {
+          "gate": "build",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "Build des PR-Heads 1bba77e: 173 Dateien / 87.4 MiB."
+        },
+        {
+          "gate": "tile-integrity",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "git diff origin/main HEAD ohne Tile- oder geschützte Ortsdatendateien; 131 Pakete/11774 Zuordnungen."
+        },
+        {
+          "gate": "live-deploy",
+          "result": "not-run",
+          "date": "2026-12-28",
+          "proof": "Live Build-ID 840dcaba; Nachprüfung des erweiterten PR-Heads und Deployment noch erforderlich."
+        }
+      ],
+      "note": "Blocker Git-CA und Browserstart behoben. Vollständige erneute Abnahme nach neuem Commit; erst nach Live-Verifikation done."
+    },
+    {
+      "id": "source-audit",
+      "priority": "P1",
+      "role": "research",
+      "title": "Quellen und Patchstand überprüfen",
+      "status": "todo",
+      "dependencies": [
+        "release-acceptance"
+      ],
+      "gates": [
+        "research-evidence",
+        "inventory"
+      ],
+      "criteria": [
+        "Rockstar zuerst, Änderungen und Glitchstatus trennen; defekte Links und Datenstand zuordnen."
+      ],
+      "evidence": [],
+      "preparable": true,
+      "note": "Vorbereitung: vier editoriale Sollwerte, drei bilinguale Recherchekandidaten ohne Position, keine ungeprüfte Übernahme. Siehe docs/RESEARCH_BACKLOG.md."
+    },
+    {
+      "id": "card-register",
+      "priority": "P1",
+      "role": "research",
+      "title": "480 Kartenvarianten und Standorte getrennt erfassen",
+      "status": "todo",
+      "dependencies": [
+        "source-audit"
+      ],
+      "gates": [
+        "research-evidence",
+        "inventory",
+        "unit"
+      ],
+      "criteria": [
+        "18 Sets, Quellen je Variante, Alt-ID-Mapping, Mehrfachorte, 15-Set-Fortschritt und DE/EN; keine erfundenen Pins."
+      ],
+      "evidence": [],
+      "preparable": true
+    },
+    {
+      "id": "basketball-register",
+      "priority": "P1",
+      "role": "research",
+      "title": "100 Basketballkörbe und 90er-Fortschritt",
+      "status": "todo",
+      "dependencies": [
+        "card-register"
+      ],
+      "gates": [
+        "research-evidence",
+        "inventory",
+        "unit"
+      ],
+      "criteria": [
+        "Eindeutige Standorte und fremde Nummerierung getrennt, Score statt Besuch."
+      ],
+      "evidence": [],
+      "preparable": true
+    },
+    {
+      "id": "stunt-register",
+      "priority": "P1",
+      "role": "research",
+      "title": "130 Sprünge und übrige Stunts als Einzelregister",
+      "status": "todo",
+      "dependencies": [
+        "basketball-register"
+      ],
+      "gates": [
+        "research-evidence",
+        "inventory",
+        "unit"
+      ],
+      "criteria": [
+        "Start, Richtung, Landung, Zutritt und erfolgreich gewerteter Stunt getrennt; gemeinsames 397/300-Ziel."
+      ],
+      "evidence": [],
+      "preparable": true
+    },
+    {
+      "id": "weapon-register",
+      "priority": "P1",
+      "role": "research",
+      "title": "Grundwaffen, Varianten und übrige Sammlungen",
+      "status": "todo",
+      "dependencies": [
+        "stunt-register"
+      ],
+      "gates": [
+        "research-evidence",
+        "inventory",
+        "unit"
+      ],
+      "criteria": [
+        "Grundwaffen separat, Varianten, Erwerb und Verpassbares; Flamingos/WAiNK/Unterwasser/Brets Decks gegenprüfen."
+      ],
+      "evidence": [],
+      "preparable": true
+    },
+    {
+      "id": "map-quality",
+      "priority": "P1",
+      "role": "map-routing",
+      "title": "Georeferenzierung und sichere Straßenanschlüsse",
+      "status": "todo",
+      "dependencies": [
+        "weapon-register"
+      ],
+      "gates": [
+        "research-evidence",
+        "inventory",
+        "unit",
+        "tile-integrity"
+      ],
+      "criteria": [
+        "41 fehlende und unsichere Positionen priorisieren; nur belegte Pins; Start/Ziel/Zugang von Position unterscheiden."
+      ],
+      "evidence": [],
+      "preparable": true
+    },
+    {
+      "id": "economy-catalog",
+      "priority": "P2",
+      "role": "architecture",
+      "title": "Story-Wirtschaft, Fahrzeuge, Lager, Jagd und Hehler",
+      "status": "todo",
+      "dependencies": [
+        "map-quality"
+      ],
+      "gates": [
+        "research-evidence",
+        "unit"
+      ],
+      "criteria": [
+        "Randy-Mission und freie Verkäufe trennen, Kosten/Ertrag/Verfügbarkeit pro Version/Plattform; keine Online-Übernahme."
+      ],
+      "evidence": [],
+      "preparable": true
+    },
+    {
+      "id": "developer-catalog",
+      "priority": "P2",
+      "role": "architecture",
+      "title": "Wiederverwendbare Entitäten-, Modelreferenz- und Modulregister",
+      "status": "todo",
+      "dependencies": [
+        "economy-catalog",
+        "developer-export"
+      ],
+      "gates": [
+        "research-evidence",
+        "inventory",
+        "unit"
+      ],
+      "criteria": [
+        "Fahrzeuge, Gegenstände, Orte und Gebäude als separate Entitäten/Vorkommen; nur belegte technische Namen/Hashes, pro Feld Quellen, Lizenz und Version; unbekannt bleibt null; Filter-/Exportformate und unabhängige Consumer."
+      ],
+      "evidence": [
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "5 Catalog-Unit-Tests, vollständiges echtes Bundle und Consumer geprüft."
+        }
+      ],
+      "preparable": true,
+      "note": "Unabhängige technische Vorbereitung: separate schema-validierte Catalog-Schnittstelle, explizite Zuordnungen aus Altbestand, selektiver Export und Consumer. 3 Beispielentitäten/4 Links; 1719 Guide-Vorkommen ohne Zuordnung belassen. Keine neue Faktenprüfung; P1- und P2-Abhängigkeiten bleiben offen."
+    },
+    {
+      "id": "routing-ui",
+      "priority": "P2",
+      "role": "map-routing",
+      "title": "Routen, Offline-Nutzung und flexible Oberfläche",
+      "status": "todo",
+      "dependencies": [
+        "economy-catalog"
+      ],
+      "gates": [
+        "unit",
+        "chromium",
+        "webkit",
+        "tile-integrity"
+      ],
+      "criteria": [
+        "Abbiegen, Einbahn, Reichweite, unzugängliche Orte und Routenprofile; Mobil- und EN/DE-Abnahme."
+      ],
+      "evidence": [],
+      "preparable": true,
+      "note": "Vorbereitender Graph-Audit und Kandidat für alternative Straßenzugänge in research/routing/; NICHT live integriert. Reihenfolge P1 vor P2."
+    },
+    {
+      "id": "ingame-verification",
+      "priority": "P3",
+      "role": "qa-release",
+      "title": "Ingame-Protokoll und individuelle Fundstellenprüfung",
+      "status": "todo",
+      "dependencies": [
+        "routing-ui"
+      ],
+      "gates": [
+        "research-evidence",
+        "inventory",
+        "unit"
+      ],
+      "criteria": [
+        "Eigene Spielprüfung dokumentieren; unbestätigt bleibt unbestätigt."
+      ],
+      "evidence": []
+    },
+    {
+      "id": "online-data-compatibility",
+      "priority": "P3",
+      "role": "architecture",
+      "title": "Online: Datenkompatibilität nach bestätigter Veröffentlichung",
+      "status": "blocked",
+      "dependencies": [
+        "ingame-verification"
+      ],
+      "gates": [
+        "research-evidence",
+        "unit",
+        "chromium",
+        "webkit"
+      ],
+      "criteria": [
+        "Modusspezifische Veröffentlichung; belegte Plattform/Version; Daten getrennt vom Story-Katalog erfassen, kein persönliches Online-Verwaltungssystem."
+      ],
+      "evidence": [],
+      "blocker": "Keine modusspezifische offizielle Veröffentlichung belegt."
+    },
+    {
+      "id": "runtime-adapters",
+      "priority": "P3",
+      "role": "architecture",
+      "title": "Zulässige Runtime-Adapter für spätere Module/Mods vorbereiten",
+      "status": "blocked",
+      "dependencies": [
+        "ingame-verification",
+        "developer-catalog",
+        "developer-export"
+      ],
+      "gates": [
+        "research-evidence",
+        "unit",
+        "chromium",
+        "webkit"
+      ],
+      "criteria": [
+        "Tatsächlich dokumentierte zulässige Plattform/Runtime, Version und Schnittstelle; eigene oder autorisierte Assets; getrennte native IDs/Koordinaten mit Belegen, nie Story-Guide-Koordinaten als Spawnkoordinaten übernehmen. Keine RP-Verwaltung."
+      ],
+      "evidence": [],
+      "blocker": "Keine belegte geeignete GTA-VI-Modding-Runtime/API für die geplanten Adapter; unabhängig von Online-Releasedatum."
+    }
+  ]
+}

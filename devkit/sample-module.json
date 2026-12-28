@@ -1,0 +1,17 @@
+{
+  "schema": "leonida.module/v1",
+  "id": "guide-reference-consumer",
+  "version": "1.0.0",
+  "inputs": {
+    "schema": "leonida.guide-export/v1",
+    "categories": [],
+    "requiresNativeCoordinates": false
+  },
+  "target": {
+    "runtime": "standalone-json",
+    "verifiedVersion": null,
+    "platform": null,
+    "evidenceUrls": []
+  },
+  "status": "data-only"
+}

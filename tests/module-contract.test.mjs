@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {checkCompatibility,validateManifest} from '../devkit/module-contract.mjs';
+import {buildExport} from '../tools/developer_export.mjs';
+import {snapshot} from '../tools/site_inventory.mjs';
+const sample=JSON.parse(readFileSync(new URL('../devkit/sample-module.json',import.meta.url),'utf8'));
+const get=()=>structuredClone(sample);
+const bundle=buildExport(snapshot(new URL('../public/',import.meta.url).pathname),{ids:['jason-haus']});
+test('standalone module can consume selected guide records',()=>{assert.equal(validateManifest(sample),true);assert.equal(checkCompatibility(sample,bundle).compatible,true);});
+test('native coordinates are not a supported data-only capability',()=>{const m=get();m.inputs.requiresNativeCoordinates=true;assert.throws(()=>validateManifest(m),/engine integration/);});
+test('runtime adapter always remains blocked without implementation; no URL alone can enable',()=>{const m=get();m.status='draft-runtime-adapter';m.target={runtime:'synthetic-fixture',verifiedVersion:'1.0',platform:'fixture',evidenceUrls:['https://example.org/fixture']};m.inputs.requiresNativeCoordinates=true;const c=checkCompatibility(m,bundle);assert.equal(c.compatible,false);assert.equal(c.blockers.length,2);});
+test('missing category blocks compatibility',()=>{const m=get();m.inputs.categories=['samm'];assert.equal(checkCompatibility(m,bundle).compatible,false);});
+test('extra fields, false game support and wrong schema rejected',()=>{for(const edit of [m=>m.target.runtime='gtavi',m=>m.inputs.schema='v0',m=>m.target.loader='unknown',m=>m.status='verified-runtime']){const m=get();edit(m);assert.throws(()=>validateManifest(m));}});
+test('rejects altered bundle metadata and unexpected asset fields',()=>{for(const edit of [b=>b.attribution.mapLicense='',b=>b.records[0].mesh='fake',b=>b.coordinateSystem.axes.x='west',b=>b.revision.commit='invalid']){const b=structuredClone(bundle);edit(b);assert.throws(()=>checkCompatibility(sample,b));}});

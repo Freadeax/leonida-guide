@@ -1,0 +1,30 @@
+{
+  "schema": "leonida.entity-registry/v1",
+  "entities": [
+    {
+      "id": "building-jason-house",
+      "kind": "building-reference",
+      "name": {"de": "Jasons Haus", "en": "Jason's house"},
+      "links": [
+        {"guideId": "jason-haus", "relation": "reference", "expectedName": {"de": "Jasons Haus", "en": "Jason's house"}}
+      ]
+    },
+    {
+      "id": "collectible-foiled",
+      "kind": "item-reference",
+      "name": {"de": "Foiled", "en": "Foiled"},
+      "links": [
+        {"guideId": "c-foiled", "relation": "reference", "expectedName": {"de": "Foiled", "en": "Foiled"}},
+        {"guideId": "n-foiled-zweites-exemplar-fischerhutte-pelican-val", "relation": "alternate-copy", "expectedName": {"de": "„Foiled“ – zweites Exemplar (Fischerhütte, Pelican Valley)", "en": "“Foiled” – second copy (fishing hut, Pelican Valley)"}}
+      ]
+    },
+    {
+      "id": "vehicle-64-mamba-gt",
+      "kind": "vehicle-reference",
+      "name": {"de": "'64 Mamba GT", "en": "'64 Mamba GT"},
+      "links": [
+        {"guideId": "c-64-mamba-gt-randys-wunschliste", "relation": "reference", "expectedName": {"de": "'64 Mamba GT (Randys Wunschliste)", "en": "'64 Mamba GT (Randy's Wish List)"}}
+      ]
+    }
+  ]
+}

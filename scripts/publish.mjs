@@ -5,25 +5,27 @@ import { execSync } from "node:child_process";
 import { cpSync, rmSync, writeFileSync, readdirSync, mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { assertReleaseHead, parseRemoteRef } from "./release-guard.mjs";
 
 const sh = (c, opt = {}) => execSync(c, { stdio: ["ignore", "pipe", "inherit"], ...opt }).toString().trim();
 const laut = (c, opt = {}) => execSync(c, { stdio: "inherit", ...opt });
 
-if (sh("git status --porcelain")) { console.error("✗ Arbeitsstand nicht sauber – erst committen."); process.exit(1); }
 const commit = sh("git rev-parse HEAD"), zweig = sh("git branch --show-current");
-if (zweig !== "main" && !process.argv.includes("--zweig-ok")) {
-  console.error(`✗ Veröffentlicht wird nur von main (aktuell: ${zweig}). Ausnahme: --zweig-ok`); process.exit(1);
-}
+const remoteRef = ref => parseRemoteRef(sh(`git ls-remote --exit-code origin ${ref}`), ref);
+const verifyHead = () => assertReleaseHead({branch:zweig, head:commit, remoteMain:remoteRef("refs/heads/main"), dirty:!!sh("git status --porcelain")});
+verifyHead();
+const pagesHead = remoteRef("refs/heads/gh-pages");
 
-laut("python3 -m unittest discover -s tests");
+laut("npm run test:unit");
 laut("node scripts/check.mjs --webkit");
 laut("node scripts/check.mjs");          // bricht bei Fehlern ab, baut dist/
 
+// A failed fetch is not proof that the deployment branch does not exist.
+verifyHead();
+laut("git fetch --depth=1 origin gh-pages");
+if (sh("git rev-parse FETCH_HEAD") !== pagesHead) throw new Error("gh-pages changed during validation; retry from current refs");
 const wt = mkdtempSync(join(tmpdir(), "gh-pages-"));
-let vorhanden = true;
-try { sh("git fetch --depth=1 origin gh-pages"); } catch { vorhanden = false; }
-if (vorhanden) laut(`git worktree add -B gh-pages "${wt}" FETCH_HEAD`);
-else { laut(`git worktree add --detach "${wt}"`); laut("git checkout --orphan gh-pages", { cwd: wt }); }
+laut(`git worktree add --detach "${wt}" FETCH_HEAD`);
 try {
   for (const f of readdirSync(wt)) if (f !== ".git") rmSync(join(wt, f), { recursive: true, force: true });
   cpSync("dist", wt, { recursive: true });
@@ -32,7 +34,9 @@ try {
   if (!sh("git status --porcelain", { cwd: wt })) console.log("✓ gh-pages ist schon aktuell");
   else {
     laut(`git commit -q -m "Veröffentlichung ${commit.slice(0, 7)} (${zweig})"`, { cwd: wt });
-    laut("git -c push.negotiate=true push origin gh-pages", { cwd: wt });
+    verifyHead();
+    if (remoteRef("refs/heads/gh-pages") !== pagesHead) throw new Error("gh-pages changed during build; retry");
+    laut("git -c push.negotiate=true push origin HEAD:refs/heads/gh-pages", { cwd: wt });
     console.log(`✓ veröffentlicht: Commit ${commit.slice(0, 7)} → gh-pages (online nach ca. 1 Minute)`);
   }
 } finally {

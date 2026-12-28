@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import '../public/domain-core.js';
+const D=globalThis.LeonidaDomains, copy=()=>structuredClone(D.DEFAULT_MANIFEST);
+test('Story available on confirmed consoles; PC and Online not assumed',()=>{const r=D.createRegistry();assert.equal(r.available('story','ps5'),true);assert.equal(r.available('story','xbox-series'),true);assert.equal(r.available('story','pc'),false);assert.equal(r.available('online','ps5'),false);});
+test('Developer kit independent of Online; no RP management or progress feature',()=>{const r=D.createRegistry();assert.deepEqual(r.summary().map(m=>[m.mode,m.active]),[['story',true],['online',false],['developer',true]]);assert.equal(r.mode('rp'),null);assert.equal(D.createProgressStore,undefined);assert.match(r.summary('en')[2].detail,/no game integration/);});
+test('cannot reuse Story release source for Online',()=>{const m=copy();m.modes.online=structuredClone(m.modes.story);assert.throws(()=>D.createRegistry(m),/release-evidence-required/);});
+test('cannot mark unreleased mode as supported platform',()=>{const m=copy();m.modes.online.platforms=['pc'];assert.throws(()=>D.createRegistry(m),/unconfirmed-release/);});
+test('fake Rockstar-looking hosts rejected',()=>{const m=copy();m.sources[0].url='https://rockstargames.com.example.org/test';assert.throws(()=>D.createRegistry(m),/invalid-release-source/);});
+test('unsupported platforms and future source rejected',()=>{const m=copy();m.modes.story.platforms=['other'];assert.throws(()=>D.createRegistry(m),/invalid-mode/);const n=copy();n.sources[0].publishedOn='2027-01-01';assert.throws(()=>D.createRegistry(n),/invalid-release-source/);});
+test('manifest and registry data not mutable',()=>{const r=D.createRegistry();assert.throws(()=>r.mode('story').platforms.push('pc'));assert.throws(()=>D.DEFAULT_MANIFEST.sources.push({}));});

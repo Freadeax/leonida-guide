@@ -3,6 +3,19 @@ export async function checkMap(page,url) {
   const test = (fn,arg) => page.evaluate(fn,arg);
   const click = selector => page.locator(selector).click({timeout:4500});
   await page.waitForSelector("#k-koord",{timeout:5000});
+  // Die Sprache darf weder die Nummernroute noch Fahrzeughehler in eine andere Legendenzeile verschieben.
+  assert.equal(await test(()=>{
+    const ids=new Map(LH.ORTE.map(o=>[o.id,o]));
+    for(const [,id] of LH.FLAMINGO_ROUTE){
+      const o=ids.get(id);
+      if(!o || LH_LEGENDE.zeile(o)[0]!=="erk" || LH_LEGENDE.zeile(o)[3]!=="vogel") return id;
+    }
+    for(const id of ["moses","dienst-randy-high-end-autos-balsero"]){
+      const o=ids.get(id);
+      if(!o || LH_LEGENDE.zeile(o)[0]!=="ueber" || LH_LEGENDE.zeile(o)[3]!=="auto") return id;
+    }
+    return "ok";
+  }),"ok");
   assert.equal(await test(()=>{
     const X=LeonidaXY;
     const projected=KARTE.map.project(ll(0,0),0);

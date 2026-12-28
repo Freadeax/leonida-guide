@@ -4,14 +4,26 @@
   "private": true,
   "description": "GTA-6-Helfer für Leonida: Karte, Fundorte, Geld, Missionen – statische Seite für GitHub Pages",
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "inventory": "node tools/site_inventory.mjs",
     "build": "node scripts/build.mjs",
     "check": "node scripts/check.mjs",
     "check:webkit": "node scripts/check.mjs --webkit",
     "publish": "node scripts/publish.mjs",
-    "verify-deploy": "node scripts/verify-deploy.mjs"
+    "verify-deploy": "node scripts/verify-deploy.mjs",
+    "inventory:v3": "python3 tools/maintenance_v3.py inventory --site public",
+    "coverage": "node tools/coverage.mjs",
+    "orchestrate": "node tools/orchestrator.mjs",
+    "test:unit": "node --test tests/*.test.mjs && python3 -m unittest discover -s tests",
+    "devkit": "node tools/developer_export.mjs",
+    "preflight": "node scripts/preflight.mjs",
+    "catalog": "node tools/developer_catalog.mjs"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
 }

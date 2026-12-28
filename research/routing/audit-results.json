@@ -1,0 +1,495 @@
+{
+  "roads": 72902,
+  "nodes": 65483,
+  "places": 1682,
+  "total": 1723,
+  "modes": {
+    "fast": {
+      "eligibleEdges": 72902,
+      "access": 1544,
+      "outbound": 1512,
+      "inbound": 1508,
+      "roundtrip": 1508,
+      "accessSnapshotMismatches": 0,
+      "mismatchExamples": [],
+      "nearerDisconnectedAlternateRoundTrip": 6,
+      "examples": [
+        {
+          "id": "dienst-coastal-auto-care-key-lento-key-lento",
+          "name": "Coastal Auto Care – Key Lento",
+          "p": [
+            -2510,
+            -5876
+          ],
+          "nearest": {
+            "gap": 3,
+            "name": ""
+          },
+          "alternate": {
+            "gap": 19,
+            "point": [
+              -2498.61715302491,
+              -5860.210889679716
+            ],
+            "name": "",
+            "kind": 7,
+            "score": 31.464460176547647
+          }
+        },
+        {
+          "id": "waffe-hostile-super400",
+          "name": "Hostile Super400",
+          "p": [
+            -2778,
+            -4323
+          ],
+          "nearest": {
+            "gap": 21,
+            "name": "Boundary Rd"
+          },
+          "alternate": {
+            "gap": 62,
+            "point": [
+              -2803,
+              -4266.8
+            ],
+            "name": "Boundary Rd",
+            "kind": 5,
+            "score": 61.50967403587813
+          }
+        },
+        {
+          "id": "waffe-francisco-s-lmg-6",
+          "name": "Francisco's LMG 6",
+          "p": [
+            -2271,
+            -511
+          ],
+          "nearest": {
+            "gap": 4,
+            "name": ""
+          },
+          "alternate": {
+            "gap": 126,
+            "point": [
+              -2227.1,
+              -629.6
+            ],
+            "name": "VCIA Circular",
+            "kind": 2,
+            "score": 126.46410557940942
+          }
+        },
+        {
+          "id": "c-pilot-pete-3-pete-s-deliveries",
+          "name": "Pilot Pete 3: Pete's Deliveries",
+          "p": [
+            -2776,
+            -4421
+          ],
+          "nearest": {
+            "gap": 18,
+            "name": "Boundary Rd"
+          },
+          "alternate": {
+            "gap": 157,
+            "point": [
+              -2803,
+              -4266.8
+            ],
+            "name": "Boundary Rd",
+            "kind": 5,
+            "score": 156.54596769000455
+          }
+        },
+        {
+          "id": "v9-6b45d1cc",
+          "name": "Messerflug: The Wash Haus",
+          "p": [
+            1683,
+            2388
+          ],
+          "nearest": {
+            "gap": 34,
+            "name": ""
+          },
+          "alternate": {
+            "gap": 35,
+            "point": [
+              1649.7,
+              2376.5
+            ],
+            "name": "",
+            "kind": 10,
+            "score": 35.22981691692417
+          }
+        },
+        {
+          "id": "n-no-flusher-tag-hotel-sapphire",
+          "name": "No Flusher Tag – Hotel Sapphire",
+          "p": [
+            1723,
+            2465
+          ],
+          "nearest": {
+            "gap": 37,
+            "name": ""
+          },
+          "alternate": {
+            "gap": 28,
+            "point": [
+              1747.287884515526,
+              2478.73346349569
+            ],
+            "name": "",
+            "kind": 7,
+            "score": 39.90178047772186
+          }
+        }
+      ],
+      "astarComparisons": 24
+    },
+    "walk": {
+      "eligibleEdges": 64218,
+      "access": 1543,
+      "outbound": 108,
+      "inbound": 108,
+      "roundtrip": 108,
+      "accessSnapshotMismatches": 0,
+      "mismatchExamples": [],
+      "nearerDisconnectedAlternateRoundTrip": 11,
+      "examples": [
+        {
+          "id": "gang-27",
+          "name": "27 · Exotic Animals Front",
+          "p": [
+            -2454,
+            -5984
+          ],
+          "nearest": {
+            "gap": 13,
+            "name": ""
+          },
+          "alternate": {
+            "gap": 18,
+            "point": [
+              -2445.3920974307866,
+              -5968.018661509096
+            ],
+            "name": "",
+            "kind": 10,
+            "score": 18.1521119047321
+          }
+        },
+        {
+          "id": "kl-chips",
+          "name": "Chip's Body Shop (Werkstatt)",
+          "p": [
+            -2976,
+            -6461
+          ],
+          "nearest": {
+            "gap": 30,
+            "name": "Sunbelt Hwy"
+          },
+          "alternate": {
+            "gap": 35,
+            "point": [
+              -2951.357678033751,
+              -6436.647587703942
+            ],
+            "name": "Lemon St",
+            "kind": 3,
+            "score": 34.64511533427858
+          }
+        },
+        {
+          "id": "kl-fleeca",
+          "name": "Fleeca Key Lento (Bank)",
+          "p": [
+            -2595,
+            -5866
+          ],
+          "nearest": {
+            "gap": 25,
+            "name": ""
+          },
+          "alternate": {
+            "gap": 62,
+            "point": [
+              -2601.5,
+              -5927.6
+            ],
+            "name": "",
+            "kind": 7,
+            "score": 73.94198898969941
+          }
+        },
+        {
+          "id": "kl-donnie",
+          "name": "Donnies Trailer („Casa de Donnie“)",
+          "p": [
+            -2504,
+            -5958
+          ],
+          "nearest": {
+            "gap": 11,
+            "name": "Sunbelt Hwy"
+          },
+          "alternate": {
+            "gap": 19,
+            "point": [
+              -2495.1642953020128,
+              -5941.288993288591
+            ],
+            "name": "Sunbelt Hwy",
+            "kind": 10,
+            "score": 18.90310616853197
+          }
+        },
+        {
+          "id": "dienst-coastal-auto-care-key-lento-key-lento",
+          "name": "Coastal Auto Care – Key Lento",
+          "p": [
+            -2510,
+            -5876
+          ],
+          "nearest": {
+            "gap": 3,
+            "name": ""
+          },
+          "alternate": {
+            "gap": 19,
+            "point": [
+              -2498.61715302491,
+              -5860.210889679716
+            ],
+            "name": "",
+            "kind": 7,
+            "score": 31.464460176547647
+          }
+        },
+        {
+          "id": "st-trailer-nw",
+          "name": "Wohnwagen-Tresor nordwestlich von Key Lento (ca. 200 $ + Karte)",
+          "p": [
+            -2070,
+            -5517
+          ],
+          "nearest": {
+            "gap": 9,
+            "name": "Sunbelt Hwy"
+          },
+          "alternate": {
+            "gap": 18,
+            "point": [
+              -2067.3,
+              -5534.3
+            ],
+            "name": "Sunbelt Hwy",
+            "kind": 10,
+            "score": 17.50942603285457
+          }
+        }
+      ],
+      "astarComparisons": 24
+    },
+    "cycle": {
+      "eligibleEdges": 64218,
+      "access": 1543,
+      "outbound": 105,
+      "inbound": 103,
+      "roundtrip": 100,
+      "accessSnapshotMismatches": 0,
+      "mismatchExamples": [],
+      "nearerDisconnectedAlternateRoundTrip": 9,
+      "examples": [
+        {
+          "id": "gang-27",
+          "name": "27 · Exotic Animals Front",
+          "p": [
+            -2454,
+            -5984
+          ],
+          "nearest": {
+            "gap": 13,
+            "name": ""
+          },
+          "alternate": {
+            "gap": 41,
+            "point": [
+              -2418.947709733114,
+              -6005.295919747052
+            ],
+            "name": "Surfside Dr",
+            "kind": 3,
+            "score": 41.01437858637983
+          }
+        },
+        {
+          "id": "kl-chips",
+          "name": "Chip's Body Shop (Werkstatt)",
+          "p": [
+            -2976,
+            -6461
+          ],
+          "nearest": {
+            "gap": 30,
+            "name": "Sunbelt Hwy"
+          },
+          "alternate": {
+            "gap": 35,
+            "point": [
+              -2951.357678033751,
+              -6436.647587703942
+            ],
+            "name": "Lemon St",
+            "kind": 3,
+            "score": 34.64511533427858
+          }
+        },
+        {
+          "id": "kl-fleeca",
+          "name": "Fleeca Key Lento (Bank)",
+          "p": [
+            -2595,
+            -5866
+          ],
+          "nearest": {
+            "gap": 25,
+            "name": ""
+          },
+          "alternate": {
+            "gap": 62,
+            "point": [
+              -2601.5,
+              -5927.6
+            ],
+            "name": "",
+            "kind": 7,
+            "score": 73.94198898969941
+          }
+        },
+        {
+          "id": "kl-donnie",
+          "name": "Donnies Trailer („Casa de Donnie“)",
+          "p": [
+            -2504,
+            -5958
+          ],
+          "nearest": {
+            "gap": 11,
+            "name": "Sunbelt Hwy"
+          },
+          "alternate": {
+            "gap": 70,
+            "point": [
+              -2553.7,
+              -6007
+            ],
+            "name": "Sunbelt Hwy",
+            "kind": 3,
+            "score": 69.79319451063967
+          }
+        },
+        {
+          "id": "dienst-coastal-auto-care-key-lento-key-lento",
+          "name": "Coastal Auto Care – Key Lento",
+          "p": [
+            -2510,
+            -5876
+          ],
+          "nearest": {
+            "gap": 3,
+            "name": ""
+          },
+          "alternate": {
+            "gap": 19,
+            "point": [
+              -2498.61715302491,
+              -5860.210889679716
+            ],
+            "name": "",
+            "kind": 7,
+            "score": 31.464460176547647
+          }
+        },
+        {
+          "id": "st-trailer-nw",
+          "name": "Wohnwagen-Tresor nordwestlich von Key Lento (ca. 200 $ + Karte)",
+          "p": [
+            -2070,
+            -5517
+          ],
+          "nearest": {
+            "gap": 9,
+            "name": "Sunbelt Hwy"
+          },
+          "alternate": {
+            "gap": 29,
+            "point": [
+              -2074.3,
+              -5488.4
+            ],
+            "name": "Sunbelt Hwy",
+            "kind": 10,
+            "score": 28.921445330412215
+          }
+        }
+      ],
+      "astarComparisons": 24
+    }
+  },
+  "boat": {
+    "wetCells": 2167176,
+    "components": 1640,
+    "largestComponentCells": 2032853,
+    "nearWater": 1342,
+    "nearestOnLargest": 361,
+    "nearestOnSmallAlternateLargest": 156,
+    "examples": [
+      {
+        "id": "brian-lockup",
+        "name": "Brians Lagerraum (Lockup)",
+        "gap": 120,
+        "component": 2,
+        "alternateGap": 125
+      },
+      {
+        "id": "moses",
+        "name": "Moses' Werkstatt (Autoverkauf)",
+        "gap": 87,
+        "component": 33,
+        "alternateGap": 174
+      },
+      {
+        "id": "crabshack",
+        "name": "Crabshack VF5 (MP)",
+        "gap": 8,
+        "component": 1232,
+        "alternateGap": 182
+      },
+      {
+        "id": "laird-tiger",
+        "name": "Kingfishers Laird 350 (Scharfschütze)",
+        "gap": 14,
+        "component": 130,
+        "alternateGap": 36
+      },
+      {
+        "id": "turnt-nipper",
+        "name": "Turnt Nipper .38 (kompakte Pistole)",
+        "gap": 63,
+        "component": 8876,
+        "alternateGap": 100
+      },
+      {
+        "id": "polilla-vfg1",
+        "name": "La Polilla Negra VF-G1",
+        "gap": 33,
+        "component": 132,
+        "alternateGap": 37
+      }
+    ]
+  }
+}

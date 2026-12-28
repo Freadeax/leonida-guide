@@ -117,11 +117,13 @@
   function zeile(o) {
     if (o.eigen || o.k === "eigen") return ZEILE["Eigener Punkt"];
     if (o.k === "gang") return KAT_ZEILE.gang;
+    // Die nummerierten Flamingos entstehen nach der Sprachübersetzung; ihre ID-Gruppe ist sprachneutral.
+    if (o.field?.nr) return ZEILE["Kokain-Flamingo"];
     if (o.k === "waffe") { const s = SYMBOL_WAFFE[o.typ] || (SY.symbolName ? SY.symbolName(o) : "pistole"); return Z("erk", "Waffenfunde", "Weapon pickups", s); }
     if (o.typ && ZEILE[o.typ]) {
       const z = ZEILE[o.typ];
       /* Hehler für Fahrzeuge (Moses) unter Fahrzeug-Übergabe */
-      if (o.typ === "Hehler" && /moses|fahrzeug|vehicle|auto/i.test(o.n + " " + (o.t || ""))) return Z("ueber", "Übergabeorte – Fahrzeuge", "Drop-offs – vehicles", "auto");
+      if (z === ZEILE["Hehler"] && /moses|fahrzeug|vehicle|auto/i.test(o.n + " " + (o.t || ""))) return Z("ueber", "Übergabeorte – Fahrzeuge", "Drop-offs – vehicles", "auto");
       return z;
     }
     return KAT_ZEILE[o.k] || KAT_ZEILE.samm;
