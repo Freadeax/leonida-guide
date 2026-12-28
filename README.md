@@ -10,6 +10,9 @@ GTA-6-Helfer für Leonida: interaktive Karte (Legende wie im Spiel, Pins, Cluste
 Anleitung zur [Karte, Koordinatensuche und Streckenmessung](docs/KARTE.md).
 
 
+## Einstieg für Menschen und KI
+[AGENTS.md](AGENTS.md) · [Projektgedächtnis und Übergabe](docs/handoff/README.md) · [Ausgangsstand](docs/handoff/STATE.md) · [Module und Werkzeuge](docs/handoff/MODULES.md) · [Produktstrategie](docs/handoff/PRODUCTS.md)
+
 ## Entwicklung
 ```
 npm run preflight      # Chromium + WebKit wirklich starten (kein Ersatz für check)
@@ -49,7 +52,7 @@ Node ≥ 22. Keine Abhängigkeiten zur Laufzeit; Playwright als gepinnte Entwick
 | `scripts/` | Build, Prüfungen, Deploy-Abgleich |
 
 ## Regeln
-- Arbeitsregeln für Menschen und KI: `CLAUDE.md`.
+- Arbeitsregeln für Menschen und KI: [AGENTS.md](AGENTS.md) und [CLAUDE.md](CLAUDE.md).
 - Kachelpakete nie überschreiben: geänderte Kacheln nur unter neuem Pfad ablegen (z. B. `tiles/v2/`).
 - Jede Änderung bekommt eine Zeile in `CHANGELOG.md`.
 - Spielstände liegen im localStorage des Browsers (`leonida-helper-v3`, `leonida-lang`).

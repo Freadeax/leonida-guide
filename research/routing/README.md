@@ -1,6 +1,6 @@
 # P2 – Routingqualität (vorbereitet, 27.12.2026)
 
-**Status:** isolierter, reproduzierbarer Audit. Kein Repo-Commit, keine Änderung an Straßen-/Wassergraph, Karte, Kacheln oder Ortspositionen. Die Versuche arbeiten ausschließlich mit dem vorhandenen Snapshot `public/roads-20261217.json` und den eingecheckten Ortsdaten. Routen sind Modellrechnungen, keine Ingame-Wegprüfung.
+**Status:** isolierter, reproduzierbarer Audit. Inzwischen im Repo als nicht ausgelieferter Kandidat versioniert; keine Änderung an Straßen-/Wassergraph, Karte, Kacheln oder Ortspositionen. Die Versuche arbeiten ausschließlich mit dem vorhandenen Snapshot `public/roads-20261217.json` und den eingecheckten Ortsdaten. Routen sind Modellrechnungen, keine Ingame-Wegprüfung.
 
 ## Reproduzieren
 

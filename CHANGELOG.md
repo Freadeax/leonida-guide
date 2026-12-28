@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-28
+- Projektgedächtnis und plattformneutrale KI-Übergabe: AGENTS.md, vollständiger Ausgangs-Dateiindex, Produkt-/Modul-/Recherche-/Rollenregister, Recovery- und Abnahmeabläufe; Release-Status anhand PR #22 und Live-Build nachgeführt. Keine Änderungen an Spielinhalten, öffentlicher App oder Runtime.
 - Git-Zugriff über vorhandene CA wiederhergestellt, Chromium und WebKit lokal startbar; Playwright gepinnt, Preflight und ausfallsicherer Main-/Pages-Release-Guard ergänzt.
 - Developer Catalog v1 als unabhängige Vorbereitung: stabile Entitäts-IDs, explizite Vorkommensverknüpfungen, selektiver Export, Quellenreferenzen, Schema, Prüfungen und Consumer; keine neuen Spieldaten/Positionen.
 
