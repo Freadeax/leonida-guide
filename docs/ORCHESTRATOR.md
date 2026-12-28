@@ -27,3 +27,6 @@ Die Roadmap beschreibt den aktuellen Entwurf, nicht den Live-Stand. Ein fertig g
 ## Wiederherstellung 28.12.2026
 
 Git-Checkout am bestätigten PR-Head und beide Browser wurden in der neuen Umgebung wiederhergestellt. Das Runbook `docs/RELEASE_ENVIRONMENT.md` dokumentiert die Vorgehensweise. Eine bestandene Vorprüfung oder Browserprüfung ist kein Live-Deployment; `release-acceptance` bleibt bis zur nachgewiesenen Veröffentlichung offen. Der Developer Catalog ist eine unabhängige Vorbereitung; P1-Recherche und die fachliche Identitätsprüfung bleiben notwendige Vorbedingungen der vollständigen P2-Abnahme.
+
+## Übergabe nach Veröffentlichung
+PR #22 ist gemergt und der Ausgangs-Release f7c4f27 live verifiziert; die Roadmap führt diese konkrete Abnahme als done. Nächste Ausführungsaufgabe: source-audit. Für jede neue Sitzung [KI-Übergabe](handoff/README.md) lesen und aktuelle Remote-/Live-SHAs neu abgleichen. Neue Commits erfordern ihre eigenen Pflichtprüfungen.

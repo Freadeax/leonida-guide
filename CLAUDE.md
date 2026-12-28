@@ -2,6 +2,8 @@
 
 Projektsprache ist Deutsch. Statische Web-App (Karte + Ratgeber zu GTA VI / Leonida), läuft auf PC, iPad und Handy.
 
+**Erster Einstieg:** [AGENTS.md](AGENTS.md) und [KI-Übergabe](docs/handoff/README.md). Vor Arbeitsbeginn Remote-SHAs, Roadmap und letzte tatsächliche Tests überprüfen.
+
 ## 1. Aufbau
 - `public/` – die Seite selbst (wird unverändert ausgeliefert): `index.html`, Karte (`karte2.js`, `legende.js`, `symbole.js`, `lage.js`, `positionen.js`), Inhalte (`data.js`, `gebiete.js`, `funde.js`, `community.js`, `orte.js`, `nachtrag.js`), Englisch (`data-en.js`, `i18n.js`, `i18n-en.js`), Leaflet + markercluster, `tiles/`, `_headers`.
 - `nachtrag.js` und `lage.js` werden von Werkzeugen erzeugt (eigene Werkzeuge und Schema im GitHub-Repo, siehe `docs/MAINTENANCE.md`) – nicht von Hand ändern. Nach Nachträgen `lage.js` neu bauen.

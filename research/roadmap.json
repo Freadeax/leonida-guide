@@ -125,7 +125,7 @@
       "priority": "P0",
       "role": "qa-release",
       "title": "Draft PR 22 vollständig abnehmen und veröffentlichen",
-      "status": "review",
+      "status": "done",
       "dependencies": [
         "orchestrator-core",
         "domain-boundaries",
@@ -294,9 +294,51 @@
           "result": "not-run",
           "date": "2026-12-28",
           "proof": "Live Build-ID 840dcaba; Nachprüfung des erweiterten PR-Heads und Deployment noch erforderlich."
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "PR #22 (1174a09 und f7c4f27, gleicher Tree); 35 Node + 29 Python = 64/64; am f7c4f27 erneut bestanden."
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "PR #22: 1723 Orte, 1682 Positionen, 752 Quellen, 81 Links; erneut npm run inventory am f7c4f27."
+        },
+        {
+          "gate": "chromium",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "PR #22: exakter Head 1174a09 und main f7c4f27; Chromium 158.0.8127.0, 0 Fehler/0 Warnungen."
+        },
+        {
+          "gate": "webkit",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "PR #22: exakter Head 1174a09 und main f7c4f27; WebKit 26.5, 0 Fehler/0 Warnungen."
+        },
+        {
+          "gate": "build",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "PR #22: gleicher Tree 1f5b9ef36a79e1ef6f810d5b3c127f93bf46f4fd, 173 Dateien / 87.4 MiB."
+        },
+        {
+          "gate": "tile-integrity",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "PR #22: 131 unveränderte Pakete, 11774 gültige Zuordnungen."
+        },
+        {
+          "gate": "live-deploy",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "PR #22: Pages 44915c37e0c1bb433f0cc36e390d24a88d78427b; npm run verify-deploy am f7c4f27 erneut erfolgreich (Live-Build f7c4f27). https://github.com/Freadeax/leonida-guide/pull/22"
         }
       ],
-      "note": "Blocker Git-CA und Browserstart behoben. Vollständige erneute Abnahme nach neuem Commit; erst nach Live-Verifikation done."
+      "note": "Abgeschlossene Freigabe des Ausgangs-Releases f7c4f27, nicht zukünftiger Commits. Nächster Task source-audit."
     },
     {
       "id": "source-audit",
