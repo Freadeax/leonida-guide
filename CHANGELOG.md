@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-29
+- Quellen- und Patchprüfung (`source-audit`, in Arbeit): Rockstar-Stand 08.12.2026 bestätigt, Glitch-/Fehlerstatus mit Belegen, Stichprobe von 13 der 96 Adressen ohne HTTP 200, Kandidat für das Kartenregister „Los Santos Panic“ (24 Identitäten, keine Positionen). Neues Lesewerkzeug `tools/source_recheck.mjs` mit Tests. Keine Änderung an App, Spielinhalten oder Kartenpunkten.
+
 ## 2026-12-28
 - Projektgedächtnis und plattformneutrale KI-Übergabe: AGENTS.md, vollständiger Ausgangs-Dateiindex, Produkt-/Modul-/Recherche-/Rollenregister, Recovery- und Abnahmeabläufe; Release-Status anhand PR #22 und Live-Build nachgeführt. Keine Änderungen an Spielinhalten, öffentlicher App oder Runtime.
 - Git-Zugriff über vorhandene CA wiederhergestellt, Chromium und WebKit lokal startbar; Playwright gepinnt, Preflight und ausfallsicherer Main-/Pages-Release-Guard ergänzt.

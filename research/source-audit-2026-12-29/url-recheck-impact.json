@@ -1,0 +1,165 @@
+{
+ "schema": "leonida.source-recheck/v1",
+ "urls": 13,
+ "counts": {
+  "ok": 10,
+  "ok-changed": 0,
+  "gone": 1,
+  "blocked": 1,
+  "tool-refused": 1,
+  "error": 0
+ },
+ "perUrl": [
+  {
+   "url": "https://gta6.fbritoferreira.com/l/convenience-store-037/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "convenience-store-037"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "r92ba1b3"
+   ],
+   "otherIds": [
+    "c2ba1b3"
+   ],
+   "records": 4,
+   "replacement": null
+  },
+  {
+   "url": "https://thegameswiki.com/gta6/wiki/missable-content-and-points-of-no-return",
+   "status": "ok",
+   "previousHttp": "429",
+   "sourceIds": [
+    "cb758f9"
+   ],
+   "otherIds": [
+    "n2f428e"
+   ],
+   "records": 1,
+   "replacement": null
+  },
+  {
+   "url": "https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "cdc6bf4",
+    "n15e152"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://alcasthq.com/gta-6-wanted-level/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "al"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://insider-gaming.com/all-criminal-profiles-explained-gta-6/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "igp"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://meowdb.com/gta6/tips",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n8e30bf"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6",
+   "status": "blocked",
+   "previousHttp": "405",
+   "sourceIds": [
+    "sk"
+   ],
+   "otherIds": [],
+   "records": 11,
+   "replacement": null
+  },
+  {
+   "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s",
+   "status": "ok",
+   "previousHttp": "503",
+   "sourceIds": [],
+   "otherIds": [
+    "n7af4fe"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+   "status": "ok",
+   "previousHttp": "503",
+   "sourceIds": [],
+   "otherIds": [
+    "rs930"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gtajim.com/locations/place/under-the-bridge-139/",
+   "status": "ok",
+   "previousHttp": "503",
+   "sourceIds": [],
+   "otherIds": [
+    "alt-under-the-bridge-139"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://outputlag.com/guides/gta-6-randy-wishlist-cars/",
+   "status": "ok",
+   "previousHttp": "500",
+   "sourceIds": [
+    "n50d564"
+   ],
+   "otherIds": [],
+   "records": 4,
+   "replacement": null
+  },
+  {
+   "url": "https://www.ign.com/wikis/gta-6/All_Vice_City_Flamingos_Baseball_Card_Locations",
+   "status": "tool-refused",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "nf8f1bf"
+   ],
+   "records": 0,
+   "replacement": null
+  }
+ ],
+ "recordsAllSourcesGone": [],
+ "recordsSomeSourcesGone": [],
+ "note": "Erreichbarkeit ist kein Wahrheitsbeleg; blocked/tool-refused/error sagen nichts über die Existenz der Seite."
+}

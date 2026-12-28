@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedOn": "2026-12-28",
+  "updatedOn": "2026-12-29",
   "tasks": [
     {
       "id": "orchestrator-core",
@@ -345,7 +345,7 @@
       "priority": "P1",
       "role": "research",
       "title": "Quellen und Patchstand überprüfen",
-      "status": "todo",
+      "status": "in_progress",
       "dependencies": [
         "release-acceptance"
       ],
@@ -356,9 +356,22 @@
       "criteria": [
         "Rockstar zuerst, Änderungen und Glitchstatus trennen; defekte Links und Datenstand zuordnen."
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "gate": "research-evidence",
+          "result": "fail",
+          "date": "2026-12-29",
+          "proof": "Teilbeleg, Gate noch nicht erfüllt. Erledigt: Rockstar-Support 930.087.001 und Launch Updates am 29.12. gelesen (letzte Änderung 08.12., 13+117+7 Korrekturen, kein neueres Update); Claim-Matrix in research/source-audit-2026-12-29/patch-audit.json. Offen: 83 von 96 Nicht-200-Adressen nicht erneut abgerufen (13 geprüft: 10 ok, 1 gone, 1 blocked, 1 tool-refused), inoffizielle Glitchberichte nur als Suchtreffer, Newswire/Online/PC nicht geprüft."
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "npm run inventory, npm run inventory:v3, npm run coverage auf 8705411: 1723 Orte, 1682 Positionen, 752 Quellen, 131 Kachelpakete / 11774 Zuordnungen; public/ unverändert."
+        }
+      ],
       "preparable": true,
-      "note": "Vorbereitung: vier editoriale Sollwerte, drei bilinguale Recherchekandidaten ohne Position, keine ungeprüfte Übernahme. Siehe docs/RESEARCH_BACKLOG.md."
+      "note": "Lauf 29.12.2026 (Claude): Patchstand offiziell belegt, URL-Wiedervorlage als Stichprobe, Karten-Pilot Los Santos Panic als Kandidat vorbereitet. Bericht: research/source-audit-2026-12-29/README.md. Nächster Schritt: restliche 83 Adressen, dann Abnahme."
     },
     {
       "id": "card-register",
@@ -378,7 +391,8 @@
         "18 Sets, Quellen je Variante, Alt-ID-Mapping, Mehrfachorte, 15-Set-Fortschritt und DE/EN; keine erfundenen Pins."
       ],
       "evidence": [],
-      "preparable": true
+      "preparable": true,
+      "note": "Vorbereitung 29.12.2026: Identitätsregister-Kandidat Los Santos Panic (24/24 gelistet, 20 mit zwei gelesenen Seiten, 4 mit einer; 6 Alt-IDs zugeordnet; keine Positionen) in research/source-audit-2026-12-29/cards-los-santos-panic.json. Nicht importiert; Abhängigkeit source-audit offen."
     },
     {
       "id": "basketball-register",

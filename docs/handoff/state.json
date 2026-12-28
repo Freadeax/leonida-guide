@@ -47,5 +47,29 @@
     "online-data-compatibility",
     "runtime-adapters"
   ],
-  "recheck": "Aktuelle Remotes, PRs und Live-Build vor jedem Lauf neu lesen; kein Ingame-Nachweis."
+  "recheck": "Aktuelle Remotes, PRs und Live-Build vor jedem Lauf neu lesen; kein Ingame-Nachweis.",
+  "latest_run": {
+    "date": "2026-12-29",
+    "task": "source-audit",
+    "status": "in_progress",
+    "main_commit": "8705411d2a0a9bbc22b6e872bb55cb6ab92fb01e",
+    "pages_commit": "cba1ea5b4cbcebd42a7334df2349e59133aaddfc",
+    "pages_build_commit": "8705411d2a0a9bbc22b6e872bb55cb6ab92fb01e",
+    "report": "research/source-audit-2026-12-29/README.md",
+    "latest_official_update": "2026-12-08",
+    "urls_rechecked": 13,
+    "urls_open": 83,
+    "card_pilot": {
+      "set": "Los Santos Panic",
+      "identities": 24,
+      "two_read_sources": 20,
+      "one_read_source": 4,
+      "positions": 0
+    },
+    "not_run": [
+      "webkit",
+      "verify-deploy (Live-Abruf)",
+      "ingame"
+    ]
+  }
 }
