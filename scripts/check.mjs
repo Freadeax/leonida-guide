@@ -108,7 +108,7 @@ if (!/CC BY 4\.0/.test(html + readFileSync("public/tiles/index.json", "utf8"))) 
 
 /* 2b ─ Bilinguale Inventur, Roadmap und Recherche-Register */
 schritt("Wartung, Orchestrator und Recherche");
-for (const [file,args] of [["tools/site_inventory.mjs",[]],["tools/orchestrator.mjs",["check"]],["tools/coverage.mjs",[]],["tools/developer_export.mjs",["--check"]]]) {
+for (const [file,args] of [["tools/site_inventory.mjs",[]],["tools/orchestrator.mjs",["check"]],["tools/coverage.mjs",[]],["tools/developer_export.mjs",["--check"]],["tools/developer_catalog.mjs",["--check"]]]) {
   try { execFileSync(process.execPath,[file,...args],{stdio:"pipe"}); ok(file); }
   catch(e) { fail(file+": "+String(e.stderr||e.message).slice(0,600)); }
 }

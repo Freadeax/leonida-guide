@@ -21,3 +21,5 @@ Developer-Export → unabhängiges Modul / eigener Consumer
 ```
 
 Der [Developer Kit Vertrag](DEVELOPER_KIT.md) definiert die heutigen Exportfelder, IDs, Quellen, Kartenreferenz, Versionsgrenzen und künftigen Erweiterungen. `devkit/` liegt außerhalb des produktiven Builds; es wird kein Exportbundle automatisch im öffentlichen Webroot hinterlegt. `tools/developer_export.mjs --check` prüft den vollständigen Bestand und läuft in `npm run check`. `tests/developer-export.test.mjs` testet die reale Inventur sowie Ablehnung unzulässiger Daten. Die bestehende Datenscript-Ladefolge bleibt erhalten; Die neue Chromium-Abnahme des Statusblocks und aller vorhandenen Ansichten ist mit 0 Fehlern/0 Warnungen bestanden. WebKit fehlt weiterhin, daher Draft ohne Merge oder Publish.
+
+Die nächste Ausbaustufe ist als separater, lesender Developer Catalog vorbereitet: `guide.records` (Vorkommen), `entities` (redaktionelle Identitäten), `entities[].links` (referenzielle Zuordnung) und Quellenabschluss. Keine Namen-Deduplikation als Identitätsbeweis, keine automatische Ableitung von Modellen, Koordinaten oder Engine-APIs. Details in [Developer Kit](DEVELOPER_KIT.md).

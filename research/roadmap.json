@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2026-12-28",
   "tasks": [
     {
       "id": "orchestrator-core",
@@ -125,7 +125,7 @@
       "priority": "P0",
       "role": "qa-release",
       "title": "Draft PR 22 vollständig abnehmen und veröffentlichen",
-      "status": "blocked",
+      "status": "review",
       "dependencies": [
         "orchestrator-core",
         "domain-boundaries",
@@ -252,9 +252,51 @@
           "result": "pass",
           "date": "2026-12-27",
           "proof": "Kein Diff geschützter Daten/Tile-Dateien, 11774 Pin-Zoom-Zuordnungen"
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "npm run test:unit: 35 Node + 29 Python grün; neuer Katalog und Release-Guard."
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "Inventur v3: 1723 Orte, 1682 Positionen, 752 Quellen, 81 Links; Katalog 3 Legacy-Entitäten/4 explizite Verknüpfungen."
+        },
+        {
+          "gate": "chromium",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "CHROMIUM_PATH=/tmp/chromium npm run check auf 1bba77e: Chromium 158.0.8127.0; 0 Fehler/0 Warnungen, sechs Geräte-/Sprachprofile, 19 Ansichten, Offline/A11y."
+        },
+        {
+          "gate": "webkit",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "npm run check:webkit auf 1bba77e: WebKit 26.5, 0 Fehler/0 Warnungen, sechs Geräte-/Sprachprofile, 19 Ansichten, Offline/A11y."
+        },
+        {
+          "gate": "build",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "Build des PR-Heads 1bba77e: 173 Dateien / 87.4 MiB."
+        },
+        {
+          "gate": "tile-integrity",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "git diff origin/main HEAD ohne Tile- oder geschützte Ortsdatendateien; 131 Pakete/11774 Zuordnungen."
+        },
+        {
+          "gate": "live-deploy",
+          "result": "not-run",
+          "date": "2026-12-28",
+          "proof": "Live Build-ID 840dcaba; Nachprüfung des erweiterten PR-Heads und Deployment noch erforderlich."
         }
       ],
-      "blocker": "Playwright-WebKit-Binary fehlt; npm run check:webkit endet mit 1 Fehler, 0 Warnungen. Korrigierter Entwurf vollständig Chromium-grün. Kein Merge/Publish vor WebKit-Abnahme."
+      "note": "Blocker Git-CA und Browserstart behoben. Vollständige erneute Abnahme nach neuem Commit; erst nach Live-Verifikation done."
     },
     {
       "id": "source-audit",
@@ -414,8 +456,16 @@
       "criteria": [
         "Fahrzeuge, Gegenstände, Orte und Gebäude als separate Entitäten/Vorkommen; nur belegte technische Namen/Hashes, pro Feld Quellen, Lizenz und Version; unbekannt bleibt null; Filter-/Exportformate und unabhängige Consumer."
       ],
-      "evidence": [],
-      "preparable": true
+      "evidence": [
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-28",
+          "proof": "5 Catalog-Unit-Tests, vollständiges echtes Bundle und Consumer geprüft."
+        }
+      ],
+      "preparable": true,
+      "note": "Unabhängige technische Vorbereitung: separate schema-validierte Catalog-Schnittstelle, explizite Zuordnungen aus Altbestand, selektiver Export und Consumer. 3 Beispielentitäten/4 Links; 1719 Guide-Vorkommen ohne Zuordnung belassen. Keine neue Faktenprüfung; P1- und P2-Abhängigkeiten bleiben offen."
     },
     {
       "id": "routing-ui",

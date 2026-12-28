@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-28
+- Git-Zugriff über vorhandene CA wiederhergestellt, Chromium und WebKit lokal startbar; Playwright gepinnt, Preflight und ausfallsicherer Main-/Pages-Release-Guard ergänzt.
+- Developer Catalog v1 als unabhängige Vorbereitung: stabile Entitäts-IDs, explizite Vorkommensverknüpfungen, selektiver Export, Quellenreferenzen, Schema, Prüfungen und Consumer; keine neuen Spieldaten/Positionen.
+
 ## 2026-12-27
 - Zielkorrektur im Draft: statt persönlicher RP-Verwaltung ein unabhängiger Developer Kit mit selektivem, versioniertem DE/EN-JSON-Referenzexport, Schema, Modulmanifest und getestete Kompatibilitätsprüfung; keine nativen Engine-IDs, Koordinaten oder fremden Assets erfinden.
 - Wartungsentwurf: Orchestrator und Abnahme-Gates, zunächst entworfene RP-Verwaltungsmodelle (in der Zielkorrektur ersetzt), Wartungskern v0.3, vollständige DE/EN-Inventur und Recherche-Zielregister. Keine neuen ungeprüften Spielinhalte oder Kartenpins.

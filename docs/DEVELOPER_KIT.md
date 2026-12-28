@@ -51,3 +51,17 @@ Für eigene bzw. zur Nutzung freigegebene 3D-Modelle kann später ein reines Ref
 - Vollständiger Referenzexport: 1723 Datensätze, 1682 mit Guide-Position, 390 benötigte Quelleneinträge. Das Gesamtquellenregister hat 752 Schlüssel; nicht alle werden von Orten referenziert.
 - JSON-Schemata (Draft 2020-12) geprüft und mit vollständigem Export/Beispielmanifest validiert; Beispielconsumer kompatibel. Kein Spiel-/Runtime-Test.
 - Chromium 152: sechs Geräte-/Sprachkombinationen, 19 Ansichten pro Kombination, Karte, Offline und Barrierefreiheit: 0 Fehler/0 Warnungen. WebKit-Executable fehlt; keine Freigabe zur Veröffentlichung.
+
+## Developer Catalog v1 – technische Vorbereitung (28.12.2026)
+
+Der [Katalogvertrag](../devkit/developer-catalog.schema.json) kapselt den unveränderten Guide-Export v1 (`guide.records` = Guide-Vorkommen, keine gezählten einzigartigen Spielobjekte) und ergänzt explizite Entitäten sowie referenzielle Links. Drei bewusst kleine Beispiele aus vorhandenen Guide-Daten (`entity-registry.json`): Jasons Haus, Foiled (zwei Lesestellen) und '64 Mamba GT (Fahrzeugreferenz, keine Schrottteile als Fahrzeugvorkommen). Der Link `alternate-copy` dokumentiert die bestehende redaktionelle Zuordnung, nicht eine neue unabhängige Ingame-Bestätigung. Alle anderen Guide-Einträge bleiben ohne Entitätszuordnung, statt Namen automatisch zusammenzuführen.
+
+```sh
+npm run catalog -- --check
+node tools/developer_catalog.mjs --all > /tmp/leonida-catalog.json
+node tools/developer_catalog.mjs --id c-foiled > /tmp/leonida-foiled.json
+node devkit/catalog-sample-consumer.mjs /tmp/leonida-catalog.json
+# Der vorhandene Modulvertrag konsumiert weiterhin catalog.guide im v1-Format.
+```
+
+Vertrag: Eigene stabile ID `leonida:entity:<id>`; Vorkommen behalten `leonida:place:<id>`. Jede Zuordnung verweist auf die exakten bisherigen DE/EN-Namen und Quellen; eine umbenannte oder entfernte Guide-ID blockiert den Export bis zur redaktionellen Nachprüfung. Filter behalten Entity-ID und nur die ausgewählten Vorkommen samt Quellen. Feldquellen für Name und Art übernehmen ausschließlich die verknüpften Legacy-Quellen; sie sind kein erneuter Recherchebeleg. Lizenz, Spielversion und Engine-Referenz bleiben `null`, Karte bleibt Guide-Raster. Der Katalogfingerabdruck deckt Guide, Entitäten und Statistik ab. JSON Schema und JS-Vertragsvalidierung ergänzen einander; der JS-Check erzwingt insbesondere referenzielle Integrität, Quellenabschluss und Fingerabdruck. Der Gesamtbestand besitzt 1.723 Guide-Vorkommen, 1.682 positioniert; 3 Beispielentitäten mit 4 zugeordneten und 1.719 noch unzugeordneten Vorkommen. Diese P2-Vorbereitung erzeugt keine neuen Spielinhalte und ist keine P2-Freigabe.
