@@ -174,7 +174,13 @@ else {
     p.on("pageerror", (e) => err.push(e.message));
     await p.addInitScript((l) => localStorage.setItem("leonida-lang", l), lang);
     try { await checkGuide(p,URL); } catch(e) { fail(name+"/"+lang+" Guide "+e.stack.slice(0,600)); await p.evaluate(()=>localStorage.removeItem("leonida-helper-v3")); }
-    try { await checkRoutes(p,URL); } catch(e) { fail(name+"/"+lang+" Routen "+e.stack.slice(0,600)); }
+    { // Routenprüfung ohne Service Worker (wie privater Modus): nur so ist „erster Aufruf ohne Netz“ eindeutig. Mit Service Worker: Schritt „Start ohne Netz“.
+      const cr = await browser.newContext({ ...opt, serviceWorkers: "block" }); const pr = await cr.newPage();
+      pr.on("pageerror", (e) => err.push(e.message));
+      await pr.addInitScript((l) => localStorage.setItem("leonida-lang", l), lang);
+      try { await checkRoutes(pr,URL); } catch(e) { fail(name+"/"+lang+" Routen "+e.stack.slice(0,600)); }
+      await cr.close();
+    }
     await p.goto(URL + "?check=map#karte"); await p.waitForTimeout(2500);
     // v11: Pins (.kx-pin) und Zahl-Cluster (.marker-cluster) aus karte2.js; dazu alle Einträge mit Kartenposition
     const sichtbar = await p.$$eval(".kx-pin, .marker-cluster", (x) => x.length);
@@ -261,6 +267,8 @@ else {
         strassen: await fetch(strassen).then((r) => r.ok && r.json()).then((j) => !!j).catch(() => false),
         worker: await fetch("road-worker.js?v=x").then((r) => r.ok).catch(() => false),
       }), readdirSync("dist").find((f) => /^roads-.*\.json$/.test(f)));
+      await p.evaluate(() => { P().tour = ["jason-haus", "kl-chips"]; gehe("tour"); RENDER.tour(); });
+      await p.waitForSelector("#road-report strong", { timeout: 15000 }); // Route rechnet nach Neustart ohne Netz
       for (const v of views) { await p.evaluate((v) => { location.hash = v; }, v); await p.waitForTimeout(100); }
       await p.waitForSelector("#off-programm[data-bereit=true]", { state: "attached", timeout: 5000 });
       if (ohne.orte < 50 || !ohne.pins) throw new Error("ohne Netz keine Orte/Pins");
@@ -292,7 +300,7 @@ else {
       await p.evaluate(() => LeonidaOffline.karteLoeschen());
       if ((await p.evaluate(() => LeonidaOffline.stand())).da) throw new Error("gespeicherte Karte ließ sich nicht löschen");
       if (err.length) throw new Error("JS-Fehler: " + err[0]);
-      ok(`${wo}: Neustart ohne Netz mit ${ohne.orte} Orten, ${ohne.pakete} Kartenpaketen, Routenrechner; neue Fassung übernommen; ganze Karte (${voll.alle} Pakete) gespeichert und gelöscht`);
+      ok(`${wo}: Neustart ohne Netz mit ${ohne.orte} Orten, ${ohne.pakete} Kartenpaketen, Route berechnet; neue Fassung übernommen; ganze Karte (${voll.alle} Pakete) gespeichert und gelöscht`);
     } catch (e) { fail(`Start ohne Netz (${wo}): ${e.message.split("\n")[0]} ${(await fassungen().catch(() => [])).join(",")}`); }
     await c.close(); srv.closeAllConnections?.(); srv.close();
   }
