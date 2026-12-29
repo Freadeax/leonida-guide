@@ -1,0 +1,228 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "batch_id": "story-p2-2026-12-29-economy-resolution",
+ "date": "2026-12-29",
+ "status": "reviewed-applied",
+ "notice": "Resolves the contradictions listed in ../economy-catalog-2026-12-29/economy.json. Pages were read through a summarising fetch tool, often as stored copies. No in-game check. Several pages repeat PowerPyx, so agreement does not prove independence. An independent reviewer (separate agent) re-read the pages; its corrections are included.",
+ "sources": {
+  "pp-randy": {
+   "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+   "modified": "2026-12-06"
+  },
+  "pp-zorrusso": {
+   "url": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/"
+  },
+  "pp-money": {
+   "url": "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/"
+  },
+  "hudwire": {
+   "url": "https://hudwire.com/gta-6-randys-wish-list/",
+   "modified": "2026-12-12"
+  },
+  "walk": {
+   "url": "https://gta6walk.com/side-missions/randys-wish-list/",
+   "modified": "2026-12-18"
+  },
+  "push": {
+   "url": "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations",
+   "modified": "2026-11-29"
+  },
+  "streets": {
+   "url": "https://leonidastreets.com/gta-6-sell-stolen-cars/",
+   "modified": "2026-12-08"
+  },
+  "gameta": {
+   "url": "https://gameta.gg/gta6/guides/selling-cars-to-moses/",
+   "modified": "2026-11-24"
+  },
+  "izoate": {
+   "url": "https://www.izoate.com/blog/how-to-sell-stolen-cars-in-gta-6-match-all-3-trackers-to-the-right-buyers/",
+   "modified": "2026-11-21"
+  },
+  "ath-money": {
+   "url": "https://allthings.how/gta-6-how-to-make-money-early/",
+   "modified": "2026-12-28"
+  },
+  "powerup": {
+   "url": "https://powerupgaming.co.uk/2026/11/25/gta-6-how-to-unlock-stick-ups-and-rob-stores/"
+  },
+  "metaforge": {
+   "url": "https://metaforge.app/gta-6/gta-6-stick-ups-how-to-rob-stores",
+   "modified": "2026-12-28"
+  },
+  "culture-smash": {
+   "url": "https://gtaculture.com/guides/gta-6-smash-n-grabs",
+   "modified": "2026-12-09"
+  },
+  "complete-smash": {
+   "url": "https://completegta6.com/how-to/gta-6-smash-n-grabs-pawn-shops-jewelry-stores/",
+   "modified": "2026-12-01"
+  },
+  "lootmapped": {
+   "url": "https://lootmapped.com/gta-6/walkthrough/the-cartel-heist/"
+  },
+  "duuro-heist": {
+   "url": "https://duuro.net/blog/gta-6-cartel-heist",
+   "modified": "2026-11-26"
+  },
+  "duuro-garage": {
+   "url": "https://duuro.net/blog/gta-6-secret-garages",
+   "modified": "2026-12-13"
+  },
+  "vifield": {
+   "url": "https://vifieldguide.com/guides/garages/",
+   "modified": "2026-12-26"
+  },
+  "allthingsgta": {
+   "url": "https://www.allthingsgta.com/properties/southside-storage/",
+   "modified": "2026-12-27"
+  },
+  "culture-storage": {
+   "url": "https://gtaculture.com/wiki/southside-storage",
+   "modified": "2026-12-22"
+  },
+  "gameriv": {
+   "url": "https://gameriv.com/gta-6-how-to-find-the-secret-money-stash-revealed-by-a-talking-parrot/",
+   "modified": "2026-11-23"
+  },
+  "gamesgg": {
+   "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-exotic-animals-front-cash-location-and-steps/",
+   "modified": "2026-11-29"
+  },
+  "athr": {
+   "url": "https://allthings.how/gta-6-randys-wish-list-car-locations/"
+  },
+  "athv": {
+   "url": "https://allthings.how/gta-6-how-to-sell-a-car/"
+  },
+  "kgh": {
+   "url": "https://www.keengamer.com/articles/guides/gta-6-cartel-heist-walkthrough-how-to-get-the-perfect-heist-and-save-nicole/"
+  },
+  "ofzen": {
+   "url": "https://www.ofzenandcomputing.com/best-early-money-spots-in-gta-6/",
+   "read_by": "reviewer"
+  },
+  "gtaboom": {
+   "url": "https://www.gtaboom.com/gta-6-randys-wish-list-payouts-6813",
+   "read_by": "reviewer"
+  }
+ },
+ "resolutions": [
+  {
+   "id": "inv.randy-count",
+   "decision": "change",
+   "q": "u",
+   "src": [
+    "pp-randy",
+    "athr",
+    "walk",
+    "hudwire",
+    "push"
+   ],
+   "finding_de": "15 Autos auf der Tafel plus Zorrusso, der Zähler im Spiel startet also bei 16. Er wächst: AllThingsHow zitiert später 8/19. Weitere Lieferungen: Mamba GT, Thrax, laut anderen Seiten auch Coquette D10. Push Square nennt 20, PowerPyx im Geld-Guide 18."
+  },
+  {
+   "id": "inv.randy-payout",
+   "decision": "change",
+   "q": "u",
+   "src": [
+    "pp-randy",
+    "pp-zorrusso",
+    "athr",
+    "hudwire",
+    "gtaboom"
+   ],
+   "finding_de": "Laut PowerPyx je Modell 3.150 bis 20.200 $ plus Zustandsbonus (meist 5.000 oder 7.500 $), Zorrusso 21.250 $ plus 10.000 $. Andere Seiten (GTA BOOM, AllThingsHow, PC Gamer laut Hudwire) melden eigene, teils abweichende Beträge; besonders Baller ST-D (um 7.000 statt 20.200 $) und Windsor Drop (15.100–16.610 statt 7.100 $) sind bei PowerPyx zweifelhaft. Eine Pauschale 30.000 $+ und die Summe 540.000–630.000 $ sind nicht haltbar."
+  },
+  {
+   "id": "inv.randy-vs-free",
+   "decision": "no-change",
+   "q": "m",
+   "src": [],
+   "finding_de": "Der Rechner (public/business.js) behandelt Randy schon getrennt als einmaligen Auftrag. Offen ist nur die Darstellung: die Liste Autos hat kein Merkmal für die Art."
+  },
+  {
+   "id": "inv.moses-range",
+   "decision": "change",
+   "q": "m",
+   "src": [
+    "izoate",
+    "streets",
+    "gameta",
+    "athv",
+    "pp-money"
+   ],
+   "finding_de": "Meist 1.000–3.000 $. Gameta listet 350 bis 5.245 $, AllThingsHow zeigt im Spiel 8.315 $ für einen '77 Phoenix. Etwa 2 Minuten Pause (Leonida Streets, PowerPyx)."
+  },
+  {
+   "id": "inv.stickups-chapter",
+   "decision": "change",
+   "q": "u",
+   "src": [
+    "ath-money",
+    "powerup",
+    "metaforge"
+   ],
+   "finding_de": "Ab Kapitel 2 nach „Girls' Trip“, Kartenspannen 100–3.000 $. Der PowerPyx-Geld-Guide führt Ladenüberfälle unter Kapitel 1."
+  },
+  {
+   "id": "inv.jewelers",
+   "decision": "change",
+   "q": "u",
+   "src": [
+    "culture-smash",
+    "complete-smash",
+    "ath-money"
+   ],
+   "finding_de": "Juweliere je nach Laden 1.000 bis 25.000 $: 16 von 20 bei 9.000–25.000 $, Richardson 4.500–12.000 $, drei bei 1.000–10.000 $. Juweliere erst ab „Yasmani's Jewelry Jobs“, Pfandhäuser ab „Coffee Break“. completegta6 stützt sich auf PowerPyx."
+  },
+  {
+   "id": "inv.exotic-animals",
+   "decision": "no-change",
+   "q": "u",
+   "src": [
+    "ofzen",
+    "gameriv",
+    "gamesgg",
+    "ath-money"
+   ],
+   "finding_de": "Die ca. 2.300 $ im Bestand sind Wandgitter (ca. 1.300 $) plus Tresor (900–1.300 $) plus Kasse (100 $); die Aufschlüsselung trägt Of Zen and Computing. Die Spanne 300–400 $ ist eine Kartenangabe im Spiel (AllThingsHow), deren Umfang unklar ist. Gameshedge nennt 4.400 $ für den Tresor."
+  },
+  {
+   "id": "inv.story-payment",
+   "decision": "change",
+   "q": "u",
+   "src": [
+    "pp-money",
+    "lootmapped",
+    "duuro-heist",
+    "kgh",
+    "ath-money"
+   ],
+   "finding_de": "Perfekter Lauf 150.000 $, Notausstieg weniger (Stealthy Gaming laut Prüfer: 100.000 $). Viele Guides nennen pauschal 120.000 $. Auch der Zeitpunkt ist uneins: Kapitelende, Beginn von „Ocean Beach“ oder einige Spieltage später."
+  },
+  {
+   "id": "inv.glitch-status",
+   "decision": "defer",
+   "q": "e",
+   "src": [],
+   "finding_de": "Der Status der Scheunen-Schleife steht in der Quellenprüfung vom 29.12. (inoffiziell beendet). Wartung 0.3 gibt Statuswechsel an Glitches nicht frei; eigener Schritt."
+  },
+  {
+   "id": "doubt.southside-storage",
+   "decision": "no-change",
+   "q": "m",
+   "src": [
+    "vifield",
+    "allthingsgta",
+    "culture-storage",
+    "duuro-garage"
+   ],
+   "finding_de": "Southside Storage hat 1 Stellplatz, so steht es auch im Bestand. „18 oder 20“ ist die Gesamtkapazität aller Stellplätze (Eintrag in public/nachtrag.js, Bloxodes 18, PowerPyx 20), nicht die dieser Garage."
+  }
+ ],
+ "not_changed": [
+  "Listeneinträge in public/nachtrag.js (u. a. „Randy 30.000–35.000 $ … insgesamt 540.000–630.000 $“) und public/funde.js: nachtrag.js wird nur vom Wartungskern erzeugt, und 0.3 gibt Korrekturen an Listeneinträgen nicht frei.",
+  "Glitch-Status Rote Scheune."
+ ]
+}
