@@ -410,7 +410,7 @@
     "noob-lsc": "Silver"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -454,7 +454,7 @@
     "noob-lsc": "Deep Red"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -498,7 +498,7 @@
     "noob-lsc": "Navy Blue"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -542,7 +542,7 @@
     "noob-lsc": "Silver"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [
     "v9-e8d8b968"
    ],
@@ -588,7 +588,7 @@
     "noob-lsc": "Deep Red"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -632,7 +632,7 @@
     "noob-lsc": "Navy Blue"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -676,7 +676,7 @@
     "noob-lsc": "Silver"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -720,7 +720,7 @@
     "noob-lsc": "Deep Red"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -764,7 +764,7 @@
     "noob-lsc": "Navy Blue"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -808,7 +808,7 @@
     "noob-lsc": "Bronze"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [
     "c-karte-16-franklin-turner-bronze-los-sant"
    ],
@@ -855,7 +855,7 @@
     "noob-lsc": "Silver"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -899,7 +899,7 @@
     "noob-lsc": "Gold"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -943,7 +943,7 @@
     "noob-lsc": "Bronze"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [
     "c-karte-19-carlos-larios-bronze-los-santos"
    ],
@@ -990,7 +990,7 @@
     "noob-lsc": "Silver"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -1034,7 +1034,7 @@
     "noob-lsc": "Gold"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -1078,7 +1078,7 @@
     "noob-lsc": "Bronze"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -1122,7 +1122,7 @@
     "noob-lsc": "Silver"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -1166,7 +1166,7 @@
     "noob-lsc": "Gold"
    },
    "grade": "B",
-   "read_pages_naming_identity": 2,
+   "read_pages_naming_identity": 5,
    "legacy_ids": [],
    "occurrences": [
     {
@@ -1209,8 +1209,8 @@
  ],
  "conflicts": [
   {
-   "topic": "Zuordnung Albumplatz ↔ Farbe (erledigt)",
-   "details": "PowerPyx nennt Albumplatz und Gebiet ohne Farbe, The Click und NoobFeed Farbe und Gebiet ohne Platz. Die zunächst über das Gebiet abgeleitete Zuordnung ist in der Zweitprüfung für alle 18 Karten (7–24) bestätigt: ActuGaming, Conquest Capped und AllThings.How nennen Platz und Farbe zusammen, Push Square nennt #18 als Gold.",
+   "topic": "Zuordnung Albumplatz ↔ Farbe (durch weitere Seiten gestützt)",
+   "details": "PowerPyx nennt Albumplatz und Gebiet ohne Farbe, The Click und NoobFeed Farbe und Gebiet ohne Platz. Die zunächst über das Gebiet abgeleitete Zuordnung ist in der Zweitprüfung für alle 18 Karten (7–24) gestützt: ActuGaming, Conquest Capped und AllThings.How nennen Platz und Farbe zusammen, Push Square nennt #18 als Gold. Zwei der Seiten lagen als gespeicherte Kopie vor; ihre Unabhängigkeit ist nicht belegt.",
    "sources": [
     "pp-lsc",
     "click-lsc",
@@ -1304,6 +1304,6 @@
  "second_review": {
   "date": "2026-12-29",
   "report": "research/zweitpruefung-2026-12-29/karten/",
-  "applied": "The Click auf die kanonische Adresse umgestellt (?p=-Adresse in der Zweitprüfung nicht abrufbar). Quellenbeschreibung zu den Albumnummern berichtigt. Zuordnung Platz ↔ Farbe für 18 Karten von „abgeleitet“ auf belegt gesetzt."
+  "applied": "The Click auf die kanonische Adresse umgestellt (?p=-Adresse bei Prüfer A nicht abrufbar). Quellenbeschreibung zu den Albumnummern berichtigt. Zuordnung Platz ↔ Farbe für 18 Karten von „abgeleitet“ auf belegt gesetzt; bei diesen Karten zählen die drei Seiten in read_pages_naming_identity mit (2 → 5). Die wörtlichen Farbnamen dieser Seiten hat die Zweitprüfung nicht notiert, daher fehlen sie in variant_as_named."
  }
 }

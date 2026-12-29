@@ -3,7 +3,7 @@
 **Aufgabe:** Roadmap `card-register` (480 Sammelkarten-Varianten in 18 Sets), Anteil A: die ersten 9 der 17 Sets ohne „Los Santos Panic“, alphabetisch nach englischem Namen (wörtlich sortiert, „The Legends of Ratface“ steht unter T).
 **Status:** 9 von 9 Sets als Identitätsregister erfasst, `review-required`. Nichts importiert, keine Positionen, keine Änderung an `public/`. Keine Ingame-Prüfung.
 
-Vorbild und Format: `research/source-audit-2026-12-29/cards-los-santos-panic.json`. Zusätzliche Felder in diesen Dateien: `album_no_source`, `read_pages_naming_identity`, `unlock_conditions` (Set-Ebene), `occurrence_kind` bei Zusatzfundorten, `note_de` `second_review` (eingearbeitete Befunde der Zweitprüfung) und – nur bei Los Santos Corkers – `album_no_link`.
+Vorbild und Format: `research/source-audit-2026-12-29/cards-los-santos-panic.json`. Zusätzliche Felder in diesen Dateien: `album_no_source`, `read_pages_naming_identity`, `unlock_conditions` (Set-Ebene), `occurrence_kind` bei Zusatzfundorten, `note_de`, `second_review` (eingearbeitete Befunde der Zweitprüfung) und – nur bei Los Santos Corkers – `album_no_link`.
 
 ## 1. Kennzahlen je Set
 
@@ -49,7 +49,7 @@ Setliste und Sollzahlen: [PowerPyx-Übersicht](https://www.powerpyx.com/gta-6-al
 
 ## 4. Wichtigste Konflikte und Auffälligkeiten
 
-1. **Los Santos Corkers: Zuordnung Albumplatz ↔ Farbe ist bestätigt.** Sie war zunächst über das Gebiet abgeleitet. In der Zweitprüfung nennen ActuGaming, Conquest Capped und AllThings.How für alle 18 Karten (7–24) Platz und Farbe zusammen, ohne Abweichung.
+1. **Los Santos Corkers: Zuordnung Albumplatz ↔ Farbe ist durch weitere Seiten gestützt.** Sie war zunächst über das Gebiet abgeleitet. In der Zweitprüfung nennen ActuGaming, Conquest Capped und AllThings.How für alle 18 Karten (7–24) Platz und Farbe zusammen, ohne Abweichung. Zwei davon lagen nur als gespeicherte Kopie vor; dass die Seiten unabhängig sind, ist nicht belegt.
 2. **Haupt- und Ausweichorte sind je Seite vertauscht:** Kalvyn, Chastity (Hooker), J.D. Wild (Backyard), Vicki, Amber (Delights), Victor Maravilla (Corkers), Juan Carlos Garcia, Garth Buxton (Swingers), D'Angelou Miles (Penetrators). Alle genannten Orte stehen als getrennte Vorkommen im Register; welcher Ort gesichert ist, bleibt offen.
 3. **Vandal weicht ab:** Perla und Cleo (Delights) liegen dort in Key Lento statt in Balsero bzw. am Kalaga Reservoir; Crystal (Hooker) in Port Gellhorn mit eigener Zugangsbedingung; bei Ed Comics führt Vandal „General Surgeon (blau)“ auf Platz 16 statt 4.
 4. **Gebietsnamen streuen** (Zone, Insel, Landmarke oder County): z. B. Beverly Silber (südliches Vice-Dale vs. „Bluegrass“), Noah Marcus Gold (Mile Zero Air Station vs. Riquezas Keys), Malena Lila (Buckskin Swamp vs. Emerald Springs), Ricardo Zamudio (Balsero vs. Emerald Springs bei NoobFeed). Nicht vereinheitlicht.

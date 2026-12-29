@@ -701,7 +701,7 @@
   },
   {
    "topic": "Gebietsnamen",
-   "details": "Cherry O'Glade: PowerPyx „Seabell Avenue“, The Click/NoobFeed „Breakwater Quarry“. Luke X: PowerPyx „Mount Kalaga National Park“, The Click/NoobFeed „South West Lummox County“. Axel Hughes: PowerPyx ordnet Ambrosia dem Leonard County zu (sonst Kelly County); Dexerto-Suchtreffer nennt Port Gellhorn.",
+   "details": "Cherry O'Glade: PowerPyx „Seabell Avenue“, The Click/NoobFeed „Breakwater Quarry“, Conquest Capped (Zweitprüfung) „Watson Bay“. Luke X: PowerPyx „Mount Kalaga National Park“, The Click/NoobFeed „South West Lummox County“. Axel Hughes: PowerPyx ordnet Ambrosia dem Leonard County zu (sonst Kelly County); Dexerto-Suchtreffer nennt Port Gellhorn.",
    "sources": [
     "pp-byw",
     "click-byw",
@@ -752,6 +752,6 @@
  "second_review": {
   "date": "2026-12-29",
   "report": "research/zweitpruefung-2026-12-29/karten/",
-  "applied": "The Click auf die kanonische Adresse umgestellt (?p=-Adresse in der Zweitprüfung nicht abrufbar)."
+  "applied": "The Click auf die kanonische Adresse umgestellt (?p=-Adresse bei Prüfer A nicht abrufbar)."
  }
 }
