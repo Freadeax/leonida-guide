@@ -16,7 +16,7 @@ Der [maschinenlesbare Index](module-index.json) enthält alle am Ausgangscommit 
 | Wirtschaft | business.js, compass.js, data.js | Geld-, Fahrzeug-, Lagerplanung, Szenarien; Eingaben und Modellannahmen unterscheiden |
 | Problemmeldungen | reports.js, nachtrag.js, dezember.js | Bugs, Glitches, Patchfilter, Plattform- und Versionshinweise |
 | Kontextgrenzen | domain-core.js | lesende Modus-/Entwicklerstatus-Registry; keine Online-/RP-Verwaltung |
-| Hosting | _headers | historischer Cloudflare-Hinweis, von GitHub Pages ignoriert; kein zusätzlicher Hostingdienst |
+| Hosting | _headers, ../vercel.json | GitHub Pages (Hauptseite, ignoriert `_headers`) und parallel Vercel mit Headern aus `vercel.json`; siehe [Vercel](../VERCEL.md) |
 
 Siehe [Oberfläche](../OBERFLAECHE.md), [Karte](../KARTE.md), [Atlas](../ATLAS.md), [Kompass](../COMPASS.md), [Routing](../ROUTING.md).
 
@@ -36,6 +36,7 @@ Alle Befehle ab Repo-Root. Lesend bedeutet keine Änderung des versionierten Bes
 | source_recheck.mjs | node tools/source_recheck.mjs --csv WIEDERVORLAGE.csv --bundle EXPORT.json [--output NEU.json] | ordnet manuell geprüfte Quellenadressen den Quellen-IDs und Vorkommen zu; kein Netzabruf, Erreichbarkeit ist kein Wahrheitsbeleg |
 | position_audit.mjs | npm run audit:positions [-- --output NEU.json] | listet Vorkommen ohne Position, mit uneinigen Quellen oder ohne Modell-Zugang samt Prioritätsstufe; setzt keine Position |
 | register_summary.mjs | npm run registers | liest die Register-Kandidaten unter research/, prüft Form und Verbot von Koordinatenfeldern, zählt; prüft keinen Wahrheitsgehalt |
+| legacy_links.mjs | npm run registers:legacy | gleicht Alt-IDs der Register-Kandidaten mit dem Bestand ab; lesend, Exit 1 bei unbekannter oder doppelt vergebener ID; bewertet nicht die inhaltliche Richtigkeit |
 | ingame_report.mjs | npm run ingame -- BERICHT.json | prüft einen Ingame-Bericht gegen devkit/ingame-report.schema.json und vorhandene Fund-IDs; importiert nichts, ändert keinen Status |
 | compass.mjs | node tools/compass.mjs | berechnet access.js und compass.csv aus vorhandenem Graph; nur isoliert ausführen und Diff prüfen |
 | compare_compass.py | python3 tools/compare_compass.py /pfad/zu/locations.json | historischer lizenzierter Snapshot-Abgleich; kein Scraper, keine neue Übernahme ohne Rechte/Review |
@@ -69,6 +70,6 @@ Export nicht in public ablegen. Siehe [Developer Kit](../DEVELOPER_KIT.md) und [
 | tests/*.test.mjs und tests/test_*.py | npm run test:unit: Vertrags-, Orchestrator-, Coverage-, Wartungs-, Staging-, Domain-, Release-Guard-Tests |
 | scripts/build.mjs | npm run build: public → dist, Inhalts-Hashes und Build-ID |
 | scripts/release-guard.mjs / publish.mjs | npm run publish: sauberer aktueller origin/main, Pflichtprüfungen, Pages-Fast-forward |
-| scripts/verify-deploy.mjs | npm run verify-deploy: tatsächlich öffentliche Build-ID mit lokalem Commit vergleichen |
+| scripts/verify-deploy.mjs | npm run verify-deploy: öffentliche Build-ID von Pages und Vercel mit origin/main vergleichen |
 
 Keine GitHub Actions aktivieren. Node-/Python-/Git-/Browser-Recovery siehe [Release-Umgebung](../RELEASE_ENVIRONMENT.md). Browserlauf nicht durch Preflight oder Syntaxcheck ersetzen.
