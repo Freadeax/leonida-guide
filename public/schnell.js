@@ -24,6 +24,7 @@ const Schnell=(()=>{
     const view=$("#v-"+shown);
     if(!jumping&&shown!=="karte"&&scroll[shown])view.scrollTop=scroll[shown];
     dock(shown);
+    mapBar(shown);
   };
   const baseDetail=detail;
   detail=function(id,...rest){note("orte",id);return baseDetail(id,...rest);};
@@ -93,6 +94,35 @@ const Schnell=(()=>{
   };
   inhaltEl.onclick=e=>{const b=e.target.closest("[data-head]");if(!b)return;inhaltEl.hidden=true;toHead($(".view.on"),+b.dataset.head);};
 
+  /* ── Karte: Zurück in der Suchzeile, Arbeitsleiste über den Zoomknöpfen ── */
+  const mapView=$("#v-karte"),mapTop=$(".oben",mapView);
+  $(".suche-wrap",mapTop).insertAdjacentHTML("beforebegin",`<button class="rund" id="k-back" type="button" data-noi18n hidden aria-label="${say("Zurück","Back")}" title="${say("Zurück","Back")}">${glyph("arrow")}</button>`);
+  mapView.insertAdjacentHTML("beforeend",`<div id="k-dock" data-noi18n>
+    <button type="button" data-kdock="sprung" aria-label="${say("Schnell springen","Quick jump")}" title="${say("Schnell springen","Quick jump")}">${glyph("suche")}<span>${say("Springen","Jump")}</span></button>
+    <button type="button" data-kdock="offen" aria-label="${say("Zum nächsten offenen Ort","Go to nearest open place")}" title="${say("Zum nächsten offenen Ort","Go to nearest open place")}">${glyph("hundert")}<span>${say("Nächstes offen","Next open")}</span></button>
+    <button type="button" data-kdock="ganz" aria-label="${say("Ganze Karte zeigen","Show whole map")}" title="${say("Ganze Karte zeigen","Show whole map")}">${glyph("karte")}<span>${say("Ganze Karte","Whole map")}</span></button>
+  </div>`);
+  const mapBack=$("#k-back"),mapDock=$("#k-dock");
+  let seen=new Set();
+  const openPlaces=()=>KARTE.map&&KARTE.sichtbar?alleOrte().filter(o=>KARTE.sichtbar(o)&&!istDone("o:"+o.id)):[];
+  function mapBar(v){
+    if(v!=="karte")return;
+    mapBack.hidden=trail.length<2;
+    mapTop.classList.toggle("mit-zurueck",!mapBack.hidden);
+  }
+  mapBack.onclick=()=>{if(trail.length>1)history.back();else gehe("start");};
+  mapDock.onclick=e=>{
+    const b=e.target.closest("[data-kdock]");if(!b||!KARTE.map)return;
+    if(b.dataset.kdock==="sprung")return open();
+    if(b.dataset.kdock==="ganz"){KARTE.map.closePopup();return KARTE.overview();}
+    const all=openPlaces();if(!all.length)return;
+    let rest=all.filter(o=>!seen.has(o.id));
+    if(!rest.length){seen=new Set();rest=all;}
+    const c=KARTE.map.getCenter(),far=o=>{const q=ll(...o.p);return (q.lat-c.lat)**2+(q.lng-c.lng)**2;};
+    const next=rest.reduce((a,o)=>far(o)<far(a)?o:a);
+    seen.add(next.id);zeigeAufKarte(next.id);
+  };
+
   /* ── Sprungfenster ── */
   document.body.insertAdjacentHTML("beforeend",`<div id="sprung" data-noi18n hidden>
     <div class="sprung-box" role="dialog" aria-modal="true" aria-label="${say("Schnell springen","Quick jump")}">
@@ -153,6 +183,7 @@ const Schnell=(()=>{
     if(e.target.closest?.("input,textarea,select,[contenteditable]")||$("#blatt.on")||$("dialog[open]"))return;
     if(e.key==="/"){e.preventDefault();open();}
     else if(/^[1-7]$/.test(e.key)){const b=$$("#nav button[data-v]").filter(x=>x.dataset.v!=="mehr"&&x.dataset.v!=="optionen")[+e.key-1];if(b)gehe(b.dataset.v);}
+    else if(e.key.toLowerCase()==="n"&&current==="karte")$('[data-kdock="offen"]',mapDock).click();
     else if(e.key.toLowerCase()==="n"&&!dockEl.hidden)$('[data-dock="offen"]',dockEl).click();
     else if(e.key.toLowerCase()==="i"&&!dockEl.hidden&&!$('[data-dock="inhalt"]',dockEl).hidden)$('[data-dock="inhalt"]',dockEl).click();
   },true);
