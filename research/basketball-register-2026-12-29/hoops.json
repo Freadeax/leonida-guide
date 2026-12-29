@@ -9,7 +9,7 @@
  "match_legend": {
   "basis": "Eintrag stammt aus dieser Liste (Vandal ist die einzige gelesene Liste mit 100 Einzelzeilen samt Straßennamen)",
   "eindeutig": "gleiches benanntes Merkmal (Straße, Geschäft, Gebäude, eindeutige Anlagengröße) in beiden Quellen",
-  "ausschluss": "einziger verbleibender Eintrag derselben Ortsgruppe in beiden Quellen, aber kein gemeinsames Merkmal – schwächer, vor Übernahme prüfen",
+  "ausschluss": "Zuordnung zwischen Vandal und dieser Quelle ohne gemeinsames benanntes Merkmal: einziger Rest derselben Ortsgruppe, nur über die Beschreibung oder nur über eine dritte Seite verbunden (Grund ggf. in review_note) – schwächer, vor Übernahme prüfen",
   "unsicher": "nicht zusammengeführt; Kandidaten stehen in candidates_unsicher",
   "kein-eintrag": "Quelle führt diesen Korb (noch) nicht",
   "nicht-zugeordnet": "Quelle führt 100 Körbe, aber keine ihrer Zeilen ließ sich diesem Korb zuordnen"
@@ -18,7 +18,7 @@
   "kind": "scored-basket-per-physical-hoop",
   "catalog": 100,
   "min_for_100_percent": 90,
-  "all_for_challenge": "Basketball Pro (100; laut The Click, MeowDB, FinalBoss-Suchtreffer)",
+  "all_for_challenge": "Basketball Pro (100; laut The Click, MeowDB, Vandal mit spanischem Namen, FinalBoss-Suchtreffer)",
   "note": "Wiederholte Treffer am selben Korb zählen nicht erneut (The Click). Ingame-Zähler: Fortschritt > Aktivitäten > Sport > Basketball (R3 zeigt Regionen) bzw. Karte > Erkundung > Basketball Hoops (PowerPyx)."
  },
  "sources": {
@@ -92,6 +92,19 @@
    ],
    "evidence": "100 Nummern mit County und Video-Zeitmarke, keine Ortsbeschreibung; Reihenfolge Mariana 1–18, Vice-Dale 19–67, Leonard 68–81, Lummox 82–86, Kelly 87–100. Nur für County-Summen verwendet; keine Einzelzuordnung möglich."
   },
+  "pindrop": {
+   "name": "pindrop.gg: Basketball Hoops Checklist",
+   "url": "https://pindrop.gg/gta-6/checklists/basketball-hoops",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "fetch_copy_retrieved": "2026-12-28",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "checklist",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Vom Zweitprüfer gelesen (research/zweitpruefung-2026-12-29/koerbe-stunts), nicht bei der Erstellung. 85 Einträge = 100 Körbe, 18/49/14/14/5, 90 für 100 %, Treffer nötig. Stützt die Ortsgruppen; kein Einzelabgleich je Korb, daher kein match-Feld. Ähnelt The Click/PowerPyx in Beschreibungen – Unabhängigkeit nicht belegt. Weitere Namen dort: „Colonel Crystal Recreation Center“ (Ambrosia, Doppelkorb), „Y Vice Beach“ (Dach Washington Beach)."
+  },
   "gmtreks": {
    "name": "GameTrek: All Basketball Hoop Locations",
    "url": "https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP",
@@ -106,7 +119,7 @@
    "evidence": "Abruf lieferte nur Navigation, die Tabelle lag außerhalb des gelesenen Teils. Nicht ausgewertet."
   },
   "others-snippet": {
-   "name": "Suchtreffer ohne Seitenabruf: GTABase-Karte (DE), LibertyCity-Karte, MapMaster, pindrop.gg (85 von 100), FinalBoss, PS5Trophies- und Game-Guides-Channel-Videos",
+   "name": "Suchtreffer ohne Seitenabruf: GTABase-Karte (DE), LibertyCity-Karte, MapMaster, FinalBoss, PS5Trophies- und Game-Guides-Channel-Videos",
    "url": "https://www.gtabase.com/de/gta-6/map/?feature=basketball",
    "accessed_at": "2026-12-29",
    "kind": "map-or-video",
@@ -151,6 +164,13 @@
    "kelly": 14,
    "lummox": 5
   },
+  "pindrop": {
+   "mariana": 18,
+   "vice-dale": 49,
+   "leonard": 14,
+   "kelly": 14,
+   "lummox": 5
+  },
   "ps": {
    "mariana": 7,
    "vice-dale": 1,
@@ -160,7 +180,7 @@
    "note": "WIP, 15 Einträge; Seite nennt selbst 11"
   },
   "deviations": [
-   "Keine Abweichung der County-Summen zwischen den vier vollständigen Listen (alle 18/49/14/14/5 = 100).",
+   "Keine Abweichung der County-Summen zwischen den fünf vollständigen Listen (alle 18/49/14/14/5 = 100).",
    "Vandal: Einleitung zu Lummox nennt 14 statt 5 (Tippfehler; gelistet 5).",
    "Push Square: Einleitung 11, gelistet 15; nur Mariana, Kelly und ein Vice-Dale-Eintrag.",
    "Reihenfolge der Counties und damit jede laufende Nummer unterscheidet sich: PowerPyx M-VD-Leo-Kelly-Lum, Vandal M-Kelly-VD-Leo-Lum, MeowDB M-VD-Leo-Lum-Kelly.",
@@ -190,35 +210,35 @@
   },
   "confirmed_by_2plus_read_pages_eindeutig": {
    "mariana": 14,
-   "vice-dale": 40,
+   "vice-dale": 38,
    "leonard": 10,
    "kelly": 13,
    "lummox": 5,
-   "total": 82
+   "total": 80
   },
   "confirmed_by_3plus_read_pages_eindeutig": {
-   "mariana": 8,
-   "vice-dale": 16,
+   "mariana": 6,
+   "vice-dale": 15,
    "leonard": 6,
    "kelly": 10,
-   "lummox": 4,
-   "total": 44
+   "lummox": 3,
+   "total": 40
   },
   "single_page_only_or_weaker": {
    "mariana": 4,
-   "vice-dale": 9,
+   "vice-dale": 11,
    "leonard": 4,
    "kelly": 1,
    "lummox": 0,
-   "total": 18
+   "total": 20
   },
   "pp_ordinal_firm(eindeutig+ausschluss)": {
    "mariana": 3,
    "vice-dale": 22,
    "leonard": 6,
-   "kelly": 9,
+   "kelly": 8,
    "lummox": 5,
-   "total": 45
+   "total": 44
   },
   "pp_ordinals_not_firmly_assigned": {
    "mariana": [
@@ -282,6 +302,7 @@
     83,
     86,
     87,
+    93,
     94
    ],
    "lummox": []
@@ -350,19 +371,20 @@
    "ordinal_scope": "einzeln",
    "match": {
     "vandal": "basis",
-    "click": "eindeutig",
+    "click": "ausschluss",
     "pp": "nicht-zugeordnet",
     "ps": "eindeutig"
    },
    "candidates_unsicher": null,
-   "pages_read_confirming": 3,
+   "pages_read_confirming": 2,
    "legacy_ids": [],
    "access": null,
    "conflict": null,
    "position": null,
    "position_status": "unverified",
    "progress_rule": "scored-basket",
-   "ingame_verified": false
+   "ingame_verified": false,
+   "review_note": "Zweitprüfung 29.12.2026: Vandal #02 nennt nur Peach Palm Drive, The Click nur Scuttlebutt; allein Push Square nennt beide Straßen."
   },
   {
    "id": "story.hoop.mariana-kl-sunset-north",
@@ -506,7 +528,7 @@
    "ordinal_scope": "einzeln",
    "match": {
     "vandal": "basis",
-    "click": "eindeutig",
+    "click": "ausschluss",
     "pp": "unsicher",
     "ps": "eindeutig"
    },
@@ -515,7 +537,7 @@
      3
     ]
    },
-   "pages_read_confirming": 3,
+   "pages_read_confirming": 2,
    "legacy_ids": [
     {
      "id": "kl-surfside",
@@ -528,7 +550,8 @@
    "position": null,
    "position_status": "unverified",
    "progress_rule": "scored-basket",
-   "ingame_verified": false
+   "ingame_verified": false,
+   "review_note": "Zweitprüfung 29.12.2026: Vandal #06 nennt nur Barnacle Beauties, The Click nur The Red Lotus; allein Push Square nennt beide Namen."
   },
   {
    "id": "story.hoop.mariana-kl-dolphin-garage",
@@ -743,7 +766,8 @@
    "position": null,
    "position_status": "unverified",
    "progress_rule": "scored-basket",
-   "ingame_verified": false
+   "ingame_verified": false,
+   "review_note": "Zweitprüfung 29.12.2026: „Kleine Hütte“ stammt aus The Click/PowerPyx; Vandal #12 beschreibt den Vorgarten eines Hauses."
   },
   {
    "id": "story.hoop.mariana-watson-buckeye-seabell",
@@ -841,7 +865,8 @@
    "position": null,
    "position_status": "unverified",
    "progress_rule": "scored-basket",
-   "ingame_verified": false
+   "ingame_verified": false,
+   "review_note": "Zweitprüfung 29.12.2026: Der Name stammt aus PowerPyx/The Click; Vandal #15 nennt nur Laufbahn und Sportfeld."
   },
   {
    "id": "story.hoop.mariana-capri-clovis-way",
@@ -985,18 +1010,21 @@
    "source_ordinals": {
     "vandal": 20,
     "click": "Port Gellhorn: mobile home near Tanglewood Ln",
-    "pp": 93,
     "ps": "Kelly #1"
    },
    "ordinal_scope": "einzeln",
    "match": {
     "vandal": "basis",
     "click": "eindeutig",
-    "pp": "eindeutig",
+    "pp": "unsicher",
     "ps": "eindeutig"
    },
-   "candidates_unsicher": null,
-   "pages_read_confirming": 4,
+   "candidates_unsicher": {
+    "pp": [
+     93
+    ]
+   },
+   "pages_read_confirming": 3,
    "legacy_ids": [
     {
      "id": "hoop-pg",
@@ -1009,7 +1037,8 @@
    "position": null,
    "position_status": "unverified",
    "progress_rule": "scored-basket",
-   "ingame_verified": false
+   "ingame_verified": false,
+   "review_note": "Zweitprüfung 29.12.2026: PowerPyx #93 nennt nur ein Wohnmobil ohne Ortsnamen; pindrop führt in Port Gellhorn zwei solche Stellen. Vandal und Push Square (Sarena's) stimmen überein."
   },
   {
    "id": "story.hoop.kelly-pg-gellhorn-ave-court-1",
@@ -1369,7 +1398,7 @@
    "pages_read_confirming": 1,
    "legacy_ids": [],
    "access": null,
-   "conflict": "The Click nennt zwei Häuser an der Reservoir St, Vandal eines an der Reservoir St und eines am Lakewood Way.",
+   "conflict": "The Click und pindrop nennen zwei Körbe an der Reservoir St, Vandal einen an der Reservoir St und einen am Lakewood Way. Damit steht es 2:1 gegen die Basisliste; schwächster Kelly-Eintrag.",
    "position": null,
    "position_status": "unverified",
    "progress_rule": "scored-basket",
@@ -2640,19 +2669,20 @@
    "ordinal_scope": "einzeln",
    "match": {
     "vandal": "basis",
-    "click": "eindeutig",
+    "click": "ausschluss",
     "pp": "eindeutig",
     "ps": "kein-eintrag"
    },
    "candidates_unsicher": null,
-   "pages_read_confirming": 3,
+   "pages_read_confirming": 2,
    "legacy_ids": [],
    "access": null,
    "conflict": null,
    "position": null,
    "position_status": "unverified",
    "progress_rule": "scored-basket",
-   "ingame_verified": false
+   "ingame_verified": false,
+   "review_note": "Zweitprüfung 29.12.2026: Vandal #65 nennt keinen Clubnamen (Nachtlokal mit Terrasse, NW 15th St, Treppe am hinteren Parkplatz); Zuordnung nur über die Beschreibung."
   },
   {
    "id": "story.hoop.vice-dale-starfish-first-left",
@@ -2708,7 +2738,7 @@
    "ordinal_scope": "einzeln",
    "match": {
     "vandal": "basis",
-    "click": "eindeutig",
+    "click": "ausschluss",
     "pp": "unsicher",
     "ps": "kein-eintrag"
    },
@@ -2719,14 +2749,15 @@
      54
     ]
    },
-   "pages_read_confirming": 2,
+   "pages_read_confirming": 1,
    "legacy_ids": [],
    "access": null,
    "conflict": null,
    "position": null,
    "position_status": "unverified",
    "progress_rule": "scored-basket",
-   "ingame_verified": false
+   "ingame_verified": false,
+   "review_note": "Zweitprüfung 29.12.2026: Vandal und The Click teilen nur die Lage „Norden“, keinen Eigennamen. Welche der beiden nördlichen Villen welche ist, ist offen."
   },
   {
    "id": "story.hoop.vice-dale-starfish-north-court",
@@ -2745,7 +2776,7 @@
    "ordinal_scope": "einzeln",
    "match": {
     "vandal": "basis",
-    "click": "eindeutig",
+    "click": "ausschluss",
     "pp": "unsicher",
     "ps": "kein-eintrag"
    },
@@ -2756,14 +2787,15 @@
      54
     ]
    },
-   "pages_read_confirming": 2,
+   "pages_read_confirming": 1,
    "legacy_ids": [],
    "access": null,
    "conflict": null,
    "position": null,
    "position_status": "unverified",
    "progress_rule": "scored-basket",
-   "ingame_verified": false
+   "ingame_verified": false,
+   "review_note": "Zweitprüfung 29.12.2026: Vandal und The Click teilen nur die Lage „Norden“, keinen Eigennamen. Welche der beiden nördlichen Villen welche ist, ist offen."
   },
   {
    "id": "story.hoop.vice-dale-rialto-regent-court",
@@ -3804,7 +3836,8 @@
    "position": null,
    "position_status": "unverified",
    "progress_rule": "scored-basket",
-   "ingame_verified": false
+   "ingame_verified": false,
+   "review_note": "Zweitprüfung 29.12.2026: Farbe und „innen, links an der Wand“ stammen aus PowerPyx/The Click; Vandal #97 nennt nur den Schuppen an der Straße."
   },
   {
    "id": "story.hoop.lummox-tallaloko-boatyard-wall",
@@ -3824,19 +3857,20 @@
    "ordinal_scope": "einzeln",
    "match": {
     "vandal": "basis",
-    "click": "eindeutig",
+    "click": "ausschluss",
     "pp": "eindeutig",
     "ps": "kein-eintrag"
    },
    "candidates_unsicher": null,
-   "pages_read_confirming": 3,
+   "pages_read_confirming": 2,
    "legacy_ids": [],
    "access": null,
    "conflict": null,
    "position": null,
    "position_status": "unverified",
    "progress_rule": "scored-basket",
-   "ingame_verified": false
+   "ingame_verified": false,
+   "review_note": "Zweitprüfung 29.12.2026: Vandal #98 nennt weder Overkeel noch Bootshof, sondern Tidewater Drive und eine Lagerhallenfassade an kleinem Steg. Name aus The Click (auch pindrop); Zuordnung zu The Click nur als letzter Rest in Lummox."
   },
   {
    "id": "story.hoop.lummox-tallaloko-dog-house",
@@ -3900,7 +3934,8 @@
    "position": null,
    "position_status": "unverified",
    "progress_rule": "scored-basket",
-   "ingame_verified": false
+   "ingame_verified": false,
+   "review_note": "Zweitprüfung 29.12.2026: „Grünes Haus“ stammt aus The Click; Vandal #100 nennt keine Farbe."
   }
  ]
 }
