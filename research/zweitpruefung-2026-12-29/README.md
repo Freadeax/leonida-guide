@@ -26,6 +26,6 @@ Erster Durchgang: alle drei Berichtszweige „fail“ (Verweise auf nicht eingec
 
 ## Folgearbeiten (Reihenfolge)
 
-1. Empfehlungen der Prüfer in die Register übernehmen (Quellen nachtragen, Einstufungen und Kennzahlen berichtigen) – je Register ein kleiner Zweig.
+1. Empfehlungen der Prüfer in die Register übernehmen (Quellen nachtragen, Einstufungen und Kennzahlen berichtigen) – je Register ein kleiner Zweig. Stand 29.12.2026: Stunts, Waffen und Karten übernommen, Körbe in PR #31.
 2. Alt-ID-Zuordnung und Schreibfehler im Bestand als v0.3-Batches (Gate `inventory`).
 3. Schreibweisen der Grundwaffen und Farbnamen der Karten im Spielmenü prüfen (`npm run ingame`), erst dann IDs einfrieren.

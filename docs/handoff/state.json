@@ -102,7 +102,7 @@
     "source": "research/roadmap.json ist maßgeblich; diese Liste ist eine Kopie vom 29.12.2026"
   },
   "next_steps": [
-    "Empfehlungen der Zweitprüfung in die vier Register übernehmen, je Register ein kleiner Zweig",
+    "Empfehlungen der Zweitprüfung: Stunts, Waffen und Karten übernommen; Basketball siehe PR #31",
     "Alt-ID-Zuordnung und Schreibfehler im Bestand als v0.3-Batches, damit Gate inventory laufen kann",
     "Grundwaffen als Listeneinträge ohne Karte",
     "Widersprüche Wirtschaft im Bestand klären",
