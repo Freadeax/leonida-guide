@@ -1,5 +1,6 @@
 import "./road-check.mjs";
 import {checkGuide} from "./guide-check.mjs";
+import { checkRoutes } from "./route-check.mjs";
 import {checkMap} from "./map-check.mjs";
 // npm run check – läuft vor jedem Merge.
 // 1 Syntax  2 Datentests  3 Build  4 Größenbudget  5 Browser  6 Offline  7 Barrierefreiheit
@@ -173,6 +174,7 @@ else {
     p.on("pageerror", (e) => err.push(e.message));
     await p.addInitScript((l) => localStorage.setItem("leonida-lang", l), lang);
     try { await checkGuide(p,URL); } catch(e) { fail(name+"/"+lang+" Guide "+e.stack.slice(0,600)); await p.evaluate(()=>localStorage.removeItem("leonida-helper-v3")); }
+    try { await checkRoutes(p,URL); } catch(e) { fail(name+"/"+lang+" Routen "+e.stack.slice(0,600)); }
     await p.goto(URL + "?check=map#karte"); await p.waitForTimeout(2500);
     // v11: Pins (.kx-pin) und Zahl-Cluster (.marker-cluster) aus karte2.js; dazu alle Einträge mit Kartenposition
     const sichtbar = await p.$$eval(".kx-pin, .marker-cluster", (x) => x.length);

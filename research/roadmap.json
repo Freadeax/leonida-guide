@@ -670,7 +670,7 @@
       "priority": "P2",
       "role": "map-routing",
       "title": "Routen, Offline-Nutzung und flexible Oberfläche",
-      "status": "todo",
+      "status": "in_progress",
       "dependencies": [
         "economy-catalog"
       ],
@@ -683,9 +683,34 @@
       "criteria": [
         "Abbiegen, Einbahn, Reichweite, unzugängliche Orte und Routenprofile; Mobil- und EN/DE-Abnahme."
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Stand des Pull Requests claude/project-thread-m4wq1f, 29.12.2026: npm run test:unit, darunter tests/routing.test.mjs (11 Fälle)."
+        },
+        {
+          "gate": "chromium",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Stand des Pull Requests claude/project-thread-m4wq1f, 29.12.2026: npm run check mit scripts/route-check.mjs auf PC, iPad, iPhone in DE und EN."
+        },
+        {
+          "gate": "tile-integrity",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Stand des Pull Requests claude/project-thread-m4wq1f, 29.12.2026: npm run check, 131 Pakete, 11.774 Zuordnungen; Kacheln unverändert."
+        },
+        {
+          "gate": "webkit",
+          "result": "not-run",
+          "date": "2026-12-29",
+          "proof": "WebKit-Download in der Cloud-Umgebung gesperrt (cdn.playwright.dev, HTTP 403)."
+        }
+      ],
       "preparable": true,
-      "note": "Vorbereitung 29.12.2026: Kandidat in research/routing/ gegen den aktuellen Bestand erneut geprüft (sechs Kommandos, Exit 0, Zahlen identisch zum 27.12.), Lückenliste und Integrationsplan in sieben Schritten in research/routing-ui-2026-12-29/. NICHT live integriert, kein Browserlauf dazu."
+      "note": "Schritte 1–4 und 6 aus research/routing-ui-2026-12-29/ umgesetzt: Router-Kandidat in public/road-worker.js, Schalter „Andere Zufahrt am Ziel suchen“ (Fuß/Rad, zwei Stopps, Standard aus), Modellgrenzen und Erreichbarkeit im Ortsblatt. Offen: WebKit-Lauf, Schritt 5 (echtes iPad/iPhone), Schritt 7 (Gewässerwahl Boot). Vor „done“ muss economy-catalog abgeschlossen sein. Abbiegeverbote, Geh- und Radwege fehlen in den Daten."
     },
     {
       "id": "ingame-verification",

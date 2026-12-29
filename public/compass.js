@@ -28,14 +28,16 @@ const Compass=(()=>{
   const opts=(arr,v)=>arr.map((n,i)=>`<option value="${i}" ${v===i?"selected":""}>${n}</option>`).join("");
   function field(o){
     if(o.eigen)return "";
-    const [car,,,gap,road,x,y]=o.access||[],note=hint(o);
+    const [car,walk,cycle,gap,road,x,y]=o.access||[],note=hint(o);
+    const reach=v=>[T("kein Straßenpunkt","no road point"),T("Straßenpunkt, Hin- und Rückweg nicht verbunden","road point, round trip not connected"),T("hin und zurück verbunden","round trip connected")][v];
     const dir=gap>0?T(["N","NO","O","SO","S","SW","W","NW"],["N","NE","E","SE","S","SW","W","NW"])[Math.round(LeonidaXY.bearing([x,y],o.p)/45)%8]:"";
     return `<section class="road-card compass" data-noi18n>
       <b>${T("Vor Ort prüfen","Field check")}</b>
       ${o.shift>=100?`<small>${T("Community-Punkt verschoben um ca.","Community pin moved by about")} ${o.shift} m · ${T("vorher","previously")} ${o.previous.join(", ")}</small>`:""}
       ${!o.p?`<small>${T("Keine eigene Position belegt.","No coordinate on record.")}</small>`:car?`<ol><li>${esc(road)||T("Straßenpunkt","Road point")} · ${x}, ${y}</li><li>${gap} m ${dir} · ${T("Luftlinie ab Straße, Zugang vor Ort prüfen","straight from road, check access on site")}</li>${note?"<li>"+note+"</li>":""}</ol>
        ${car===1?`<small>${T("Hin- und Rückfahrt ab Jasons Haus nicht gesichert.","Round trip from Jason’s house unconfirmed.")}</small>`:""}`:
-       `<p>${T("Kein geeigneter Straßenpunkt im 180-m-Radius.","No suitable road access within 180 m.")} ${note}</p>`}
+       `<p>${T("Kein geeigneter Straßenpunkt im 180-m-Radius.","No suitable road access within 180 m.")} ${note} ${T("Im Routenplaner Boot oder Helikopter versuchen.","Try boat or helicopter in the route planner.")}</p>`}
+      ${o.access?`<details class="fold reach"><summary>${T("Erreichbarkeit im Modell ab Jasons Haus","Model reach from Jason’s house")}</summary><ul><li>${T("Auto","Car")}: ${reach(car)}</li><li>${T("Zu Fuß","On foot")}: ${reach(walk)}</li><li>${T("Fahrrad","Bicycle")}: ${reach(cycle)}</li></ul><small>${T("Gerechnet auf Straßendaten, nicht im Spiel geprüft. Geh- und Radwege fehlen.","Calculated on road data, not checked in game. Footpaths and bike paths are missing.")}</small></details>`:""}
       <label>${T("Deine Ingame-Prüfung","Your in-game review")}<select class="feld" id="field-check">${opts(labels(),P().checks?.[o.id]||0)}</select></label>
       <small>${T("Getrennt vom Sammelhaken. Korrekturen und Spielversion unten in der Ortsnotiz festhalten.","Independent of completion. Record corrections and build number in the note below.")}</small></section>`;
   }

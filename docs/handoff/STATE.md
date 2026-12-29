@@ -131,6 +131,14 @@ Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen
 - Annahme, nicht belegt: Die Reihenfolge innerhalb eines Kapitels folgt der Quellenliste; parallele Missionsstränge sind dort nicht abgebildet. Deshalb zieht ein einzelner Haken nur frühere Kapitel nach, „Bis hierher erledigt“ ist eine bewusste Wahl des Spielers.
 - Offen: „verschiedene Möglichkeiten“ einer Mission (Entscheidungen, Enden) stehen weiter nur als Tricktext in `LH.MISSION_TIPPS`. Ein eigenes Feld dafür braucht belegte Daten je Mission.
 
+## Nachtrag 29.12.2026 · `routing-ui`: Router-Kandidat eingebaut
+
+- Umgesetzt: Schritte 1–4 und 6 aus [routing-ui-2026-12-29](../../research/routing-ui-2026-12-29/README.md). `public/road-worker.js` enthält den Kandidaten, `public/navigation.js` den Schalter „Andere Zufahrt am Ziel suchen“ (Fuß/Rad, zwei Stopps, Standard aus), `public/compass.js` die Erreichbarkeit je Profil im Ortsblatt. Keine Änderung an Straßendaten, Orten oder Kacheln.
+- Geprüft: Routing-Audit byteidentisch zum 27.12.; Unit-Tests; `npm run check` mit Chromium auf PC, iPad und iPhone in DE und EN, darunter Netzausfall vor und nach dem ersten Laden.
+- Nicht geprüft: WebKit (Download in der Cloud-Umgebung gesperrt), echtes iPad/iPhone, Ingame.
+- Offen: Schritt 5 (Abnahme am Gerät), danach Schritt 7 (Gewässerwahl Boot). Neuladen der Seite ohne Netz bräuchte einen Service Worker und ist nicht Teil dieser Änderung.
+- Bei jeder Änderung an `road-worker.js` die Kennung `?v=` in `navigation.js` erhöhen; der Build versieht nur Dateien aus `index.html` mit Hashes.
+
 ## Nachtrag 29.12.2026 (7) · Widersprüche in der Wirtschaft
 
 - Neun Widersprüche und der Zweifel zu Southside Storage entschieden, mit Gegenprüfung durch einen getrennten Prüfer: [research/economy-resolution-2026-12-29](../../research/economy-resolution-2026-12-29/README.md).
