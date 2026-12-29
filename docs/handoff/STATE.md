@@ -43,5 +43,25 @@ Quellen: PR #22, [Kompass](../COMPASS.md), [Developer Kit](../DEVELOPER_KIT.md),
 - Umgebung dieses Laufs: Chromium vorhanden (`/opt/pw-browsers/chromium-1243`, per `CHROMIUM_PATH`), WebKit 26.5 nach Freigabe von `cdn.playwright.dev` per `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers npx playwright install webkit` installiert; beide Browser am PR-Stand bestanden. Die Live-Seite ist aus der Shell nicht erreichbar; Veröffentlichung über `build.json` im Zweig `gh-pages` prüfen.
 - `source-audit` ist `done`. Nächste Aufgabe: `card-register` (Pilot Los Santos Panic liegt als Kandidat vor). Main- und Pages-SHA nach dem Merge neu von GitHub lesen.
 
+## Nachtrag 29.12.2026 (2) · Lauf mit fünf parallelen Helfern
+
+Basis main `88df8a9`. Fünf Helfer liefen tatsächlich parallel (Karten A, Karten B, Körbe und Stunts, Waffen und Wirtschaft, Werkzeuge); jeder schrieb nur in eigene Ordner, der Orchestrator hat integriert. Keine Änderung an `public/`, kein Import, keine Position gesetzt, keine Ingame-Prüfung.
+
+| Aufgabe | Status | Ergebnis | Wichtigste offene Punkte |
+|---|---|---|---|
+| card-register | review | 480/480 Identitäten in 18 Sets, 105 Alt-IDs, 15-Set-Rechnung 372 | Unabhängigkeit nicht belegt; Ratface 36× Grad C; Farbe↔Platz bei Corkers/Pounders abgeleitet; Farb-Slugs vereinheitlichen |
+| basketball-register | review | 100/100, 82 auf ≥2 gelesenen Seiten eindeutig | 55 PowerPyx-Nummern offen; 31 Körbe in Mehrkorb-Anlagen nicht einzeln beschrieben |
+| stunt-register | review | 130/130 Namen in vier Listen | Ortsdetails bei 106 Sprüngen nur von einer schwachen Seite |
+| weapon-register | review | 66/66 Grundwaffen, 130/130 Varianten | Bestand führt nur 3 Grundwaffen; 8 Varianten fehlen; Schreibweisen im Spielmenü prüfen |
+| map-quality | todo (vorbereitet) | Positions-Audit, 41 ohne Position bestätigt | etwa ein Dutzend davon hat keinen sinnvollen Einzelort; kein Feld für Start/Ziel/Zugang |
+| economy-catalog | todo (vorbereitet) | 31 Claims, 9 Widersprüche zum Bestand | kein Guide nennt einen Patchstand |
+| developer-catalog | todo (vorbereitet) | Überführungsplan, Register-Übersicht | Catalog v2 nötig – Architekturentscheidung |
+| routing-ui | todo (vorbereitet) | Kandidat erneut geprüft, Plan in sieben Schritten | nicht integriert, kein Browserlauf |
+| ingame-verification | todo (vorbereitet) | Protokoll, Schema, Werkzeug, Anleitung | keine echte Spielprüfung vorhanden |
+
+Stichprobe des Orchestrators: Backyard Wrestling 12/12 Namen gegen PowerPyx (gespeicherte Kopie vom 28.12.) deckungsgleich; alle 480 Karten-IDs eindeutig, alle 105 Alt-IDs im Bestand vorhanden, keine doppelt vergeben. Das ersetzt keine unabhängige Abnahme: Gate `research-evidence` steht bei allen vier Registern auf `not-run`.
+
+Nächste Schritte in dieser Reihenfolge: (1) Zweitprüfung der vier Register durch einen Prüfer, der die Erstellung nicht gesehen hat; (2) Farb-Slugs festlegen; (3) Alt-ID-Zuordnung und Schreibfehler im Bestand als kleine v0.3-Batches; (4) Grundwaffen als Listeneinträge ohne Karte; (5) Widersprüche Wirtschaft im Bestand klären. Abrufhinweis: Der Seitenabruf lieferte teils gespeicherte Kopien vom 25.–28.12.
+
 ## Wiederaufnahme
 Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen. Den hier genannten Release niemals als automatisch gleich dem neuesten Main interpretieren. Die Roadmap ist die aktive Aufgabenliste, der Statusbericht dokumentiert den geprüften Ausgangspunkt.

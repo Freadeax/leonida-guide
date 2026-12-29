@@ -1,0 +1,1416 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p2-2026-12-29-economy-catalog-prep",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Preparation only: single claims on story-mode money sources, each tied to its sources. Nothing imported, no positions, nothing taken from GTA Online. No source states a game version; 'unknown' means exactly that. No in-game check was run. Amounts are what the cited pages state, not confirmed values.",
+ "latest_official_patch": {
+  "version": "Title Update 930.087.001",
+  "date": "2026-12-08",
+  "src": "rs-930",
+  "note": "From the source audit of the same day; no economy value is named in Rockstar's notes as far as that audit records."
+ },
+ "model_proposal": {
+  "separate_kinds": [
+   "randy-mission",
+   "moses-mission",
+   "free-vehicle-sale",
+   "fence",
+   "pawn-shop",
+   "store-robbery",
+   "bank",
+   "stash",
+   "hunting",
+   "side-job"
+  ],
+  "fields": [
+   "amount_usd",
+   "condition (chapter/mission)",
+   "cooldown_or_limit",
+   "source_patch",
+   "platform",
+   "glitch_dependent",
+   "conflicts"
+  ],
+  "rule": {
+   "de": "Randys Wunschliste ist eine einmalige Missionskette und gehört nicht in dieselbe Liste wie wiederholbare Verkäufe an Moses und Pay 'n' Spray.",
+   "en": "Randy's wish list is a one-off mission chain and does not belong in the same list as repeatable sales to Moses and Pay 'n' Spray."
+  }
+ },
+ "sources": {
+  "rs-930": {
+   "name": "Rockstar Support: Title Update 930.087.001 notes",
+   "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+   "published_at": "2026-11-30",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "PS5, Xbox Series X|S",
+   "version": "930.087.001",
+   "kind": "official",
+   "read": "not-run",
+   "independent_of": [],
+   "evidence": "Not fetched in this run. Patch level taken from research/source-audit-2026-12-29 (read there on 2026-12-29)."
+  },
+  "gr-randy": {
+   "name": "GamesRadar+: Randy cars",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-randy-cars/",
+   "published_at": null,
+   "modified_at": "2026-12-18",
+   "accessed_at": "2026-12-29",
+   "platform": "PS5/Xbox Series X (page tags)",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Key cloner from Randy in Chapter 3; 16 special vehicles to deliver, the Granforma Zorrusso starts the job; names 15 list cars; no payouts, no limits."
+  },
+  "izo-cars": {
+   "name": "Izoate: How to sell stolen cars – trackers and buyers",
+   "url": "https://www.izoate.com/blog/how-to-sell-stolen-cars-in-gta-6-match-all-3-trackers-to-the-right-buyers/",
+   "published_at": "2026-11-19",
+   "modified_at": "2026-11-21",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Buyer table: Moses (no tracker, $1,000–3,000), Pay 'n' Spray (standard tracker, 3 stolen cars per in-game day, $2,500–4,000+), Randy (wish list of 18, $30,000–35,000); advanced trackers sellable at Pay 'n' Spray after '¡Dale Mamba!'. Written in launch week, before both title updates."
+  },
+  "ath-fences": {
+   "name": "AllThingsHow: Fences – every contact",
+   "url": "https://allthings.how/gta-6-fences/",
+   "published_at": null,
+   "modified_at": "2026-12-26",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown (PlayStation prompts)",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Nine buying contacts with in-game rating words per good; example sums for one jewelry and one narcotics stash; sales credited to BuckMe; no unlock chapters, no limits, no carcass or doubloon prices."
+  },
+  "ath-money": {
+   "name": "AllThingsHow: How to make money early",
+   "url": "https://allthings.how/gta-6-how-to-make-money-early/",
+   "published_at": null,
+   "modified_at": "2026-12-28",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Take ranges as printed on the in-game robbery cards; stick ups unlock in Chapter 2 after 'Girls' Trip'; 88 stick-up stores in three ranges; BuckMe limits; what is lost at the end of Chapter 1; story payouts."
+  },
+  "kg-fences": {
+   "name": "KeenGamer: How to fence stolen goods",
+   "url": "https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/",
+   "published_at": "2026-11-19",
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5/Xbox Series X (page tags)",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Seven fences with unlock mission and chapter; drop-box vs direct payment; Dye Pack Jammer from 'Credit Check' needed for marked bills; 7 payday loans, 14 small banks, 8 large vaults; jewelry stores $10,000–25,000; vault maximum $205,000."
+  },
+  "pp-100": {
+   "name": "PowerPyx: 100% Completion Checklist",
+   "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+   "published_at": "2026-11-18",
+   "modified_at": "2026-11-30",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Fencing thresholds: narcotics $100,000, jewelry $100,000, marked bills $250,000, vehicles $200,000; stick ups 50 of 91; smash 'n' grabs 34 of 35; bank jobs 22; payday loans 7; vaults 8."
+  },
+  "gtabase-100": {
+   "name": "GTABase: 100% Completion Guide",
+   "url": "https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "database-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Same thresholds; marked bills need the Dye Pack Jammer from Chapter 3; gang operations respawn slowly."
+  },
+  "pp-brets": {
+   "name": "PowerPyx: All Bret's Target Decks",
+   "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+   "published_at": "2026-11-27",
+   "modified_at": "2026-11-28",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "15 decks, Jason only, after Chapter 2 'Veteran Hunted'; approximate cash per deck from about $885 to $18,250, sum about $94,460; final reward Bret's Rebel."
+  },
+  "pp-randy-video": {
+   "name": "PowerPyx (YouTube): Randy's wish list",
+   "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+   "published_at": "2026-12-06",
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "video",
+   "read": "not-run",
+   "independent_of": [],
+   "evidence": "Not opened in this run; cited in docs/RESEARCH_BACKLOG.md (16 vehicles including the first Zorrusso). Video metadata only there."
+  },
+  "gmt-cars": {
+   "name": "GameTrek: How to sell stolen cars",
+   "url": "https://gmtreks.com/gta6/page/01M7W9C5P7X5QRC7CJTGW7CDNA",
+   "published_at": null,
+   "modified_at": "2026-11-20",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: Pay 'n' Spray takes untracked or standard-tracker cars, around $4,000 for good vehicles, 3-car daily limit."
+  },
+  "click-cars": {
+   "name": "The Click GG: How to sell stolen cars",
+   "url": "https://www.theclick.gg/?p=118813",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: three cars per day at Pay 'n' Spray; a separate short cooldown at Moses; Pay 'n' Spray selling opens in Chapter 3."
+  },
+  "meow-cars": {
+   "name": "NiaDB (meowdb.com): Owning cars",
+   "url": "https://meowdb.com/gta6/owning-cars",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "database",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: Pay 'n' Sprays buy at most three stolen cars a day; a high-end dealer buys the cars on his board; bonus cars cannot be sold."
+  },
+  "beebom-cars": {
+   "name": "Beebom: How to sell cars and bikes",
+   "url": "https://beebom.com/gta-6-sell-cars-bikes/",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: untracked cars to Moses and, from Chapter 3, any Pay 'n' Spray; advanced trackers to Randy's shop after completing all his missions."
+  },
+  "ts-cars": {
+   "name": "Timesaver: How to sell cars",
+   "url": "https://timesaver.gg/blog/gta-6-how-to-sell-cars",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: after the Mamba GT delivery any advanced-tracker car can be sold, including at Pay 'n' Spray (citing GTABase)."
+  },
+  "mf-fences": {
+   "name": "MetaForge: Fence locations",
+   "url": "https://metaforge.app/gta-6/gta-6-fence-locations-where-to-sell-stolen-goods",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: seven fences; Brian and Donnie do not stay after the story, the other five do; drop-box vs cash-in-hand."
+  },
+  "rb-fences": {
+   "name": "Red Bull: Fence locations guide",
+   "url": "https://www.redbull.com/in-en/gta-6-fence-locations-guide",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: Donnie leaves the game before Brian, just before 'Swamped'; rating words per fence."
+  },
+  "kg-cuts": {
+   "name": "KeenGamer: Raise Tyrone's and Yasmani's cuts",
+   "url": "https://www.keengamer.com/articles/guides/how-to-raise-tyrone-and-yasmanis-cuts-in-gta-6/",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: Tyrone pays more for narcotics after Kitty Litter is shut down; Yasmani pays more after his full robbery chain."
+  },
+  "xp-cuts": {
+   "name": "xboxplay.games: Highest sell rates",
+   "url": "https://xboxplay.games/gta-6/gta-6-how-to-unlock-highest-sell-rates-tyrone-yasmani-77861",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: rating can rise from 'High' to 'Highest', visible on the map icon."
+  },
+  "po-hunting": {
+   "name": "Player.One: earn money without story missions",
+   "url": "https://www.player.one/gta-6-guide-how-earn-money-without-completing-story-missions-164546",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "news",
+   "read": "snippet",
+   "independent_of": [
+    "ath-fences"
+   ],
+   "evidence": "Snippet: hunting products can be sold through contacts; cites AllThingsHow; no amounts."
+  },
+  "audit-1229": {
+   "name": "Repo: research/source-audit-2026-12-29 (patch-audit.json)",
+   "url": "research/source-audit-2026-12-29/patch-audit.json",
+   "published_at": "2026-12-29",
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "own-audit",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Local file read: glitch status matrix after the 8 Dec update."
+  }
+ },
+ "metrics": {
+  "claims": 31,
+  "two_read_pages": 8,
+  "one_read_page": 21,
+  "snippet_only": 2,
+  "with_amount": 13,
+  "with_conflict": 18,
+  "glitch_dependent": 3,
+  "patch_known": 2,
+  "by_topic": {
+   "randy-mission": 4,
+   "free-vehicle-sale": 4,
+   "moses-mission": 1,
+   "fence": 8,
+   "pawn-shop": 1,
+   "store-robbery": 4,
+   "bank": 2,
+   "stash": 3,
+   "hunting": 2,
+   "side-job": 2
+  },
+  "inventory_contradictions": 9
+ },
+ "claims": [
+  {
+   "id": "eco.randy.unlock",
+   "topic": "randy-mission",
+   "claim": {
+    "de": "Randys Aufträge beginnen in Kapitel 3: Er gibt den Key Cloner aus, der Diebstahl eines Granforma Zorrusso eröffnet die Kette (Izoate/KeenGamer: „Clonin' Keys, Makin' GS“).",
+    "en": "Randy's jobs start in Chapter 3: he hands out the key cloner, and stealing a Granforma Zorrusso opens the chain (Izoate/KeenGamer: 'Clonin' Keys, Makin' GS')."
+   },
+   "amount_usd": null,
+   "condition": {
+    "de": "Kapitel 3",
+    "en": "Chapter 3"
+   },
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "gr-randy",
+    "izo-cars",
+    "kg-fences"
+   ],
+   "src_snippet": [],
+   "conflicts": [],
+   "evidence_level": "two-read-pages"
+  },
+  {
+   "id": "eco.randy.list-size",
+   "topic": "randy-mission",
+   "claim": {
+    "de": "Die Wunschliste umfasst 15 benannte Fahrzeuge; mit dem Zorrusso als Auftakt sind es 16 Lieferungen.",
+    "en": "The wish list has 15 named vehicles; with the opening Zorrusso that makes 16 deliveries."
+   },
+   "amount_usd": null,
+   "condition": {
+    "de": "Kapitel 3, nach dem Auftakt",
+    "en": "Chapter 3, after the opener"
+   },
+   "cooldown_or_limit": {
+    "de": "einmalige Liste",
+    "en": "one-off list"
+   },
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "gr-randy"
+   ],
+   "src_snippet": [],
+   "conflicts": [
+    {
+     "de": "Izoate (Startwoche, gelesen) nennt 18 Autos. Der App-Bestand nennt je nach Eintrag 16, 18, 16–18 und 16–22. Das PowerPyx-Video (16 inklusive Zorrusso) wurde in diesem Lauf nicht geöffnet.",
+     "en": "Izoate (launch week, read) says 18 cars. The app says 16, 18, 16–18 and 16–22 depending on the entry. The PowerPyx video (16 including the Zorrusso) was not opened in this run.",
+     "src": [
+      "izo-cars",
+      "pp-randy-video"
+     ]
+    }
+   ],
+   "evidence_level": "one-read-page",
+   "list_names": [
+    "Ascot Paragon",
+    "Benefactor Dubsta",
+    "Bravado Banshee",
+    "Bravado Gauntlet Hellfire",
+    "Buckingham Jubilee",
+    "Buckingham Windsor Drop",
+    "Gallivanter Baller ST-D",
+    "Grotti Itali RSX",
+    "Ocelot Jugular '96",
+    "Pegassi Infernus",
+    "Pegassi Tempesta",
+    "Pegassi Toros",
+    "Pegassi Vitello",
+    "Pfister Growler",
+    "Piccia Furia"
+   ],
+   "list_names_source": "gr-randy"
+  },
+  {
+   "id": "eco.randy.payout",
+   "topic": "randy-mission",
+   "claim": {
+    "de": "Für ein Wunschlisten-Auto zahlt Randy laut Izoate 30.000–35.000 $, mehr bei gutem Zustand.",
+    "en": "Per Izoate, Randy pays $30,000–35,000 per wish-list car, more in good condition."
+   },
+   "amount_usd": {
+    "min": 30000,
+    "max": 35000,
+    "unit": "per car"
+   },
+   "condition": {
+    "de": "Wunschlisten-Auto, guter Zustand",
+    "en": "wish-list car, good condition"
+   },
+   "cooldown_or_limit": null,
+   "source_patch": "unknown (vor beiden Title Updates geschrieben)",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "izo-cars"
+   ],
+   "src_snippet": [],
+   "conflicts": [
+    {
+     "de": "GamesRadar nennt keinen Betrag. Der App-Bestand führt zusätzlich eine Aufschlüsselung „Grundpreis plus Zustandsbonus“ (z. B. 21.225 $ + 10.000 $), die der Pauschale widerspricht. Heute nicht nachgeprüft.",
+     "en": "GamesRadar gives no amount. The app also carries a 'base price plus condition bonus' breakdown (e.g. $21,225 + $10,000) that contradicts the flat range. Not re-checked today.",
+     "src": [
+      "gr-randy"
+     ]
+    }
+   ],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.randy.mamba",
+   "topic": "randy-mission",
+   "claim": {
+    "de": "Nach etwa 5–7 Wunschlisten-Autos vergibt Randy „¡Dale Mamba!“; danach lassen sich Autos mit Advanced Tracker bei ihm und an jedem Pay 'n' Spray verkaufen und registrieren.",
+    "en": "After about 5–7 wish-list cars Randy assigns '¡Dale Mamba!'; afterwards advanced-tracker cars can be sold and registered with him and at every Pay 'n' Spray."
+   },
+   "amount_usd": null,
+   "condition": {
+    "de": "nach „¡Dale Mamba!“",
+    "en": "after '¡Dale Mamba!'"
+   },
+   "cooldown_or_limit": null,
+   "source_patch": "unknown (vor beiden Title Updates geschrieben)",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "izo-cars"
+   ],
+   "src_snippet": [
+    "ts-cars"
+   ],
+   "conflicts": [
+    {
+     "de": "Beebom (Suchtreffer) nennt als Bedingung „nach allen Randy-Missionen“.",
+     "en": "Beebom (snippet) gives 'after all of Randy's missions' as the condition.",
+     "src": [
+      "beebom-cars"
+     ]
+    }
+   ],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.free.moses",
+   "topic": "free-vehicle-sale",
+   "claim": {
+    "de": "Moses in Port Gellhorn kauft ab Kapitel 2 gestohlene Autos ohne Tracker für etwa 1.000–3.000 $; per Nachricht angefragte Modelle bringen einen Bonus.",
+    "en": "Moses in Port Gellhorn buys stolen cars without a tracker from Chapter 2 for about $1,000–3,000; models requested by text earn a bonus."
+   },
+   "amount_usd": {
+    "min": 1000,
+    "max": 3000,
+    "unit": "per car"
+   },
+   "condition": {
+    "de": "Kapitel 2, nach der Mission „Moses“; kein Tracker; nicht nahe seiner Werkstatt gestohlen",
+    "en": "Chapter 2, after the mission 'Moses'; no tracker; not stolen near his garage"
+   },
+   "cooldown_or_limit": {
+    "de": "kurze Wartezeit zwischen Verkäufen (nur Suchtreffer, Dauer nicht belegt)",
+    "en": "short cooldown between sales (snippet only, duration not evidenced)"
+   },
+   "source_patch": "unknown (vor beiden Title Updates geschrieben)",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "izo-cars",
+    "kg-fences"
+   ],
+   "src_snippet": [
+    "click-cars"
+   ],
+   "conflicts": [
+    {
+     "de": "AllThingsHow zeigt, dass Moses einzelne Modelle ablehnt („Not interested“, Albany '85 Emperor) und über BuckMe zahlt; der App-Bestand nennt Barzahlung und an einer Stelle 1.000–2.000 $.",
+     "en": "AllThingsHow shows Moses refusing individual models ('Not interested', Albany '85 Emperor) and paying via BuckMe; the app says cash and in one place $1,000–2,000.",
+     "src": [
+      "ath-money"
+     ]
+    }
+   ],
+   "evidence_level": "two-read-pages"
+  },
+  {
+   "id": "eco.free.moses-daily-driver",
+   "topic": "moses-mission",
+   "claim": {
+    "de": "Moses' Auftrag „Daily Driver“ (Kapitel 2) zahlt 1.235 $ plus 500 $ Bonus bei unbeschädigter Lieferung. Das ist ein Auftrag, kein freier Verkauf.",
+    "en": "Moses' job 'Daily Driver' (Chapter 2) pays $1,235 plus a $500 bonus for an undamaged delivery. This is a job, not a free sale."
+   },
+   "amount_usd": {
+    "min": 1235,
+    "max": 1735,
+    "unit": "one-off"
+   },
+   "condition": {
+    "de": "Kapitel 2",
+    "en": "Chapter 2"
+   },
+   "cooldown_or_limit": {
+    "de": "einmalig",
+    "en": "one-off"
+   },
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "ath-money"
+   ],
+   "src_snippet": [],
+   "conflicts": [],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.free.pns",
+   "topic": "free-vehicle-sale",
+   "claim": {
+    "de": "Pay 'n' Spray kauft ab Kapitel 3 gestohlene Autos mit Standard-Tracker für etwa 2.500–4.000 $ und mehr.",
+    "en": "From Chapter 3, Pay 'n' Spray buys stolen cars with a standard tracker for about $2,500–4,000 and up."
+   },
+   "amount_usd": {
+    "min": 2500,
+    "max": 4000,
+    "unit": "per car",
+    "open_ended": true
+   },
+   "condition": {
+    "de": "Kapitel 3; Standard-Tracker (laut Suchtreffern auch ohne Tracker)",
+    "en": "Chapter 3; standard tracker (per snippets also no tracker)"
+   },
+   "cooldown_or_limit": {
+    "de": "3 gestohlene Autos pro Spieltag",
+    "en": "3 stolen cars per in-game day"
+   },
+   "source_patch": "unknown (vor beiden Title Updates geschrieben)",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "izo-cars"
+   ],
+   "src_snippet": [
+    "gmt-cars",
+    "click-cars",
+    "meow-cars",
+    "beebom-cars"
+   ],
+   "conflicts": [],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.free.pns-limit",
+   "topic": "free-vehicle-sale",
+   "claim": {
+    "de": "Das Tageslimit von drei gestohlenen Autos am Pay 'n' Spray ist die am breitesten belegte Begrenzung im Fahrzeugverkauf.",
+    "en": "The daily cap of three stolen cars at Pay 'n' Spray is the most widely evidenced limit in vehicle selling."
+   },
+   "amount_usd": null,
+   "condition": null,
+   "cooldown_or_limit": {
+    "de": "3 pro Spieltag bzw. 24 Spielstunden",
+    "en": "3 per in-game day or 24 in-game hours"
+   },
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "izo-cars"
+   ],
+   "src_snippet": [
+    "gmt-cars",
+    "click-cars",
+    "meow-cars"
+   ],
+   "conflicts": [
+    {
+     "de": "Ob das Limit nach dem Update vom 08.12. unverändert gilt, nennt keine Quelle.",
+     "en": "No source says whether the cap is unchanged after the 8 Dec update.",
+     "src": []
+    }
+   ],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.free.payment-channel",
+   "topic": "free-vehicle-sale",
+   "claim": {
+    "de": "Verkaufserlöse (Fahrzeuge wie Hehlerware bei Tyrone) werden dem BuckMe-Konto gutgeschrieben, nicht dem Bargeld.",
+    "en": "Sale proceeds (vehicles, and goods at Tyrone's) are credited to the BuckMe account, not to pocket cash."
+   },
+   "amount_usd": null,
+   "condition": null,
+   "cooldown_or_limit": {
+    "de": "BuckMe Checking fasst zunächst 15.000 $, mit Silver Checking 100.000 $",
+    "en": "BuckMe Checking holds $15,000 at first, $100,000 with Silver Checking"
+   },
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "ath-money",
+    "ath-fences"
+   ],
+   "src_snippet": [],
+   "conflicts": [],
+   "evidence_level": "two-read-pages"
+  },
+  {
+   "id": "eco.fence.roster",
+   "topic": "fence",
+   "claim": {
+    "de": "Fünf Hehler kaufen Drogen, Schmuck und markierte Scheine (Brian, Donnie, Dunk, Tyrone, Yasmani); Moses und Randy kaufen nur Fahrzeuge.",
+    "en": "Five fences buy narcotics, jewelry and marked bills (Brian, Donnie, Dunk, Tyrone, Yasmani); Moses and Randy buy vehicles only."
+   },
+   "amount_usd": null,
+   "condition": {
+    "de": "Brian: Kap. 1 „Lab Fees“; Donnie: Kap. 1 „Clean Up After Donnie“; Dunk: Kap. 2 „Slam Dunk“; Tyrone: Kap. 3 „Here, Kitty Kitty“; Yasmani: Kap. 3 „Boobie Time“",
+    "en": "Brian: Ch. 1 'Lab Fees'; Donnie: Ch. 1 'Clean Up After Donnie'; Dunk: Ch. 2 'Slam Dunk'; Tyrone: Ch. 3 'Here, Kitty Kitty'; Yasmani: Ch. 3 'Boobie Time'"
+   },
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "kg-fences",
+    "ath-fences"
+   ],
+   "src_snippet": [
+    "mf-fences"
+   ],
+   "conflicts": [
+    {
+     "de": "AllThingsHow zählt neun kaufende Kontakte, weil Kenton (Schätze) und Bret (Kadaver) mitgezählt werden.",
+     "en": "AllThingsHow counts nine buying contacts because Kenton (treasure) and Bret (carcasses) are included.",
+     "src": [
+      "ath-fences"
+     ]
+    }
+   ],
+   "evidence_level": "two-read-pages"
+  },
+  {
+   "id": "eco.fence.ratings",
+   "topic": "fence",
+   "claim": {
+    "de": "Das Spiel zeigt je Hehler und Ware eine Stufe: Tyrone Drogen HOCH, Schmuck und Scheine MITTEL; Yasmani Schmuck und Scheine HOCH, Drogen MITTEL; Dunk Drogen und Schmuck NIEDRIG, Scheine SEHR NIEDRIG.",
+    "en": "The game shows a rating per fence and good: Tyrone narcotics HIGH, jewelry and bills MEDIUM; Yasmani jewelry and bills HIGH, narcotics MEDIUM; Dunk narcotics and jewelry LOW, bills VERY LOW."
+   },
+   "amount_usd": null,
+   "condition": null,
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "ath-fences"
+   ],
+   "src_snippet": [
+    "mf-fences",
+    "rb-fences"
+   ],
+   "conflicts": [],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.fence.example-spread",
+   "topic": "fence",
+   "claim": {
+    "de": "Beispiel: Dasselbe Schmuckpaket bringt 6.600 $ bei Yasmani, 4.710 $ bei Tyrone und 1.890 $ bei Dunk; ein Drogenpaket 7.200 $ bei Tyrone und 2.400 $ bei Dunk.",
+    "en": "Example: the same jewelry stash fetches $6,600 at Yasmani, $4,710 at Tyrone and $1,890 at Dunk; a narcotics stash $7,200 at Tyrone and $2,400 at Dunk."
+   },
+   "amount_usd": {
+    "examples": [
+     {
+      "good": "jewelry",
+      "yasmani": 6600,
+      "tyrone": 4710,
+      "dunk": 1890
+     },
+     {
+      "good": "narcotics",
+      "tyrone": 7200,
+      "dunk": 2400
+     }
+    ]
+   },
+   "condition": null,
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "ath-fences"
+   ],
+   "src_snippet": [],
+   "conflicts": [],
+   "evidence_level": "one-read-page",
+   "note": "Daraus ergeben sich rechnerisch rund 100 % / 71 % / 29 % bzw. 100 % / 33 %; das ist eine eigene Ableitung aus einem Beispiel, keine belegte feste Quote."
+  },
+  {
+   "id": "eco.fence.payment",
+   "topic": "fence",
+   "claim": {
+    "de": "Brian, Donnie und Dunk nehmen Ware über eine Ablage und zahlen später; Tyrone und Yasmani zahlen sofort.",
+    "en": "Brian, Donnie and Dunk take goods via a drop box and pay later; Tyrone and Yasmani pay on the spot."
+   },
+   "amount_usd": null,
+   "condition": null,
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "kg-fences"
+   ],
+   "src_snippet": [
+    "mf-fences"
+   ],
+   "conflicts": [],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.fence.disappear",
+   "topic": "fence",
+   "claim": {
+    "de": "Brian und Donnie stehen nach der Story nicht mehr zur Verfügung; Donnie fällt schon vor „Swamped“ weg.",
+    "en": "Brian and Donnie are no longer available after the story; Donnie already drops out before 'Swamped'."
+   },
+   "amount_usd": null,
+   "condition": null,
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [],
+   "src_snippet": [
+    "mf-fences",
+    "rb-fences"
+   ],
+   "conflicts": [],
+   "evidence_level": "snippet-only"
+  },
+  {
+   "id": "eco.fence.raise",
+   "topic": "fence",
+   "claim": {
+    "de": "Tyrone und Yasmani zahlen nach ihren Nebenaufgaben dauerhaft mehr (Stufe „Highest“).",
+    "en": "Tyrone and Yasmani pay permanently more after their side work (rating 'Highest')."
+   },
+   "amount_usd": null,
+   "condition": {
+    "de": "Tyrone: Kitty Litter stilllegen; Yasmani: komplette Überfallkette",
+    "en": "Tyrone: shut down Kitty Litter; Yasmani: full robbery chain"
+   },
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [],
+   "src_snippet": [
+    "kg-cuts",
+    "xp-cuts"
+   ],
+   "conflicts": [],
+   "evidence_level": "snippet-only"
+  },
+  {
+   "id": "eco.fence.marked-bills",
+   "topic": "fence",
+   "claim": {
+    "de": "Markierte Scheine nimmt ein Hehler erst an, wenn der Dye Pack Jammer vorhanden ist (Kapitel 3, „Credit Check“).",
+    "en": "A fence accepts marked bills only once you have the Dye Pack Jammer (Chapter 3, 'Credit Check')."
+   },
+   "amount_usd": null,
+   "condition": {
+    "de": "Kapitel 3, „Credit Check“",
+    "en": "Chapter 3, 'Credit Check'"
+   },
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "kg-fences",
+    "gtabase-100"
+   ],
+   "src_snippet": [],
+   "conflicts": [],
+   "evidence_level": "two-read-pages"
+  },
+  {
+   "id": "eco.fence.pawn",
+   "topic": "pawn-shop",
+   "claim": {
+    "de": "Pfandhäuser kaufen Dublonen und Meteoriten; Kenton Rees kauft Schätze vom Meeresgrund.",
+    "en": "Pawn shops buy doubloons and meteorites; Kenton Rees buys ocean-floor treasure."
+   },
+   "amount_usd": null,
+   "condition": null,
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "ath-fences"
+   ],
+   "src_snippet": [],
+   "conflicts": [
+    {
+     "de": "Kein Preis in den gelesenen Quellen. Die App nennt für Kenton 1.400–4.000 $ pro Wrack – heute nicht nachgeprüft.",
+     "en": "No price in the read sources. The app says $1,400–4,000 per wreck for Kenton – not re-checked today.",
+     "src": []
+    }
+   ],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.fence.100pct",
+   "topic": "fence",
+   "claim": {
+    "de": "Für 100 % müssen Drogen für 100.000 $, Schmuck für 100.000 $, markierte Scheine für 250.000 $ und Fahrzeuge für 200.000 $ verkauft werden.",
+    "en": "100% requires fencing $100,000 of narcotics, $100,000 of jewelry, $250,000 of marked bills and $200,000 of vehicles."
+   },
+   "amount_usd": {
+    "narcotics": 100000,
+    "jewelry": 100000,
+    "marked_bills": 250000,
+    "vehicles": 200000
+   },
+   "condition": null,
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "pp-100",
+    "gtabase-100"
+   ],
+   "src_snippet": [],
+   "conflicts": [],
+   "evidence_level": "two-read-pages"
+  },
+  {
+   "id": "eco.rob.stickups-unlock",
+   "topic": "store-robbery",
+   "claim": {
+    "de": "Ladenüberfälle (Stick Ups) öffnen in Kapitel 2 nach „Girls' Trip“.",
+    "en": "Stick ups open in Chapter 2 after 'Girls' Trip'."
+   },
+   "amount_usd": null,
+   "condition": {
+    "de": "Kapitel 2, nach „Girls' Trip“",
+    "en": "Chapter 2, after 'Girls' Trip'"
+   },
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "ath-money"
+   ],
+   "src_snippet": [],
+   "conflicts": [
+    {
+     "de": "Der App-Bestand führt Ladenüberfälle als Geldquelle in Kapitel 1.",
+     "en": "The app lists store robberies as a Chapter 1 money source.",
+     "src": []
+    }
+   ],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.rob.stickups-take",
+   "topic": "store-robbery",
+   "claim": {
+    "de": "Die Karten im Spiel nennen für Stick Ups drei Spannen: 100–1.000 $ (22 Läden), 500–2.000 $ (54 Läden) und 1.000–3.000 $ (12 Läden).",
+    "en": "The in-game cards give three ranges for stick ups: $100–1,000 (22 stores), $500–2,000 (54 stores) and $1,000–3,000 (12 stores)."
+   },
+   "amount_usd": {
+    "min": 100,
+    "max": 3000,
+    "unit": "per store"
+   },
+   "condition": null,
+   "cooldown_or_limit": {
+    "de": "Abklingzeit/Wiederkehr in keiner gelesenen Quelle genannt",
+    "en": "cooldown/respawn not given in any read source"
+   },
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "ath-money"
+   ],
+   "src_snippet": [],
+   "conflicts": [
+    {
+     "de": "AllThingsHow listet 88 Läden, die 100-%-Liste zählt 91 (PowerPyx, GTABase). Die App nennt „ein paar hundert $“.",
+     "en": "AllThingsHow lists 88 stores, the 100% checklist counts 91 (PowerPyx, GTABase). The app says 'a few hundred dollars'.",
+     "src": [
+      "pp-100",
+      "gtabase-100"
+     ]
+    }
+   ],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.rob.stickups-reset-glitch",
+   "topic": "store-robbery",
+   "claim": {
+    "de": "Das Zurücksetzen von Ladenüberfällen („ab Marbles“) ist im Bestand als Glitch geführt; der Status nach dem 08.12. ist laut Quellenprüfung unbekannt.",
+    "en": "Resetting store robberies ('from Marbles') is carried in the app as a glitch; per the source audit its status after 8 Dec is unknown."
+   },
+   "amount_usd": null,
+   "condition": null,
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": true,
+   "src_read": [
+    "audit-1229"
+   ],
+   "src_snippet": [],
+   "conflicts": [],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.rob.smash",
+   "topic": "store-robbery",
+   "claim": {
+    "de": "Smash 'n' Grabs (Pfandhäuser, Juweliere) nennen je Laden Spannen von 1.000–10.000 $ bis 14.000–25.000 $.",
+    "en": "Smash 'n' grabs (pawn shops, jewelers) show per-store ranges from $1,000–10,000 up to $14,000–25,000."
+   },
+   "amount_usd": {
+    "min": 1000,
+    "max": 25000,
+    "unit": "per store"
+   },
+   "condition": {
+    "de": "Schmuck muss beim Hehler verkauft werden",
+    "en": "jewelry has to be fenced"
+   },
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "ath-money",
+    "kg-fences"
+   ],
+   "src_snippet": [],
+   "conflicts": [
+    {
+     "de": "KeenGamer und die App nennen pauschal 10.000–25.000 $ pro Juwelier; laut den Karten gilt das nur für die oberen Stufen.",
+     "en": "KeenGamer and the app give a flat $10,000–25,000 per jeweler; per the cards that holds only for the upper tiers.",
+     "src": [
+      "kg-fences"
+     ]
+    }
+   ],
+   "evidence_level": "two-read-pages"
+  },
+  {
+   "id": "eco.rob.banks",
+   "topic": "bank",
+   "claim": {
+    "de": "Mit „Credit Check“ (Kapitel 3) öffnen 7 Payday Loans und 14 kleine Banken; die 8 großen Tresore öffnen mit der optionalen Mission „That's Where The Money Is“ (Kapitel 4), Höchstbeute 205.000 $.",
+    "en": "'Credit Check' (Chapter 3) opens 7 payday loans and 14 small banks; the 8 large vaults open with the optional mission 'That's Where The Money Is' (Chapter 4), maximum take $205,000."
+   },
+   "amount_usd": {
+    "max": 205000,
+    "unit": "per vault"
+   },
+   "condition": {
+    "de": "Kapitel 3 bzw. 4",
+    "en": "Chapter 3 and 4"
+   },
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "kg-fences"
+   ],
+   "src_snippet": [],
+   "conflicts": [
+    {
+     "de": "14 kleine Banken + 8 Tresore = 22 Bank-Jobs passt zur 100-%-Liste (22 Bank-Jobs, 8 Tresore) nur, wenn die Tresore Teil der 22 sind. Nicht geklärt.",
+     "en": "14 small banks + 8 vaults = 22 bank jobs matches the checklist (22 bank jobs, 8 vaults) only if the vaults are part of the 22. Unresolved.",
+     "src": [
+      "pp-100"
+     ]
+    }
+   ],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.rob.illegal-ops",
+   "topic": "stash",
+   "claim": {
+    "de": "Illegal Operations zeigen eine Beutespanne, die mit dem Story-Fortschritt steigt, z. B. Sunrise RV Park 4.800–6.700 $ nach „Slam Dunk“, später 23.800–37.400 $.",
+    "en": "Illegal operations show a take range that rises with story progress, e.g. Sunrise RV Park $4,800–6,700 after 'Slam Dunk', later $23,800–37,400."
+   },
+   "amount_usd": {
+    "examples": [
+     {
+      "place": "Sunrise RV Park",
+      "early": [
+       4800,
+       6700
+      ],
+      "later": [
+       23800,
+       37400
+      ]
+     },
+     {
+      "place": "Fishing Shacks",
+      "early": [
+       1300,
+       1400
+      ],
+      "mid": [
+       2200,
+       2400
+      ],
+      "later": [
+       4000,
+       12000
+      ]
+     },
+     {
+      "place": "Exotic Animals Front",
+      "range": [
+       300,
+       400
+      ]
+     }
+    ]
+   },
+   "condition": null,
+   "cooldown_or_limit": {
+    "de": "Wiederkehr langsam (GTABase), Dauer nicht genannt",
+    "en": "slow respawn (GTABase), duration not given"
+   },
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "ath-money",
+    "gtabase-100"
+   ],
+   "src_snippet": [],
+   "conflicts": [
+    {
+     "de": "Die App nennt für Exotic Animals Front ca. 2.300 $ und für Verstecke pauschal 1.000–2.000 $+. Die Kartenspanne 300–400 $ widerspricht dem ersten Wert oder meint einen früheren Story-Stand.",
+     "en": "The app says about $2,300 for Exotic Animals Front and a flat $1,000–2,000+ per stash. The card range of $300–400 contradicts the first value or refers to an earlier story stage.",
+     "src": []
+    }
+   ],
+   "evidence_level": "two-read-pages"
+  },
+  {
+   "id": "eco.stash.bag-dupe",
+   "topic": "stash",
+   "claim": {
+    "de": "Das Vervielfachen der Beutetasche (fallen lassen/aufheben) ist laut Quellenprüfung seit dem 08.12. wirkungslos (inoffiziell); neuere Methoden sind nur über Suchtreffer belegt.",
+    "en": "Per the source audit, duplicating the stash bag (drop/pick up) has had no effect since 8 Dec (unofficial); newer methods are evidenced by snippets only."
+   },
+   "amount_usd": null,
+   "condition": null,
+   "cooldown_or_limit": null,
+   "source_patch": "930.087.001 (08.12.2026), inoffiziell",
+   "platform": "unknown",
+   "glitch_dependent": true,
+   "src_read": [
+    "audit-1229"
+   ],
+   "src_snippet": [],
+   "conflicts": [],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.stash.red-barn",
+   "topic": "stash",
+   "claim": {
+    "de": "Die Speichern-und-Laden-Schleife an der Roten Scheune gilt laut Quellenprüfung seit dem 30.11. als beendet (eine Quellenkette). Die einmalige Beute dort ist davon unabhängig.",
+    "en": "Per the source audit, the save/load loop at the red barn is considered ended since 30 Nov (one source chain). The one-off loot there is independent of it."
+   },
+   "amount_usd": null,
+   "condition": null,
+   "cooldown_or_limit": null,
+   "source_patch": "930.087.001 (30.11.2026), inoffiziell",
+   "platform": "unknown",
+   "glitch_dependent": true,
+   "src_read": [
+    "audit-1229"
+   ],
+   "src_snippet": [],
+   "conflicts": [
+    {
+     "de": "In der App steht der Glitch weiter auf „unklar“; die einmalige Beute (ca. 13.000 $) wurde heute nicht nachgeprüft.",
+     "en": "The app still shows the glitch as 'unclear'; the one-off loot (about $13,000) was not re-checked today.",
+     "src": []
+    }
+   ],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.hunt.bret-decks",
+   "topic": "hunting",
+   "claim": {
+    "de": "Brets 15 Jagdaufträge zahlen je Deck zwischen rund 885 $ und 18.250 $, zusammen etwa 94.460 $. Nur als Jason.",
+    "en": "Bret's 15 hunting jobs pay between about $885 and $18,250 per deck, about $94,460 in total. Jason only."
+   },
+   "amount_usd": {
+    "min": 885,
+    "max": 18250,
+    "total": 94460,
+    "unit": "per deck",
+    "approximate": true
+   },
+   "condition": {
+    "de": "Kapitel 2, nach „Veteran Hunted“; nur Jason",
+    "en": "Chapter 2, after 'Veteran Hunted'; Jason only"
+   },
+   "cooldown_or_limit": {
+    "de": "jedes Deck einmalig",
+    "en": "each deck one-off"
+   },
+   "source_patch": "unknown (Seite vom 28.11.)",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "pp-brets"
+   ],
+   "src_snippet": [],
+   "conflicts": [
+    {
+     "de": "PowerPyx kennzeichnet die Beträge als ungefähr; der Erlös hängt vom Zustand der Tiere ab.",
+     "en": "PowerPyx marks the amounts as approximate; the payout depends on carcass condition.",
+     "src": []
+    }
+   ],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.hunt.free-sale",
+   "topic": "hunting",
+   "claim": {
+    "de": "Bret Vogel kauft Tierkadaver an seinem Laden am Mount Kalaga. Preise für freie Verkäufe außerhalb der Decks nennt keine gelesene Quelle.",
+    "en": "Bret Vogel buys animal carcasses at his shop at Mount Kalaga. No read source gives prices for free sales outside the decks."
+   },
+   "amount_usd": null,
+   "condition": null,
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "ath-fences"
+   ],
+   "src_snippet": [
+    "po-hunting"
+   ],
+   "conflicts": [
+    {
+     "de": "Ob Bret Tiere außerhalb des aktiven Decks überhaupt bezahlt, ist offen; die App formuliert „für die Tiere seines aktiven Jagdauftrags“.",
+     "en": "Whether Bret pays at all for animals outside the active deck is open; the app says 'for the animals of his active job'.",
+     "src": []
+    }
+   ],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.job.story-payouts",
+   "topic": "side-job",
+   "claim": {
+    "de": "Belegte Einzelzahlungen: Brians Story-Auftrag 1.200 $ (Kap. 1), „Slam Dunk“ 1.700 $, „Rob Vicki's Boss“ 10.000 $ per BuckMe am Folgetag (Kap. 2), „The Cartel Heist“ 100.000 $ per BuckMe.",
+    "en": "Evidenced single payouts: Brian's story job $1,200 (Ch. 1), 'Slam Dunk' $1,700, 'Rob Vicki's Boss' $10,000 via BuckMe the next day (Ch. 2), 'The Cartel Heist' $100,000 via BuckMe."
+   },
+   "amount_usd": {
+    "items": [
+     {
+      "name": "Brian's story job",
+      "usd": 1200
+     },
+     {
+      "name": "Slam Dunk",
+      "usd": 1700
+     },
+     {
+      "name": "Rob Vicki's Boss",
+      "usd": 10000
+     },
+     {
+      "name": "The Cartel Heist",
+      "usd": 100000
+     }
+    ]
+   },
+   "condition": null,
+   "cooldown_or_limit": {
+    "de": "jeweils einmalig",
+    "en": "each one-off"
+   },
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "ath-money"
+   ],
+   "src_snippet": [],
+   "conflicts": [
+    {
+     "de": "Die App nennt „am Ende von Kapitel 3 automatisch 120.000 $“ (eine Quelle). Ob das dieselbe Zahlung wie die 100.000 $ des Cartel Heist ist, ist offen.",
+     "en": "The app says 'an automatic $120,000 at the end of Chapter 3' (one source). Whether that is the same payment as the Cartel Heist's $100,000 is open.",
+     "src": []
+    }
+   ],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.job.lost-drugs",
+   "topic": "side-job",
+   "claim": {
+    "de": "„Find the Lost Drugs“ (Kapitel 1): jedes Paket ist 400 $ an Drogen wert, ausgezahlt erst beim Verkauf der Tasche.",
+    "en": "'Find the Lost Drugs' (Chapter 1): each package is worth $400 of narcotics, paid only when the bag is sold."
+   },
+   "amount_usd": {
+    "usd": 400,
+    "unit": "per package"
+   },
+   "condition": {
+    "de": "Kapitel 1",
+    "en": "Chapter 1"
+   },
+   "cooldown_or_limit": null,
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "ath-money"
+   ],
+   "src_snippet": [],
+   "conflicts": [
+    {
+     "de": "Die App rechnet 8 Pakete = ca. 3.400 $ bei Donnie; 8 × 400 $ wären 3.200 $.",
+     "en": "The app reckons 8 packages = about $3,400 at Donnie; 8 × $400 would be $3,200.",
+     "src": []
+    }
+   ],
+   "evidence_level": "one-read-page"
+  },
+  {
+   "id": "eco.bank.chapter1-loss",
+   "topic": "bank",
+   "claim": {
+    "de": "Am Ende von Kapitel 1 gehen Bargeld, das Versteck in Jasons Haus und das BuckMe-Girokonto verloren; nur Family Savings bleibt (Einzahlung nicht rückholbar, verzinst).",
+    "en": "At the end of Chapter 1, pocket cash, the stash in Jason's house and the BuckMe checking balance are lost; only Family Savings stays (deposits cannot be withdrawn, earns interest)."
+   },
+   "amount_usd": null,
+   "condition": {
+    "de": "Ende Kapitel 1",
+    "en": "end of Chapter 1"
+   },
+   "cooldown_or_limit": {
+    "de": "Bargeld je Figur höchstens 20.000 $; Tod/Festnahme kostet das Bargeld plus 25 $ Gebühr",
+    "en": "pocket cash capped at $20,000 per character; being wasted/busted costs pocket cash plus a $25 fee"
+   },
+   "source_patch": "unknown",
+   "platform": "unknown",
+   "glitch_dependent": false,
+   "src_read": [
+    "ath-money"
+   ],
+   "src_snippet": [],
+   "conflicts": [
+    {
+     "de": "Die App-Regel „Dielen-Versteck ist bei Tod sicher“ bleibt richtig, sollte aber ergänzen, dass auch dieses Versteck am Kapitelende verfällt.",
+     "en": "The app rule 'floorboard stash is safe on death' stays correct but should add that this stash is also lost at the chapter end.",
+     "src": []
+    }
+   ],
+   "evidence_level": "one-read-page"
+  }
+ ],
+ "app_inventory": {
+  "source": "public/data.js + public/community.js + public/nachtrag.js (+ dezember.js), loaded in page order (DE)",
+  "lists": {
+   "AUTOS": 39,
+   "LAGER": 23,
+   "GELD": 12,
+   "GELD_REGELN": 7,
+   "GELD_KAPITEL": 6,
+   "JAGD_INFO": 44,
+   "TIERE": 29,
+   "GLITCHES": 23,
+   "TIPPS": 305
+  },
+  "tipps_by_theme": {
+   "Geld": 68,
+   "Autos": 17,
+   "Jagd": 1
+  },
+  "autos_rough_mapping": {
+   "mentions_randy_or_wishlist": 16,
+   "mentions_moses": 9,
+   "mentions_pay_n_spray": 7,
+   "note": "Overlapping text matches, not a partition of the 39 entries."
+  },
+  "lager_rough_mapping": {
+   "garages": 18,
+   "safehouses": 6,
+   "note": "The app's 'Lager' list is about safehouses, garages and tools; it holds no stash/loot economics. Overlapping text matches."
+  },
+  "places": {
+   "geld": 36,
+   "raub": 64,
+   "gang": 40,
+   "randy_wishlist_records": 1
+  },
+  "contradictions": [
+   {
+    "id": "inv.randy-count",
+    "de": "Randy-Listengröße steht im Bestand vierfach verschieden: 18 (Geldliste), „16, laut manchen bis 22“ (Autos), 16–18 (Autos), 16–22 (Autos). GamesRadar (18.12.) nennt 15 Listenautos plus den Zorrusso.",
+    "en": "The app gives Randy's list size four different ways: 18 (money list), '16, some say up to 22' (cars), 16–18 (cars), 16–22 (cars). GamesRadar (18 Dec) names 15 list cars plus the Zorrusso."
+   },
+   {
+    "id": "inv.randy-payout",
+    "de": "„30.000 $+ pro Auto“ (Geldliste, Autos) gegen „Grundpreis plus Zustandsbonus“ (Autos, z. B. 21.225 $ + 10.000 $) im selben Bestand; daraus abgeleitete Gesamtsumme 540.000–630.000 $ ist nicht belastbar.",
+    "en": "'$30,000+ per car' (money list, cars) vs 'base price plus condition bonus' (cars, e.g. $21,225 + $10,000) in the same data; the derived total of $540,000–630,000 is not reliable."
+   },
+   {
+    "id": "inv.randy-vs-free",
+    "de": "Randy-Mission und freie Verkäufe stehen in derselben Liste „Autos“ ohne Trennmerkmal; der Geschäftsrechner (business.js) bietet Randy, Moses und Pay 'n' Spray als gleichartige Kanäle an.",
+    "en": "Randy's mission and free sales sit in the same 'cars' list with no distinguishing field; the business calculator (business.js) offers Randy, Moses and Pay 'n' Spray as like channels."
+   },
+   {
+    "id": "inv.moses-range",
+    "de": "Moses: 1.000–2.000 $ (Geldliste, Kapitelplan) gegen 1.000–3.000 $ (Autos; so auch Izoate).",
+    "en": "Moses: $1,000–2,000 (money list, chapter plan) vs $1,000–3,000 (cars; also Izoate)."
+   },
+   {
+    "id": "inv.stickups-chapter",
+    "de": "Ladenüberfälle stehen als Geldquelle in Kapitel 1 mit „ein paar hundert $“; AllThingsHow: ab Kapitel 2 nach „Girls' Trip“, Kartenspannen 100–3.000 $.",
+    "en": "Store robberies are listed as a Chapter 1 money source at 'a few hundred dollars'; AllThingsHow: from Chapter 2 after 'Girls' Trip', card ranges $100–3,000."
+   },
+   {
+    "id": "inv.jewelers",
+    "de": "Juweliere pauschal 10.000–25.000 $ pro Laden; laut Kartenspannen beginnen Smash 'n' Grabs bei 1.000–10.000 $.",
+    "en": "Jewelers flat $10,000–25,000 per store; per the card ranges smash 'n' grabs start at $1,000–10,000."
+   },
+   {
+    "id": "inv.exotic-animals",
+    "de": "Exotic Animals Front ca. 2.300 $ (Kapitelplan) gegen Kartenspanne 300–400 $.",
+    "en": "Exotic Animals Front about $2,300 (chapter plan) vs card range $300–400."
+   },
+   {
+    "id": "inv.story-payment",
+    "de": "„Ende Kapitel 3 automatisch 120.000 $“ gegen „The Cartel Heist zahlt 100.000 $“.",
+    "en": "'Automatic $120,000 at the end of Chapter 3' vs 'The Cartel Heist pays $100,000'."
+   },
+   {
+    "id": "inv.glitch-status",
+    "de": "Geldglitches „Rote Scheune“ (zwei Einträge) und „Beutetasche · Übergabe und Deckung“ stehen auf „unklar“; die Quellenprüfung vom 29.12. führt die Scheunen-Schleife als inoffiziell beendet. Kein Ertragswert der Geldlisten sollte auf diesen Glitches beruhen.",
+    "en": "Money glitches 'red barn' (two entries) and 'stash bag · handover and cover' are 'unclear'; the 29 Dec source audit lists the barn loop as unofficially ended. No yield in the money lists should rest on these glitches."
+   }
+  ]
+ }
+}

@@ -1,0 +1,1212 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-vice-city-club-de-futbol",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "grade_rule": "B = at least two read pages that are not evidently dependent on each other name the same identity (name and variant); C = identity named by read pages that form one evident source chain, or variant unresolved; D = no read page. Independence is not proven for any grade.",
+ "notice": "Identity register candidate; no positions; no publication or map import. Variant \"single\" is an editorial placeholder for cards with one album slot. Locators are own short descriptions of facts stated by the cited source.",
+ "set": {
+  "id": "story.cardset.vice-city-club-de-futbol",
+  "name": "Vice City Club de Fútbol",
+  "target_expected": 30,
+  "target_source": "pp-vcf"
+ },
+ "unlock_notes": [
+  {
+   "de": "PowerPyx-Übersicht (allgemein, nicht kartenbezogen): Verschlossene Türen und Garagen setzen Kapitel 3 „Yasmani's Jewelry Jobs“ voraus; gelbe Container öffnen sich nach Kapitel 3 „Meet the Heders“.",
+   "en": "PowerPyx overview (general, not per card): locked doors and garages require Chapter 3 'Yasmani's Jewelry Jobs'; yellow shipping containers open after Chapter 3 'Meet the Heders'.",
+   "source_url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
+  },
+  {
+   "de": "Platz 8 (Anne Florence, Teal): laut PowerPyx nur als Lucia zugänglich. Platz 28 (Badge, Gold): laut PowerPyx erst nach dem Easter Egg „Lake Tallaloko Locked Cabin“.",
+   "en": "Slot 8 (Anne Florence, teal): Lucia only per PowerPyx. Slot 28 (Badge, gold): only after the \"Lake Tallaloko Locked Cabin\" Easter egg per PowerPyx.",
+   "source_url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/"
+  }
+ ],
+ "sources": {
+  "pp-vcf": {
+   "name": "PowerPyx: Vice City Club de Fútbol Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+   "published_at": "2026-12-01",
+   "modified_at": "2026-12-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "30 entries with album number, name, colour, county and area; single-slot players labelled \"White\"; album 5 (Oskar Wolff) also labelled \"White\"; five Badge cards (26–30)."
+  },
+  "noob-vcf": {
+   "name": "NoobFeed: All Vice City Club de Fútbol Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-vice-city-club-de-futbol-collectible-cards",
+   "published_at": "2026-11-29",
+   "modified_at": "2026-11-30",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "30 entries with name, colour and area, alphabetical; no album numbers; single cards \"Standard\"; writes \"Dusty Pink\"; method not stated."
+  },
+  "click-vcf": {
+   "name": "The Click GG: Vice City Club De Fútbol Card Locations – 30-Card Checklist",
+   "url": "https://www.theclick.gg/gta-6-vice-city-club-de-futbol-card-locations/",
+   "published_at": "2026-11-30",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "30 rows with name, colour and area; slots stated: Kasimu 3, Vasquez 13–15, Harris 16–18, Croydon 19–21, Correo 22–24, Prettyman 25, Badges 26–30 (bronze, silver, gold, teal, pink); two spots for Kasimu; method not stated.",
+   "read_via": "page fetch tool; the answer came from a stored copy retrieved 2026-12-26 and lists the rows in its own words; direct download hit a waiting page"
+  },
+  "vandal-vcf": {
+   "name": "Vandal: Todos los cromos de Vice City Club de Fútbol",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/vice-city-club-de-futbol",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: \"Oskar Wolff (turquesa)\" with image number 05, \"Oskar Wolff (rosa)\" 06, Ayokunumi Kasimu 03."
+  },
+  "ps-vcf": {
+   "name": "Push Square: card locations (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-vice-city-club-de-futbol-card-locations",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: work in progress, 1 card (Lupin Juarez, trailer east of the Rusty Anchor)."
+  },
+  "dex-vcf": {
+   "name": "Dexerto wiki: card pages",
+   "url": "https://www.dexerto.com/wikis/gta-6/collectible-cards/vice-city-club-de-futbol/",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "wiki",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: Renata Vasquez card 14 teal."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.vice-city-club-de-futbol.gerry-northgate.single",
+   "album_no": 1,
+   "name": "Gerry Northgate",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcf": "White",
+    "noob-vcf": "Standard",
+    "click-vcf": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Schreibtisch in der grünen Rettungsschwimmerstation",
+     "locator_en": "Desk in the green lifeguard station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.lupin-juarez.single",
+   "album_no": 2,
+   "name": "Lupin Juarez",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcf": "White",
+    "noob-vcf": "Standard",
+    "click-vcf": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-ab094db0"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "TV-Möbel in einem Wohnwagen",
+     "locator_en": "TV stand inside a mobile home",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.ayokunumi-kasimu.single",
+   "album_no": 3,
+   "name": "Ayokunumi Kasimu",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcf": "White",
+    "noob-vcf": "Standard",
+    "click-vcf": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-3-ayokunumi-kasimu-vice-city-club-"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Oberste Bank der Tribüne, neben einem Rucksack",
+     "locator_en": "Top bench of the bleachers, next to a rucksack",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Vice-Dale County · Decor District",
+     "locator_de": "Gelber SCOOP-Container westlich von Roval Jewelry",
+     "locator_en": "Yellow SCOOP container west of Roval Jewelry",
+     "requirement_de": "Container: siehe allgemeiner PowerPyx-Hinweis zu gelben Containern (Kapitel 3, „Meet the Heders“); nicht kartenbezogen belegt.",
+     "requirement_en": "Container: see the general PowerPyx note on yellow containers (Chapter 3, \"Meet the Heders\"); not stated for this card.",
+     "source_refs": [
+      {
+       "source": "click-vcf",
+       "locator": "Zeile „Ayokunumi Kasimu“ und Abschnitt zu Platz 3",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified",
+     "occurrence_note_de": "The Click nennt zwei Stellen für Platz 3; nur eine Karte wird gebraucht. Der Altbestand (c-karte-3-…) beschreibt diese Container-Stelle.",
+     "occurrence_note_en": "The Click names two spots for slot 3; only one card is needed. The legacy entry describes this container spot."
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.oskar-wolff.silver",
+   "album_no": 4,
+   "name": "Oskar Wolff",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcf": "Silver",
+    "noob-vcf": "Silver",
+    "click-vcf": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Oldby Island",
+     "locator_de": "Kleine Stufen zur Terrasse einer Erdgeschosswohnung",
+     "locator_en": "Small steps leading to the patio of a ground-floor apartment",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.oskar-wolff.teal",
+   "album_no": 5,
+   "name": "Oskar Wolff",
+   "variant": "teal",
+   "variant_as_named": {
+    "pp-vcf": "White",
+    "noob-vcf": "Teal",
+    "click-vcf": "Teal"
+   },
+   "read_pages_naming_identity": 2,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Vorgarten eines Hauses, neben einem Fußballtor",
+     "locator_en": "Front garden of a house, next to a football goal",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.oskar-wolff.pink",
+   "album_no": 6,
+   "name": "Oskar Wolff",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-vcf": "Pink",
+    "noob-vcf": "Dusty Pink",
+    "click-vcf": "Dusty Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Pinnwand im Büro im Obergeschoss einer Lagerhalle",
+     "locator_en": "Noticeboard in the second-floor office of a warehouse",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.anne-florence.silver",
+   "album_no": 7,
+   "name": "Anne Florence",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcf": "Silver",
+    "noob-vcf": "Silver",
+    "click-vcf": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Gloriana Key",
+     "locator_de": "Regal in einer Rettungsschwimmerhütte",
+     "locator_en": "Shelf in a lifeguard hut",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.anne-florence.teal",
+   "album_no": 8,
+   "name": "Anne Florence",
+   "variant": "teal",
+   "variant_as_named": {
+    "pp-vcf": "Teal",
+    "noob-vcf": "Teal",
+    "click-vcf": "Teal"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Downtown",
+     "locator_de": "Bank in der Damenumkleide des Fitnessstudios Zenith",
+     "locator_en": "Bench in the women's locker room of the Zenith gym",
+     "requirement_de": "Laut Quelle nur als Lucia zugänglich; für Jason bleibt die Tür zu.",
+     "requirement_en": "Per the source only accessible as Lucia; the door stays shut for Jason.",
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.anne-florence.pink",
+   "album_no": 9,
+   "name": "Anne Florence",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-vcf": "Pink",
+    "noob-vcf": "Dusty Pink",
+    "click-vcf": "Dusty Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Downtown",
+     "locator_de": "Theke eines Verleihkiosks",
+     "locator_en": "Counter of a rental kiosk",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.ellie-burke.silver",
+   "album_no": 10,
+   "name": "Ellie Burke",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcf": "Silver",
+    "noob-vcf": "Silver",
+    "click-vcf": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Bücherregal im Schlafzimmer eines roten Hauses mit politischen Schildern davor",
+     "locator_en": "Bookshelf in the bedroom of a red house with political signs outside",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.ellie-burke.teal",
+   "album_no": 11,
+   "name": "Ellie Burke",
+   "variant": "teal",
+   "variant_as_named": {
+    "pp-vcf": "Teal",
+    "noob-vcf": "Teal",
+    "click-vcf": "Teal"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Little Cuba",
+     "locator_de": "Am Kühlschrank in der einzigen betretbaren Wohnung im ersten Obergeschoss",
+     "locator_en": "On the fridge in the only enterable second-floor apartment",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.ellie-burke.pink",
+   "album_no": 12,
+   "name": "Ellie Burke",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-vcf": "Pink",
+    "noob-vcf": "Dusty Pink",
+    "click-vcf": "Dusty Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Holzstufen der hinteren Veranda eines Hauses nahe dem Ammu-Nation",
+     "locator_en": "Wooden back-porch steps of a house near the Ammu-Nation",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.renata-vasquez.silver",
+   "album_no": 13,
+   "name": "Renata Vasquez",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcf": "Silver",
+    "noob-vcf": "Silver",
+    "click-vcf": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Bluegrass",
+     "locator_de": "Auf einem Grabstein auf dem Friedhof",
+     "locator_en": "On a gravestone in the graveyard",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.renata-vasquez.teal",
+   "album_no": 14,
+   "name": "Renata Vasquez",
+   "variant": "teal",
+   "variant_as_named": {
+    "pp-vcf": "Teal",
+    "noob-vcf": "Teal",
+    "click-vcf": "Teal"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · North Mariana County",
+     "locator_de": "Ecke eines kleinen Schuppens, neben einem Klappstuhl",
+     "locator_en": "Corner of a small shed, next to a folding chair",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.renata-vasquez.pink",
+   "album_no": 15,
+   "name": "Renata Vasquez",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-vcf": "Pink",
+    "noob-vcf": "Dusty Pink",
+    "click-vcf": "Dusty Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Decor District",
+     "locator_de": "Begrüntes Dach eines Gebäudes",
+     "locator_en": "Grassy roof of a building",
+     "requirement_de": "Leiter an der Nordseite.",
+     "requirement_en": "Ladder on the north side.",
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.ian-harris.silver",
+   "album_no": 16,
+   "name": "Ian Harris",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcf": "Silver",
+    "noob-vcf": "Silver",
+    "click-vcf": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-16-ian-harris-silber-silver-vice-c"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Regal in der hölzernen Rettungsschwimmerhütte",
+     "locator_en": "Shelf in the wooden lifeguard hut",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.ian-harris.gold",
+   "album_no": 17,
+   "name": "Ian Harris",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-vcf": "Gold",
+    "noob-vcf": "Gold",
+    "click-vcf": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Leaf Links",
+     "locator_de": "Regal in der Garage einer Villa",
+     "locator_en": "Shelf in the garage of a mansion",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.ian-harris.pink",
+   "album_no": 18,
+   "name": "Ian Harris",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-vcf": "Pink",
+    "noob-vcf": "Dusty Pink",
+    "click-vcf": "Dusty Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-18-ian-harris-pink-vice-city-club-"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice Beach",
+     "locator_de": "Schreibtisch in einer östlichen Wohnung im fünften Stock des Adella Whittaker Condominium",
+     "locator_en": "Desk in an eastern fifth-floor apartment of Adella Whittaker Condominium",
+     "requirement_de": "Aufzug in den fünften Stock.",
+     "requirement_en": "Elevator to the fifth floor.",
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.emma-croydon.silver",
+   "album_no": 19,
+   "name": "Emma Croydon",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcf": "Silver",
+    "noob-vcf": "Silver",
+    "click-vcf": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Auf einer Kommode in einer Garage",
+     "locator_en": "On top of drawers in a garage",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.emma-croydon.gold",
+   "album_no": 20,
+   "name": "Emma Croydon",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-vcf": "Gold",
+    "noob-vcf": "Gold",
+    "click-vcf": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Downtown",
+     "locator_de": "Fuß der großen Kugel auf dem Dach des Badger-Gebäudes",
+     "locator_en": "Base of the giant sphere on the roof of the Badger building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.emma-croydon.pink",
+   "album_no": 21,
+   "name": "Emma Croydon",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-vcf": "Pink",
+    "noob-vcf": "Dusty Pink",
+    "click-vcf": "Dusty Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Bank im hinteren Teil des Fitnessstudios Venus",
+     "locator_en": "Bench at the back of the Venus gym",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.leon-correo.silver",
+   "album_no": 22,
+   "name": "Leon Correo",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcf": "Silver",
+    "noob-vcf": "Silver",
+    "click-vcf": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Peacock Bay",
+     "locator_de": "Pinnwand vor Wohnung 017 einer Anlage",
+     "locator_en": "Noticeboard outside apartment 017 of a complex",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.leon-correo.gold",
+   "album_no": 23,
+   "name": "Leon Correo",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-vcf": "Gold",
+    "noob-vcf": "Gold",
+    "click-vcf": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-05153fc9"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Obergeschoss einer Villa, auf einer Marmorfläche unter einem großen Fernseher",
+     "locator_en": "Second floor of a mansion, on a marble surface under a large TV",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.leon-correo.pink",
+   "album_no": 24,
+   "name": "Leon Correo",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-vcf": "Pink",
+    "noob-vcf": "Dusty Pink",
+    "click-vcf": "Dusty Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Washington Island",
+     "locator_de": "Neben dem Fernseher in einer Erdgeschosswohnung einer Anlage",
+     "locator_en": "Next to the TV in a ground-floor apartment of a complex",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.sue-prettyman.single",
+   "album_no": 25,
+   "name": "Sue Prettyman",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcf": "White",
+    "noob-vcf": "Standard",
+    "click-vcf": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Southside",
+     "locator_de": "Kleine blaue Mauer neben einem blauen Haus",
+     "locator_en": "Small blue wall next to a blue house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 25",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.badge.bronze",
+   "album_no": 26,
+   "name": "Badge",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-vcf": "Bronze",
+    "noob-vcf": "Bronze",
+    "click-vcf": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Fußballfeld hoch an der Seite des Gebäudes The Place (nicht das Dach)",
+     "locator_en": "Football pitch high up on the side of The Place building (not the roof)",
+     "requirement_de": "Laut Quelle per Hubschrauber oder Fallschirm von einem höheren Gebäude.",
+     "requirement_en": "Helicopter landing or parachute from a higher building per the source.",
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 26",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.badge.silver",
+   "album_no": 27,
+   "name": "Badge",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcf": "Silver",
+    "noob-vcf": "Silver",
+    "click-vcf": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-27-badge-silber-silver-vice-city-c"
+   ],
+   "occurrences": [
+    {
+     "region": "Lummox County · Mount Kalaga National Park",
+     "locator_de": "Dachboden eines offenen Holzgebäudes, über eine Leiter",
+     "locator_en": "Attic of an open wooden building, via a ladder",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 27",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.badge.gold",
+   "album_no": 28,
+   "name": "Badge",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-vcf": "Gold",
+    "noob-vcf": "Gold",
+    "click-vcf": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Tallaloko",
+     "locator_de": "Unten im Regal links vom Fernseher in einer Hütte",
+     "locator_en": "Bottom of the shelf left of the TV inside a cabin",
+     "requirement_de": "Setzt laut Quelle das Easter Egg „Lake Tallaloko Locked Cabin“ voraus.",
+     "requirement_en": "Requires finishing the 'Lake Tallaloko Locked Cabin' Easter egg per the source.",
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 28",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.badge.teal",
+   "album_no": 29,
+   "name": "Badge",
+   "variant": "teal",
+   "variant_as_named": {
+    "pp-vcf": "Teal",
+    "noob-vcf": "Teal",
+    "click-vcf": "Teal"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Regal im Schlafzimmer eines weißen Hauses",
+     "locator_en": "Bedroom shelf in a white house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 29",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-club-de-futbol.badge.pink",
+   "album_no": 30,
+   "name": "Badge",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-vcf": "Pink",
+    "noob-vcf": "Dusty Pink",
+    "click-vcf": "Dusty Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Balsero",
+     "locator_de": "Nachttisch in einem Schlafzimmer eines blauen Hauses",
+     "locator_en": "Bedside table in a bedroom of a blue house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcf",
+       "locator": "Albumkarte 30",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [
+  {
+   "legacy_id": "kl-karten-rusty",
+   "file": "public/data.js",
+   "candidate_item": "story.card.vice-city-club-de-futbol.lupin-juarez.single",
+   "reason_de": "Sammeleintrag „Karten rund um The Rusty Anchor“ mit Unterpunkt „Lupin de Juarez“; keine 1:1-ID (die Einzel-ID v9-ab094db0 ist zugeordnet)."
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Farbe Albumkarte 5 (Oskar Wolff)",
+   "details": "PowerPyx: „White“. NoobFeed und The Click führen keinen weißen Oskar Wolff, sondern „Teal“ am selben Ort (Belville, Vorgarten mit Fußballtor); der Vandal-Suchtreffer zeigt „turquesa“ mit Bildnummer 05. Das Muster der Nachbarspieler (Silber/Teal/Pink) spricht ebenfalls für Teal. Register: „teal“; PowerPyx-Angabe als wahrscheinlicher Fehler vermerkt.",
+   "sources": [
+    "pp-vcf",
+    "noob-vcf",
+    "click-vcf",
+    "vandal-vcf"
+   ]
+  },
+  {
+   "topic": "Farbnamen",
+   "details": "PowerPyx „Pink“ und „White“ (Einzelkarten), NoobFeed/The Click „Dusty Pink“ und „Standard“ bzw. ohne Farbe. Register: „pink“ und „single“.",
+   "sources": [
+    "pp-vcf",
+    "noob-vcf",
+    "click-vcf"
+   ]
+  },
+  {
+   "topic": "Ayokunumi Kasimu (Platz 3): zwei Fundorte",
+   "details": "PowerPyx/NoobFeed: Port Gellhorn, Tribüne am Fußballfeld. The Click nennt zusätzlich den gelben SCOOP-Container im Decor District. Beide als Vorkommen geführt.",
+   "sources": [
+    "pp-vcf",
+    "noob-vcf",
+    "click-vcf"
+   ]
+  },
+  {
+   "topic": "Badge Teal (Platz 29): Stelle im Haus",
+   "details": "PowerPyx/NoobFeed: Regal im Schlafzimmer. The Click nennt Schlafzimmerregal oder Tresor im Spielzimmer desselben Hauses (NW 10th Avenue). Ungeklärt, nicht als zweites Vorkommen übernommen.",
+   "sources": [
+    "pp-vcf",
+    "click-vcf"
+   ]
+  },
+  {
+   "topic": "Abweichende Ortsangaben und Namen",
+   "details": "Gerry Northgate: PowerPyx Schreibtisch der grünen Station, NoobFeed/The Click Zeitschrift in der südlichen Station. Anne Florence Pink: PowerPyx Theke eines Verleihkiosks, NoobFeed/The Click Wassertaxi-Kiosk am Shoreline Market. Anne Florence Silber: Rettungsschwimmerhütte vs. Rettungsboot am Strand. Ian Harris Pink: PowerPyx „Vice Beach“, andere „Ocean Beach“ (Altbestand: Ocean Beach). Badge Gold: PowerPyx „Tallaloko“, The Click „Lake Tallaloko“. Renata Vasquez Silber: NoobFeed ordnet Bluegrass dem Lummox County zu, PowerPyx dem Vice-Dale County. Altbestand schreibt „Lupin de Juarez“.",
+   "sources": [
+    "pp-vcf",
+    "noob-vcf",
+    "click-vcf"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "Keine der gelesenen Seiten weist eine eigene Erhebung nach. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität (Name und Variante). Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-vcf",
+    "noob-vcf",
+    "click-vcf"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 30,
+  "identity_listed": 30,
+  "with_two_read_pages": 30,
+  "with_two_read_pages_not_evidently_dependent": 30,
+  "grade_B": 30,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 30,
+  "multi_location_items": 1,
+  "legacy_mapped": 6,
+  "legacy_ids_mapped": 6,
+  "legacy_unmapped": 1,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "The Click: direkter Download zeigte eine Warteseite; gelesen über das Abrufwerkzeug aus einer gespeicherten Kopie vom 26.12.2026 – kein wörtlicher Tabellenabgleich, Stand möglicherweise drei Tage alt.",
+  "Vandal, Push Square, Dexerto nur als Suchtreffer.",
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
+ ]
+}

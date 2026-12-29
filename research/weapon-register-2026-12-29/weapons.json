@@ -1,0 +1,6762 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-weapon-register",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Identity register candidate for standard weapons and variants; no positions, no coordinates, no publication or map import. Spellings are as relayed by the fetch tool from the cited pages and must be checked against the in-game Progress > Weapons list before they become stable IDs. No in-game check was run.",
+ "targets": {
+  "standard_expected": 66,
+  "standard_split": {
+   "guns": 53,
+   "melee": 9,
+   "explosives": 4
+  },
+  "variants_expected": 130,
+  "min_for_100_percent": {
+   "standard": 50,
+   "variants": 0
+  },
+  "target_source": "pp-weapons",
+  "rule": {
+   "de": "Für 100 % zählen 50 der 66 Standardwaffen. Varianten zählen nicht selbst, schalten laut PowerPyx aber den Eintrag ihrer Grundwaffe frei.",
+   "en": "100% counts 50 of the 66 standard weapons. Variants do not count themselves but, per PowerPyx, unlock their base weapon's entry."
+  }
+ },
+ "sources": {
+  "pp-weapons": {
+   "name": "PowerPyx: All Weapons",
+   "url": "https://www.powerpyx.com/gta-6-all-weapons",
+   "published_at": "2026-11-26",
+   "modified_at": "2026-12-15",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Name list: 53 guns, 9 melee, 4 explosives, 130 variants; 50 of 66 standard weapons for 100%; only general acquisition rules, no per-weapon detail. Read via the fetch tool's stored copy dated 2026-12-28."
+  },
+  "pp-variants": {
+   "name": "PowerPyx: All Weapon Variants Locations",
+   "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations",
+   "published_at": "2026-12-15",
+   "modified_at": "2026-12-26",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [
+    "pp-weapons"
+   ],
+   "evidence": "All 130 variants with acquisition type and area; ten flagged missable (#6, 18, 27, 31, 41, 57, 76, 84, 98, 112); three Ultimate Edition items (#128–130). Stored copy dated 2026-12-28, read in two parts."
+  },
+  "kg-weapons": {
+   "name": "KeenGamer: All Weapons List and How to Get Them",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+   "published_at": "2026-11-27",
+   "accessed_at": "2026-12-29",
+   "platform": "PS5/Xbox Series X (page tags only)",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "66 standard weapons by class with shop price and unlock condition; classes 8/5/8/11/6/5/5/2/3 guns, 9 melee, 4 explosives."
+  },
+  "alcast-weapons": {
+   "name": "Alcast: GTA 6 Weapons List",
+   "url": "https://alcasthq.com/gta-6-weapons-list/",
+   "published_at": "2026-12-18",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Same 66 names with prices; unlocks phrased as 'after buying 2/4 guns'; several melee/explosive rows still 'not found yet'. Prices equal KeenGamer where both give one – shared origin (in-game shop or copying) not determinable."
+  },
+  "og-unique": {
+   "name": "Overgear: Unique Weapons Locations",
+   "url": "https://overgear.com/guides/gta-6/unique-weapons-locations/",
+   "published_at": "2026-12-25",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide (boosting shop)",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Table of ten missable variants with mission, chapter and last chance; says 127 in the standard game plus 3 Ultimate Edition. Commercial site; likely leans on PowerPyx."
+  },
+  "gtm-unique": {
+   "name": "Gamertag Mythras: Unique Weapons – Store Exclusives and Missable Variants",
+   "url": "https://gamertagmythras.com/blog/gta-6/gta-6-unique-weapons",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [
+    "pp-variants",
+    "kg-weapons"
+   ],
+   "evidence": "Search snippet only: states it rests on PowerPyx, KeenGamer and AllThingsHow; not an independent source."
+  },
+  "gf-weapons": {
+   "name": "GamesFuze Wiki: Weapons",
+   "url": "https://gamesfuze.com/gta-6-wiki/weapons/",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "database",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: 211 listed, 84 base weapons, 127 unique variants, 66 standard issue; Jason's gun Girardi ES9, Lucia's Klose K17."
+  },
+  "rr-unique": {
+   "name": "Rosenberry Rooms: Unique Weapon Locations – All 127 Variants",
+   "url": "https://www.rosenberryrooms.com/gta-6-unique-weapon-locations-guide/",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: counts 127 variants; marks Donnie's H&L .38 and Pete's KZ-59 missable."
+  },
+  "pp-brets": {
+   "name": "PowerPyx: All Bret's Target Decks",
+   "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+   "published_at": "2026-11-27",
+   "modified_at": "2026-11-28",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [
+    "pp-weapons"
+   ],
+   "evidence": "Deck 1 rewards the W-22, deck 9 the SMS-01; Killtelligence SM-69 handed over in 'Veteran Hunted'."
+  }
+ },
+ "metrics": {
+  "standard_identified": 66,
+  "standard_on_two_read_pages": 66,
+  "standard_with_price": 55,
+  "standard_acquisition_unknown": 2,
+  "variants_identified": 130,
+  "variants_named_by_two_read_publishers": 10,
+  "variants_missable_powerpyx": 10,
+  "variants_missable_overgear": 10,
+  "variants_missable_conflicts": 2,
+  "variants_edition_bound": 3,
+  "standard_without_any_variant": 18,
+  "legacy_records": 130,
+  "legacy_mapped": 129,
+  "legacy_unmapped": 1,
+  "legacy_distinct_variants_covered": 122,
+  "legacy_distinct_standard_covered_directly": 3,
+  "legacy_distinct_base_types_touched": 50,
+  "legacy_distinct_weapons_total": 125,
+  "variants_missing_in_legacy": 8,
+  "variants_with_multiple_legacy_records": 5
+ },
+ "conflicts": [
+  {
+   "id": "variant-total",
+   "de": "PowerPyx, KeenGamer, Alcast und Overgear nennen 130 Varianten; GamesFuze und Rosenberry Rooms (nur Suchtreffer) 127. Erklärung laut Overgear: 127 im Standardspiel plus 3 der Ultimate Edition.",
+   "en": "PowerPyx, KeenGamer, Alcast and Overgear say 130 variants; GamesFuze and Rosenberry Rooms (snippets only) say 127. Overgear's explanation: 127 in the standard game plus 3 Ultimate Edition items.",
+   "src": [
+    "pp-variants",
+    "og-unique",
+    "gf-weapons",
+    "rr-unique"
+   ]
+  },
+  {
+   "id": "missable-cpd-moreland",
+   "de": "CPD Moreland 850: Overgear führt sie als verpassbar, PowerPyx ausdrücklich nicht (später am Haus abholbar).",
+   "en": "CPD Moreland 850: Overgear lists it as missable, PowerPyx explicitly does not (can be picked up at the house later).",
+   "src": [
+    "pp-variants",
+    "og-unique"
+   ]
+  },
+  {
+   "id": "missable-marabunta-hobo",
+   "de": "Marabunta Grande Hobo: bei PowerPyx verpassbar (nur während der Zufallsbegegnung), bei Overgear nicht in der Liste.",
+   "en": "Marabunta Grande Hobo: missable per PowerPyx (only during the random encounter), absent from Overgear's list.",
+   "src": [
+    "pp-variants",
+    "og-unique"
+   ]
+  },
+  {
+   "id": "name-vatra-maker",
+   "de": "Hersteller der Vatra: „DZI“ (PowerPyx) gegen „BZI“ (KeenGamer, Alcast, GTABoom-Suchtreffer). ID vorläufig nach PowerPyx.",
+   "en": "Maker of the Vatra: 'DZI' (PowerPyx) vs 'BZI' (KeenGamer, Alcast, GTABoom snippet). ID provisional after PowerPyx.",
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "name-h-at-maker",
+   "de": "„Haunser H-AT“ (PowerPyx) gegen „Hauners H-AT“ (KeenGamer, Alcast).",
+   "en": "'Haunser H-AT' (PowerPyx) vs 'Hauners H-AT' (KeenGamer, Alcast).",
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "name-spellings-variants",
+   "de": "PowerPyx schreibt in der Namensliste „Stonger K17 MCD“ und „PTT Younin$ K17“, im Fundort-Guide „Stoner“ und „Youngin$“ (hier übernommen). „Sprangled Vatra“/„Star Sprangled 556“ (PowerPyx) gegen „Spangled“ im App-Bestand.",
+   "en": "PowerPyx's name list has 'Stonger K17 MCD' and 'PTT Younin$ K17', its location guide 'Stoner' and 'Youngin$' (used here). 'Sprangled Vatra'/'Star Sprangled 556' (PowerPyx) vs 'Spangled' in the app.",
+   "src": [
+    "pp-weapons",
+    "pp-variants"
+   ]
+  },
+  {
+   "id": "class-w22",
+   "de": "Wortham W-22: Kleinwildgewehr in der Gruppe der taktischen Gewehre (KeenGamer) gegen Scharfschützengewehr (Alcast).",
+   "en": "Wortham W-22: small game rifle grouped with tactical rifles (KeenGamer) vs sniper rifle (Alcast).",
+   "src": [
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "unlock-wording",
+   "de": "Freischaltung weiterer Ladenware: „nach Freischaltung zusätzlichen Sortiments“ (KeenGamer) gegen „nach 2 bzw. 4 gekauften Waffen“ (Alcast). Nicht deckungsgleich, keine dritte Quelle.",
+   "en": "Unlocking more shop stock: 'after unlocking additional inventory' (KeenGamer) vs 'after buying 2 or 4 guns' (Alcast). Not equivalent, no third source.",
+   "src": [
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "sms01-acquisition",
+   "de": "Shrewsbury SMS-01: Belohnung für Brets Deck 9 (PowerPyx) gegen „danach kaufbar für 2.150 $“ (KeenGamer) gegen schlicht „Ammu-Nation“ (Alcast).",
+   "en": "Shrewsbury SMS-01: reward for Bret's deck 9 (PowerPyx) vs 'purchasable afterwards for $2,150' (KeenGamer) vs plain 'Ammu-Nation' (Alcast).",
+   "src": [
+    "pp-brets",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "pete-mission-name",
+   "de": "Pete's KZ-59: „The Last Mile“ (PowerPyx) gegen „The Last Mile: Passing the Torch“, Kapitel 4 (Overgear).",
+   "en": "Pete's KZ-59: 'The Last Mile' (PowerPyx) vs 'The Last Mile: Passing the Torch', Chapter 4 (Overgear).",
+   "src": [
+    "pp-variants",
+    "og-unique"
+   ]
+  }
+ ],
+ "legacy_spelling_deviations": [
+  {
+   "legacy": "… 1992 (9 Einträge)",
+   "sources": "… 1922",
+   "note": "Duke 1922 in allen gelesenen Listen."
+  },
+  {
+   "legacy": "Dazzler DQ-9",
+   "sources": "Dazzler DW-9"
+  },
+  {
+   "legacy": "Throttler Vero",
+   "sources": "Throttler Verro"
+  },
+  {
+   "legacy": "Brontasaurus Bat",
+   "sources": "Buntosaurus Bat"
+  },
+  {
+   "legacy": "Bae-Lux's W-10",
+   "sources": "Bae-Luxe's W-10"
+  },
+  {
+   "legacy": "Spangled Vatra / Star Spangled 556",
+   "sources": "Sprangled Vatra / Star Sprangled 556"
+  },
+  {
+   "legacy": "Iron & Oak WCR-1",
+   "sources": "Iron & Oak WCR1"
+  },
+  {
+   "legacy": "Black Eagle Import Kalinga",
+   "sources": "Black Eagle Import Kalinga .50"
+  }
+ ],
+ "legacy_price_deviations": "Not compared item by item. Spot check: the app lists Vice City Heathen at 5,150 $; no read source gave a price for it. Variant shop prices were only read for five items (PowerPyx #30, #100, #105, #113, #117) and match the app where the app names one.",
+ "weapons": [
+  {
+   "id": "story.weapon.scorpio-nipper-38",
+   "name": "Scorpio Nipper .38",
+   "class": "pistol",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation (Standard- oder erweitertes Sortiment).",
+    "en": "Buy at Ammu-Nation (standard or expanded stock).",
+    "shop_price_usd": 550,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.scorpio-nipper-38.variant.mahi-nipper-38",
+     "name": "Mahi Nipper .38",
+     "source_ordinal": {
+      "pp-variants": 1
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Mariana County.",
+      "de": "Kauf bei einem Ammu-Nation in Mariana County."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.scorpio-nipper-38.variant.low-point-nipper-38",
+     "name": "Low Point Nipper .38",
+     "source_ordinal": {
+      "pp-variants": 2
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot on a rooftop in Little Cuba; only as Lucia.",
+      "de": "Fester Fundort auf einem Dach in Little Cuba; nur als Lucia."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-low-point-nipper-38"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.scorpio-nipper-38.variant.assassin-nipper-38",
+     "name": "Assassin Nipper .38",
+     "source_ordinal": {
+      "pp-variants": 3
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, Permit Keys.",
+      "de": "Fester Fundort, Permit Keys."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-assassin-nipper-38"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.scorpio-nipper-38.variant.turnt-nipper-38",
+     "name": "Turnt Nipper .38",
+     "source_ordinal": {
+      "pp-variants": 4
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, Bobcat Keys.",
+      "de": "Fester Fundort, Bobcat Keys."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "turnt-nipper"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.scorpio-nipper-38.variant.zodiac-nipper-38",
+     "name": "Zodiac Nipper .38",
+     "source_ordinal": {
+      "pp-variants": 5
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Ocean Beach.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Ocean Beach."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-zodiac-nipper-38"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.klose-k17",
+   "name": "Klose K17",
+   "class": "pistol",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation. Laut GamesFuze (Suchtreffer) Lucias Startwaffe.",
+    "en": "Buy at Ammu-Nation. Per GamesFuze (snippet) Lucia's starting gun.",
+    "shop_price_usd": 975,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.klose-k17.variant.nite-raptor-k17",
+     "name": "NITE Raptor K17",
+     "source_ordinal": {
+      "pp-variants": 12
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Balsero.",
+      "de": "Kauf bei einem Ammu-Nation in Balsero."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-nite-raptor-k17"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.klose-k17.variant.ejs-k17",
+     "name": "EJ's K17",
+     "source_ordinal": {
+      "pp-variants": 15
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, Manifest Canyon, after Billy's side mission.",
+      "de": "Fester Fundort, Manifest Canyon, nach Billys Nebenmission."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-ej-s-k17"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.klose-k17.variant.ptt-youngins-k17",
+     "name": "PTT Youngin$ K17",
+     "source_ordinal": {
+      "pp-variants": 16
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Vice City Southside.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Vice City Southside."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-ptt-youngin-k17"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.klose-k17.variant.san4san-k17",
+     "name": "San4San K17",
+     "source_ordinal": {
+      "pp-variants": 17
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in La Perle.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in La Perle."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-san4san-k17"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.klose-k17.variant.dwnplys-k17",
+     "name": "DWNPLY's K17",
+     "source_ordinal": {
+      "pp-variants": 18
+     },
+     "acquisition": {
+      "kind": "mission",
+      "en": "Chapter 4 'Headliners': only if you choose to stay at the club.",
+      "de": "Kapitel 4 „Headliners“: nur bei der Entscheidung, im Club zu bleiben."
+     },
+     "missable": "yes",
+     "missable_by_source": {
+      "pp-variants": "yes",
+      "og-unique": "yes"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-dwnply-s-k17"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants",
+      "og-unique"
+     ]
+    },
+    {
+     "id": "story.weapon.klose-k17.variant.caminos-signature-k17",
+     "name": "Caminos Signature K17",
+     "source_ordinal": {
+      "pp-variants": 129
+     },
+     "acquisition": {
+      "kind": "edition",
+      "en": "Ultimate Edition item, available from Chapter 2.",
+      "de": "Inhalt der Ultimate Edition, ab Kapitel 2 verfügbar."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": "ultimate",
+     "legacy_ids": [
+      "waffe-caminos-signature-k17"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.duke-1922",
+   "name": "Duke 1922",
+   "class": "pistol",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 1050,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.duke-1922.variant.the-silver-1922",
+     "name": "The Silver 1922",
+     "source_ordinal": {
+      "pp-variants": 19
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Hamlet.",
+      "de": "Kauf bei einem Ammu-Nation in Hamlet."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-the-silver-1992"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-1922.variant.rauls-1922",
+     "name": "Raul's 1922",
+     "source_ordinal": {
+      "pp-variants": 20
+     },
+     "acquisition": {
+      "kind": "mission-linked",
+      "en": "In the planning room after Chapter 5 'Operation Savage Glory'.",
+      "de": "Im Planungsraum nach Kapitel 5 „Operation Savage Glory“."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-raul-s-1992"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-1922.variant.russos-1922",
+     "name": "Russo's 1922",
+     "source_ordinal": {
+      "pp-variants": 21
+     },
+     "acquisition": {
+      "kind": "easter-egg",
+      "en": "Easter egg: safe in the first bunker.",
+      "de": "Easter Egg: Tresor im ersten Bunker."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-russo-s-1992"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-1922.variant.deadringer-1922",
+     "name": "Deadringer 1922",
+     "source_ordinal": {
+      "pp-variants": 22
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, trailer in Lummox County.",
+      "de": "Fester Fundort, Wohnwagen in Lummox County."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-deadringer-1992"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-1922.variant.money-bag-1922",
+     "name": "Money Bag 1922",
+     "source_ordinal": {
+      "pp-variants": 23
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, same trailer as Deadringer 1922.",
+      "de": "Fester Fundort, derselbe Wohnwagen wie Deadringer 1922."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-money-bag-1992"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-1922.variant.marthas-1922",
+     "name": "Martha's 1922",
+     "source_ordinal": {
+      "pp-variants": 24
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, ruined house in Moreau.",
+      "de": "Fester Fundort, verfallenes Haus in Moreau."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-martha-s-1992"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-1922.variant.brainwasher-1922",
+     "name": "Brainwasher 1922",
+     "source_ordinal": {
+      "pp-variants": 25
+     },
+     "acquisition": {
+      "kind": "easter-egg",
+      "en": "Easter egg: puzzle in the second bunker.",
+      "de": "Easter Egg: Rätsel im zweiten Bunker."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-brainwasher-1992"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-1922.variant.brians-1922",
+     "name": "Brian's 1922",
+     "source_ordinal": {
+      "pp-variants": 26
+     },
+     "acquisition": {
+      "kind": "story-reward",
+      "en": "After finishing the story, in the garage from Chapter 1.",
+      "de": "Nach Abschluss der Story, in der Garage aus Kapitel 1."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-brian-s-1992"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-1922.variant.montys-1922",
+     "name": "Monty's 1922",
+     "source_ordinal": {
+      "pp-variants": 27
+     },
+     "acquisition": {
+      "kind": "mission",
+      "en": "Chapter 3 'The Missing Link'; PowerPyx names a fallback spot if Monty dies there.",
+      "de": "Kapitel 3 „The Missing Link“; PowerPyx nennt einen Ersatzfundort, falls Monty dort stirbt."
+     },
+     "missable": "yes",
+     "missable_by_source": {
+      "pp-variants": "yes",
+      "og-unique": "yes"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-monty-s-1992"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants",
+      "og-unique"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.girardi-es9",
+   "name": "Girardi ES9",
+   "class": "pistol",
+   "acquisition": {
+    "kind": "start",
+    "de": "Startwaffe (Alcast; laut GamesFuze-Suchtreffer Jasons Waffe); auch Kauf bei Ammu-Nation.",
+    "en": "Starting weapon (Alcast; per GamesFuze snippet Jason's gun); also sold at Ammu-Nation.",
+    "shop_price_usd": 700,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.girardi-es9.variant.sand-storm-es9",
+     "name": "Sand Storm ES9",
+     "source_ordinal": {
+      "pp-variants": 9
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Vice-Dale County.",
+      "de": "Kauf bei einem Ammu-Nation in Vice-Dale County."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-sand-storm-es9"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.girardi-es9.variant.quarter-mile-es9",
+     "name": "Quarter Mile ES9",
+     "source_ordinal": {
+      "pp-variants": 11
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Waxman Island.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Waxman Island."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-quarter-mile-es9"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.girardi-es9.variant.duval-signature-es9",
+     "name": "Duval Signature ES9",
+     "source_ordinal": {
+      "pp-variants": 128
+     },
+     "acquisition": {
+      "kind": "edition",
+      "en": "Ultimate Edition item, available from the start.",
+      "de": "Inhalt der Ultimate Edition, von Beginn an verfügbar."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": "ultimate",
+     "legacy_ids": [
+      "waffe-duval-signature-es9"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.girardi-es18",
+   "name": "Girardi ES18",
+   "class": "pistol",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment.",
+    "en": "Buy at an Expanded Ammu-Nation.",
+    "shop_price_usd": 1550,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.girardi-es18.variant.the-guardian-es18",
+     "name": "The Guardian ES18",
+     "source_ordinal": {
+      "pp-variants": 10
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Little Cuba.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Little Cuba."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-the-guardian-es18",
+      "c-the-guardian-es18-muscle-car-12-000"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.klose-k17-mcd",
+   "name": "Klose K17 MCD",
+   "class": "pistol",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment.",
+    "en": "Buy at an Expanded Ammu-Nation.",
+    "shop_price_usd": 1700,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.klose-k17-mcd.variant.stoner-k17-mcd",
+     "name": "Stoner K17 MCD",
+     "source_ordinal": {
+      "pp-variants": 13
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, motel room in Ambrosia.",
+      "de": "Fester Fundort, Motelzimmer in Ambrosia."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-stoner-k17-mcd"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.klose-k17-mcd.variant.dumpster-k17-mcd",
+     "name": "Dumpster K17 MCD",
+     "source_ordinal": {
+      "pp-variants": 14
+     },
+     "acquisition": {
+      "kind": "random-event",
+      "en": "Random event (dumpster lawyer); requires trading narcotics or jewelry.",
+      "de": "Zufallsereignis (Anwalt am Müllcontainer); verlangt Tausch gegen Drogen oder Schmuck."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-dumpster-k17-mcd"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.schlamm-drx",
+   "name": "Schlamm DRX",
+   "class": "pistol",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 2100,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.schlamm-drx.variant.rogue-alpha-drx",
+     "name": "Rogue Alpha DRX",
+     "source_ordinal": {
+      "pp-variants": 28
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Downtown.",
+      "de": "Kauf bei einem Ammu-Nation in Downtown."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-rogue-alpha-drx"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.schlamm-drx.variant.the-patriarch-drx",
+     "name": "The Patriarch DRX",
+     "source_ordinal": {
+      "pp-variants": 29
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot under water next to a sunken car, Kalaga Reservoir.",
+      "de": "Fester Fundort unter Wasser neben einem versunkenen Auto, Kalaga Reservoir."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-the-patriarch-drx"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.fairview-kalinga-50",
+   "name": "Fairview Kalinga .50",
+   "class": "pistol",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment.",
+    "en": "Buy at an Expanded Ammu-Nation.",
+    "shop_price_usd": 3100,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.fairview-kalinga-50.variant.gils-kalinga-50",
+     "name": "Gil's Kalinga .50",
+     "source_ordinal": {
+      "pp-variants": 6
+     },
+     "acquisition": {
+      "kind": "mission",
+      "en": "Chapter 3 'Safe Word': reward for the safe practice; gone once the chapter's next mission starts.",
+      "de": "Kapitel 3 „Safe Word“: Belohnung für die Tresorübung; weg, sobald die nächste Mission des Kapitels beginnt."
+     },
+     "missable": "yes",
+     "missable_by_source": {
+      "pp-variants": "yes",
+      "og-unique": "yes"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-gil-s-kalinga-50"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants",
+      "og-unique"
+     ]
+    },
+    {
+     "id": "story.weapon.fairview-kalinga-50.variant.convict-kalinga-50",
+     "name": "Convict Kalinga .50",
+     "source_ordinal": {
+      "pp-variants": 7
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, tunnel near Port Gellhorn (Kelly County).",
+      "de": "Fester Fundort, Tunnel bei Port Gellhorn (Kelly County)."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-convict-kalinga-50"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.fairview-kalinga-50.variant.black-eagle-import-kalinga-50",
+     "name": "Black Eagle Import Kalinga .50",
+     "source_ordinal": {
+      "pp-variants": 8
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, safe in a Balsero warehouse.",
+      "de": "Fester Fundort, Tresor in einer Lagerhalle in Balsero."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-black-eagle-import-kalinga"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.hawk-and-little-38",
+   "name": "Hawk & Little .38",
+   "class": "revolver",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation; laut Alcast erst nach vier gekauften Waffen.",
+    "en": "Buy at Ammu-Nation; per Alcast only after four guns bought.",
+    "shop_price_usd": 1075,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.hawk-and-little-38.variant.jack-sheepe-handl-38",
+     "name": "Jack Sheepe H&L .38",
+     "source_ordinal": {
+      "pp-variants": 30
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Ambrosia ($2260).",
+      "de": "Kauf bei einem Ammu-Nation in Ambrosia (2260 $)."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-jack-sheepe-h-l-38"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.hawk-and-little-38.variant.donnies-handl-38",
+     "name": "Donnie's H&L .38",
+     "source_ordinal": {
+      "pp-variants": 31
+     },
+     "acquisition": {
+      "kind": "mission",
+      "en": "Chapter 1 'Don Gone': take it from the trunk before the car is destroyed.",
+      "de": "Kapitel 1 „Don Gone“: aus dem Kofferraum nehmen, bevor das Auto zerstört wird."
+     },
+     "missable": "yes",
+     "missable_by_source": {
+      "pp-variants": "yes",
+      "og-unique": "yes"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "donnie-38"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants",
+      "og-unique"
+     ]
+    },
+    {
+     "id": "story.weapon.hawk-and-little-38.variant.lyles-handl-38",
+     "name": "Lyle's H&L .38",
+     "source_ordinal": {
+      "pp-variants": 32
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, garage/barn in Bonanza.",
+      "de": "Fester Fundort, Garage/Scheune in Bonanza."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-lyle-s-h-l-38"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.hawk-and-little-38.variant.ride-free-handl-38",
+     "name": "Ride Free H&L .38",
+     "source_ordinal": {
+      "pp-variants": 33
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Belville.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Belville."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-ride-free-h-l-38"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.hawk-and-little-38.variant.cargo-handl-38",
+     "name": "Cargo H&L .38",
+     "source_ordinal": {
+      "pp-variants": 34
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, container in Port Vice City; needs the Cut-off Tool.",
+      "de": "Fester Fundort, Container im Port Vice City; Trennschleifer (Cut-off Tool) nötig."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-cargo-h-l-38"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.duke-mustang-357",
+   "name": "Duke Mustang .357",
+   "class": "revolver",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation; laut Alcast erst nach zwei gekauften Waffen.",
+    "en": "Buy at Ammu-Nation; per Alcast only after two guns bought.",
+    "shop_price_usd": 1800,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.duke-mustang-357.variant.honky-tonk-mustang-357",
+     "name": "Honky Tonk Mustang .357",
+     "source_ordinal": {
+      "pp-variants": 38
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Southside.",
+      "de": "Kauf bei einem Ammu-Nation in Southside."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-honky-tonk-mustang-357"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-mustang-357.variant.couch-potato-mustang-357",
+     "name": "Couch Potato Mustang .357",
+     "source_ordinal": {
+      "pp-variants": 39
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, Port Gellhorn.",
+      "de": "Fester Fundort, Port Gellhorn."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-couch-potato-mustang-357"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.wortham-wcr1",
+   "name": "Wortham WCR1",
+   "class": "revolver",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation nach Freischaltung weiteren Sortiments (Alcast: nach vier gekauften Waffen).",
+    "en": "Buy at Ammu-Nation after more stock unlocks (Alcast: after four guns bought).",
+    "shop_price_usd": 600,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.wortham-wcr1.variant.iron-and-oak-wcr1",
+     "name": "Iron & Oak WCR1",
+     "source_ordinal": {
+      "pp-variants": 35
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Stockyard.",
+      "de": "Kauf bei einem Ammu-Nation in Stockyard."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-iron-oak-wcr-1"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.scorpio-akulus",
+   "name": "Scorpio Akulus",
+   "class": "revolver",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation (erweitert oder Jagdladen).",
+    "en": "Buy at an Expanded or Hunting Ammu-Nation.",
+    "shop_price_usd": 3000,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.scorpio-akulus.variant.swamp-bait-akulus",
+     "name": "Swamp Bait Akulus",
+     "source_ordinal": {
+      "pp-variants": 36
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, shack in Gullet Marsh.",
+      "de": "Fester Fundort, Hütte in der Gullet Marsh."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "akulus"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.scorpio-akulus.variant.kingfishers-akulus",
+     "name": "Kingfishers Akulus",
+     "source_ordinal": {
+      "pp-variants": 37
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Grassrivers (RV park).",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Grassrivers (RV park)."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-kingfishers-akulus"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.vom-feuer-vf5",
+   "name": "VOM Feuer VF5",
+   "class": "smg",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 2325,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.vom-feuer-vf5.variant.crabshack-vf5",
+     "name": "Crabshack VF5",
+     "source_ordinal": {
+      "pp-variants": 42
+     },
+     "acquisition": {
+      "kind": "mission-reward",
+      "en": "Optional mission reward, Pelican Valley outpost.",
+      "de": "Belohnung einer optionalen Mission, Außenposten in Pelican Valley."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "crabshack"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.vom-feuer-vf5.variant.midlife-crisis-vf5",
+     "name": "Midlife Crisis VF5",
+     "source_ordinal": {
+      "pp-variants": 43
+     },
+     "acquisition": {
+      "kind": "random-event",
+      "en": "Random night event at an airstrip in northern Kelly County.",
+      "de": "Nächtliches Zufallsereignis an einer Flugpiste im Norden von Kelly County."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-midlife-crisis-vf5"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.vom-feuer-vf5.variant.guardia-brothers-vf5",
+     "name": "Guardia Brothers VF5",
+     "source_ordinal": {
+      "pp-variants": 45
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Balsero.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Balsero."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-guardia-brothers-vf5"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.wortham-w-10",
+   "name": "Wortham W-10",
+   "class": "smg",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 825,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.wortham-w-10.variant.moneymaker-w-10",
+     "name": "Moneymaker W-10",
+     "source_ordinal": {
+      "pp-variants": 53
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Tequesta.",
+      "de": "Kauf bei einem Ammu-Nation in Tequesta."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-moneymaker-w-10"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.wortham-w-10.variant.roxys-w-10",
+     "name": "Roxy's W-10",
+     "source_ordinal": {
+      "pp-variants": 54
+     },
+     "acquisition": {
+      "kind": "automatic",
+      "en": "Automatic after Chapter 4 'Photo/Shoot'.",
+      "de": "Automatisch nach Kapitel 4 „Photo/Shoot“."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-roxy-s-w-10"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.wortham-w-10.variant.bae-luxes-w-10",
+     "name": "Bae-Luxe's W-10",
+     "source_ordinal": {
+      "pp-variants": 55
+     },
+     "acquisition": {
+      "kind": "automatic",
+      "en": "Automatic after 'Photo/Shoot'.",
+      "de": "Automatisch nach „Photo/Shoot“."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-bae-lux-s-w-10"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.wortham-w-10.variant.tyrones-w-10",
+     "name": "Tyrone's W-10",
+     "source_ordinal": {
+      "pp-variants": 56
+     },
+     "acquisition": {
+      "kind": "mission-reward",
+      "en": "From Tyrone after his side mission and the optional gift objective.",
+      "de": "Von Tyrone nach seiner Nebenmission und dem optionalen Geschenk-Ziel."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-tyrone-s-w-10"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.wortham-w-10.variant.little-friend-w-10",
+     "name": "Little Friend W-10",
+     "source_ordinal": {
+      "pp-variants": 57
+     },
+     "acquisition": {
+      "kind": "world-event",
+      "en": "World event in an apartment/motel room (Washington Beach); time window, the room locks again.",
+      "de": "Weltereignis in einem Apartment/Motelzimmer (Washington Beach); Zeitfenster, der Raum wird wieder verschlossen."
+     },
+     "missable": "yes",
+     "missable_by_source": {
+      "pp-variants": "yes",
+      "og-unique": "yes"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-little-friend-w-10"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants",
+      "og-unique"
+     ]
+    },
+    {
+     "id": "story.weapon.wortham-w-10.variant.chromium-w-10",
+     "name": "Chromium W-10",
+     "source_ordinal": {
+      "pp-variants": 58
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in La Perle.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in La Perle."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-chromium-w-10"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.zhang-wu-type-9",
+   "name": "Zhang Wu Type 9",
+   "class": "smg",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 1100,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.zhang-wu-type-9.variant.neon-sunset-type-9",
+     "name": "Neon Sunset Type 9",
+     "source_ordinal": {
+      "pp-variants": 50
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Salton.",
+      "de": "Kauf bei einem Ammu-Nation in Salton."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-neon-sunset-type-9"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.zhang-wu-type-9.variant.marabunta-grande-type-9",
+     "name": "Marabunta Grande Type 9",
+     "source_ordinal": {
+      "pp-variants": 51
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Lummox County.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Lummox County."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-marabunta-grande-type-9"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.zhang-wu-type-9.variant.conspiracist-type-9",
+     "name": "Conspiracist Type 9",
+     "source_ordinal": {
+      "pp-variants": 52
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, bunker in Balsero.",
+      "de": "Fester Fundort, Bunker in Balsero."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "conspiracist"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.deever-tech-dsg",
+   "name": "Deever Tech DSG",
+   "class": "smg",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 1350,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.deever-tech-dsg.variant.pocketblast-dsg",
+     "name": "Pocketblast DSG",
+     "source_ordinal": {
+      "pp-variants": 59
+     },
+     "acquisition": {
+      "kind": "unlock-purchase",
+      "en": "Griffin Shooting Range shop after gold in all its challenges.",
+      "de": "Laden der Griffin Shooting Range nach Gold in allen dortigen Herausforderungen."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.deever-tech-dsg.variant.eris-fresh-dsg",
+     "name": "Eris Fresh DSG",
+     "source_ordinal": {
+      "pp-variants": 130
+     },
+     "acquisition": {
+      "kind": "edition",
+      "en": "Ultimate Edition item; found at a robbery location in Southside.",
+      "de": "Inhalt der Ultimate Edition; liegt an einem Überfallort in Southside."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": "ultimate",
+     "legacy_ids": [
+      "waffe-eris-fresh-dsg"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.vom-feuer-vf5c",
+   "name": "VOM Feuer VF5C",
+   "class": "smg",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment.",
+    "en": "Buy at an Expanded Ammu-Nation.",
+    "shop_price_usd": 2600,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.vom-feuer-vf5c.variant.scrapper-vf5c",
+     "name": "Scrapper VF5C",
+     "source_ordinal": {
+      "pp-variants": 44
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Port Gellhorn.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Port Gellhorn."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-scrapper-vf5c",
+      "c-scrapper-vf5c-la-cascara-motel"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.schlamm-dw-9",
+   "name": "Schlamm DW-9",
+   "class": "smg",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation (Preis nur bei KeenGamer; Alcast: Preis noch offen).",
+    "en": "Buy at Ammu-Nation (price only in KeenGamer; Alcast: price not found yet).",
+    "shop_price_usd": 1750,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.schlamm-dw-9.variant.dazzler-dw-9",
+     "name": "Dazzler DW-9",
+     "source_ordinal": {
+      "pp-variants": 40
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Stockyard.",
+      "de": "Kauf bei einem Ammu-Nation in Stockyard."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-dazzler-dq-9"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.schlamm-dw-9.variant.furry-dw-9",
+     "name": "Furry DW-9",
+     "source_ordinal": {
+      "pp-variants": 41
+     },
+     "acquisition": {
+      "kind": "mission",
+      "en": "Reward of the hidden mission 'No Paws Clause'.",
+      "de": "Belohnung der versteckten Mission „No Paws Clause“."
+     },
+     "missable": "yes",
+     "missable_by_source": {
+      "pp-variants": "yes",
+      "og-unique": "yes"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-furry-dw-9"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants",
+      "og-unique"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.dzi-vatra",
+   "name": "DZI Vatra",
+   "class": "smg",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 1200,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.dzi-vatra.variant.sprangled-vatra",
+     "name": "Sprangled Vatra",
+     "source_ordinal": {
+      "pp-variants": 46
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Balsero.",
+      "de": "Kauf bei einem Ammu-Nation in Balsero."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-spangled-vatra"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.dzi-vatra.variant.double-cross-vatra",
+     "name": "Double Cross Vatra",
+     "source_ordinal": {
+      "pp-variants": 47
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot under water near a yacht off Bobcat Key.",
+      "de": "Fester Fundort unter Wasser bei einer Jacht vor Bobcat Key."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-double-cross-vatra"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.dzi-vatra.variant.chronic-vatra",
+     "name": "Chronic Vatra",
+     "source_ordinal": {
+      "pp-variants": 48
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in a weed grow.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in a weed grow."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-chronic-vatra"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.dzi-vatra.variant.kolt-and-associates-vatra",
+     "name": "Kolt & Associates Vatra",
+     "source_ordinal": {
+      "pp-variants": 49
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Port Gellhorn.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Port Gellhorn."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-kolt-associates-vatra"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.adb-pd-90",
+   "name": "ADB PD-90",
+   "class": "smg",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment.",
+    "en": "Buy at an Expanded Ammu-Nation.",
+    "shop_price_usd": 3350,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.mason-and-keen-longshot",
+   "name": "Mason & Keen Longshot",
+   "class": "shotgun",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 1425,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.mason-and-keen-longshot.variant.woodhatch-longshot",
+     "name": "Woodhatch Longshot",
+     "source_ordinal": {
+      "pp-variants": 63
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Capri.",
+      "de": "Kauf bei einem Ammu-Nation in Capri."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-woodhatch-longshot"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.fortune-and-son-moreland-850",
+   "name": "Fortune & Son Moreland 850",
+   "class": "shotgun",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation; in Kapitel 1 („Gear Up“) vergünstigt (KeenGamer) bzw. gratis im Jagd-Tutorial bei Chuck's Tackle & Shot (Alcast).",
+    "en": "Buy at Ammu-Nation; discounted in Chapter 1 'Gear Up' (KeenGamer) or free in the hunting tutorial at Chuck's Tackle & Shot (Alcast).",
+    "shop_price_usd": 700,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.fortune-and-son-moreland-850.variant.watcher-pro-moreland-850",
+     "name": "Watcher Pro Moreland 850",
+     "source_ordinal": {
+      "pp-variants": 65
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Belville.",
+      "de": "Kauf bei einem Ammu-Nation in Belville."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-watcher-pro-moreland-850"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.fortune-and-son-moreland-850.variant.gutterball-moreland-850",
+     "name": "Gutterball Moreland 850",
+     "source_ordinal": {
+      "pp-variants": 67
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Port Gellhorn.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Port Gellhorn."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-gutterball-moreland-850"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.fortune-and-son-moreland-850.variant.cpd-moreland-850",
+     "name": "CPD Moreland 850",
+     "source_ordinal": {
+      "pp-variants": 68
+     },
+     "acquisition": {
+      "kind": "mission",
+      "en": "Hidden mission 'By Invitation Only'; PowerPyx: can still be picked up at the house later.",
+      "de": "Versteckte Mission „By Invitation Only“; PowerPyx: später noch am Haus abholbar."
+     },
+     "missable": "conflict",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "yes"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-cpd-moreland-850"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants",
+      "og-unique"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.girardi-verro",
+   "name": "Girardi Verro",
+   "class": "shotgun",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation nach Freischaltung weiteren Sortiments.",
+    "en": "Buy at Ammu-Nation after more stock unlocks.",
+    "shop_price_usd": 2700,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.girardi-verro.variant.throttler-verro",
+     "name": "Throttler Verro",
+     "source_ordinal": {
+      "pp-variants": 78
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Belville.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Belville."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-throttler-vero",
+      "c-throttler-vero-western-zombie-bobber"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.girardi-az1200",
+   "name": "Girardi AZ1200",
+   "class": "shotgun",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation nach Freischaltung weiteren Sortiments.",
+    "en": "Buy at Ammu-Nation after more stock unlocks.",
+    "shop_price_usd": 2300,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.girardi-az1200.variant.nitepower-az1200",
+     "name": "Nitepower AZ1200",
+     "source_ordinal": {
+      "pp-variants": 77
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Balsero.",
+      "de": "Kauf bei einem Ammu-Nation in Balsero."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-nitepower-az1200"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.fortune-and-son-gorse-425",
+   "name": "Fortune & Son Gorse 425",
+   "class": "shotgun",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 850,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.fortune-and-son-gorse-425.variant.basher-gorse-425",
+     "name": "Basher Gorse 425",
+     "source_ordinal": {
+      "pp-variants": 66
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Port Gellhorn.",
+      "de": "Kauf bei einem Ammu-Nation in Port Gellhorn."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-basher-gorse-425"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.fortune-and-son-gorse-425.variant.smuggler-gorse-425",
+     "name": "Smuggler Gorse 425",
+     "source_ordinal": {
+      "pp-variants": 69
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, Permit Keys.",
+      "de": "Fester Fundort, Permit Keys."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-smuggler-gorse-425"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.fortune-and-son-gorse-425.variant.san4san-gorse-425",
+     "name": "San4San Gorse 425",
+     "source_ordinal": {
+      "pp-variants": 70
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Rockridge.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Rockridge."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-san4san-gorse-425"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.shrewsbury-drifter",
+   "name": "Shrewsbury Drifter",
+   "class": "shotgun",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 1150,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.shrewsbury-drifter.variant.darknite-drifter",
+     "name": "Darknite Drifter",
+     "source_ordinal": {
+      "pp-variants": 73
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Port Gellhorn.",
+      "de": "Kauf bei einem Ammu-Nation in Port Gellhorn."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-darknite-drifter"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.shrewsbury-drifter.variant.dirty-drifter",
+     "name": "Dirty Drifter",
+     "source_ordinal": {
+      "pp-variants": 75
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, car trunk at the Bonanza mudslide.",
+      "de": "Fester Fundort, Kofferraum am Erdrutsch bei Bonanza."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-dirty-drifter"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.shrewsbury-hobo",
+   "name": "Shrewsbury Hobo",
+   "class": "shotgun",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 1325,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.shrewsbury-hobo.variant.backdoor-hobo",
+     "name": "Backdoor Hobo",
+     "source_ordinal": {
+      "pp-variants": 74
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in La Perle.",
+      "de": "Kauf bei einem Ammu-Nation in La Perle."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-backdoor-hobo"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.shrewsbury-hobo.variant.marabunta-grande-hobo",
+     "name": "Marabunta Grande Hobo",
+     "source_ordinal": {
+      "pp-variants": 76
+     },
+     "acquisition": {
+      "kind": "random-event",
+      "en": "Random encounter at a warehouse in Hamlet; only present during that event.",
+      "de": "Zufallsbegegnung an einer Lagerhalle in Hamlet; nur während dieses Ereignisses vorhanden."
+     },
+     "missable": "yes",
+     "missable_by_source": {
+      "pp-variants": "yes",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-marabunta-grande-hobo"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.mason-and-keen-shortstraw",
+   "name": "Mason & Keen Shortstraw",
+   "class": "shotgun",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation nach Freischaltung weiteren Sortiments.",
+    "en": "Buy at Ammu-Nation after more stock unlocks.",
+    "shop_price_usd": 1625,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.mason-and-keen-shortstraw.variant.final-chapter-shortstraw",
+     "name": "Final Chapter Shortstraw",
+     "source_ordinal": {
+      "pp-variants": 64
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Ambrosia.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Ambrosia."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-final-chapter-shortstraw"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.goodwin-comshot-12",
+   "name": "Goodwin Comshot 12",
+   "class": "shotgun",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment.",
+    "en": "Buy at an Expanded Ammu-Nation.",
+    "shop_price_usd": 3825,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.goodwin-comshot-12.variant.unpacked-comshot-12",
+     "name": "Unpacked Comshot 12",
+     "source_ordinal": {
+      "pp-variants": 61
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, house in Key Lento.",
+      "de": "Fester Fundort, Haus in Key Lento."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-unpacked-comshot-12"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.goodwin-comshot-12.variant.hellspawn-comshot-12",
+     "name": "Hellspawn Comshot 12",
+     "source_ordinal": {
+      "pp-variants": 62
+     },
+     "acquisition": {
+      "kind": "easter-egg",
+      "en": "Easter egg 'Circles of Hell'.",
+      "de": "Easter Egg „Circles of Hell“."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-hellspawn-comshot-12"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.girardi-super400",
+   "name": "Girardi Super400",
+   "class": "shotgun",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 2825,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.girardi-super400.variant.bruiser-super400",
+     "name": "Bruiser Super400",
+     "source_ordinal": {
+      "pp-variants": 71
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Rockridge.",
+      "de": "Kauf bei einem Ammu-Nation in Rockridge."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-bruiser-super400"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.girardi-super400.variant.hostile-super400",
+     "name": "Hostile Super400",
+     "source_ordinal": {
+      "pp-variants": 72
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Grassrivers.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Grassrivers."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-hostile-super400"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.kozlov-kvga-12",
+   "name": "Kozlov KVGA-12",
+   "class": "shotgun",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment.",
+    "en": "Buy at an Expanded Ammu-Nation.",
+    "shop_price_usd": 3650,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.kozlov-kvga-12.variant.final-chapter-kvga-12",
+     "name": "Final Chapter KVGA-12",
+     "source_ordinal": {
+      "pp-variants": 60
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Ambrosia.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Ambrosia."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-final-chapter-kvga-12"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.kozlov-kz-59",
+   "name": "Kozlov KZ-59",
+   "class": "assault-rifle",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation nach Freischaltung weiteren Sortiments (Alcast: nach zwei gekauften Waffen).",
+    "en": "Buy at Ammu-Nation after more stock unlocks (Alcast: after two guns bought).",
+    "shop_price_usd": 1250,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.kozlov-kz-59.variant.nightmare-kz-59",
+     "name": "Nightmare KZ-59",
+     "source_ordinal": {
+      "pp-variants": 79
+     },
+     "acquisition": {
+      "kind": "unlock-purchase",
+      "en": "Rodgers Ranch shop after gold in all its challenges.",
+      "de": "Laden der Rodgers Ranch nach Gold in allen dortigen Herausforderungen."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.kozlov-kz-59.variant.drug-mule-kz-59",
+     "name": "Drug Mule KZ-59",
+     "source_ordinal": {
+      "pp-variants": 81
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot under water at a sunken boat, Riquezas Key.",
+      "de": "Fester Fundort unter Wasser an einem versunkenen Boot, Riquezas Key."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "drugmule"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.kozlov-kz-59.variant.marabunta-grande-kz-59",
+     "name": "Marabunta Grande KZ-59",
+     "source_ordinal": {
+      "pp-variants": 82
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Hamlet (junkyard).",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Hamlet (junkyard)."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-marabunta-grande-kz-59",
+      "c-marabunta-grande-kz-59-lowrider-ohne-tra"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.kozlov-kz-59.variant.san4san-kz-59",
+     "name": "San4San KZ-59",
+     "source_ordinal": {
+      "pp-variants": 83
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in La Perle.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in La Perle."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-san4san-kz-59"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.kozlov-kz-59.variant.petes-kz-59",
+     "name": "Pete's KZ-59",
+     "source_ordinal": {
+      "pp-variants": 84
+     },
+     "acquisition": {
+      "kind": "mission",
+      "en": "Side mission 'The Last Mile' (Overgear: 'Passing the Torch', Chapter 4), in the airfield hangar during the mission.",
+      "de": "Nebenmission „The Last Mile“ (Overgear: „Passing the Torch“, Kapitel 4), im Hangar des Flugplatzes während der Mission."
+     },
+     "missable": "yes",
+     "missable_by_source": {
+      "pp-variants": "yes",
+      "og-unique": "yes"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-pete-s-kz-59"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants",
+      "og-unique"
+     ]
+    },
+    {
+     "id": "story.weapon.kozlov-kz-59.variant.la-polilla-negra-kz-59",
+     "name": "La Polilla Negra KZ-59",
+     "source_ordinal": {
+      "pp-variants": 86
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Watson Bay.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Watson Bay."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "polilla-kz"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.hillinger-heathen",
+   "name": "Hillinger Heathen",
+   "class": "assault-rifle",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment.",
+    "en": "Buy at an Expanded Ammu-Nation.",
+    "shop_price_usd": 2450,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.hillinger-heathen.variant.vice-city-heathen",
+     "name": "Vice City Heathen",
+     "source_ordinal": {
+      "pp-variants": 87
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Ocean Beach.",
+      "de": "Kauf bei einem Ammu-Nation in Ocean Beach."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "heathen"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.hillinger-heathen.variant.kingpin-heathen",
+     "name": "Kingpin Heathen",
+     "source_ordinal": {
+      "pp-variants": 88
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Vespucci Island.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Vespucci Island."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-kingpin-heathen"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.duke-556",
+   "name": "Duke 556",
+   "class": "assault-rifle",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation, auch bei Chuck's Tackle & Shot.",
+    "en": "Buy at Ammu-Nation, including Chuck's Tackle & Shot.",
+    "shop_price_usd": 1450,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.duke-556.variant.star-sprangled-556",
+     "name": "Star Sprangled 556",
+     "source_ordinal": {
+      "pp-variants": 89
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Southside.",
+      "de": "Kauf bei einem Ammu-Nation in Southside."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-star-spangled-556"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-556.variant.rauls-cqb-556",
+     "name": "Raul's CQB 556",
+     "source_ordinal": {
+      "pp-variants": 90
+     },
+     "acquisition": {
+      "kind": "automatic",
+      "en": "Automatic in Chapter 4 'Sunset'.",
+      "de": "Automatisch in Kapitel 4 „Sunset“."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-raul-s-cqb-556"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-556.variant.rauls-heist-556",
+     "name": "Raul's Heist 556",
+     "source_ordinal": {
+      "pp-variants": 91
+     },
+     "acquisition": {
+      "kind": "automatic",
+      "en": "Automatic in Chapter 4 'Sunset'.",
+      "de": "Automatisch in Kapitel 4 „Sunset“."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-raul-s-heist-556"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-556.variant.cockroach-xtreme-556",
+     "name": "Cockroach Xtreme 556",
+     "source_ordinal": {
+      "pp-variants": 92
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, garage in Tequesta.",
+      "de": "Fester Fundort, Garage in Tequesta."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "cockroach"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-556.variant.cold-war-556",
+     "name": "Cold War 556",
+     "source_ordinal": {
+      "pp-variants": 93
+     },
+     "acquisition": {
+      "kind": "easter-egg",
+      "en": "Easter egg: garage of the second bunker.",
+      "de": "Easter Egg: Garage des zweiten Bunkers."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "coldwar"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-556.variant.clunker-556",
+     "name": "Clunker 556",
+     "source_ordinal": {
+      "pp-variants": 94
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Port Gellhorn.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Port Gellhorn."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "clunker"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-556.variant.kolt-and-associates-556",
+     "name": "Kolt & Associates 556",
+     "source_ordinal": {
+      "pp-variants": 95
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Port Gellhorn (stash house).",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Port Gellhorn (stash house)."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-kolt-associates-556"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.duke-556.variant.grx-556",
+     "name": "GRX 556",
+     "source_ordinal": {
+      "pp-variants": 96
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Balsero (carrier warehouse).",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Balsero (carrier warehouse)."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "grx"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.kozlov-hind",
+   "name": "Kozlov Hind",
+   "class": "assault-rifle",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 1700,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.kozlov-hind.variant.little-cuba-hind",
+     "name": "Little Cuba Hind",
+     "source_ordinal": {
+      "pp-variants": 80
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Little Cuba.",
+      "de": "Kauf bei einem Ammu-Nation in Little Cuba."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-little-cuba-hind"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.vom-feuer-vf-g1",
+   "name": "VOM Feuer VF-G1",
+   "class": "assault-rifle",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment.",
+    "en": "Buy at an Expanded Ammu-Nation.",
+    "shop_price_usd": 3700,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.vom-feuer-vf-g1.variant.la-polilla-negra-vf-g1",
+     "name": "La Polilla Negra VF-G1",
+     "source_ordinal": {
+      "pp-variants": 97
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Watson Bay (safehouse).",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Watson Bay (safehouse)."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "polilla-vfg1"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.adb-fra",
+   "name": "ADB FRA",
+   "class": "assault-rifle",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation nach Freischaltung weiteren Sortiments (Alcast: nach zwei gekauften Waffen).",
+    "en": "Buy at Ammu-Nation after more stock unlocks (Alcast: after two guns bought).",
+    "shop_price_usd": 2900,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.adb-fra.variant.guardia-brothers-fra",
+     "name": "Guardia Brothers FRA",
+     "source_ordinal": {
+      "pp-variants": 85
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Little Cuba.",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Little Cuba."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-guardia-brothers-fra"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.wortham-w-22",
+   "name": "Wortham W-22",
+   "class": "tactical-rifle",
+   "acquisition": {
+    "kind": "mission-reward",
+    "de": "Über Bret Vogels Jagdaufträge als Jason (PowerPyx: Belohnung für Deck 1); laut KeenGamer auch in einigen Jagdläden. Kein Preis belegt.",
+    "en": "Via Bret Vogel's hunting jobs as Jason (PowerPyx: Deck 1 reward); per KeenGamer also in some hunting stores. No price evidenced.",
+    "shop_price_usd": null,
+    "price_source": null
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.wortham-w-22.variant.redneck-w-22",
+     "name": "Redneck W-22",
+     "source_ordinal": {
+      "pp-variants": 115
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, train cars in Moreau.",
+      "de": "Fester Fundort, Eisenbahnwagen in Moreau."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-redneck-w-22"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.wortham-w-22.variant.kingfishers-w-22",
+     "name": "Kingfishers W-22",
+     "source_ordinal": {
+      "pp-variants": 116
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Grassrivers (fishing shacks).",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Grassrivers (fishing shacks)."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "kingfisher-w22"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.hillinger-m306",
+   "name": "Hillinger M306",
+   "class": "tactical-rifle",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation (erweitert oder Jagdladen) nach Freischaltung (Alcast: nach vier gekauften Waffen).",
+    "en": "Buy at an Expanded or Hunting Ammu-Nation after unlock (Alcast: after four guns bought).",
+    "shop_price_usd": 2375,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.hawk-and-little-mediator",
+   "name": "Hawk & Little Mediator",
+   "class": "tactical-rifle",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation; in Kapitel 1 („Gear Up“) vergünstigt.",
+    "en": "Buy at Ammu-Nation; discounted in Chapter 1 'Gear Up'.",
+    "shop_price_usd": 900,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.hawk-and-little-mediator.variant.mossy-mediator",
+     "name": "Mossy Mediator",
+     "source_ordinal": {
+      "pp-variants": 113
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Southside ($1890).",
+      "de": "Kauf bei einem Ammu-Nation in Southside (1890 $)."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-mossy-mediator"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.wortham-w-14",
+   "name": "Wortham W-14",
+   "class": "tactical-rifle",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 1400,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.wortham-w-14.variant.shack-attack-w-14",
+     "name": "Shack Attack W-14",
+     "source_ordinal": {
+      "pp-variants": 117
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Grassrivers ($2940).",
+      "de": "Kauf bei einem Ammu-Nation in Grassrivers (2940 $)."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.wortham-w-14.variant.copperheads-w-14",
+     "name": "Copperheads W-14",
+     "source_ordinal": {
+      "pp-variants": 118
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, SCOOP container at the Millport shipping yard; needs the Cut-off Tool.",
+      "de": "Fester Fundort, SCOOP-Container am Frachthof Millport; Trennschleifer nötig."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-copperheads-w-14"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.hillinger-m306-tmr",
+   "name": "Hillinger M306 TMR",
+   "class": "tactical-rifle",
+   "acquisition": {
+    "kind": "unlock-purchase",
+    "de": "Kaufbar erst nach Goldmedaillen in den Schießstand-Herausforderungen.",
+    "en": "Purchasable only after gold medals in the shooting range challenges.",
+    "shop_price_usd": 2550,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.hillinger-m306-tmr.variant.black-eagle-import-m306-tmr",
+     "name": "Black Eagle Import M306 TMR",
+     "source_ordinal": {
+      "pp-variants": 114
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, warehouse in Balsero west of the Black Eagle gun store.",
+      "de": "Fester Fundort, Lagerhalle in Balsero westlich des Waffenladens Black Eagle."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-black-eagle-import-m306-tmr",
+      "c-black-eagle-import-m306-tmr-raketenwerfe"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.fairview-ff-sr",
+   "name": "Fairview FF-SR",
+   "class": "sniper-rifle",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment.",
+    "en": "Buy at an Expanded Ammu-Nation.",
+    "shop_price_usd": 2950,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.fairview-ff-sr.variant.internal-affairs-ff-sr",
+     "name": "Internal Affairs FF-SR",
+     "source_ordinal": {
+      "pp-variants": 111
+     },
+     "acquisition": {
+      "kind": "random-event",
+      "en": "Random event 'Drug Deal Sniper', Washington Beach.",
+      "de": "Zufallsereignis „Drug Deal Sniper“, Washington Beach."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-internal-affairs-ff-sr"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.shrewsbury-sm-69",
+   "name": "Shrewsbury SM-69",
+   "class": "sniper-rifle",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation (erweitert/Jagdladen) nach Freischaltung; laut Alcast auch gratis auf einem Funkturm in Key Lento.",
+    "en": "Buy at an Expanded/Hunting Ammu-Nation after unlock; per Alcast also free on a radio tower in Key Lento.",
+    "shop_price_usd": 1850,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.shrewsbury-sm-69.variant.firebreak-sm-69",
+     "name": "Firebreak SM-69",
+     "source_ordinal": {
+      "pp-variants": 105
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Mount Kalaga ($3890).",
+      "de": "Kauf bei einem Ammu-Nation in Mount Kalaga (3890 $)."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-firebreak-sm-69"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.shrewsbury-sm-69.variant.cruel-huntsmans-sm-69",
+     "name": "Cruel Huntsman's SM-69",
+     "source_ordinal": {
+      "pp-variants": 108
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, shack in Gullet Marsh.",
+      "de": "Fester Fundort, Hütte in der Gullet Marsh."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "akulus"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.shrewsbury-sm-69.variant.fib-sm-69",
+     "name": "FIB SM-69",
+     "source_ordinal": {
+      "pp-variants": 109
+     },
+     "acquisition": {
+      "kind": "random-event",
+      "en": "Random event 'Drug Deal Sniper', Washington Beach.",
+      "de": "Zufallsereignis „Drug Deal Sniper“, Washington Beach."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-fib-sm-69"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.shrewsbury-sm-69.variant.killtelligence-sm-69",
+     "name": "Killtelligence SM-69",
+     "source_ordinal": {
+      "pp-variants": 110
+     },
+     "acquisition": {
+      "kind": "automatic",
+      "en": "Automatic in the side mission 'Veteran Hunted'.",
+      "de": "Automatisch in der Nebenmission „Veteran Hunted“."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "killtelligence"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [
+    "c-badger-r-d-tower-sm-69-fallschirm-und-sa"
+   ],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.shrewsbury-sms-01",
+   "name": "Shrewsbury SMS-01",
+   "class": "sniper-rifle",
+   "acquisition": {
+    "kind": "unlock-purchase",
+    "de": "Kaufbar nach Bret Vogels neuntem Jagdauftrag (KeenGamer; PowerPyx nennt die Waffe als Belohnung für Deck 9).",
+    "en": "Purchasable after Bret Vogel's ninth hunting job (KeenGamer; PowerPyx lists it as the Deck 9 reward).",
+    "shop_price_usd": 2150,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.shrewsbury-sms-01.variant.iaa-sms-01",
+     "name": "IAA SMS-01",
+     "source_ordinal": {
+      "pp-variants": 106
+     },
+     "acquisition": {
+      "kind": "random-event",
+      "en": "Random event 'Drug Deal Sniper', rooftop in Washington Beach.",
+      "de": "Zufallsereignis „Drug Deal Sniper“, Dach in Washington Beach."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-iaa-sms-01"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.shrewsbury-sms-01.variant.gun-nut-sms-01",
+     "name": "Gun Nut SMS-01",
+     "source_ordinal": {
+      "pp-variants": 107
+     },
+     "acquisition": {
+      "kind": "random-event",
+      "en": "Random event (gun nut), house in Key Lento.",
+      "de": "Zufallsereignis (Waffennarr), Haus in Key Lento."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "kl-sms1"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.fortune-and-son-laird-350",
+   "name": "Fortune & Son Laird 350",
+   "class": "sniper-rifle",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation, auch in Jagdläden.",
+    "en": "Buy at Ammu-Nation, including hunting stores.",
+    "shop_price_usd": 950,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.fortune-and-son-laird-350.variant.fincredible-laird-350",
+     "name": "Fincredible Laird 350",
+     "source_ordinal": {
+      "pp-variants": 100
+     },
+     "acquisition": {
+      "kind": "purchase",
+      "en": "Buy at an Ammu-Nation in Watson Bay ($2000).",
+      "de": "Kauf bei einem Ammu-Nation in Watson Bay (2000 $)."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-fincredible-laird-350"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.fortune-and-son-laird-350.variant.mister-mangrove-laird-350",
+     "name": "Mister Mangrove Laird 350",
+     "source_ordinal": {
+      "pp-variants": 101
+     },
+     "acquisition": {
+      "kind": "automatic",
+      "en": "Automatic in the side mission 'Help Kirk Find Mr. Mangrove'.",
+      "de": "Automatisch in der Nebenmission „Help Kirk Find Mr. Mangrove“."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-mister-mangrove-laird-350"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.fortune-and-son-laird-350.variant.twins-laird-350",
+     "name": "Twin's Laird 350",
+     "source_ordinal": {
+      "pp-variants": 102
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot by a hunting stand, Mount Kalaga National Park.",
+      "de": "Fester Fundort an einem Hochsitz, Mount Kalaga National Park."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-twin-s-laird-350"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.fortune-and-son-laird-350.variant.hunters-laird-350",
+     "name": "Hunter's Laird 350",
+     "source_ordinal": {
+      "pp-variants": 103
+     },
+     "acquisition": {
+      "kind": "random-event",
+      "en": "Reward of a random event in Grassrivers (taking hunters to hospital).",
+      "de": "Belohnung eines Zufallsereignisses in Grassrivers (Jäger ins Krankenhaus bringen)."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "hunter-laird"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.fortune-and-son-laird-350.variant.kingfishers-laird-350",
+     "name": "Kingfishers Laird 350",
+     "source_ordinal": {
+      "pp-variants": 104
+     },
+     "acquisition": {
+      "kind": "robbery-location",
+      "en": "Loot of a robbery location (illegal operation) in Grassrivers (motel).",
+      "de": "Beute eines Überfallorts (Illegal Operation) in Grassrivers (motel)."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "laird-tiger"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.fairview-ff-50",
+   "name": "Fairview FF-50",
+   "class": "sniper-rifle",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment.",
+    "en": "Buy at an Expanded Ammu-Nation.",
+    "shop_price_usd": 3975,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.fairview-ff-50.variant.island-poacher-ff-50",
+     "name": "Island Poacher FF-50",
+     "source_ordinal": {
+      "pp-variants": 112
+     },
+     "acquisition": {
+      "kind": "easter-egg",
+      "en": "Easter egg 'Hyde Island Kidnapping', from the hunter's body.",
+      "de": "Easter Egg „Hyde Island Kidnapping“, von der Leiche des Jägers."
+     },
+     "missable": "yes",
+     "missable_by_source": {
+      "pp-variants": "yes",
+      "og-unique": "yes"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-island-poacher-ff-50"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants",
+      "og-unique"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.goodwin-lmg-6",
+   "name": "Goodwin LMG 6",
+   "class": "machine-gun",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment (Preis nur bei KeenGamer; Alcast: noch offen).",
+    "en": "Buy at an Expanded Ammu-Nation (price only in KeenGamer; Alcast: not found yet).",
+    "shop_price_usd": 15250,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.goodwin-lmg-6.variant.franciscos-lmg-6",
+     "name": "Francisco's LMG 6",
+     "source_ordinal": {
+      "pp-variants": 98
+     },
+     "acquisition": {
+      "kind": "mission",
+      "en": "Mission 'VCIA Takedown' (Overgear: Chapter 4), on the ground near the end.",
+      "de": "Mission „VCIA Takedown“ (Overgear: Kapitel 4), am Boden kurz vor Schluss."
+     },
+     "missable": "yes",
+     "missable_by_source": {
+      "pp-variants": "yes",
+      "og-unique": "yes"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-francisco-s-lmg-6"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants",
+      "og-unique"
+     ]
+    },
+    {
+     "id": "story.weapon.goodwin-lmg-6.variant.mercenary-lmg-6",
+     "name": "Mercenary LMG 6",
+     "source_ordinal": {
+      "pp-variants": 99
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, guarded SCOOP container in Port Vice City; needs the Cut-off Tool.",
+      "de": "Fester Fundort, bewachter SCOOP-Container im Port Vice City; Trennschleifer nötig."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-mercenary-lmg-6"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.adb-m350",
+   "name": "ADB M350",
+   "class": "machine-gun",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment.",
+    "en": "Buy at an Expanded Ammu-Nation.",
+    "shop_price_usd": 10000,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.hillinger-boomer",
+   "name": "Hillinger Boomer",
+   "class": "launcher",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment.",
+    "en": "Buy at an Expanded Ammu-Nation.",
+    "shop_price_usd": 12000,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.deever-tech-glr40",
+   "name": "Deever Tech GLR40",
+   "class": "launcher",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment; laut zwei Seiten auch gratis in einer Garage am Sunrise Motel (Tequesta).",
+    "en": "Buy at an Expanded Ammu-Nation; per two pages also free in a garage at the Sunrise Motel (Tequesta).",
+    "shop_price_usd": 15500,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [
+    "waffe-deever-tech-glr40"
+   ],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.haunser-h-at",
+   "name": "Haunser H-AT",
+   "class": "launcher",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation mit erweitertem Sortiment; laut KeenGamer liegt ein Exemplar in der Waffenkammer in Balsero.",
+    "en": "Buy at an Expanded Ammu-Nation; per KeenGamer one copy sits in the Balsero armory.",
+    "shop_price_usd": 16000,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.hawk-and-little-morgan",
+   "name": "Hawk & Little Morgan",
+   "class": "revolver",
+   "acquisition": {
+    "kind": "edition",
+    "de": "Nur für Besitzer der Ultimate Edition (personalisierte Fassung für Jason und Lucia). Kein Ladenpreis belegt.",
+    "en": "Ultimate Edition owners only (personalised version for Jason and Lucia). No shop price evidenced.",
+    "shop_price_usd": null,
+    "price_source": null
+   },
+   "missable": "edition-bound",
+   "missable_note": {
+    "de": "Nicht verpassbar, aber an die Ultimate Edition gebunden: ohne sie sind höchstens 65 der 66 Standardwaffen erreichbar (Schwelle 50 unberührt).",
+    "en": "Not missable, but tied to the Ultimate Edition: without it at most 65 of the 66 standard weapons are reachable (threshold of 50 unaffected)."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [
+    "c-hawk-little-morgan-revolver"
+   ],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.baseball-bat",
+   "name": "Baseball Bat",
+   "class": "melee",
+   "acquisition": {
+    "kind": "world",
+    "de": "Fund in der Spielwelt (KeenGamer: Key Lento); PowerPyx nennt allgemein Ammu-Nation.",
+    "en": "World pickup (KeenGamer: Key Lento); PowerPyx names Ammu-Nation in general.",
+    "shop_price_usd": null,
+    "price_source": null
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.baseball-bat.variant.buntosaurus-bat",
+     "name": "Buntosaurus Bat",
+     "source_ordinal": {
+      "pp-variants": 119
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, batting cages at the abandoned Dino Golf.",
+      "de": "Fester Fundort, Schlagkäfige beim verlassenen Dino Golf."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-brontasaurus-bat"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.baseball-bat.variant.bae-luxes-bat",
+     "name": "Bae-Luxe's Bat",
+     "source_ordinal": {
+      "pp-variants": 120
+     },
+     "acquisition": {
+      "kind": "automatic",
+      "en": "Automatic after the mission 'Cooties'.",
+      "de": "Automatisch nach der Mission „Cooties“."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.baseball-bat.variant.candy-suxxx-bat",
+     "name": "Candy Suxxx Bat",
+     "source_ordinal": {
+      "pp-variants": 121
+     },
+     "acquisition": {
+      "kind": "mission-linked",
+      "en": "Garage of Gil's mansion (Peacock Bay) after 'Safe Word'.",
+      "de": "Garage von Gils Villa (Peacock Bay) nach „Safe Word“."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.brass-knuckles",
+   "name": "Brass Knuckles",
+   "class": "melee",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 95,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.hammer",
+   "name": "Hammer",
+   "class": "melee",
+   "acquisition": {
+    "kind": "world",
+    "de": "Fund in der Spielwelt (Werkzeuglager).",
+    "en": "World pickup (tool storage areas).",
+    "shop_price_usd": null,
+    "price_source": null
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.golf-club",
+   "name": "Golf Club",
+   "class": "melee",
+   "acquisition": {
+    "kind": "world",
+    "de": "Fund in der Spielwelt (KeenGamer: Key Lento).",
+    "en": "World pickup (KeenGamer: Key Lento).",
+    "shop_price_usd": null,
+    "price_source": null
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.knife",
+   "name": "Knife",
+   "class": "melee",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation (Preis je Messertyp) oder Fund.",
+    "en": "Buy at Ammu-Nation (price varies by knife type) or find.",
+    "shop_price_usd": null,
+    "price_source": null
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [
+    {
+     "id": "story.weapon.knife.variant.soldiers-combat-knife",
+     "name": "Soldier's Combat Knife",
+     "source_ordinal": {
+      "pp-variants": 122
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, wrecked tank on the beach of Bobcat Key.",
+      "de": "Fester Fundort, Panzerwrack am Strand von Bobcat Key."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-soldier-s-combat-knife"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.knife.variant.explorers-knife",
+     "name": "Explorer's Knife",
+     "source_ordinal": {
+      "pp-variants": 123
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, underwater cave at Emerald Springs.",
+      "de": "Fester Fundort, Unterwasserhöhle bei Emerald Springs."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-explorer-s-knife"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.knife.variant.shark-knife",
+     "name": "Shark Knife",
+     "source_ordinal": {
+      "pp-variants": 124
+     },
+     "acquisition": {
+      "kind": "world",
+      "en": "Fixed spot, underwater ravine off Hyde Island.",
+      "de": "Fester Fundort, Unterwasserschlucht vor Hyde Island."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-shark-knife"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.knife.variant.donnies-knife",
+     "name": "Donnie's Knife",
+     "source_ordinal": {
+      "pp-variants": 125
+     },
+     "acquisition": {
+      "kind": "mission-linked",
+      "en": "Slaughterhouse in Big Pine after the mission 'Swamped'.",
+      "de": "Schlachthof in Big Pine nach der Mission „Swamped“."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.knife.variant.cursed-knife",
+     "name": "Cursed Knife",
+     "source_ordinal": {
+      "pp-variants": 126
+     },
+     "acquisition": {
+      "kind": "easter-egg",
+      "en": "Easter egg 'Ghost Ship', under water in a sunken boat.",
+      "de": "Easter Egg „Ghost Ship“, unter Wasser in einem versunkenen Boot."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    },
+    {
+     "id": "story.weapon.knife.variant.tallaloko-knife",
+     "name": "Tallaloko Knife",
+     "source_ordinal": {
+      "pp-variants": 127
+     },
+     "acquisition": {
+      "kind": "easter-egg",
+      "en": "End of the easter egg 'Lake Tallaloko Locked Cabin'.",
+      "de": "Ende des Easter Eggs „Lake Tallaloko Locked Cabin“."
+     },
+     "missable": "no",
+     "missable_by_source": {
+      "pp-variants": "no",
+      "og-unique": "not-listed"
+     },
+     "edition": null,
+     "legacy_ids": [
+      "waffe-tallaloko-knife"
+     ],
+     "src": [
+      "pp-weapons",
+      "pp-variants"
+     ]
+    }
+   ],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.heavy-duty-blade",
+   "name": "Heavy-Duty Blade",
+   "class": "melee",
+   "acquisition": {
+    "kind": "unknown",
+    "de": "Erwerb in keiner gelesenen Quelle konkret beschrieben.",
+    "en": "No read source describes how to get it.",
+    "shop_price_usd": null,
+    "price_source": null
+   },
+   "missable": "unknown",
+   "missable_note": {
+    "de": "Erwerb nicht belegt, daher keine Aussage.",
+    "en": "Acquisition not evidenced, so no statement."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.wrench",
+   "name": "Wrench",
+   "class": "melee",
+   "acquisition": {
+    "kind": "world",
+    "de": "Fund in der Spielwelt (KeenGamer: Key Lento).",
+    "en": "World pickup (KeenGamer: Key Lento).",
+    "shop_price_usd": null,
+    "price_source": null
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.pool-cue",
+   "name": "Pool Cue",
+   "class": "melee",
+   "acquisition": {
+    "kind": "unknown",
+    "de": "Erwerb in keiner gelesenen Quelle konkret beschrieben.",
+    "en": "No read source describes how to get it.",
+    "shop_price_usd": null,
+    "price_source": null
+   },
+   "missable": "unknown",
+   "missable_note": {
+    "de": "Erwerb nicht belegt, daher keine Aussage.",
+    "en": "Acquisition not evidenced, so no statement."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.switchblade",
+   "name": "Switchblade",
+   "class": "melee",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 290,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.flash-grenade",
+   "name": "Flash Grenade",
+   "class": "explosive",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation (Sprengstoff-Sortiment); kein Preis belegt.",
+    "en": "Buy at Ammu-Nation (explosives stock); no price evidenced.",
+    "shop_price_usd": null,
+    "price_source": null
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.frag-grenade",
+   "name": "Frag Grenade",
+   "class": "explosive",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 140,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.molotov",
+   "name": "Molotov",
+   "class": "explosive",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation (Sprengstoff-Sortiment); kein Preis belegt.",
+    "en": "Buy at Ammu-Nation (explosives stock); no price evidenced.",
+    "shop_price_usd": null,
+    "price_source": null
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  },
+  {
+   "id": "story.weapon.sticky-bomb",
+   "name": "Sticky Bomb",
+   "class": "explosive",
+   "acquisition": {
+    "kind": "purchase",
+    "de": "Kauf bei Ammu-Nation.",
+    "en": "Buy at Ammu-Nation.",
+    "shop_price_usd": 185,
+    "price_source": "kg-weapons"
+   },
+   "missable": "no",
+   "missable_note": {
+    "de": "Keine gelesene Quelle nennt eine Standardwaffe als verpassbar.",
+    "en": "No read source calls any standard weapon missable."
+   },
+   "position_status": "position-unverified",
+   "variants": [],
+   "legacy_ids": [],
+   "src": [
+    "pp-weapons",
+    "kg-weapons",
+    "alcast-weapons"
+   ]
+  }
+ ],
+ "legacy_inventory": {
+  "source": "public/data.js, public/funde.js, public/community.js (k === \"waffe\"); nachtrag.js adds none",
+  "records": 130,
+  "mapping": [
+   {
+    "legacy_id": "crabshack",
+    "legacy_name": "Crabshack VF5 (MP)",
+    "legacy_typ": "MP",
+    "variants": [
+     "Crabshack VF5"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "akulus",
+    "legacy_name": "Swamp Bait Akulus + Cruel Huntsman's SM-69",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "Swamp Bait Akulus",
+     "Cruel Huntsman's SM-69"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "kingfisher-w22",
+    "legacy_name": "Kingfishers W-22 (Kleinwildgewehr)",
+    "legacy_typ": "Jagdgewehr",
+    "variants": [
+     "Kingfishers W-22"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "laird-tiger",
+    "legacy_name": "Kingfishers Laird 350 (Scharfschütze)",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "Kingfishers Laird 350"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "conspiracist",
+    "legacy_name": "Conspiracist Type 9 (Maschinenpistole)",
+    "legacy_typ": "MP",
+    "variants": [
+     "Conspiracist Type 9"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "turnt-nipper",
+    "legacy_name": "Turnt Nipper .38 (kompakte Pistole)",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Turnt Nipper .38"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "clunker",
+    "legacy_name": "Clunker 556 (Sturmgewehr)",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Clunker 556"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "cockroach",
+    "legacy_name": "Cockroach Xtreme 556 (Sturmgewehr)",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Cockroach Xtreme 556"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "coldwar",
+    "legacy_name": "Cold War 556 (Sturmgewehr)",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Cold War 556"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "grx",
+    "legacy_name": "GRX 556 (Sturmgewehr)",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "GRX 556"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "polilla-vfg1",
+    "legacy_name": "La Polilla Negra VF-G1",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "La Polilla Negra VF-G1"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "polilla-kz",
+    "legacy_name": "La Polilla Negra KZ-59",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "La Polilla Negra KZ-59"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "drugmule",
+    "legacy_name": "Drug Mule KZ-59",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Drug Mule KZ-59"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "heathen",
+    "legacy_name": "Vice City Heathen (kaufbar, 5.150 $)",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Vice City Heathen"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "donnie-38",
+    "legacy_name": "Donnie's H&L .38 (Revolver)",
+    "legacy_typ": "Revolver",
+    "variants": [
+     "Donnie's H&L .38"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "hunter-laird",
+    "legacy_name": "Hunter's Laird 350 (Zufallsbegegnung)",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "Hunter's Laird 350"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "killtelligence",
+    "legacy_name": "Killtelligence SM-69 (Belohnung)",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "Killtelligence SM-69"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "kl-sms1",
+    "legacy_name": "Gun Nut SMS-01 (Scharfschützengewehr)",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "Gun Nut SMS-01"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-assassin-nipper-38",
+    "legacy_name": "Assassin Nipper .38",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Assassin Nipper .38"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-low-point-nipper-38",
+    "legacy_name": "Low Point Nipper .38",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Low Point Nipper .38"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-zodiac-nipper-38",
+    "legacy_name": "Zodiac Nipper .38",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Zodiac Nipper .38"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-duval-signature-es9",
+    "legacy_name": "Duval Signature ES9",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Duval Signature ES9"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-quarter-mile-es9",
+    "legacy_name": "Quarter Mile ES9",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Quarter Mile ES9"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-sand-storm-es9",
+    "legacy_name": "Sand Storm ES9",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Sand Storm ES9"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-the-guardian-es18",
+    "legacy_name": "The Guardian ES18",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "The Guardian ES18"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-caminos-signature-k17",
+    "legacy_name": "Caminos Signature K17",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Caminos Signature K17"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-dwnply-s-k17",
+    "legacy_name": "DWNPLY's K17",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "DWNPLY's K17"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-ej-s-k17",
+    "legacy_name": "EJ's K17",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "EJ's K17"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-ptt-youngin-k17",
+    "legacy_name": "PTT Youngin$ K17",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "PTT Youngin$ K17"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-san4san-k17",
+    "legacy_name": "San4San K17",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "San4San K17"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-nite-raptor-k17",
+    "legacy_name": "Nite Raptor K17",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "NITE Raptor K17"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-dumpster-k17-mcd",
+    "legacy_name": "Dumpster K17 MCD",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Dumpster K17 MCD"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-stoner-k17-mcd",
+    "legacy_name": "Stoner K17 MCD",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Stoner K17 MCD"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-the-patriarch-drx",
+    "legacy_name": "The Patriarch DRX",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "The Patriarch DRX"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-rogue-alpha-drx",
+    "legacy_name": "Rogue Alpha DRX",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Rogue Alpha DRX"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-brainwasher-1992",
+    "legacy_name": "Brainwasher 1992",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Brainwasher 1922"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-brian-s-1992",
+    "legacy_name": "Brian's 1992",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Brian's 1922"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-deadringer-1992",
+    "legacy_name": "Deadringer 1992",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Deadringer 1922"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-money-bag-1992",
+    "legacy_name": "Money Bag 1992",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Money Bag 1922"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-martha-s-1992",
+    "legacy_name": "Martha's 1992",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Martha's 1922"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-monty-s-1992",
+    "legacy_name": "Monty's 1992",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Monty's 1922"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-raul-s-1992",
+    "legacy_name": "Raul's 1992",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Raul's 1922"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-russo-s-1992",
+    "legacy_name": "Russo's 1992",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Russo's 1922"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-the-silver-1992",
+    "legacy_name": "The Silver 1992",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "The Silver 1922"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-black-eagle-import-kalinga",
+    "legacy_name": "Black Eagle Import Kalinga",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Black Eagle Import Kalinga .50"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-convict-kalinga-50",
+    "legacy_name": "Convict Kalinga .50",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Convict Kalinga .50"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-gil-s-kalinga-50",
+    "legacy_name": "Gil's Kalinga .50",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "Gil's Kalinga .50"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-iron-oak-wcr-1",
+    "legacy_name": "Iron & Oak WCR-1",
+    "legacy_typ": "Revolver",
+    "variants": [
+     "Iron & Oak WCR1"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-cargo-h-l-38",
+    "legacy_name": "Cargo H&L .38",
+    "legacy_typ": "Revolver",
+    "variants": [
+     "Cargo H&L .38"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-lyle-s-h-l-38",
+    "legacy_name": "Lyle's H&L .38",
+    "legacy_typ": "Revolver",
+    "variants": [
+     "Lyle's H&L .38"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-ride-free-h-l-38",
+    "legacy_name": "Ride Free H&L .38",
+    "legacy_typ": "Revolver",
+    "variants": [
+     "Ride Free H&L .38"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-jack-sheepe-h-l-38",
+    "legacy_name": "Jack Sheepe H&L .38",
+    "legacy_typ": "Revolver",
+    "variants": [
+     "Jack Sheepe H&L .38"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-couch-potato-mustang-357",
+    "legacy_name": "Couch Potato Mustang .357",
+    "legacy_typ": "Revolver",
+    "variants": [
+     "Couch Potato Mustang .357"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-honky-tonk-mustang-357",
+    "legacy_name": "Honky Tonk Mustang .357",
+    "legacy_typ": "Revolver",
+    "variants": [
+     "Honky Tonk Mustang .357"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-kingfishers-akulus",
+    "legacy_name": "Kingfishers Akulus",
+    "legacy_typ": "Revolver",
+    "variants": [
+     "Kingfishers Akulus"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-bae-lux-s-w-10",
+    "legacy_name": "Bae-Lux's W-10",
+    "legacy_typ": "MP",
+    "variants": [
+     "Bae-Luxe's W-10"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-chromium-w-10",
+    "legacy_name": "Chromium W-10",
+    "legacy_typ": "MP",
+    "variants": [
+     "Chromium W-10"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-little-friend-w-10",
+    "legacy_name": "Little Friend W-10",
+    "legacy_typ": "MP",
+    "variants": [
+     "Little Friend W-10"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-roxy-s-w-10",
+    "legacy_name": "Roxy's W-10",
+    "legacy_typ": "MP",
+    "variants": [
+     "Roxy's W-10"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-tyrone-s-w-10",
+    "legacy_name": "Tyrone's W-10",
+    "legacy_typ": "MP",
+    "variants": [
+     "Tyrone's W-10"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-moneymaker-w-10",
+    "legacy_name": "Moneymaker W-10",
+    "legacy_typ": "MP",
+    "variants": [
+     "Moneymaker W-10"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-marabunta-grande-type-9",
+    "legacy_name": "Marabunta Grande Type 9",
+    "legacy_typ": "MP",
+    "variants": [
+     "Marabunta Grande Type 9"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-neon-sunset-type-9",
+    "legacy_name": "Neon Sunset Type 9",
+    "legacy_typ": "MP",
+    "variants": [
+     "Neon Sunset Type 9"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-eris-fresh-dsg",
+    "legacy_name": "Eris Fresh DSG",
+    "legacy_typ": "MP",
+    "variants": [
+     "Eris Fresh DSG"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-chronic-vatra",
+    "legacy_name": "Chronic Vatra",
+    "legacy_typ": "MP",
+    "variants": [
+     "Chronic Vatra"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-double-cross-vatra",
+    "legacy_name": "Double Cross Vatra",
+    "legacy_typ": "MP",
+    "variants": [
+     "Double Cross Vatra"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-kolt-associates-vatra",
+    "legacy_name": "Kolt & Associates Vatra",
+    "legacy_typ": "MP",
+    "variants": [
+     "Kolt & Associates Vatra"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-spangled-vatra",
+    "legacy_name": "Spangled Vatra",
+    "legacy_typ": "MP",
+    "variants": [
+     "Sprangled Vatra"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-furry-dw-9",
+    "legacy_name": "Furry DW-9",
+    "legacy_typ": "MP",
+    "variants": [
+     "Furry DW-9"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-dazzler-dq-9",
+    "legacy_name": "Dazzler DQ-9",
+    "legacy_typ": "MP",
+    "variants": [
+     "Dazzler DW-9"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-guardia-brothers-vf5",
+    "legacy_name": "Guardia Brothers VF5",
+    "legacy_typ": "MP",
+    "variants": [
+     "Guardia Brothers VF5"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-midlife-crisis-vf5",
+    "legacy_name": "Midlife Crisis VF5",
+    "legacy_typ": "MP",
+    "variants": [
+     "Midlife Crisis VF5"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-scrapper-vf5c",
+    "legacy_name": "Scrapper VF5C",
+    "legacy_typ": "MP",
+    "variants": [
+     "Scrapper VF5C"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-gutterball-moreland-850",
+    "legacy_name": "Gutterball Moreland 850",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Gutterball Moreland 850"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-watcher-pro-moreland-850",
+    "legacy_name": "Watcher Pro Moreland 850",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Watcher Pro Moreland 850"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-cpd-moreland-850",
+    "legacy_name": "CPD Moreland 850",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "CPD Moreland 850"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-san4san-gorse-425",
+    "legacy_name": "San4San Gorse 425",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "San4San Gorse 425"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-smuggler-gorse-425",
+    "legacy_name": "Smuggler Gorse 425",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Smuggler Gorse 425"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-basher-gorse-425",
+    "legacy_name": "Basher Gorse 425",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Basher Gorse 425"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-dirty-drifter",
+    "legacy_name": "Dirty Drifter",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Dirty Drifter"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-darknite-drifter",
+    "legacy_name": "Darknite Drifter",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Darknite Drifter"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-marabunta-grande-hobo",
+    "legacy_name": "Marabunta Grande Hobo",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Marabunta Grande Hobo"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-backdoor-hobo",
+    "legacy_name": "Backdoor Hobo",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Backdoor Hobo"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-final-chapter-shortstraw",
+    "legacy_name": "Final Chapter Shortstraw",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Final Chapter Shortstraw"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-woodhatch-longshot",
+    "legacy_name": "Woodhatch Longshot",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Woodhatch Longshot"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-nitepower-az1200",
+    "legacy_name": "Nitepower AZ1200",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Nitepower AZ1200"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-throttler-vero",
+    "legacy_name": "Throttler Vero",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Throttler Verro"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-hostile-super400",
+    "legacy_name": "Hostile Super400",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Hostile Super400"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-bruiser-super400",
+    "legacy_name": "Bruiser Super400",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Bruiser Super400"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-final-chapter-kvga-12",
+    "legacy_name": "Final Chapter KVGA-12",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Final Chapter KVGA-12"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-hellspawn-comshot-12",
+    "legacy_name": "Hellspawn Comshot 12",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Hellspawn Comshot 12"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-unpacked-comshot-12",
+    "legacy_name": "Unpacked Comshot 12",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Unpacked Comshot 12"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-kolt-associates-556",
+    "legacy_name": "Kolt & Associates 556",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Kolt & Associates 556"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-raul-s-cqb-556",
+    "legacy_name": "Raul's CQB 556",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Raul's CQB 556"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-raul-s-heist-556",
+    "legacy_name": "Raul's Heist 556",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Raul's Heist 556"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-star-spangled-556",
+    "legacy_name": "Star Spangled 556",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Star Sprangled 556"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-kingpin-heathen",
+    "legacy_name": "Kingpin Heathen",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Kingpin Heathen"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-marabunta-grande-kz-59",
+    "legacy_name": "Marabunta Grande KZ-59",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Marabunta Grande KZ-59"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-pete-s-kz-59",
+    "legacy_name": "Pete's KZ-59",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Pete's KZ-59"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-san4san-kz-59",
+    "legacy_name": "San4San KZ-59",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "San4San KZ-59"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-little-cuba-hind",
+    "legacy_name": "Little Cuba Hind",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Little Cuba Hind"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-guardia-brothers-fra",
+    "legacy_name": "Guardia Brothers FRA",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Guardia Brothers FRA"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-redneck-w-22",
+    "legacy_name": "Redneck W-22",
+    "legacy_typ": "Jagdgewehr",
+    "variants": [
+     "Redneck W-22"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-mossy-mediator",
+    "legacy_name": "Mossy Mediator",
+    "legacy_typ": "Jagdgewehr",
+    "variants": [
+     "Mossy Mediator"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-copperheads-w-14",
+    "legacy_name": "Copperheads W-14",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "Copperheads W-14"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-black-eagle-import-m306-tmr",
+    "legacy_name": "Black Eagle Import M306 TMR",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "Black Eagle Import M306 TMR"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-mister-mangrove-laird-350",
+    "legacy_name": "Mister Mangrove Laird 350",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "Mister Mangrove Laird 350"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-twin-s-laird-350",
+    "legacy_name": "Twin's Laird 350",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "Twin's Laird 350"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-fincredible-laird-350",
+    "legacy_name": "Fincredible Laird 350",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "Fincredible Laird 350"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-firebreak-sm-69",
+    "legacy_name": "Firebreak SM-69",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "Firebreak SM-69"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-iaa-sms-01",
+    "legacy_name": "IAA SMS-01",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "IAA SMS-01"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-fib-sm-69",
+    "legacy_name": "FIB SM-69",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "FIB SM-69"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-internal-affairs-ff-sr",
+    "legacy_name": "Internal Affairs FF-SR",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "Internal Affairs FF-SR"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-island-poacher-ff-50",
+    "legacy_name": "Island Poacher FF-50",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "Island Poacher FF-50"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-francisco-s-lmg-6",
+    "legacy_name": "Francisco's LMG 6",
+    "legacy_typ": "Schwere Waffe",
+    "variants": [
+     "Francisco's LMG 6"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-mercenary-lmg-6",
+    "legacy_name": "Mercenary LMG 6",
+    "legacy_typ": "Schwere Waffe",
+    "variants": [
+     "Mercenary LMG 6"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-deever-tech-glr40",
+    "legacy_name": "Deever Tech GLR40",
+    "legacy_typ": "Schwere Waffe",
+    "variants": [],
+    "base_weapons": [
+     "Deever Tech GLR40"
+    ],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-brontasaurus-bat",
+    "legacy_name": "Brontasaurus Bat",
+    "legacy_typ": "Nahkampf",
+    "variants": [
+     "Buntosaurus Bat"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-shark-knife",
+    "legacy_name": "Shark Knife",
+    "legacy_typ": "Nahkampf",
+    "variants": [
+     "Shark Knife"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-explorer-s-knife",
+    "legacy_name": "Explorer's Knife",
+    "legacy_typ": "Nahkampf",
+    "variants": [
+     "Explorer's Knife"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-tallaloko-knife",
+    "legacy_name": "Tallaloko Knife",
+    "legacy_typ": "Nahkampf",
+    "variants": [
+     "Tallaloko Knife"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "waffe-soldier-s-combat-knife",
+    "legacy_name": "Soldier's Combat Knife",
+    "legacy_typ": "Nahkampf",
+    "variants": [
+     "Soldier's Combat Knife"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "c-hawk-little-morgan-revolver",
+    "legacy_name": "Hawk & Little Morgan (Revolver)",
+    "legacy_typ": "Revolver",
+    "variants": [],
+    "base_weapons": [
+     "Hawk & Little Morgan"
+    ],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "c-bullhead-harpune",
+    "legacy_name": "Bullhead-Harpune",
+    "legacy_typ": "Sonstige Waffe",
+    "variants": [],
+    "base_weapons": [],
+    "status": "unmapped",
+    "note": "Harpune steht in keiner gelesenen Liste der 66 Standardwaffen oder 130 Varianten. / Speargun is in no read list of the 66 standard weapons or 130 variants."
+   },
+   {
+    "legacy_id": "c-badger-r-d-tower-sm-69-fallschirm-und-sa",
+    "legacy_name": "Badger R&D Tower: SM-69, Fallschirm und Sammelkarten",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [],
+    "base_weapons": [
+     "Shrewsbury SM-69"
+    ],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "c-black-eagle-import-m306-tmr-raketenwerfe",
+    "legacy_name": "Black Eagle Import M306 TMR + Raketenwerfer",
+    "legacy_typ": "Scharfschützengewehr",
+    "variants": [
+     "Black Eagle Import M306 TMR"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": "Der Raketenwerfer im Titel ist nicht eindeutig benannt; KeenGamer nennt ein H-AT-Exemplar in der Waffenkammer in Balsero – nicht automatisch zuordnen. / The launcher in the title is unnamed; KeenGamer mentions an H-AT copy in the Balsero armory – do not map automatically."
+   },
+   {
+    "legacy_id": "c-the-guardian-es18-muscle-car-12-000",
+    "legacy_name": "The Guardian ES18 + Muscle-Car (12.000 $)",
+    "legacy_typ": "Pistole",
+    "variants": [
+     "The Guardian ES18"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "c-marabunta-grande-kz-59-lowrider-ohne-tra",
+    "legacy_name": "Marabunta Grande KZ-59 + Lowrider ohne Tracker",
+    "legacy_typ": "Sturmgewehr",
+    "variants": [
+     "Marabunta Grande KZ-59"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "c-throttler-vero-western-zombie-bobber",
+    "legacy_name": "Throttler Vero + Western Zombie Bobber",
+    "legacy_typ": "Schrotflinte",
+    "variants": [
+     "Throttler Verro"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   },
+   {
+    "legacy_id": "c-scrapper-vf5c-la-cascara-motel",
+    "legacy_name": "Scrapper VF5C – La Cascara Motel",
+    "legacy_typ": "MP",
+    "variants": [
+     "Scrapper VF5C"
+    ],
+    "base_weapons": [],
+    "status": "mapped",
+    "note": null
+   }
+  ],
+  "unmapped": [
+   {
+    "legacy_id": "c-bullhead-harpune",
+    "legacy_name": "Bullhead-Harpune",
+    "note": "Harpune steht in keiner gelesenen Liste der 66 Standardwaffen oder 130 Varianten. / Speargun is in no read list of the 66 standard weapons or 130 variants."
+   }
+  ],
+  "variants_with_multiple_legacy_records": [
+   {
+    "variant": "The Guardian ES18",
+    "legacy_ids": [
+     "waffe-the-guardian-es18",
+     "c-the-guardian-es18-muscle-car-12-000"
+    ]
+   },
+   {
+    "variant": "Scrapper VF5C",
+    "legacy_ids": [
+     "waffe-scrapper-vf5c",
+     "c-scrapper-vf5c-la-cascara-motel"
+    ]
+   },
+   {
+    "variant": "Throttler Verro",
+    "legacy_ids": [
+     "waffe-throttler-vero",
+     "c-throttler-vero-western-zombie-bobber"
+    ]
+   },
+   {
+    "variant": "Marabunta Grande KZ-59",
+    "legacy_ids": [
+     "waffe-marabunta-grande-kz-59",
+     "c-marabunta-grande-kz-59-lowrider-ohne-tra"
+    ]
+   },
+   {
+    "variant": "Black Eagle Import M306 TMR",
+    "legacy_ids": [
+     "waffe-black-eagle-import-m306-tmr",
+     "c-black-eagle-import-m306-tmr-raketenwerfe"
+    ]
+   }
+  ],
+  "variants_missing_in_legacy": [
+   "Mahi Nipper .38",
+   "Pocketblast DSG",
+   "Nightmare KZ-59",
+   "Shack Attack W-14",
+   "Bae-Luxe's Bat",
+   "Candy Suxxx Bat",
+   "Donnie's Knife",
+   "Cursed Knife"
+  ],
+  "standard_weapons_without_variant": [
+   "ADB PD-90",
+   "Hillinger M306",
+   "ADB M350",
+   "Hillinger Boomer",
+   "Deever Tech GLR40",
+   "Haunser H-AT",
+   "Hawk & Little Morgan",
+   "Brass Knuckles",
+   "Hammer",
+   "Golf Club",
+   "Heavy-Duty Blade",
+   "Wrench",
+   "Pool Cue",
+   "Switchblade",
+   "Flash Grenade",
+   "Frag Grenade",
+   "Molotov",
+   "Sticky Bomb"
+  ]
+ }
+}

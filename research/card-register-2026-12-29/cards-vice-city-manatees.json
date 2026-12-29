@@ -1,0 +1,949 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-vice-city-manatees",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "grade_rule": "B = at least two read pages that are not evidently dependent on each other name the same identity (name and variant); C = identity named by read pages that form one evident source chain, or variant unresolved; D = no read page. Independence is not proven for any grade.",
+ "notice": "Identity register candidate; no positions; no publication or map import. Variant \"single\" is an editorial placeholder for cards with one album slot. Locators are own short descriptions of facts stated by the cited source.",
+ "set": {
+  "id": "story.cardset.vice-city-manatees",
+  "name": "Vice City Manatees",
+  "target_expected": 24,
+  "target_source": "pp-vcm"
+ },
+ "unlock_notes": [
+  {
+   "de": "PowerPyx-Übersicht (allgemein, nicht kartenbezogen): Verschlossene Türen und Garagen setzen Kapitel 3 „Yasmani's Jewelry Jobs“ voraus; gelbe Container öffnen sich nach Kapitel 3 „Meet the Heders“.",
+   "en": "PowerPyx overview (general, not per card): locked doors and garages require Chapter 3 'Yasmani's Jewelry Jobs'; yellow shipping containers open after Chapter 3 'Meet the Heders'.",
+   "source_url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
+  }
+ ],
+ "sources": {
+  "pp-vcm": {
+   "name": "PowerPyx: Vice City Manatees Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/",
+   "published_at": "2026-11-27",
+   "modified_at": "2026-12-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with album number, player, colour, county and area; single-slot players labelled \"White\"; album 6 (Delord Nathan Alford) and album 9 (Tusi Taufua) without colour."
+  },
+  "noob-vcm": {
+   "name": "NoobFeed: All Vice City Manatees Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-vice-city-manatees-collectible-card",
+   "published_at": "2026-11-28",
+   "modified_at": "2026-11-29",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [
+    "pp-vcm"
+   ],
+   "evidence": "24 entries with player, colour and area in album order 1–24 (numbers match PowerPyx album numbers); Delord Nathan Alford and Tusi Taufua (album 9) labelled \"Standard\"; wording follows PowerPyx closely."
+  },
+  "click-vcm": {
+   "name": "The Click GG: Vice City Manatees Card Locations – 24-Card Checklist",
+   "url": "https://www.theclick.gg/gta-6-vice-city-manatees-card-locations/",
+   "published_at": "2026-11-28",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Vice City Manatees Card Locations – 24-Card Checklist; 24 rows with player, colour and area; states slot ranges 7–9 Taufua, 10–12 Morgan, 13–15 Ross, 16–18 Macklerath, 19–21 Brizzolato, 22–24 Rivers and slot 6 Alford; lists Tusi Taufua (Dusty Pink) at the Tequesta gym; method not stated."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.vice-city-manatees.jacob-schneeman.single",
+   "album_no": 1,
+   "name": "Jacob Schneeman",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcm": "White",
+    "noob-vcm": "White",
+    "click-vcm": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Rockridge",
+     "locator_de": "Südwestecke des Parkhausdachs nahe dem Stadion der Manatees",
+     "locator_en": "South-west corner of the parking-garage roof near the Manatees' stadium",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.manniken-stills.single",
+   "album_no": 2,
+   "name": "Manniken Stills",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcm": "White",
+    "noob-vcm": "White",
+    "click-vcm": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · West Vice-Dale County",
+     "locator_de": "Pinnwand in der Küche des Empfangscontainers einer Baustelle",
+     "locator_en": "Corkboard in the kitchen of a construction-site reception cabin",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.reggie-pierce.single",
+   "album_no": 3,
+   "name": "Reggie Pierce",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcm": "White",
+    "noob-vcm": "White",
+    "click-vcm": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Rockridge",
+     "locator_de": "Unter einer Bank auf der Brücke zwischen Stadion und Bahnhof",
+     "locator_en": "Under a bench on the skybridge between stadium and train station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.ali-zeidan.single",
+   "album_no": 4,
+   "name": "Ali Zeidan",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcm": "White",
+    "noob-vcm": "White",
+    "click-vcm": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Wohnzimmerwand neben Uhr und Kalender in einem Haus",
+     "locator_en": "Lounge wall next to a clock and calendar inside a house",
+     "requirement_de": "Laut Quelle ist ein Einbruch nötig.",
+     "requirement_en": "Break-in required per the source.",
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.gouwan-marcus.single",
+   "album_no": 5,
+   "name": "Gouwan Marcus",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcm": "White",
+    "noob-vcm": "White",
+    "click-vcm": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Bei Stühlen am Geländer oben auf dem bunten Wasserturm, über dem Sportplatz",
+     "locator_en": "By chairs at the railing on top of the colourful water tower, above the athletics field",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.delord-nathan-alford.single",
+   "album_no": 6,
+   "name": "Delord Nathan Alford",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcm": "none stated",
+    "noob-vcm": "Standard",
+    "click-vcm": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-6-delord-nathan-alford-vice-city-m"
+   ],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Regal im Hinterraum eines verlassenen Waschsalons südlich von The Thirsty Wolf",
+     "locator_en": "Shelf in the back room of an abandoned laundromat south of The Thirsty Wolf",
+     "requirement_de": "Zugang über die Dachluke der verlassenen Ladenzeile.",
+     "requirement_en": "Entry via the roof hatch of the abandoned strip mall.",
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.tusi-taufua.silver",
+   "album_no": 7,
+   "name": "Tusi Taufua",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcm": "Silver",
+    "noob-vcm": "Silver",
+    "click-vcm": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-3250b875"
+   ],
+   "occurrences": [
+    {
+     "region": "Lummox County · East Lummox County",
+     "locator_de": "Pinnwand am Eingang des Gebäudes Overkeel Boatyard & Marina",
+     "locator_en": "Noticeboard at the entrance of the Overkeel Boatyard & Marina building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.tusi-taufua.green",
+   "album_no": 8,
+   "name": "Tusi Taufua",
+   "variant": "green",
+   "variant_as_named": {
+    "pp-vcm": "Green",
+    "noob-vcm": "Green",
+    "click-vcm": "Green"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Grayson",
+     "locator_de": "Regal in der Garage eines Hauses",
+     "locator_en": "Shelf in the garage of a house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.tusi-taufua.slot-9",
+   "album_no": 9,
+   "name": "Tusi Taufua",
+   "variant": "unresolved",
+   "variant_as_named": {
+    "pp-vcm": "none stated",
+    "noob-vcm": "Standard",
+    "click-vcm": "Dusty Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "C",
+   "legacy_ids": [
+    "c-karte-9-tusi-taufua-vice-city-manatees"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Küchenbereich auf der Etage des Fitnessstudios im Grand-Majestic-Gym-Gebäude, gegenüber dem Studio",
+     "locator_en": "Kitchen area on the gym floor of the Grand Majestic Gym building, opposite the gym",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.john-morgan.silver",
+   "album_no": 10,
+   "name": "John Morgan",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcm": "Silver",
+    "noob-vcm": "Silver",
+    "click-vcm": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Terrasse an der Nordseite des dritten Hauses von unten in einer Reihe von Wohnhäusern",
+     "locator_en": "North-side patio of the third house from the bottom of a row of condos",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.john-morgan.green",
+   "album_no": 11,
+   "name": "John Morgan",
+   "variant": "green",
+   "variant_as_named": {
+    "pp-vcm": "Green",
+    "noob-vcm": "Green",
+    "click-vcm": "Green"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-34eb3697"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Casanova Island",
+     "locator_de": "An einem gerahmten Trikot in der Garage einer Villa",
+     "locator_en": "On a framed jersey in the garage of a mansion",
+     "requirement_de": "Laut Quellen dieselbe Stelle wie Albumkarte 12.",
+     "requirement_en": "Same spot as album card 12 per the sources.",
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.john-morgan.pink",
+   "album_no": 12,
+   "name": "John Morgan",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-vcm": "Pink",
+    "noob-vcm": "Pink",
+    "click-vcm": "Dusty Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Casanova Island",
+     "locator_de": "An einem gerahmten Trikot in der Garage einer Villa",
+     "locator_en": "On a framed jersey in the garage of a mansion",
+     "requirement_de": "Laut Quellen dieselbe Stelle wie Albumkarte 11.",
+     "requirement_en": "Same spot as album card 11 per the sources.",
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.anthony-ross.silver",
+   "album_no": 13,
+   "name": "Anthony Ross",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcm": "Silver",
+    "noob-vcm": "Silver",
+    "click-vcm": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Crosstown",
+     "locator_de": "Am Kühlschrank in Wohnung 108, mittlere Etage einer Anlage",
+     "locator_en": "On the fridge in apartment 108, middle floor of a complex",
+     "requirement_de": "Laut Quelle ist ein Einbruch nötig.",
+     "requirement_en": "Break-in required per the source.",
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.anthony-ross.green",
+   "album_no": 14,
+   "name": "Anthony Ross",
+   "variant": "green",
+   "variant_as_named": {
+    "pp-vcm": "Green",
+    "noob-vcm": "Green",
+    "click-vcm": "Green"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Pelican Valley",
+     "locator_de": "Kleine hölzerne Angelhütte im Sumpf",
+     "locator_en": "Small wooden fishing hut out in the marsh",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.anthony-ross.pink",
+   "album_no": 15,
+   "name": "Anthony Ross",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-vcm": "Pink",
+    "noob-vcm": "Pink",
+    "click-vcm": "Dusty Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-2aed8b10"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vespucci Island",
+     "locator_de": "Regal in der Garage einer Villa",
+     "locator_en": "Shelf in the garage of a mansion",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.george-macklerath.bronze",
+   "album_no": 16,
+   "name": "George Macklerath",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-vcm": "Bronze",
+    "noob-vcm": "Bronze",
+    "click-vcm": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Corsair Key",
+     "locator_de": "Unter Stühlen auf dem Oberdeck einer großen Holzanlage in der Bucht",
+     "locator_en": "Under chairs on the upper deck of a large wooden structure out in the bay",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.george-macklerath.silver",
+   "album_no": 17,
+   "name": "George Macklerath",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcm": "Silver",
+    "noob-vcm": "Silver",
+    "click-vcm": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Am Kühlschrank im oberen Geschoss eines Strandhauses",
+     "locator_en": "On the fridge on the upper level of a beach house",
+     "requirement_de": "Laut Quelle ist ein Einbruch nötig.",
+     "requirement_en": "Break-in required per the source.",
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.george-macklerath.gold",
+   "album_no": 18,
+   "name": "George Macklerath",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-vcm": "Gold",
+    "noob-vcm": "Gold",
+    "click-vcm": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Garagenwand neben einem Kalender",
+     "locator_en": "Garage wall next to a calendar",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.dominic-brizzolato.bronze",
+   "album_no": 19,
+   "name": "Dominic Brizzolato",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-vcm": "Bronze",
+    "noob-vcm": "Bronze",
+    "click-vcm": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Tresor im Hinterraum des 247-Ladens",
+     "locator_en": "Safe in the back room of the 247 shop",
+     "requirement_de": "Tresorcode 1739 laut Quelle, oder Code per Überfall vom Ladenbesitzer.",
+     "requirement_en": "Safe code 1739 per the source, or obtain the code by robbing the shop.",
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.dominic-brizzolato.silver",
+   "album_no": 20,
+   "name": "Dominic Brizzolato",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcm": "Silver",
+    "noob-vcm": "Silver",
+    "click-vcm": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · North Mariana County",
+     "locator_de": "Schreibtisch in einem Baustellencontainer",
+     "locator_en": "Desk in a construction-site cabin",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.dominic-brizzolato.gold",
+   "album_no": 21,
+   "name": "Dominic Brizzolato",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-vcm": "Gold",
+    "noob-vcm": "Gold",
+    "click-vcm": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-edd06a9a"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Catalan Key",
+     "locator_de": "Im Haimaul am runden Becken des Vice City Oceanarium, an einer Schildkröte",
+     "locator_en": "Inside the shark mouth at the circular pool of the Vice City Oceanarium, on a turtle",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.maleek-rivers.bronze",
+   "album_no": 22,
+   "name": "Maleek Rivers",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-vcm": "Bronze",
+    "noob-vcm": "Bronze",
+    "click-vcm": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Regal im Hinterzimmer eines Hauses voller Football-Andenken",
+     "locator_en": "Shelf in the back room of a house full of football memorabilia",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.maleek-rivers.silver",
+   "album_no": 23,
+   "name": "Maleek Rivers",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcm": "Silver",
+    "noob-vcm": "Silver",
+    "click-vcm": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Auf einem Schaltkasten oben auf dem Funkmast",
+     "locator_en": "On an electrical box at the top of the radio tower",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-manatees.maleek-rivers.gold",
+   "album_no": 24,
+   "name": "Maleek Rivers",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-vcm": "Gold",
+    "noob-vcm": "Gold",
+    "click-vcm": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-fa7f55e7"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Tresor auf einem Aktenschrank in einer mit Paletten versperrten Garage",
+     "locator_en": "Safe on a filing cabinet inside a garage blocked by pallets",
+     "requirement_de": "Tresorcode 02605 laut Quelle; Paletten mit Gabelstapler oder Auto wegschieben.",
+     "requirement_en": "Safe code 02605 per the source; pallets must be moved with a forklift or a car.",
+     "source_refs": [
+      {
+       "source": "pp-vcm",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [
+  {
+   "legacy_id": "v9-2494c314",
+   "file": "public/community.js",
+   "candidate_item": "story.card.vice-city-manatees.reggie-pierce.single",
+   "reason_de": "Altbestand nennt für Reggie Pierce das Dach des Autokinos nördlich vom Pay 'n' Spray Port Gellhorn. Alle drei gelesenen Seiten nennen Rockridge (Brücke zwischen Stadion und Bahnhof). Möglicher Zweitfundort oder Fehler – nicht zugeordnet."
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Variante Albumkarte 9 (Tusi Taufua, Tequesta)",
+   "details": "PowerPyx nennt keine Farbe, NoobFeed „Standard“, The Click „Dusty Pink“. Das Muster der übrigen Dreiergruppen (Morgan, Ross: Silber/Grün/Pink) spricht für Pink, belegt ist es nur durch eine gelesene Seite. Register: Variante „unresolved“, Grad B nur für die Identität Platz 9/Spieler/Ort. Der Altbestand (c-karte-9-…) nennt ebenfalls keine Farbe.",
+   "sources": [
+    "pp-vcm",
+    "noob-vcm",
+    "click-vcm"
+   ]
+  },
+  {
+   "topic": "Farbnamen",
+   "details": "PowerPyx „Pink“ und „White“ (Einzelkarten), NoobFeed „Pink“/„White“/„Standard“, The Click „Dusty Pink“ und ohne Farbe; Altbestand „Altrosa“. Register: „pink“ und „single“.",
+   "sources": [
+    "pp-vcm",
+    "noob-vcm",
+    "click-vcm"
+   ]
+  },
+  {
+   "topic": "John Morgan Grün und Pink am selben Ort",
+   "details": "Alle drei Seiten nennen für Platz 11 und 12 dieselbe Stelle (gerahmtes Trikot in der Garage einer Villa auf Casanova Island). Zwei Identitäten, ein Ort – kein Mehrfachfundort einer Karte.",
+   "sources": [
+    "pp-vcm",
+    "noob-vcm",
+    "click-vcm"
+   ]
+  },
+  {
+   "topic": "Schreibweisen",
+   "details": "The Click vermerkt „Makeek River“ als Nebenform von Maleek Rivers; der Altbestand schreibt „Makeek River“ und „Tusi Taurua“. PowerPyx schreibt „Flecca Field“, NoobFeed/The Click „Fleeca Field“. Zeile 7 bei PowerPyx beginnt mit „Vice City > Tequesta“ statt eines County.",
+   "sources": [
+    "pp-vcm",
+    "noob-vcm",
+    "click-vcm"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "NoobFeed führt die Karten in Albumreihenfolge mit Formulierungen nahe an PowerPyx (z. B. „third house from the bottom of the row“); Abhängigkeit wahrscheinlich. Keine der gelesenen Seiten weist eine eigene Erhebung nach. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität (Name und Variante). Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-vcm",
+    "noob-vcm",
+    "click-vcm"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 24,
+  "identity_listed": 24,
+  "with_two_read_pages": 24,
+  "with_two_read_pages_not_evidently_dependent": 24,
+  "grade_B": 23,
+  "grade_C": 1,
+  "grade_D": 0,
+  "with_occurrence": 24,
+  "multi_location_items": 0,
+  "legacy_mapped": 7,
+  "legacy_ids_mapped": 7,
+  "legacy_unmapped": 1,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "Keine weitere Redaktionsseite gesucht (Push Square, Vandal, GIGA, Dexerto für dieses Set nicht geprüft).",
+  "NoobFeed: Eintrag 21 (Brizzolato Gold) ohne Beschreibungstext, nur Überschrift und Gebiet.",
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
+ ]
+}

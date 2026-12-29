@@ -1,0 +1,751 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-backyard-wrestling",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Identity register candidate; no positions; no publication or map import. All 12 cards have one album slot; variant \"single\" is an editorial placeholder, no page read names a colour. Primary occurrence text follows PowerPyx; other pages' area wording is kept per source reference.",
+ "set": {
+  "id": "story.cardset.backyard-wrestling",
+  "name": "Backyard Wrestling",
+  "target_expected": 12,
+  "target_source": "pp-byw"
+ },
+ "sources": {
+  "pp-byw": {
+   "name": "PowerPyx: Backyard Wrestling Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/",
+   "published_at": "2026-12-03",
+   "modified_at": "2026-12-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "12 entries with album number, wrestler, county and area; no colours; no placeholders; no chapter requirements.",
+   "retrieval_note": "Fetch service returned a stored copy dated 2026-12-28; no newer live fetch in this run."
+  },
+  "click-byw": {
+   "name": "The Click GG: Backyard Wrestling Card Locations – All 12 Cards",
+   "url": "https://www.theclick.gg/?p=134586",
+   "published_at": "2026-11-25",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "12 rows with wrestler and area; no album numbers; four alternative pickups attributed to unnamed 'community maps' or a 'documented location'; method not stated."
+  },
+  "noob-byw": {
+   "name": "NoobFeed: All 12 Backyard Wrestling Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-12-backyard-wrestling-collectible-card",
+   "published_at": "2026-11-24",
+   "modified_at": "2026-11-25",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "12 entries with wrestler and area; one alternate reported location (J.D. Wild); no statement on data collection."
+  },
+  "ps-byw": {
+   "name": "Push Square: Backyard Wrestling Card Locations (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: states 12 cards; #1 Chico Bonez shown."
+  },
+  "dex-byw": {
+   "name": "Dexerto wiki: Collectible card locations / Backyard Wrestling",
+   "url": "https://www.dexerto.com/wikis/gta-6/collectible-card-locations/",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "wiki",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippets only: L.Heavy is card 10 of 12, tier 'Standard'; lists Axel Hughes under Port Gellhorn, Chico Bonez under Hamlet, J.D. Wild under Grassrivers."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.backyard-wrestling.chico-bonez.single",
+   "album_no": 1,
+   "album_no_source": "pp-byw",
+   "name": "Chico Bonez",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-byw": "none stated",
+    "click-byw": "not specified",
+    "noob-byw": "not stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Am Wrestling-Ring im Garten eines grün-weißen Hauses",
+     "locator_en": "At the wrestling ring in the backyard of a green-and-white house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-byw",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-byw",
+       "locator": "Gebiet laut Seite: Hamlet, ring seating",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-byw",
+       "locator": "Gebiet laut Seite: Hamlet",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Leonard County · south of Lake Leonida",
+     "locator_de": "Steg südlich des Lake Leonida",
+     "locator_en": "Pier south of Lake Leonida",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "click-byw",
+       "locator": "Ausweichort, Herkunft „documented location“ ohne Quelle",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.backyard-wrestling.judas-sterling.single",
+   "album_no": 2,
+   "album_no_source": "pp-byw",
+   "name": "Judas Sterling",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-byw": "none stated",
+    "click-byw": "not specified",
+    "noob-byw": "not stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "v9-63a0eb68"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Gloriana Key",
+     "locator_de": "Dach eines verlassenen Stadions, bei Gartenzwergen",
+     "locator_en": "Roof of an abandoned stadium, by garden gnomes",
+     "requirement_de": "Leiter zur Plattform, dann durch die Dachluke",
+     "requirement_en": "Ladder to a platform, then through a roof hatch",
+     "source_refs": [
+      {
+       "source": "pp-byw",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-byw",
+       "locator": "Gebiet laut Seite: Gloriana Key grandstand canopy",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-byw",
+       "locator": "Gebiet laut Seite: Gloriana Key",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.backyard-wrestling.axel-hughes.single",
+   "album_no": 3,
+   "album_no_source": "pp-byw",
+   "name": "Axel Hughes",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-byw": "none stated",
+    "click-byw": "not specified",
+    "noob-byw": "not stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County (per PowerPyx) · Ambrosia",
+     "locator_de": "Schwarzes Sofa im Garten vor einem Wohnwagen",
+     "locator_en": "Black sofa in the back garden in front of a mobile home",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-byw",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-byw",
+       "locator": "Gebiet laut Seite: West Ambrosia, trailer backyard",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-byw",
+       "locator": "Gebiet laut Seite: Western Ambrosia",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.backyard-wrestling.cherry-oglade.single",
+   "album_no": 4,
+   "album_no_source": "pp-byw",
+   "name": "Cherry O'Glade",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-byw": "none stated",
+    "click-byw": "not specified",
+    "noob-byw": "not stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Seabell Avenue",
+     "locator_de": "In einem verlassenen gelben Waggon",
+     "locator_en": "Inside an abandoned yellow train car",
+     "requirement_de": "Durch die Öffnung hochspringen",
+     "requirement_en": "Jump up through the opening",
+     "source_refs": [
+      {
+       "source": "pp-byw",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-byw",
+       "locator": "Gebiet laut Seite: South corner of Breakwater Quarry",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-byw",
+       "locator": "Gebiet laut Seite: Breakwater Quarry, North Mariana County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.backyard-wrestling.katie-k.single",
+   "album_no": 5,
+   "album_no_source": "pp-byw",
+   "name": "Katie K",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-byw": "none stated",
+    "click-byw": "not specified",
+    "noob-byw": "not stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Rockridge",
+     "locator_de": "Dach eines Kanzleigebäudes, bei Plastikstühlen",
+     "locator_en": "Roof of a law-office building, by plastic chairs",
+     "requirement_de": "Aufzug und Dachzugang; alternativ mit dem Hubschrauber landen",
+     "requirement_en": "Lift and roof access; landing a helicopter also works",
+     "source_refs": [
+      {
+       "source": "pp-byw",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-byw",
+       "locator": "Gebiet laut Seite: Rockridge, roof over doorway",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-byw",
+       "locator": "Gebiet laut Seite: Rockridge, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.backyard-wrestling.chrissy-deangelo.single",
+   "album_no": 6,
+   "album_no_source": "pp-byw",
+   "name": "Chrissy DeAngelo",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-byw": "none stated",
+    "click-byw": "not specified",
+    "noob-byw": "not stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Mount Kalaga National Park",
+     "locator_de": "Veranda einer Hütte, an der Haustür bei einem Rucksack",
+     "locator_en": "Porch of a cabin, by the front door and a backpack",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-byw",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-byw",
+       "locator": "Gebiet laut Seite: Mount Kalaga, cabin porch by the river",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-byw",
+       "locator": "Gebiet laut Seite: Boulder Cabin, Mount Kalaga National Park",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.backyard-wrestling.luke-x.single",
+   "album_no": 7,
+   "album_no_source": "pp-byw",
+   "name": "Luke X",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-byw": "none stated",
+    "click-byw": "not specified",
+    "noob-byw": "not stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Mount Kalaga National Park",
+     "locator_de": "Frisiertisch im Schlafzimmer eines grau-roten Wohnwagens",
+     "locator_en": "Bedroom dressing table in a grey-and-red mobile home",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-byw",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-byw",
+       "locator": "Gebiet laut Seite: Southwest Lummox County, trailer bedroom",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-byw",
+       "locator": "Gebiet laut Seite: South West Lummox County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.backyard-wrestling.shovel.single",
+   "album_no": 8,
+   "album_no_source": "pp-byw",
+   "name": "Shovel",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-byw": "none stated",
+    "click-byw": "not specified",
+    "noob-byw": "not stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "v9-97bdeb0a"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Wild Hog Point",
+     "locator_de": "Beistelltisch im Wohnzimmer eines Wohnwagens am Strand",
+     "locator_en": "Living-room side table in a beach mobile home",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-byw",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-byw",
+       "locator": "Gebiet laut Seite: Wild Hog Point, beach trailer",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-byw",
+       "locator": "Gebiet laut Seite: Wild Hog Point, Kelly County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.backyard-wrestling.blood-smith.single",
+   "album_no": 9,
+   "album_no_source": "pp-byw",
+   "name": "Blood Smith",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-byw": "none stated",
+    "click-byw": "not specified",
+    "noob-byw": "not stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "v9-cfbae0db"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Manifest Canyon",
+     "locator_de": "Boden des obersten Baumhauses mit rotem Tuch",
+     "locator_en": "Floor of the top treehouse with a red sheet",
+     "requirement_de": "Leitern hinaufsteigen",
+     "requirement_en": "Climb the ladders",
+     "source_refs": [
+      {
+       "source": "pp-byw",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-byw",
+       "locator": "Gebiet laut Seite: Southern Manifest Canyon, treehouse",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-byw",
+       "locator": "Gebiet laut Seite: Manifest Canyon, Kelly County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Mariana County · Key Lento (presumed)",
+     "locator_de": "Dach desselben Forschungsgebäudes",
+     "locator_en": "Roof of the same research building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "click-byw",
+       "locator": "laut Seite aus ungenannten „community maps“",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.backyard-wrestling.l-heavy.single",
+   "album_no": 10,
+   "album_no_source": "pp-byw",
+   "name": "L.Heavy",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-byw": "none stated",
+    "click-byw": "not specified",
+    "noob-byw": "not stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Sims hinter einem Containerkran, über Leitern und Stufen",
+     "locator_en": "Ledge past a container crane, via ladders and steps",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-byw",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-byw",
+       "locator": "Gebiet laut Seite: Northwest Watson Bay, below waterfront crane",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-byw",
+       "locator": "Gebiet laut Seite: Northwestern Watson Bay",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.backyard-wrestling.j-d-wild.single",
+   "album_no": 11,
+   "album_no_source": "pp-byw",
+   "name": "J.D. Wild",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-byw": "none stated",
+    "click-byw": "not specified",
+    "noob-byw": "not stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-11-j-d-wild-grayson-backyard-wrest",
+    "k-jd"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Grassrivers",
+     "locator_de": "Hütte nordöstlich eines Motels, im offenen Maul eines Alligatorkopfs",
+     "locator_en": "Shack north-east of a motel, in the open mouth of an alligator head",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-byw",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-byw",
+       "locator": "Gebiet laut Seite: Pelican Valley shack near motel",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-byw",
+       "locator": "Gebiet laut Seite: Grayson, South West Lummox County (Grassrivers as alternate)",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Lummox County · Grayson",
+     "locator_de": "Gelber Wandkasten auf der hinteren Terrasse eines Hauses nördlich des örtlichen Pay 'n' Spray",
+     "locator_en": "Yellow wall box on a rear deck of a house north of the local Pay 'n' Spray",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "click-byw",
+       "locator": "The Click: Ausweichort; NoobFeed: Hauptfundort",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-byw",
+       "locator": "The Click: Ausweichort; NoobFeed: Hauptfundort",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "note_de": "Zwei Alt-IDs für dieselbe Karte: c-karte-11-… (Grayson, mit Grassrivers als Alternative) und k-jd (Grassrivers). Beide Fundorte stehen in den gelesenen Seiten; Dublette im Bestand prüfen."
+  },
+  {
+   "id": "story.card.backyard-wrestling.danny-mclean.single",
+   "album_no": 12,
+   "album_no_source": "pp-byw",
+   "name": "Danny McLean",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-byw": "none stated",
+    "click-byw": "not specified",
+    "noob-byw": "not stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Am Boden unter einem Boxsack, hinter/unter einem Stelzenhaus",
+     "locator_en": "On the floor below a punching bag, behind/under a stilt house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-byw",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-byw",
+       "locator": "Gebiet laut Seite: Watson Bay north island",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-byw",
+       "locator": "Gebiet laut Seite: Northern Watson Bay Island",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Forschungsturm in Key Lento, Telefonkasten auf dem oberen Balkon",
+     "locator_en": "Research tower in Key Lento, phone box on the upper balcony",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "click-byw",
+       "locator": "laut Seite aus ungenannten „community maps“",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [
+  {
+   "legacy_id": "v9-1571dc22",
+   "legacy_name": "Karte Chico Bonez – Backyard Wrestling",
+   "reason": "Alt-Eintrag nennt als Hauptort eine Garage bei einem Food Mart in Belville; keine gelesene Seite nennt diesen Ort (alle: Ring in Hamlet). Nur das dort genannte Zweitexemplar (Steg am Lake Leonida) deckt sich mit The Click. Wegen des Widerspruchs nicht zugeordnet.",
+   "candidate_item": "story.card.backyard-wrestling.chico-bonez.single"
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "J.D. Wild: Haupt- und Ausweichort",
+   "details": "PowerPyx: Grassrivers (Hütte beim Motel). The Click: „Pelican Valley“ bei demselben Motel als Hauptort, Grayson als Ausweichort. NoobFeed: Grayson als Hauptort, Grassrivers als „alternate reported“. Beide Orte als Vorkommen geführt.",
+   "sources": [
+    "pp-byw",
+    "click-byw",
+    "noob-byw"
+   ]
+  },
+  {
+   "topic": "Gebietsnamen",
+   "details": "Cherry O'Glade: PowerPyx „Seabell Avenue“, The Click/NoobFeed „Breakwater Quarry“. Luke X: PowerPyx „Mount Kalaga National Park“, The Click/NoobFeed „South West Lummox County“. Axel Hughes: PowerPyx ordnet Ambrosia dem Leonard County zu (sonst Kelly County); Dexerto-Suchtreffer nennt Port Gellhorn.",
+   "sources": [
+    "pp-byw",
+    "click-byw",
+    "noob-byw",
+    "dex-byw"
+   ]
+  },
+  {
+   "topic": "Ausweichorte aus „community maps“",
+   "details": "The Click nennt für Chico Bonez, Danny McLean und Blood Smith zusätzliche Fundorte ohne benannte Quelle. Als gemeldete Alternativen mit niedriger Belegstufe geführt, nicht als gesichert.",
+   "sources": [
+    "click-byw"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "PowerPyx, The Click und NoobFeed nennen dieselben Identitäten. Keine Seite weist eine eigene Erhebung nach; The Click und NoobFeed verwenden dieselben Farbbezeichnungen und fast durchgehend dieselben Gebietsangaben (beide alphabetisch bzw. nach derselben Vorlage sortiert) und sind vermutlich nicht unabhängig voneinander. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität. Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-byw",
+    "click-byw",
+    "noob-byw"
+   ]
+  }
+ ],
+ "unlock_conditions": [],
+ "metrics": {
+  "target_expected": 12,
+  "identity_listed": 12,
+  "grade_B": 12,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 12,
+  "with_multiple_occurrences": 4,
+  "legacy_mapped": 4,
+  "legacy_ids_total": 5,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt.",
+  "Seiteninhalte wurden über den Abrufdienst als strukturierte Auszüge gelesen, nicht als Rohtext; Einzelwörter (Schreibweisen) können vom Seitentext abweichen.",
+  "YouTube/Reddit nicht ausgewertet.",
+  "Dexerto-Wiki, gta.wiki, finalboss.io, mapmaster.io, actugaming.net, magicgameworld.com nur als Suchtreffer gesehen, nicht gelesen.",
+  "Push Square nur als Suchtreffer.",
+  "Keine Vandal-Seite zu diesem Set gesucht/gefunden.",
+  "Albumnummern stammen allein von PowerPyx (Dexerto-Suchtreffer bestätigt nur Platz 10 = L.Heavy)."
+ ]
+}

@@ -1,0 +1,835 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-collections-crosscheck",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Cross-check of target numbers and 100% thresholds only. No item register, no positions, no map import. App counts are technical record counts, not confirmed distinct in-game objects. No in-game check was run.",
+ "sources": {
+  "pp-100": {
+   "name": "PowerPyx: 100% Completion Checklist",
+   "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+   "published_at": "2026-11-18",
+   "modified_at": "2026-11-30",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "All 35 checklist rows with total and required count; intro mentions 557 vehicles while the requirement uses 277 base models."
+  },
+  "gtabase-100": {
+   "name": "GTABase: 100% Completion Guide and Interactive Checklist",
+   "url": "https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "database-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Same rows with percentages; gives no WAiNK total; says nothing is missable for 100% apart from some optional tasks; Bret's decks Jason only."
+  },
+  "pp-flamingo": {
+   "name": "PowerPyx: All Cocaine Flamingo Locations",
+   "url": "https://www.powerpyx.com/?p=373486",
+   "published_at": "2026-12-01",
+   "modified_at": "2026-12-01",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [
+    "pp-100"
+   ],
+   "evidence": "125 numbered entries; any 100 for 100%; county split 37/39/19/13/17; yellow-beak flamingos do not count; no in-game per-item tracking. First 100,000 characters of the page read; the search snippet shows an earlier 18 Nov date for the same title."
+  },
+  "pp-waink": {
+   "name": "PowerPyx: All WAiNK Scan Locations",
+   "url": "https://powerpyx.com/gta-6-all-waink-scan-locations",
+   "published_at": "2026-11-18",
+   "modified_at": "2026-11-25",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [
+    "pp-100"
+   ],
+   "evidence": "108 in five sets: 31 landmarks, 35 curiosities, 23 sculptures, 4 Peewees billboards, 15 No Flusher tags; 100 needed; AHOL street art and 1010 murals do not count."
+  },
+  "meow-waink": {
+   "name": "NiaDB (meowdb.com): WAiNK locations",
+   "url": "https://meowdb.com/gta6/collectibles/waink-locations",
+   "published_at": null,
+   "modified_at": "2026-12-16",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "database",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "31 landmarks, 35 curiosities (one save's pause map showed 34), 23 sculptures, 4 Peewees billboards; No Flusher card mentioned without a count; 100 needed."
+  },
+  "pp-underwater": {
+   "name": "PowerPyx: All Underwater Discoveries Locations",
+   "url": "https://www.powerpyx.com/?p=380060",
+   "published_at": "2026-11-25",
+   "modified_at": "2026-11-25",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [
+    "pp-100"
+   ],
+   "evidence": "33 named discoveries, all needed; county split 29/2/1/1; scuba gear recommended; no chapter gate stated for the discoveries themselves."
+  },
+  "pp-brets": {
+   "name": "PowerPyx: All Bret's Target Decks",
+   "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+   "published_at": "2026-11-27",
+   "modified_at": "2026-11-28",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [
+    "pp-100"
+   ],
+   "evidence": "15 decks, all needed; Jason only; unlocked by Chapter 2 'Veteran Hunted'; approximate cash per deck, sum about $94,460."
+  },
+  "gfin-waink": {
+   "name": "Gfinity: All WAiNK Locations",
+   "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: 108 locations, 100 needed."
+  },
+  "meta-waink": {
+   "name": "MetaForge: WAiNK Locations",
+   "url": "https://metaforge.app/gta-6/gta-6-waink-locations",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: 112 in total, any 100 needed."
+  },
+  "egamers-waink": {
+   "name": "eGamers: WAiNK scans confirmed so far",
+   "url": "https://egamers.io/gta-6-waink-scans-every-confirmed-landmark-sculpture-and-curiosity-so-far/",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: 112 across four sets with No Flusher Tags 23; launch-day article built on PowerPyx."
+  },
+  "pindrop-waink": {
+   "name": "Pindrop: WAiNK Scans Checklist",
+   "url": "https://pindrop.gg/gta-6/checklists/waink-scans",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: tracks 108 and states that guides disagree between 108 and 112."
+  },
+  "nlm-waink": {
+   "name": "Neon Lights Media: WAiNK Locations",
+   "url": "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: 89 + 15 No Flusher tags + 4 Peewees billboards = 108."
+  },
+  "ps-underwater": {
+   "name": "Player.One citing Push Square: underwater guide",
+   "url": "https://www.player.one/gta-6-underwater-treasure-guide-reveals-how-find-hidden-wrecks-complete-all-33-discoveries-164733",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "news",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: 33 discoveries all needed; Kenton has seven sets of which five are needed."
+  },
+  "gtabase-underwater": {
+   "name": "GTABase: Underwater Discovery map",
+   "url": "https://www.gtabase.com/gta-6/map?feature=underwater",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "database",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: 33 listed, all needed; includes five Burg facilities."
+  },
+  "nf-brets": {
+   "name": "NoobFeed: Bret's Hunting Decks",
+   "url": "https://www.noobfeed.com/articles/gta-6-brets-hunting-decks-optional-mission",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: fifteen decks, all needed; reward Bret's Rebel."
+  },
+  "kg-brets": {
+   "name": "KeenGamer: Bret Vogel Target Decks",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: all 15 required for 100%."
+  },
+  "gmt-flamingo": {
+   "name": "GameTrek: Cocaine Flamingos",
+   "url": "https://gmtreks.com/gta6/page/01M7R0NDXV2A4TFKEQR0EC1AK9",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: 125, 100 needed, Inflatable Flamingo cheat at 50."
+  },
+  "rb-flamingo": {
+   "name": "RankedBoost: Cocaine Flamingos",
+   "url": "https://rankedboost.com/gta/collectibles/cocaine-flamingos/",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Snippet: 125, any 100; cheat at 50."
+  }
+ },
+ "collections": [
+  {
+   "id": "story.collection.cocaine-flamingos",
+   "name": {
+    "de": "Kokain-Flamingos",
+    "en": "Cocaine Flamingos"
+   },
+   "target_expected": 125,
+   "min_for_100_percent": 100,
+   "subtotals": {
+    "Mariana": 37,
+    "Vice-Dale": 39,
+    "Kelly": 19,
+    "Leonard": 13,
+    "Lummox": 17
+   },
+   "rule": {
+    "de": "Beliebige 100 der 125 zerstören. Flamingos mit schwarz-gelbem Schnabel zählen nicht. Das Spiel führt keine Einzelliste, nur den Zähler.",
+    "en": "Destroy any 100 of the 125. Flamingos with a black and yellow beak do not count. The game keeps a counter only, no per-item list."
+   },
+   "extra": {
+    "de": "50 zerstörte Flamingos schalten laut Suchtreffern den Cheat „Aufblasbarer Flamingo“ frei; PowerPyx nennt das auf der gelesenen Seite nicht.",
+    "en": "Per snippets, 50 destroyed flamingos unlock the Inflatable Flamingo cheat; the PowerPyx page read does not mention it."
+   },
+   "src_read": [
+    "pp-100",
+    "gtabase-100",
+    "pp-flamingo"
+   ],
+   "src_snippet": [
+    "gmt-flamingo",
+    "rb-flamingo"
+   ],
+   "app": {
+    "checklist_row": [
+     "h14",
+     "Kokain-Flamingos",
+     "Erkunden & Aktivitäten",
+     100,
+     125
+    ],
+    "route_rows": 125,
+    "route_rows_linked_to_place": 21,
+    "place_records_typ": 94
+   },
+   "deviation": {
+    "de": "Sollzahl und Schwelle stimmen. Die Route hat 125 Zeilen, aber nur 21 sind mit einem Ortsdatensatz verknüpft, während 94 Ortsdatensätze vom Typ Kokain-Flamingo existieren. Ob die 94 Datensätze 94 verschiedene Flamingos sind, ist ungeprüft; 31 fehlen rechnerisch als Ortsdatensatz.",
+    "en": "Target and threshold match. The route has 125 rows but only 21 link to a place record, while 94 place records of type cocaine flamingo exist. Whether the 94 records are 94 distinct flamingos is unchecked; 31 are arithmetically missing as place records."
+   },
+   "status": "target-confirmed"
+  },
+  {
+   "id": "story.collection.waink-locations",
+   "name": {
+    "de": "WAiNK-Orte",
+    "en": "WAiNK locations"
+   },
+   "target_expected": 108,
+   "min_for_100_percent": 100,
+   "subtotals": {
+    "landmarks": 31,
+    "curiosities": 35,
+    "sculptures": 23,
+    "peewees_billboards": 4,
+    "no_flusher_tags": 15
+   },
+   "rule": {
+    "de": "100 Scans über alle fünf Gruppen. AHOL-Street-Art und 1010-Wandbilder zählen laut PowerPyx nicht mit.",
+    "en": "100 scans across all five groups. Per PowerPyx, AHOL street art and 1010 murals do not count."
+   },
+   "src_read": [
+    "pp-100",
+    "pp-waink",
+    "meow-waink",
+    "gtabase-100"
+   ],
+   "src_snippet": [
+    "gfin-waink",
+    "nlm-waink",
+    "pindrop-waink",
+    "meta-waink",
+    "egamers-waink"
+   ],
+   "app": {
+    "checklist_row": [
+     "h15",
+     "WAiNK-Orte",
+     "Erkunden & Aktivitäten",
+     100,
+     108
+    ],
+    "scan_groups": {
+     "landmark-scan": 31,
+     "curiosities-scan": 35,
+     "sculptures-scan": 23,
+     "peewees-billboard": 4,
+     "no-flusher-tag-utility-markings": 15
+    },
+    "scan_ids_total": 108,
+    "scan_ids_resolved": 108,
+    "place_records_typ": {
+     "WAiNK-Wahrzeichen": 30,
+     "WAiNK-Kuriosität": 33,
+     "WAiNK-Skulptur": 22,
+     "Peewees-Plakat": 4,
+     "No-Flusher-Tag": 16
+    }
+   },
+   "conflict": {
+    "de": "108 (PowerPyx, Gfinity, Neon Lights Media) gegen 112 (MetaForge, eGamers mit 23 No-Flusher-Tags). Die 112 stammt erkennbar aus Artikeln vom Erscheinungstag; PowerPyx hat die fünfte Gruppe später auf 15 Tags und die vierte auf 4 Peewees-Plakate festgelegt. NiaDB bestätigt 31/35/23/4, nennt für die Tags keine Zahl und hat in einem Spielstand nur 34 Kuriositäten gesehen. GTABase nennt keine Gesamtzahl.",
+    "en": "108 (PowerPyx, Gfinity, Neon Lights Media) vs 112 (MetaForge, eGamers with 23 No Flusher tags). The 112 visibly stems from launch-day articles; PowerPyx later fixed the fifth set at 15 tags and the fourth at 4 Peewees billboards. NiaDB confirms 31/35/23/4, gives no tag count and saw only 34 curiosities in one save. GTABase gives no total."
+   },
+   "deviation": {
+    "de": "Sollzahl, Schwelle und Gruppengrößen der Sammeltour (31/35/23/4/15) stimmen mit PowerPyx überein, alle 108 IDs lösen auf. Die Typ-Zählung der Ortsdatensätze weicht davon ab (30/33/22/4/16): mindestens vier Datensätze tragen einen anderen oder keinen Typ, ein Tag-Datensatz ist überzählig oder ein Sammelhinweis.",
+    "en": "Target, threshold and tour group sizes (31/35/23/4/15) match PowerPyx, all 108 IDs resolve. The type count of the place records differs (30/33/22/4/16): at least four records carry another type or none, and one tag record is surplus or a group note."
+   },
+   "status": "target-confirmed-with-conflict"
+  },
+  {
+   "id": "story.collection.underwater-discoveries",
+   "name": {
+    "de": "Unterwasser-Entdeckungen",
+    "en": "Underwater Discoveries"
+   },
+   "target_expected": 33,
+   "min_for_100_percent": 33,
+   "subtotals": {
+    "Mariana": 29,
+    "Kelly": 2,
+    "Vice-Dale": 1,
+    "Leonard": 1
+   },
+   "rule": {
+    "de": "Alle 33 nötig. Nah genug heranschwimmen genügt laut Suchtreffern; das Spiel listet die Namen auf der Karte unter Erkundung.",
+    "en": "All 33 needed. Per snippets, swimming close enough is sufficient; the game lists the names on the map under Exploration."
+   },
+   "src_read": [
+    "pp-100",
+    "gtabase-100",
+    "pp-underwater"
+   ],
+   "src_snippet": [
+    "ps-underwater",
+    "gtabase-underwater"
+   ],
+   "app": {
+    "checklist_row": [
+     "h16",
+     "Unterwasser-Entdeckungen",
+     "Erkunden & Aktivitäten",
+     33,
+     33
+    ],
+    "tour_ids": 33,
+    "tour_ids_resolved": 33,
+    "place_records_typ": {
+     "Unterwasser-Entdeckung": 27,
+     "Wrack": 9
+    }
+   },
+   "conflict": {
+    "de": "GTABase schreibt, für die Unterwasser-Entdeckungen seien alle 7 Kenton-Sets nötig, während für die Kenton-Zeile selbst 5 von 7 reichen. PowerPyx nennt keine solche Kopplung. Ungeklärt.",
+    "en": "GTABase says all 7 Kenton sets are needed for the Underwater Discoveries while 5 of 7 suffice for the Kenton row itself. PowerPyx states no such coupling. Unresolved."
+   },
+   "deviation": {
+    "de": "Sollzahl und Schwelle stimmen. Die Sammeltour führt 33 IDs, alle lösen auf; sie verteilen sich auf 27 Datensätze vom Typ Unterwasser-Entdeckung und ältere Wrack-Datensätze der Kategorie Geld. Namensabgleich mit den 33 PowerPyx-Namen nicht einzeln durchgeführt.",
+    "en": "Target and threshold match. The tour has 33 IDs, all resolve; they spread over 27 records of type underwater discovery and older wreck records in the money category. No name-by-name check against the 33 PowerPyx names."
+   },
+   "status": "target-confirmed"
+  },
+  {
+   "id": "story.collection.brets-target-decks",
+   "name": {
+    "de": "Brets Zielscheiben-Decks",
+    "en": "Bret's Target Decks"
+   },
+   "target_expected": 15,
+   "min_for_100_percent": 15,
+   "rule": {
+    "de": "Alle 15 nötig. Nur als Jason; Freischaltung durch „Veteran Hunted“ in Kapitel 2. Es sind Jagdaufträge, keine Fundstücke.",
+    "en": "All 15 needed. Jason only; unlocked by 'Veteran Hunted' in Chapter 2. These are hunting jobs, not pickups."
+   },
+   "src_read": [
+    "pp-100",
+    "gtabase-100",
+    "pp-brets"
+   ],
+   "src_snippet": [
+    "nf-brets",
+    "kg-brets"
+   ],
+   "app": {
+    "checklist_row": [
+     "h32",
+     "Brets Zielscheiben-Decks",
+     "Erkunden & Aktivitäten",
+     15,
+     15
+    ],
+    "tour_ids": 15,
+    "tour_ids_resolved": 15,
+    "place_records_typ": 15
+   },
+   "deviation": {
+    "de": "Keine Abweichung in Sollzahl, Schwelle und Anzahl (15 Datensätze). Inhaltlich nicht deckweise gegen die Quelle geprüft.",
+    "en": "No deviation in target, threshold and count (15 records). Content not checked deck by deck against the source."
+   },
+   "status": "target-confirmed"
+  }
+ ],
+ "checklist_crosscheck": {
+  "source": "pp-100",
+  "second_source": "gtabase-100",
+  "rows": [
+   {
+    "app_id": "h01",
+    "name_de": "Story-Kapitel abgeschlossen",
+    "app_required": 5,
+    "app_total": 5,
+    "powerpyx_required": null,
+    "powerpyx_total": null,
+    "match": null,
+    "note": "Story-Zeile; PowerPyx nennt nur „Story abschließen“, die App zählt 5 Kapitel."
+   },
+   {
+    "app_id": "h02",
+    "name_de": "Optionale Aufgaben",
+    "app_required": 100,
+    "app_total": null,
+    "powerpyx_required": 100,
+    "powerpyx_total": null,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h03",
+    "name_de": "Gang-Operationen",
+    "app_required": 39,
+    "app_total": 39,
+    "powerpyx_required": 39,
+    "powerpyx_total": 39,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h04",
+    "name_de": "Bank-Jobs",
+    "app_required": 22,
+    "app_total": 22,
+    "powerpyx_required": 22,
+    "powerpyx_total": 22,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h05",
+    "name_de": "Payday-Loan-Jobs",
+    "app_required": 7,
+    "app_total": 7,
+    "powerpyx_required": 7,
+    "powerpyx_total": 7,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h06",
+    "name_de": "Banktresore",
+    "app_required": 8,
+    "app_total": 8,
+    "powerpyx_required": 8,
+    "powerpyx_total": 8,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h07",
+    "name_de": "Smash 'n' Grabs",
+    "app_required": 34,
+    "app_total": 35,
+    "powerpyx_required": 34,
+    "powerpyx_total": 35,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h08",
+    "name_de": "Stick-Ups (Ladenüberfälle)",
+    "app_required": 50,
+    "app_total": 91,
+    "powerpyx_required": 50,
+    "powerpyx_total": 91,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h09",
+    "name_de": "Drogen verkauft ($)",
+    "app_required": 100000,
+    "app_total": null,
+    "powerpyx_required": 100000,
+    "powerpyx_total": null,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h10",
+    "name_de": "Schmuck verkauft ($)",
+    "app_required": 100000,
+    "app_total": null,
+    "powerpyx_required": 100000,
+    "powerpyx_total": null,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h11",
+    "name_de": "Markierte Scheine verkauft ($)",
+    "app_required": 250000,
+    "app_total": null,
+    "powerpyx_required": 250000,
+    "powerpyx_total": null,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h12",
+    "name_de": "Fahrzeuge verkauft ($)",
+    "app_required": 200000,
+    "app_total": null,
+    "powerpyx_required": 200000,
+    "powerpyx_total": null,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h13",
+    "name_de": "Sammelkarten-Sets",
+    "app_required": 15,
+    "app_total": 18,
+    "powerpyx_required": 15,
+    "powerpyx_total": 18,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h14",
+    "name_de": "Kokain-Flamingos",
+    "app_required": 100,
+    "app_total": 125,
+    "powerpyx_required": 100,
+    "powerpyx_total": 125,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h15",
+    "name_de": "WAiNK-Orte",
+    "app_required": 100,
+    "app_total": 108,
+    "powerpyx_required": 100,
+    "powerpyx_total": 108,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h16",
+    "name_de": "Unterwasser-Entdeckungen",
+    "app_required": 33,
+    "app_total": 33,
+    "powerpyx_required": 33,
+    "powerpyx_total": 33,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h17",
+    "name_de": "Magazine, Bücher, Comics",
+    "app_required": 30,
+    "app_total": 34,
+    "powerpyx_required": 30,
+    "powerpyx_total": 34,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h18",
+    "name_de": "Entdeckte Styles",
+    "app_required": 70,
+    "app_total": 79,
+    "powerpyx_required": 70,
+    "powerpyx_total": 79,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h19",
+    "name_de": "Einzigartige Playlists",
+    "app_required": 2,
+    "app_total": 2,
+    "powerpyx_required": 2,
+    "powerpyx_total": 2,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h20",
+    "name_de": "Rennen gewonnen",
+    "app_required": 30,
+    "app_total": 40,
+    "powerpyx_required": 30,
+    "powerpyx_total": 40,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h21",
+    "name_de": "Renn-Herausforderungen Gold",
+    "app_required": 10,
+    "app_total": 13,
+    "powerpyx_required": 10,
+    "powerpyx_total": 13,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h22",
+    "name_de": "Schießstand Gold",
+    "app_required": 42,
+    "app_total": 42,
+    "powerpyx_required": 42,
+    "powerpyx_total": 42,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h23",
+    "name_de": "Videospiele",
+    "app_required": 4,
+    "app_total": 4,
+    "powerpyx_required": 4,
+    "powerpyx_total": 4,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h24",
+    "name_de": "Billard-Gegner",
+    "app_required": 5,
+    "app_total": 7,
+    "powerpyx_required": 5,
+    "powerpyx_total": 7,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h25",
+    "name_de": "Minigolf-Plätze",
+    "app_required": 2,
+    "app_total": 3,
+    "powerpyx_required": 2,
+    "powerpyx_total": 3,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h26",
+    "name_de": "Basketballkörbe",
+    "app_required": 90,
+    "app_total": 100,
+    "powerpyx_required": 90,
+    "powerpyx_total": 100,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h27",
+    "name_de": "Kenton-Sets",
+    "app_required": 5,
+    "app_total": 7,
+    "powerpyx_required": 5,
+    "powerpyx_total": 7,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h28",
+    "name_de": "Meditationen",
+    "app_required": 15,
+    "app_total": 18,
+    "powerpyx_required": 15,
+    "powerpyx_total": 18,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h29",
+    "name_de": "Drohnen-Zeitrennen",
+    "app_required": 42,
+    "app_total": 42,
+    "powerpyx_required": 42,
+    "powerpyx_total": 42,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h30",
+    "name_de": "Stunts",
+    "app_required": 300,
+    "app_total": 397,
+    "powerpyx_required": 300,
+    "powerpyx_total": 397,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h31",
+    "name_de": "Herausforderungen",
+    "app_required": 70,
+    "app_total": 80,
+    "powerpyx_required": 70,
+    "powerpyx_total": 80,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h32",
+    "name_de": "Brets Zielscheiben-Decks",
+    "app_required": 15,
+    "app_total": 15,
+    "powerpyx_required": 15,
+    "powerpyx_total": 15,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h33",
+    "name_de": "Fahrzeuge gescannt (WAiNK)",
+    "app_required": 200,
+    "app_total": 277,
+    "powerpyx_required": 200,
+    "powerpyx_total": 277,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h34",
+    "name_de": "Waffen gefunden",
+    "app_required": 50,
+    "app_total": 66,
+    "powerpyx_required": 50,
+    "powerpyx_total": 66,
+    "match": true,
+    "note": null
+   },
+   {
+    "app_id": "h35",
+    "name_de": "Tiere beobachtet (Fernglas)",
+    "app_required": 100,
+    "app_total": 255,
+    "powerpyx_required": 100,
+    "powerpyx_total": 255,
+    "match": true,
+    "note": null
+   }
+  ],
+  "rows_compared": 34,
+  "rows_matching": 34,
+  "rows_differing": [],
+  "notes": [
+   {
+    "de": "GTABase bestätigt jede Zeile, zu der es Zahlen nennt; für WAiNK nennt es nur die Schwelle 100.",
+    "en": "GTABase confirms every row for which it gives numbers; for WAiNK it gives the threshold of 100 only."
+   },
+   {
+    "de": "PowerPyx ist bei Fahrzeugen in sich uneinheitlich (557 im Einleitungstext, 277 Basismodelle in der Anforderung). Die App nutzt 277.",
+    "en": "PowerPyx is internally inconsistent on vehicles (557 in the intro, 277 base models in the requirement). The app uses 277."
+   },
+   {
+    "de": "PowerPyx-Checkliste zuletzt am 30.11. geändert; kein Patchstand genannt.",
+    "en": "PowerPyx checklist last modified on 30 Nov; no patch level stated."
+   }
+  ]
+ }
+}

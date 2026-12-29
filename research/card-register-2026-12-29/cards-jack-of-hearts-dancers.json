@@ -1,0 +1,1773 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-jack-of-hearts-dancers",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Identity register candidate; no positions; no publication or map import. 12 dancers with three variants each: slots 1–18 in red/purple/pink, slots 19–36 in bronze/silver/gold. Variant slug \"deep-red\" follows The Click/NoobFeed; PowerPyx writes \"Red\" – the in-game label is not verified. Primary occurrence text follows PowerPyx; other pages' area wording is kept per source reference.",
+ "set": {
+  "id": "story.cardset.jack-of-hearts-dancers",
+  "name": "Jack of Hearts Dancers",
+  "target_expected": 36,
+  "target_source": "pp-joh"
+ },
+ "sources": {
+  "pp-joh": {
+   "name": "PowerPyx: Jack of Hearts Dancers Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/",
+   "published_at": "2026-11-28",
+   "modified_at": "2026-11-29",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "36 entries with album number, dancer, colour, county and area; no placeholders; no chapter requirements; one safe code given (not copied here).",
+   "retrieval_note": "Fetch service returned a stored copy dated 2026-12-28; no newer live fetch in this run."
+  },
+  "click-joh": {
+   "name": "The Click GG: Jack of Hearts Dancers Card Locations – All 36 Cards",
+   "url": "https://www.theclick.gg/?p=126419",
+   "published_at": "2026-11-25",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "36 rows with dancer, colour and area; album numbers only for five gold cards (24, 27, 30, 33, 36); table and body text disagree on Pricilla Pace (Gold); method not stated."
+  },
+  "noob-joh": {
+   "name": "NoobFeed: All Jack of Hearts Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-jack-of-hearts-collectible-card",
+   "published_at": "2026-12-01",
+   "modified_at": "2026-12-02",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "36 entries with dancer, colour and area; intro still says 24 cards/'poker players' with an in-body correction to 36; no statement on data collection."
+  },
+  "ps-joh": {
+   "name": "Push Square: Jack of Hearts Dancers Card Locations",
+   "url": "https://www.pushsquare.com/guides/gta-6-jack-of-hearts-dancers-card-locations",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: states 36 cards, 9 documented so far (incl. #4 Kelly in a trailer in north Port Gellhorn, #27 Lexi Campbell, #32 Pricilla Pace)."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.jack-of-hearts-dancers.kadisha.deep-red",
+   "album_no": 1,
+   "album_no_source": "pp-joh",
+   "name": "Kadisha",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-joh": "Red",
+    "click-joh": "Deep Red",
+    "noob-joh": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Breakwater Quarry",
+     "locator_de": "In einem Waggon an der Südseite",
+     "locator_en": "Inside a train carriage on the south side",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: South Breakwater Quarry, abandoned boxcar",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: North Mariana County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.kadisha.purple",
+   "album_no": 2,
+   "album_no_source": "pp-joh",
+   "name": "Kadisha",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-joh": "Purple",
+    "click-joh": "Purple",
+    "noob-joh": "Purple"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Gellhorn",
+     "locator_de": "Fenstersims in einer kleinen Garage",
+     "locator_en": "Window ledge in a small garage",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: North Gellhorn, abandoned garage",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Gellhorn, Kelly County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.kadisha.pink",
+   "album_no": 3,
+   "album_no_source": "pp-joh",
+   "name": "Kadisha",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-joh": "Pink",
+    "click-joh": "Pink",
+    "noob-joh": "Pink"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-kadisha-pink-jack-of-hearts-dancer"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Salton",
+     "locator_de": "Matratze in einem Haus/Wohnwagen unter dem Freeway",
+     "locator_en": "Mattress inside a house/trailer under the freeway",
+     "requirement_de": "Tür muss aufgebrochen werden",
+     "requirement_en": "Door has to be broken open",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: East VCIA, red trailer",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Vice City International Airport",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "note_de": "Alt-ID und The Click/NoobFeed: Wohnwagen am Ostrand des Flughafens; PowerPyx nennt Salton (unter dem Freeway). Vermutlich derselbe Ort mit anderer Gebietszuordnung."
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.kelly.deep-red",
+   "album_no": 4,
+   "album_no_source": "pp-joh",
+   "name": "Kelly",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-joh": "Red",
+    "click-joh": "Deep Red",
+    "noob-joh": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Offene Schublade im Schlafzimmer eines rosa Wohnwagens",
+     "locator_en": "Open drawer in the bedroom of a pink trailer",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: North Port Gellhorn, red-and-white trailer",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Port Gellhorn, Kelly County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.kelly.purple",
+   "album_no": 5,
+   "album_no_source": "pp-joh",
+   "name": "Kelly",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-joh": "Purple",
+    "click-joh": "Purple",
+    "noob-joh": "Purple"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-kelly-lila-purple-jack-of-hearts-d"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Kiste oben auf Schiffscontainern",
+     "locator_en": "Crate on top of shipping containers",
+     "requirement_de": "Container hinaufklettern",
+     "requirement_en": "Climb the containers",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Tequesta/Salton, bridge, red containers",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Tequesta, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.kelly.pink",
+   "album_no": 6,
+   "album_no_source": "pp-joh",
+   "name": "Kelly",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-joh": "Pink",
+    "click-joh": "Pink",
+    "noob-joh": "Pink"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Neben der Toilette im Bad einer Tankstelle",
+     "locator_en": "Next to the toilet in a gas station bathroom",
+     "requirement_de": "Personaltür muss aufgebrochen werden",
+     "requirement_en": "Staff door has to be broken open",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: South Belville gas station",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Belville (page: \"Belville, Ambrosia\")",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.christel.deep-red",
+   "album_no": 7,
+   "album_no_source": "pp-joh",
+   "name": "Christel",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-joh": "Red",
+    "click-joh": "Deep Red/Red",
+    "noob-joh": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-christel-rot-red-jack-of-hearts-da"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Dach eines Wohnhauses, bei Gartenstühlen",
+     "locator_en": "Apartment rooftop, by lawn chairs",
+     "requirement_de": "Außentreppen oder Hubschrauber",
+     "requirement_en": "External stairwells or helicopter",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: La Perle, apartment roof",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: La Perle, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.christel.purple",
+   "album_no": 8,
+   "album_no_source": "pp-joh",
+   "name": "Christel",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-joh": "Purple",
+    "click-joh": "Purple",
+    "noob-joh": "Purple"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Am Boden auf dem Dach eines Food-Courts",
+     "locator_en": "On the ground of a food-court rooftop",
+     "requirement_de": "Aufzug zu Parkebene 4, dann Treppe",
+     "requirement_en": "Elevator to parking level 4, then stairs",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Ocean Beach roof above elevator",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Ocean Beach, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.christel.pink",
+   "album_no": 9,
+   "album_no_source": "pp-joh",
+   "name": "Christel",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-joh": "Pink",
+    "click-joh": "Pink",
+    "noob-joh": "Pink"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Salton",
+     "locator_de": "Toilette im Personalbad eines Minimarkts",
+     "locator_en": "Toilet in the staff bathroom of a convenience store",
+     "requirement_de": "Personaltür muss aufgebrochen werden",
+     "requirement_en": "Staff door has to be broken open",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: North Salton, staff restroom",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Salton, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.brianna-blue.deep-red",
+   "album_no": 10,
+   "album_no_source": "pp-joh",
+   "name": "Brianna Blue",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-joh": "Red",
+    "click-joh": "Deep Red/Red",
+    "noob-joh": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-brianna-blue-rot-red-jack-of-heart"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Pelican Valley",
+     "locator_de": "Großes Regal in einem Schuppen",
+     "locator_en": "Large shelf in a shed",
+     "requirement_de": "Boot oder Wasserflugzeug nötig",
+     "requirement_en": "Boat or seaplane needed",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Gullet Marsh/Pelican Valley island compound",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Pelican Valley, Grassrivers",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.brianna-blue.purple",
+   "album_no": 11,
+   "album_no_source": "pp-joh",
+   "name": "Brianna Blue",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-joh": "Purple",
+    "click-joh": "Purple",
+    "noob-joh": "Purple"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Pinnwand im Personalraum einer Tankstelle",
+     "locator_en": "Bulletin board in a gas station staff room",
+     "requirement_de": "Tür eintreten",
+     "requirement_en": "Kick the door open",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Southeast Capri gas station",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Capri, Grassrivers",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.brianna-blue.pink",
+   "album_no": 12,
+   "album_no_source": "pp-joh",
+   "name": "Brianna Blue",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-joh": "Pink",
+    "click-joh": "Pink",
+    "noob-joh": "Pink"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Moreau",
+     "locator_de": "In einer Hütte nördlich des Orts",
+     "locator_en": "Inside a hut north of town",
+     "requirement_de": "Zugang über Keller und Leiter",
+     "requirement_en": "Enter via the basement and a ladder",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: North Moreau, ruined cabin",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Moreau, Lummox County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.malena.deep-red",
+   "album_no": 13,
+   "album_no_source": "pp-joh",
+   "name": "Malena",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-joh": "Red",
+    "click-joh": "Deep Red/Red",
+    "noob-joh": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Schreibtisch im Schlafzimmer eines Hauses voller Schaufensterpuppen",
+     "locator_en": "Desk in the bedroom of a house full of mannequins",
+     "requirement_de": "Zugang über die Hintertür",
+     "requirement_en": "Access via the back door",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: North Belville break-in house",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Belville (page: \"Belville, Ambrosia\")",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.malena.purple",
+   "album_no": 14,
+   "album_no_source": "pp-joh",
+   "name": "Malena",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-joh": "Purple",
+    "click-joh": "Purple",
+    "noob-joh": "Purple"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Buckskin Swamp",
+     "locator_de": "Oben an der Wendeltreppe eines Funkturms",
+     "locator_en": "Top of the spiral staircase of a radio tower",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Southeast Emerald Springs, cell tower building",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Emerald Springs",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.malena.pink",
+   "album_no": 15,
+   "album_no_source": "pp-joh",
+   "name": "Malena",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-joh": "Pink",
+    "click-joh": "Pink",
+    "noob-joh": "Pink"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Dawson Dam",
+     "locator_de": "Fenstersims oben in einem Feuerwachturm",
+     "locator_en": "Window ledge at the top of a firewatch tower",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Firewatch tower near Dawson Dam",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Mount Kalaga National Park",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.jemila.deep-red",
+   "album_no": 16,
+   "album_no_source": "pp-joh",
+   "name": "Jemila",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-joh": "Red",
+    "click-joh": "Deep Red",
+    "noob-joh": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Rockridge",
+     "locator_de": "Dach/oberer Balkon eines Lebensmittelladens",
+     "locator_en": "Rooftop/upper balcony of a food store",
+     "requirement_de": "Treppe, dann über einen Zaun",
+     "requirement_en": "Stairs, then climb a fence",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Food store, upper balcony railing",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Rockridge, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.jemila.purple",
+   "album_no": 17,
+   "album_no_source": "pp-joh",
+   "name": "Jemila",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-joh": "Purple",
+    "click-joh": "Purple",
+    "noob-joh": "Purple"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Hinterraum im Obergeschoss einer Apotheke",
+     "locator_en": "Upstairs back room of a pharmacy",
+     "requirement_de": "Außentreppe",
+     "requirement_en": "External staircase",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Ocean Beach pharmacy, upstairs rear room",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.jemila.pink",
+   "album_no": 18,
+   "album_no_source": "pp-joh",
+   "name": "Jemila",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-joh": "Pink",
+    "click-joh": "Pink",
+    "noob-joh": "Pink"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Peacock Bay",
+     "locator_de": "Dach eines Wohnhauses, bei einem Gartenstuhl",
+     "locator_en": "Apartment rooftop, by a lawn chair",
+     "requirement_de": "Leiter oder Hubschrauber",
+     "requirement_en": "Ladder or helicopter",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: West Peacock Bay apartments rooftop",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Peacock Bay, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.zaria-ri-ri-luckett.bronze",
+   "album_no": 19,
+   "album_no_source": "pp-joh",
+   "name": "Zaria \"RI RI\" Luckett",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-joh": "Bronze",
+    "click-joh": "Bronze",
+    "noob-joh": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Balsero",
+     "locator_de": "Oben auf einer Plakatwand",
+     "locator_en": "Top of a billboard",
+     "requirement_de": "Zwei Leitern hinauf",
+     "requirement_en": "Climb two ladders",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Balsero billboard walkway",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Balsero, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.zaria-ri-ri-luckett.silver",
+   "album_no": 20,
+   "album_no_source": "pp-joh",
+   "name": "Zaria \"RI RI\" Luckett",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-joh": "Silver",
+    "click-joh": "Silver",
+    "noob-joh": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "In einem Waggon an den Gleisen",
+     "locator_en": "Inside a train carriage by the tracks",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: South Port Gellhorn yellow boxcar",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Port Gellhorn, Kelly County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.zaria-ri-ri-luckett.gold",
+   "album_no": 21,
+   "album_no_source": "pp-joh",
+   "name": "Zaria \"RI RI\" Luckett",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-joh": "Gold",
+    "click-joh": "Gold",
+    "noob-joh": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "v9-30044078"
+   ],
+   "occurrences": [
+    {
+     "region": "Leonard County · Little Hardin Island",
+     "locator_de": "Strand an der Südwestspitze",
+     "locator_en": "Beach at the south-west point",
+     "requirement_de": "Boot oder Wasserflugzeug nötig",
+     "requirement_en": "Boat or seaplane needed",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Little Hardin Island southern peninsula",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Little Hardin Island",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.monalisa.bronze",
+   "album_no": 22,
+   "album_no_source": "pp-joh",
+   "name": "MonaLi$a",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-joh": "Bronze",
+    "click-joh": "Bronze",
+    "noob-joh": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · South Kelly County",
+     "locator_de": "Auf der Toilette einer Herrentoilette an der Straße",
+     "locator_en": "Top of the toilet in a roadside men's room",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: South Kelly County roadside toilets",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: South Kelly County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.monalisa.silver",
+   "album_no": 23,
+   "album_no_source": "pp-joh",
+   "name": "MonaLi$a",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-joh": "Silver",
+    "click-joh": "Silver",
+    "noob-joh": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Featherstone Islands",
+     "locator_de": "Oben auf der Brücke eines gestrandeten Frachters",
+     "locator_en": "Top of the control room of a wrecked cargo ship",
+     "requirement_de": "Nach oben klettern; Boot nötig",
+     "requirement_en": "Climb to the top; boat needed",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Southeast Featherstone island, stranded freighter",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Featherstone Islands",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.monalisa.gold",
+   "album_no": 24,
+   "album_no_source": "pp-joh",
+   "name": "MonaLi$a",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-joh": "Gold",
+    "click-joh": "Gold",
+    "noob-joh": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "v9-16874b3a"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Abismo Key",
+     "locator_de": "Kleine Insel, neben einem Strandstuhl",
+     "locator_en": "Small island, beside a beach chair",
+     "requirement_de": "Boot oder Wasserflugzeug nötig",
+     "requirement_en": "Boat or seaplane needed",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Islet southeast of Abismo Key",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Abismo Key",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.lexi-campbell.bronze",
+   "album_no": 25,
+   "album_no_source": "pp-joh",
+   "name": "Lexi Campbell",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-joh": "Bronze",
+    "click-joh": "Bronze",
+    "noob-joh": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · North Leonard County",
+     "locator_de": "Matratze in einem Bunker nahe einem Baumhaus",
+     "locator_en": "Mattress inside a bunker near a treehouse",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 25",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: North Leonard/Mount Kalaga woodland bunker",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: North Leonard County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.lexi-campbell.silver",
+   "album_no": 26,
+   "album_no_source": "pp-joh",
+   "name": "Lexi Campbell",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-joh": "Silver",
+    "click-joh": "Silver",
+    "noob-joh": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Buckskin Swamp",
+     "locator_de": "Schreibtisch hinter dem Tresen eines verlassenen Erotikladens",
+     "locator_en": "Desk behind the counter of an abandoned adult store",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 26",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Buckskin Swamp, private room desk",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Buckskin Swamp (page: \"Buckskin Swamp, Ambrosia\")",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.lexi-campbell.gold",
+   "album_no": 27,
+   "album_no_source": "pp-joh",
+   "name": "Lexi Campbell",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-joh": "Gold",
+    "click-joh": "Gold",
+    "noob-joh": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "v9-2252c9f7"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "In einem Tresor in einem Lagergebäude (laut The Click am Autokino)",
+     "locator_en": "Inside a safe in a storage building (drive-in per The Click)",
+     "requirement_de": "Tresor muss geöffnet werden; The Click/NoobFeed: Snap Gun für den Eingang nötig",
+     "requirement_en": "Safe has to be opened; The Click/NoobFeed: Snap Gun needed for the entrance",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 27",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Gellhorn Drive-In service building safe",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Port Gellhorn, Kelly County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.vanessa.bronze",
+   "album_no": 28,
+   "album_no_source": "pp-joh",
+   "name": "Vanessa",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-joh": "Bronze",
+    "click-joh": "Bronze",
+    "noob-joh": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · North Leonard County",
+     "locator_de": "Regal in einem Nebengebäude",
+     "locator_en": "Shelf in an outhouse",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 28",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: North Leonard County farm outbuilding",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: North Leonard County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.vanessa.silver",
+   "album_no": 29,
+   "album_no_source": "pp-joh",
+   "name": "Vanessa",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-joh": "Silver",
+    "click-joh": "Silver",
+    "noob-joh": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Salton",
+     "locator_de": "Dach eines Wohnhauses, bei einem Gartenstuhl",
+     "locator_en": "Apartment rooftop, by a lawn chair",
+     "requirement_de": "Aufzug oder Hubschrauber",
+     "requirement_en": "Elevator or helicopter",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 29",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: South Salton apartments rooftop",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Salton, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.vanessa.gold",
+   "album_no": 30,
+   "album_no_source": "pp-joh",
+   "name": "Vanessa",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-joh": "Gold",
+    "click-joh": "Gold",
+    "noob-joh": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Bayside",
+     "locator_de": "Tresor im Hinterzimmer eines Spirituosenladens",
+     "locator_en": "Safe in the back office of a liquor store",
+     "requirement_de": "Tresor (Code bzw. Überfall/Sprengsatz laut Seiten); Hintertür möglich",
+     "requirement_en": "Safe (code or robbery/explosive per the pages); back door possible",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 30",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Bayside liquor store, rear room safe",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Bayside, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.pricilla-pace.bronze",
+   "album_no": 31,
+   "album_no_source": "pp-joh",
+   "name": "Pricilla Pace",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-joh": "Bronze",
+    "click-joh": "Bronze",
+    "noob-joh": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Dawson Dam",
+     "locator_de": "Hintere Veranda eines Hauses an der Nordseite",
+     "locator_en": "Rear porch of a house on the north side",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 31",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Northeast Mount Kalaga, pink house porch",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Mount Kalaga National Park",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.pricilla-pace.silver",
+   "album_no": 32,
+   "album_no_source": "pp-joh",
+   "name": "Pricilla Pace",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-joh": "Silver",
+    "click-joh": "Silver",
+    "noob-joh": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "v9-145dace0"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Permit Keys",
+     "locator_de": "Holzstand in einer kleinen Siedlung",
+     "locator_en": "Wooden stand in a small community",
+     "requirement_de": "Boot oder Wasserflugzeug nötig",
+     "requirement_en": "Boat or seaplane needed",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 32",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Middle Permit Keys island, north beach",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Permit Keys",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.pricilla-pace.gold",
+   "album_no": 33,
+   "album_no_source": "pp-joh",
+   "name": "Pricilla Pace",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-joh": "Gold",
+    "click-joh": "Gold",
+    "noob-joh": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Oben auf einem Wasserturm",
+     "locator_en": "Top of a water tower",
+     "requirement_de": "Zwei Leitern hinauf",
+     "requirement_en": "Climb two ladders",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 33",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Capri water tower (body text: brewery warehouse tower)",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Capri, Grassrivers",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.jada-watts.bronze",
+   "album_no": 34,
+   "album_no_source": "pp-joh",
+   "name": "Jada Watts",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-joh": "Bronze",
+    "click-joh": "Bronze",
+    "noob-joh": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Nachttisch in einem alarmgesicherten Haus",
+     "locator_en": "Bedside table in an alarmed house",
+     "requirement_de": "Haus ist alarmgesichert; schnell wieder raus",
+     "requirement_en": "House is alarmed; leave quickly",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 34",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: West Port Gellhorn, brown house",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Port Gellhorn, Kelly County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.jada-watts.silver",
+   "album_no": 35,
+   "album_no_source": "pp-joh",
+   "name": "Jada Watts",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-joh": "Silver",
+    "click-joh": "Silver",
+    "noob-joh": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Bobcat Key",
+     "locator_de": "Südstrand, bei einem Gartenzwerg",
+     "locator_en": "South beach, by a garden gnome",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 35",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: Bobcat Key southern beach",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Bobcat Key",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.jack-of-hearts-dancers.jada-watts.gold",
+   "album_no": 36,
+   "album_no_source": "pp-joh",
+   "name": "Jada Watts",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-joh": "Gold",
+    "click-joh": "Gold",
+    "noob-joh": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Gellhorn",
+     "locator_de": "Ecke oben auf einem Funkturm",
+     "locator_en": "Corner at the top of a radio tower",
+     "requirement_de": "Alle Leitern hinauf",
+     "requirement_en": "Climb all ladders",
+     "source_refs": [
+      {
+       "source": "pp-joh",
+       "locator": "Albumkarte 36",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-joh",
+       "locator": "Gebiet laut Seite: East Gellhorn radio tower",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-joh",
+       "locator": "Gebiet laut Seite: Gellhorn, Kelly County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [
+  {
+   "legacy_id": "k-malena",
+   "legacy_name": "Malena (Jack of Hearts Dancers)",
+   "reason": "Alt-Eintrag nennt keine Farbe. Der Ort (Aussichtsturm im Gebiet Mount Kalaga) passt nur zu Malena (Pink) – Feuerwachturm bei Dawson Dam / Mount Kalaga National Park. Wegen fehlender Variante im Alt-Eintrag nicht automatisch zugeordnet; Zuordnung zu Pink ist der naheliegende Vorschlag.",
+   "candidate_item": "story.card.jack-of-hearts-dancers.malena.pink"
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Farbname Rot / Dunkelrot",
+   "details": "PowerPyx „Red“, NoobFeed „Deep Red“, The Click teils „Deep Red“, teils „Deep Red/Red“. Register-Slug „deep-red“ ist eine redaktionelle Festlegung; Anzeige im Spiel nicht geprüft. Der Bestand führt die Karten als „Rot“.",
+   "sources": [
+    "pp-joh",
+    "click-joh",
+    "noob-joh"
+   ]
+  },
+  {
+   "topic": "Malena (Lila): Gebiet",
+   "details": "PowerPyx: Buckskin Swamp (Kelly County). The Click: südöstliches Emerald Springs. NoobFeed: Emerald Springs. Beschreibung (Funkturm mit Wendeltreppe) gleich.",
+   "sources": [
+    "pp-joh",
+    "click-joh",
+    "noob-joh"
+   ]
+  },
+  {
+   "topic": "Kadisha (Pink): Gebiet",
+   "details": "PowerPyx: Salton, unter dem Freeway. The Click/NoobFeed: Ostrand des Flughafens (VCIA), roter Wohnwagen. Beschreibung (Matratze) gleich.",
+   "sources": [
+    "pp-joh",
+    "click-joh",
+    "noob-joh"
+   ]
+  },
+  {
+   "topic": "Pricilla Pace (Gold): Widerspruch innerhalb The Click",
+   "details": "Tabelle: Wasserturm in Capri (wie PowerPyx). Fließtext derselben Seite: Turm eines Brauerei-Lagers in Capri. Nicht als Zweitfundort übernommen.",
+   "sources": [
+    "click-joh",
+    "pp-joh"
+   ]
+  },
+  {
+   "topic": "Dawson Dam / Mount Kalaga",
+   "details": "Malena (Pink) und Pricilla Pace (Bronze): PowerPyx „Dawson Dam“, NoobFeed „Mount Kalaga National Park“, The Click „nahe Dawson Dam“ bzw. „Northeast Mount Kalaga“. Vermutlich Zone vs. Landmarke.",
+   "sources": [
+    "pp-joh",
+    "click-joh",
+    "noob-joh"
+   ]
+  },
+  {
+   "topic": "Schreibweisen und Zählung",
+   "details": "PowerPyx schreibt einmal „Briana Blue“ (Platz 11) – als Tippfehler gewertet. NoobFeed-Einleitung nennt 24 Karten und „poker players“, korrigiert im Text auf 36 Tänzerinnen. NoobFeed setzt Belville und Buckskin Swamp zu „Ambrosia“ und Capri zu „Grassrivers“. Der Bestand schreibt „Monali$a“ und „Zaria „Ri Ri“ Luckett“; Dexerto-Suchtreffer „Lex! Campbell“.",
+   "sources": [
+    "pp-joh",
+    "noob-joh"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "PowerPyx, The Click und NoobFeed nennen dieselben Identitäten. Keine Seite weist eine eigene Erhebung nach; The Click und NoobFeed verwenden dieselben Farbbezeichnungen und fast durchgehend dieselben Gebietsangaben (beide alphabetisch bzw. nach derselben Vorlage sortiert) und sind vermutlich nicht unabhängig voneinander. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität. Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-joh",
+    "click-joh",
+    "noob-joh"
+   ]
+  }
+ ],
+ "unlock_conditions": [
+  {
+   "card": "Lexi Campbell (Gold)",
+   "kind": "tool",
+   "de": "The Click und NoobFeed: Eingang des Gebäudes nur mit Snap Gun; Karte liegt in einem Tresor. PowerPyx nennt nur den Tresor.",
+   "en": "The Click and NoobFeed: the building entrance needs the Snap Gun; the card is in a safe. PowerPyx mentions only the safe.",
+   "sources": [
+    "click-joh",
+    "noob-joh",
+    "pp-joh"
+   ]
+  },
+  {
+   "card": "Vanessa (Gold)",
+   "kind": "safe",
+   "de": "Karte in einem Tresor; Wege laut Seiten: Code, Überfall oder Sprengsatz. Code nicht übernommen.",
+   "en": "Card is in a safe; ways per the pages: code, robbery or explosive. Code not copied.",
+   "sources": [
+    "pp-joh",
+    "click-joh",
+    "noob-joh"
+   ]
+  },
+  {
+   "card": "Inselkarten (Brianna Blue Deep Red, Pricilla Pace Silver, Zaria Gold, MonaLi$a Gold/Silver)",
+   "kind": "vehicle",
+   "de": "Boot, Jetski oder Wasserflugzeug nötig.",
+   "en": "Boat, jet ski or seaplane needed.",
+   "sources": [
+    "pp-joh",
+    "click-joh",
+    "noob-joh"
+   ]
+  },
+  {
+   "card": "Kadisha (Pink), Kelly (Pink), Christel (Pink), Brianna Blue (Purple)",
+   "kind": "break-in",
+   "de": "Laut PowerPyx muss jeweils eine Tür aufgebrochen/eingetreten werden; keine Kapitelbedingung genannt.",
+   "en": "Per PowerPyx a door has to be broken/kicked open in each case; no chapter requirement stated.",
+   "sources": [
+    "pp-joh"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 36,
+  "identity_listed": 36,
+  "grade_B": 36,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 36,
+  "with_multiple_occurrences": 0,
+  "legacy_mapped": 8,
+  "legacy_ids_total": 8,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt.",
+  "Seiteninhalte wurden über den Abrufdienst als strukturierte Auszüge gelesen, nicht als Rohtext; Einzelwörter (Schreibweisen) können vom Seitentext abweichen.",
+  "YouTube/Reddit nicht ausgewertet.",
+  "Dexerto-Wiki, gta.wiki, finalboss.io, mapmaster.io, actugaming.net, magicgameworld.com nur als Suchtreffer gesehen, nicht gelesen.",
+  "Push Square nur als Suchtreffer (9 Karten dokumentiert).",
+  "Keine Vandal-Seite zu diesem Set gesucht/gefunden.",
+  "Albumnummern stammen von PowerPyx; The Click bestätigt nur 24, 27, 30, 33, 36."
+ ]
+}

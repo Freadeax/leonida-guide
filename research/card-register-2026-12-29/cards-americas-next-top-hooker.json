@@ -1,0 +1,1445 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-americas-next-top-hooker",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Identity register candidate; no positions; no publication or map import. Variant \"single\" is an editorial placeholder for cards with one album slot; PowerPyx/The Click/Vandal name no colour for them, NoobFeed writes \"Standard\". Primary occurrence text follows PowerPyx; other pages' area wording is kept per source reference and not harmonised.",
+ "set": {
+  "id": "story.cardset.americas-next-top-hooker",
+  "name": "America’s Next Top Hooker",
+  "target_expected": 24,
+  "target_source": "pp-anth"
+ },
+ "sources": {
+  "pp-anth": {
+   "name": "PowerPyx: America’s Next Top Hooker Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/",
+   "published_at": "2026-12-03",
+   "modified_at": "2026-12-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with album number, name, colour (Bronze/Silver/Gold) for 18 of them, county and area; no placeholders; one alternate spot (card 2).",
+   "retrieval_note": "Fetch service returned a stored copy dated 2026-12-28; no newer live fetch in this run."
+  },
+  "click-anth": {
+   "name": "The Click GG: America’s Next Top Hooker Card Locations – All 24 Cards",
+   "url": "https://www.theclick.gg/?p=134593",
+   "published_at": "2026-11-25",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 rows with name, colour and area; album numbers given in a numbering summary; method of data collection not stated; one alternative marked as reported/unconfirmed."
+  },
+  "noob-anth": {
+   "name": "NoobFeed: All America’s Next Top Hooker Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-americas-next-top-hooker-collectible-card",
+   "published_at": "2026-11-29",
+   "modified_at": "2026-11-30",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries (alphabetical) with name, colour and area/county; single cards labelled \"Standard\"; no statement on data collection; alternatives for Kalvyn."
+  },
+  "vandal-anth": {
+   "name": "Vandal: Todos los cromos de America's Next Top Hooker",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/americas-next-top-hooker",
+   "published_at": "2026-12-28",
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "21 of 24 album slots filled with colour in Spanish, región and zona; slots 1, 6 and 16 marked as coming soon."
+  },
+  "ps-anth": {
+   "name": "Push Square: America's Next Top Hooker Card Locations (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-americas-next-top-hooker-card-locations",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: states 24 cards, 1 documented so far (#14 Drake)."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.americas-next-top-hooker.kalvyn.single",
+   "album_no": 1,
+   "album_no_source": "pp-anth",
+   "name": "Kalvyn",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-anth": "none stated",
+    "click-anth": "not specified",
+    "noob-anth": "Standard",
+    "vandal-anth": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-kalvyn-america-s-next-top-hooker"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · Ocean Beach",
+     "locator_de": "Dach auf halber Höhe über einem Parkhaus, über eine Außenleiter",
+     "locator_en": "Mid-height roof above a parking garage, via an outside ladder",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Crosstown storage rooftop (alt: Ocean Beach plaza terrace)",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Ocean Beach, Vice City (alternatives named)",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Vice-Dale County · Vice City · Crosstown",
+     "locator_de": "Dach eines Lagergebäudes, kleiner Telefonkasten neben der Treppenhaustür",
+     "locator_en": "Rooftop of a storage building, small phone box by the stairwell door",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "click-anth",
+       "locator": "The Click führt diesen Ort als Hauptfundort, NoobFeed als Ausweichort",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "The Click führt diesen Ort als Hauptfundort, NoobFeed als Ausweichort",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Vice-Dale County · Vice City · Decor District",
+     "locator_de": "Gelbe Box an der Nordseite eines betretbaren Gebäudes",
+     "locator_en": "Yellow box on the north side of an enterable building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "noob-anth",
+       "locator": "Zusatzfundort im Seitentext",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "note_de": "Alt-ID beschreibt den Crosstown-Fundort (The Click: Hauptort; NoobFeed: Ausweichort) samt Decor-District-Alternative; PowerPyx nennt nur Ocean Beach. Identität widerspruchsfrei, Fundort mehrdeutig."
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.chastity.single",
+   "album_no": 2,
+   "album_no_source": "pp-anth",
+   "name": "Chastity",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-anth": "none stated",
+    "click-anth": "not specified",
+    "noob-anth": "Standard",
+    "vandal-anth": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [
+    "c-karte-chastity-america-s-next-top-hooker"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · Salton",
+     "locator_de": "Rote Mülltonne hinter einem Stripclub",
+     "locator_en": "Red trash bin behind a strip club",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Decor District garage (alt: Salton shop exterior, unconfirmed)",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Salton, Vice-Dale County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Salton",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Vice-Dale County · Vice City · Decor District",
+     "locator_de": "Tisch hinten in einer Garage",
+     "locator_en": "Table at the back of a garage",
+     "requirement_de": "Nachts und nur mit Jason betretbar",
+     "requirement_en": "Enter at night as Jason alone",
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "PowerPyx: Ausweichort; The Click: Hauptfundort",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "PowerPyx: Ausweichort; The Click: Hauptfundort",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "note_de": "Alt-ID beschreibt die Garage im Decor District (bei PowerPyx Ausweichort, bei The Click Hauptort)."
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.crystal.single",
+   "album_no": 3,
+   "album_no_source": "pp-anth",
+   "name": "Crystal",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-anth": "none stated",
+    "click-anth": "not specified",
+    "noob-anth": "Standard",
+    "vandal-anth": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · north of Thrillbilly Mud Club",
+     "locator_de": "Boden neben der Toilette im Bad einer Scheune",
+     "locator_en": "Bathroom floor by the toilet in a barn",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: North Kelly County, red barn",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: North Kelly County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Kelly · Port Gellhorn",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.diego.single",
+   "album_no": 4,
+   "album_no_source": "pp-anth",
+   "name": "Diego",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-anth": "none stated",
+    "click-anth": "not specified",
+    "noob-anth": "Standard",
+    "vandal-anth": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Erdgeschoss eines Brücken-Kontrollturms",
+     "locator_en": "Ground floor of a bridge control tower",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: North Tequesta, bridge control tower",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Tequesta, Vice-Dale County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Tequesta",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.skyla.single",
+   "album_no": 5,
+   "album_no_source": "pp-anth",
+   "name": "Skyla",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-anth": "none stated",
+    "click-anth": "not specified",
+    "noob-anth": "Standard",
+    "vandal-anth": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Unter einem rosa Stuhl am Eingang eines Motels",
+     "locator_en": "Under a pink chair at a motel entrance",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Tequesta motel",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Tequesta, Vice-Dale County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Tequesta",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.bambi.single",
+   "album_no": 6,
+   "album_no_source": "pp-anth",
+   "name": "Bambi",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-anth": "none stated",
+    "click-anth": "not specified",
+    "noob-anth": "Standard",
+    "vandal-anth": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice Beach",
+     "locator_de": "Oben an einer kleinen Treppe in der Gasse hinter einem Restaurant",
+     "locator_en": "Top of small steps in an alley behind a restaurant",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Ocean Beach alley",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Ocean Beach, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.boris.bronze",
+   "album_no": 7,
+   "album_no_source": "pp-anth",
+   "name": "Boris",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-anth": "Bronze",
+    "click-anth": "Bronze",
+    "noob-anth": "Bronze",
+    "vandal-anth": "bronce"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · north-west of Washington Beach",
+     "locator_de": "Matratze im Hinterraum des Personalbereichs einer Tankstelle",
+     "locator_en": "Mattress in the back room of a gas station staff area",
+     "requirement_de": "Personalbereich betreten",
+     "requirement_en": "Enter the staff area",
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Washington Beach",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Washington Beach, Vice-Dale County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Washington Beach",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.boris.silver",
+   "album_no": 8,
+   "album_no_source": "pp-anth",
+   "name": "Boris",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-anth": "Silver",
+    "click-anth": "Silver",
+    "noob-anth": "Silver",
+    "vandal-anth": "plateado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Millport",
+     "locator_de": "Metallriegel im Inneren eines großen leeren Tanks",
+     "locator_en": "Metal latch inside a large empty tank",
+     "requirement_de": "In den Tank klettern",
+     "requirement_en": "Climb into the tank",
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: South Millport",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Millport, Vice-Dale County (sic)",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Lummox · Millport",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.boris.gold",
+   "album_no": 9,
+   "album_no_source": "pp-anth",
+   "name": "Boris",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-anth": "Gold",
+    "click-anth": "Gold",
+    "noob-anth": "Gold",
+    "vandal-anth": "dorado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · north-east of Grassrivers",
+     "locator_de": "Sims am Eingang eines kleinen weißen Gebäudes",
+     "locator_en": "Ledge at the entrance of a small white building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: North Mariana County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: North Mariana County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Condado de Mariana Norte",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.kalisha.bronze",
+   "album_no": 10,
+   "album_no_source": "pp-anth",
+   "name": "Kalisha",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-anth": "Bronze",
+    "click-anth": "Bronze",
+    "noob-anth": "Bronze",
+    "vandal-anth": "bronce"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Kalaga National Park (Mount Kalaga)",
+     "locator_de": "Schlafsack in einem Waldlager",
+     "locator_en": "Sleeping bag at a woodland camp",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: East Mount Kalaga",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Mount Kalaga National Park, Lummox County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Lummox · Parque nacional del monte Kalaga",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.kalisha.silver",
+   "album_no": 11,
+   "album_no_source": "pp-anth",
+   "name": "Kalisha",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-anth": "Silver",
+    "click-anth": "Silver",
+    "noob-anth": "Silver",
+    "vandal-anth": "plateado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [
+    "c-karte-11-kalisha-silber-silver-america-s"
+   ],
+   "occurrences": [
+    {
+     "region": "Lummox County · Bonanza",
+     "locator_de": "Ende eines Stegs südwestlich des Orts",
+     "locator_en": "End of a dock south-west of town",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Southwest Bonanza",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Bonanza, Lummox County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Lummox · Bonanza",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.kalisha.gold",
+   "album_no": 12,
+   "album_no_source": "pp-anth",
+   "name": "Kalisha",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-anth": "Gold",
+    "click-anth": "Gold",
+    "noob-anth": "Gold",
+    "vandal-anth": "dorado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Oben auf einem Wasserturm",
+     "locator_en": "Top of a water tower",
+     "requirement_de": "Leitern des Turms hinaufsteigen",
+     "requirement_en": "Climb the tower ladders",
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Southeast Capri",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Capri, Mariana County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Capri",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.drake.bronze",
+   "album_no": 13,
+   "album_no_source": "pp-anth",
+   "name": "Drake",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-anth": "Bronze",
+    "click-anth": "Bronze",
+    "noob-anth": "Bronze",
+    "vandal-anth": "bronce"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Three Needles Recreational Area (north-west of Thrillbilly Mud Club)",
+     "locator_de": "Herrentoilette",
+     "locator_en": "Men's bathroom",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Manifest Canyon",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Manifest Canyon, Kelly County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Kelly · Cañón de Manifest",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.drake.silver",
+   "album_no": 14,
+   "album_no_source": "pp-anth",
+   "name": "Drake",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-anth": "Silver",
+    "click-anth": "Silver",
+    "noob-anth": "Silver",
+    "vandal-anth": "plateado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [
+    "kl-drake"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Neben einem Campingstuhl auf einer kleinen Insel",
+     "locator_en": "Next to a camping chair on a small island",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Island southeast of Key Lento",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Southeast of Key Lento, Mariana County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Cayo Lento",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "note_de": "Alt-ID kl-drake nennt kein Set, aber „Drake (Silber)“ auf einer kleinen Insel bei Key Lento; passt zu allen vier gelesenen Seiten."
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.drake.gold",
+   "album_no": 15,
+   "album_no_source": "pp-anth",
+   "name": "Drake",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-anth": "Gold",
+    "click-anth": "Gold",
+    "noob-anth": "Gold",
+    "vandal-anth": "dorado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Moreau (MacAlister Gold Mine)",
+     "locator_de": "Hölzerne Werkbank in einem verfallenen Gebäude",
+     "locator_en": "Wooden workbench in a run-down building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Moreau mine house",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Moreau, Lummox County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Lummox · Moreau",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.beverly.bronze",
+   "album_no": 16,
+   "album_no_source": "pp-anth",
+   "name": "Beverly",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-anth": "Bronze",
+    "click-anth": "Bronze",
+    "noob-anth": "Bronze",
+    "vandal-anth": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Oben auf einem Funkturm, bei einem umgefallenen Stuhl",
+     "locator_en": "Top of a communications tower, by a fallen chair",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: West Belville",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Belville, Leonard County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.beverly.silver",
+   "album_no": 17,
+   "album_no_source": "pp-anth",
+   "name": "Beverly",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-anth": "Silver",
+    "click-anth": "Silver",
+    "noob-anth": "Silver",
+    "vandal-anth": "plateado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [
+    "v9-64237997"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · south of Vice City International Airport",
+     "locator_de": "Zweites Regalbrett in einer Garage hinter einem verlassenen Haus",
+     "locator_en": "Second shelf in a garage behind an abandoned house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Northwest Bluegrass, garage behind abandoned house (heading: south of airport)",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Bluegrass, Lummox County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Condado de Vice-Dale Sur",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.beverly.gold",
+   "album_no": 18,
+   "album_no_source": "pp-anth",
+   "name": "Beverly",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-anth": "Gold",
+    "click-anth": "Gold",
+    "noob-anth": "Gold",
+    "vandal-anth": "dorado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Leonida Keys",
+     "locator_de": "Im Sand bei einem Campingstuhl auf einer kleinen Insel",
+     "locator_en": "Sand by a camping chair on a small island",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: North Riquezas Keys, tiny island",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Riquezas Keys, Mariana County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Cayos Riquezas",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.angel.bronze",
+   "album_no": 19,
+   "album_no_source": "pp-anth",
+   "name": "Angel",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-anth": "Bronze",
+    "click-anth": "Bronze",
+    "noob-anth": "Bronze",
+    "vandal-anth": "bronce"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Sims an den geschlossenen Läden eines Austernbar-Kiosks auf einer kleinen Insel",
+     "locator_en": "Ledge by the closed shutters of an oyster bar kiosk on a small island",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Northern Sandbars, oyster farm kiosk",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: The Sandbars, Leonard County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Kelly · Bancos de arena",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.angel.silver",
+   "album_no": 20,
+   "album_no_source": "pp-anth",
+   "name": "Angel",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-anth": "Silver",
+    "click-anth": "Silver",
+    "noob-anth": "Silver",
+    "vandal-anth": "plateado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Grassrivers (Big Pine)",
+     "locator_de": "Boden eines oben offenen Gebäudes, bei einem Stuhl",
+     "locator_en": "Floor of an open-top building, by a chair",
+     "requirement_de": "In das Gebäude klettern",
+     "requirement_en": "Climb into the building",
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Big Pine",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Big Pine, Mariana County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Grassrivers",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.angel.gold",
+   "album_no": 21,
+   "album_no_source": "pp-anth",
+   "name": "Angel",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-anth": "Gold",
+    "click-anth": "Gold",
+    "noob-anth": "Gold",
+    "vandal-anth": "dorado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Catalan Island",
+     "locator_de": "Dachgeländer bei einer Bierdose",
+     "locator_en": "Roof railing by a beer can",
+     "requirement_de": "Fahrzeug abstellen und über den Laufsteg aufs Dach",
+     "requirement_en": "Park a vehicle and climb via the walkway to the roof",
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Catalan Island mansion roof",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Catalan Island, Vice-Dale County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Islas de Rialto",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.sapphire.bronze",
+   "album_no": 22,
+   "album_no_source": "pp-anth",
+   "name": "Sapphire",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-anth": "Bronze",
+    "click-anth": "Bronze",
+    "noob-anth": "Bronze",
+    "vandal-anth": "bronce"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Nachtschrank im Keller eines Farmhauses",
+     "locator_en": "Bedside cabinet in a farmhouse basement",
+     "requirement_de": "Kellereingang außen am Haus",
+     "requirement_en": "Basement entrance at the back/outside of the house",
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: West Ambrosia",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Ambrosia, Kelly County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Kelly · Ambrosía",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.sapphire.silver",
+   "album_no": 23,
+   "album_no_source": "pp-anth",
+   "name": "Sapphire",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-anth": "Silver",
+    "click-anth": "Silver",
+    "noob-anth": "Silver",
+    "vandal-anth": "plateado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Moreau",
+     "locator_de": "Kofferraum eines vom Erdrutsch zerdrückten roten Autos",
+     "locator_en": "Trunk of a red car crushed by a landslide",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Moreau mine",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Moreau, Lummox County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Lummox · Moreau",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.americas-next-top-hooker.sapphire.gold",
+   "album_no": 24,
+   "album_no_source": "pp-anth",
+   "name": "Sapphire",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-anth": "Gold",
+    "click-anth": "Gold",
+    "noob-anth": "Gold",
+    "vandal-anth": "dorado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Grasslands (others: Grassrivers)",
+     "locator_de": "Sims oben auf einem Steinturm",
+     "locator_en": "Ledge at the top of a stone tower",
+     "requirement_de": "Hohes Fahrzeug nötig, um die abgebrochene Leiter zu erreichen",
+     "requirement_en": "A tall vehicle is needed to reach the broken ladder",
+     "source_refs": [
+      {
+       "source": "pp-anth",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-anth",
+       "locator": "Gebiet laut Seite: Grassrivers stone tower",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-anth",
+       "locator": "Gebiet laut Seite: Grassrivers, Mariana County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-anth",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Grassrivers",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [],
+ "conflicts": [
+  {
+   "topic": "Beverly (Silber): Gebiet",
+   "details": "PowerPyx und Vandal: südliches Vice-Dale County, südlich des Flughafens. The Click schreibt im Tabellentext „Northwest Bluegrass“, NoobFeed „Bluegrass, Lummox County“. Die Ortsbeschreibung (Garage hinter verlassenem Haus) ist überall gleich. Nicht vereinheitlicht.",
+   "sources": [
+    "pp-anth",
+    "vandal-anth",
+    "click-anth",
+    "noob-anth"
+   ]
+  },
+  {
+   "topic": "Angel (Bronze): County",
+   "details": "PowerPyx: Kelly County, Port Gellhorn. Vandal: Kelly, Sandbänke. The Click: nördliche Sandbars. NoobFeed: The Sandbars, Leonard County. Beschreibung (Austern-Kiosk) überall gleich.",
+   "sources": [
+    "pp-anth",
+    "vandal-anth",
+    "click-anth",
+    "noob-anth"
+   ]
+  },
+  {
+   "topic": "Drake (Bronze): Gebiet",
+   "details": "PowerPyx: Three Needles Recreational Area nordwestlich des Thrillbilly Mud Club. The Click, NoobFeed, Vandal: Manifest Canyon. Vermutlich Zone vs. Flurname.",
+   "sources": [
+    "pp-anth",
+    "click-anth",
+    "noob-anth",
+    "vandal-anth"
+   ]
+  },
+  {
+   "topic": "Crystal: Gebiet und Gebäude",
+   "details": "PowerPyx/The Click/NoobFeed: Scheune im nördlichen Kelly County. Vandal: Port Gellhorn, Haus an einer Straße, das erst nach mehreren Besuchen aufgeht. Möglicherweise zwei verschiedene Fundorte; nicht als Zweitfundort übernommen.",
+   "sources": [
+    "pp-anth",
+    "click-anth",
+    "noob-anth",
+    "vandal-anth"
+   ]
+  },
+  {
+   "topic": "Kalvyn und Chastity: Haupt- und Ausweichort vertauscht",
+   "details": "Kalvyn: PowerPyx/NoobFeed Ocean Beach, The Click Crosstown als Hauptort. Chastity: PowerPyx/NoobFeed/Vandal Salton, The Click Decor District als Hauptort und Salton als „unbestätigt“. Beide Karten haben demnach mehrere Fundorte; welche Orte tatsächlich welche Karte liefern, ist nur redaktionell belegt.",
+   "sources": [
+    "pp-anth",
+    "click-anth",
+    "noob-anth",
+    "vandal-anth"
+   ]
+  },
+  {
+   "topic": "Kleinere Gebietsabweichungen",
+   "details": "Bambi: PowerPyx „Vice Beach“, The Click/NoobFeed „Ocean Beach“. Angel (Gold): Catalan Island, bei Vandal „Islas de Rialto“. Boris (Silber): NoobFeed setzt Millport ins Vice-Dale County (übrige: Lummox). Sapphire (Gold): PowerPyx „Grasslands“, übrige „Grassrivers“.",
+   "sources": [
+    "pp-anth",
+    "click-anth",
+    "noob-anth",
+    "vandal-anth"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "PowerPyx, The Click und NoobFeed nennen dieselben Identitäten. Keine Seite weist eine eigene Erhebung nach; The Click und NoobFeed verwenden dieselben Farbbezeichnungen und fast durchgehend dieselben Gebietsangaben (beide alphabetisch bzw. nach derselben Vorlage sortiert) und sind vermutlich nicht unabhängig voneinander. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität. Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-anth",
+    "click-anth",
+    "noob-anth",
+    "vandal-anth"
+   ]
+  }
+ ],
+ "unlock_conditions": [
+  {
+   "card": "Chastity",
+   "kind": "access",
+   "de": "Der Zweitfundort (Garage im Decor District) ist laut PowerPyx und The Click nur nachts und nur mit Jason zugänglich.",
+   "en": "The second spot (Decor District garage) is accessible only at night as Jason, per PowerPyx and The Click.",
+   "sources": [
+    "pp-anth",
+    "click-anth"
+   ]
+  },
+  {
+   "card": "Crystal",
+   "kind": "access",
+   "de": "Laut Vandal ist das Haus zunächst verschlossen und erst nach mehreren Besuchen an verschiedenen Tagen (Graffiti erscheint) betretbar. Keine andere gelesene Seite nennt das; PowerPyx beschreibt eine Scheune.",
+   "en": "Per Vandal the house is locked at first and opens only after several visits on different days (graffiti appears). No other page read says so; PowerPyx describes a barn.",
+   "sources": [
+    "vandal-anth"
+   ]
+  },
+  {
+   "card": "Sapphire (Gold)",
+   "kind": "access",
+   "de": "Hohes Fahrzeug unter die abgebrochene Leiter stellen.",
+   "en": "Park a tall vehicle under the broken ladder.",
+   "sources": [
+    "pp-anth",
+    "click-anth",
+    "vandal-anth"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 24,
+  "identity_listed": 24,
+  "grade_B": 24,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 24,
+  "with_multiple_occurrences": 2,
+  "legacy_mapped": 5,
+  "legacy_ids_total": 5,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt.",
+  "Seiteninhalte wurden über den Abrufdienst als strukturierte Auszüge gelesen, nicht als Rohtext; Einzelwörter (Schreibweisen) können vom Seitentext abweichen.",
+  "YouTube/Reddit nicht ausgewertet.",
+  "Dexerto-Wiki, gta.wiki, finalboss.io, mapmaster.io, actugaming.net, magicgameworld.com nur als Suchtreffer gesehen, nicht gelesen.",
+  "Push Square nur als Suchtreffer (1 Karte dokumentiert).",
+  "Vandal: Albumplätze 1, 6 und 16 auf der Seite noch leer."
+ ]
+}

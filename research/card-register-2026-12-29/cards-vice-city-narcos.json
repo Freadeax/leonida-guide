@@ -1,0 +1,989 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-vice-city-narcos",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "grade_rule": "B = at least two read pages that are not evidently dependent on each other name the same identity (name and variant); C = identity named by read pages that form one evident source chain, or variant unresolved; D = no read page. Independence is not proven for any grade.",
+ "notice": "Identity register candidate; no positions; no publication or map import. Variant \"single\" is an editorial placeholder for cards with one album slot. Locators are own short descriptions of facts stated by the cited source.",
+ "set": {
+  "id": "story.cardset.vice-city-narcos",
+  "name": "Vice City Narcos",
+  "target_expected": 24,
+  "target_source": "pp-vcn"
+ },
+ "unlock_notes": [
+  {
+   "de": "PowerPyx-Übersicht (allgemein, nicht kartenbezogen): Verschlossene Türen und Garagen setzen Kapitel 3 „Yasmani's Jewelry Jobs“ voraus; gelbe Container öffnen sich nach Kapitel 3 „Meet the Heders“.",
+   "en": "PowerPyx overview (general, not per card): locked doors and garages require Chapter 3 'Yasmani's Jewelry Jobs'; yellow shipping containers open after Chapter 3 'Meet the Heders'.",
+   "source_url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
+  },
+  {
+   "de": "Platz 1 (Bryson Powers): Exemplar im Starlet Motel laut The Click nur vor „Checking Out“ (Ende Kapitel 2) erreichbar; Ersatzexemplar an der Rettungsschwimmerhütte.",
+   "en": "Slot 1 (Bryson Powers): the Starlet Motel copy is only reachable before \"Checking Out\" (end of Chapter 2) per The Click; replacement copy at the lifeguard hut.",
+   "source_url": "https://www.theclick.gg/?p=134537"
+  }
+ ],
+ "sources": {
+  "pp-vcn": {
+   "name": "PowerPyx: Vice City Narcos Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-vice-city-narcos-collectible-card-set-locations/",
+   "published_at": "2026-11-27",
+   "modified_at": "2026-12-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with album number, player, colour, county and area; single-slot players labelled \"White\"; writes \"Dylan Eequiel Mack Jr.\", \"Branco Roncevic\" and \"Leroy Rock\" (albums 23, 24) next to \"Leroy Rook\" (22)."
+  },
+  "noob-vcn": {
+   "name": "NoobFeed: All Vice City Narcos Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-vice-city-narcos-collectible-card",
+   "published_at": "2026-11-27",
+   "modified_at": "2026-11-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with player, colour and area, grouped by region; no album numbers; single cards \"Standard\"; method not stated."
+  },
+  "click-vcn": {
+   "name": "The Click GG: Vice City Narcos Card Locations – 24-Card Checklist",
+   "url": "https://www.theclick.gg/?p=134537",
+   "published_at": "2026-11-28",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Vice City Narcos Card Locations – 24-Card Checklist; 24 rows with player, colour and area; states slot 1 Powers, 7–9 Lewicki, 10–12 Heffer, 13–15 Adams (silver, teal, orange), 16–18 Mack Jr., 19–21 McVee, 22–24 Rook (bronze, silver, gold); two spots for Bryson Powers; method not stated."
+  },
+  "beebom-vcn": {
+   "name": "Beebom: All GTA 6 Vice City Narcos Basketball Card Locations",
+   "url": "https://beebom.com/gta-6-vice-city-narcos-basketball-collectible-card-locations/",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippets only: Leroy Rook Bronze (Royal Bay Marina) and Silver (Apollo Aggregates), Nicky McVee Silver, \"Dylan Ezequiel Mack Jr.\", Carl Kasey (Standard)."
+  },
+  "giga-vcn": {
+   "name": "GIGA: GTA 6 – Alle Vice-City-Narcos-Sammelkarten finden",
+   "url": "https://www.giga.de/games/gta-6-alle-vice-city-narcos-sammelkarten-finden--01MAF0X67JDZ441CRVE0MDR6H5",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: Nicky McVee (Gold) #21, Leroy Rook Bronze #22, Silber #23, Gold #24."
+  },
+  "beatcop-vcn": {
+   "name": "BeatCop: All GTA 6 Vice City Narcos Basketball Card Locations",
+   "url": "https://beatcopgame.com/all-gta-6-vice-city-narcos-basketball-card-locations/",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: 24 cards at 25 spots because Bryson Powers has two positions; writes \"Branko Roncevic\"."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.vice-city-narcos.bryson-powers.single",
+   "album_no": 1,
+   "name": "Bryson Powers",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcn": "White",
+    "noob-vcn": "Standard",
+    "click-vcn": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice Beach",
+     "locator_de": "Tisch in einer Rettungsschwimmerhütte",
+     "locator_en": "Table inside a lifeguard hut",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Kelly County · Port Gellhorn (Starlet Motel)",
+     "locator_de": "Auf der Waschmaschine in der Waschküche des Starlet Motel",
+     "locator_en": "On the washing machine in the laundry room of the Starlet Motel",
+     "requirement_de": "Laut The Click nur vor der Mission „Checking Out“; danach dient das Exemplar am Strand als Ersatz.",
+     "requirement_en": "Per The Click only before the mission \"Checking Out\"; afterwards the beach copy serves as the replacement.",
+     "source_refs": [
+      {
+       "source": "click-vcn",
+       "locator": "Tabellenzeile „Bryson Powers“ und Abschnitt dazu",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified",
+     "occurrence_note_de": "PowerPyx und NoobFeed nennen nur die Rettungsschwimmerhütte; The Click beide Stellen.",
+     "occurrence_note_en": "PowerPyx and NoobFeed name the lifeguard hut only; The Click names both."
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.carl-kasey.single",
+   "album_no": 2,
+   "name": "Carl Kasey",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcn": "White",
+    "noob-vcn": "Standard",
+    "click-vcn": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Zwischen Taschen unter der Bank am Basketballplatz",
+     "locator_en": "Among bags under the bench by the basketball court",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.branko-roncevic.single",
+   "album_no": 3,
+   "name": "Branko Roncevic",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcn": "White (name as written: Branco Roncevic)",
+    "noob-vcn": "Standard",
+    "click-vcn": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Geländer der vorderen Veranda eines Hauses",
+     "locator_en": "Front-porch railing of a house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.andre-stevenson.single",
+   "album_no": 4,
+   "name": "Andre Stevenson",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcn": "White",
+    "noob-vcn": "Standard",
+    "click-vcn": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Hinter der Statue auf Basketbällen vor Baller World",
+     "locator_en": "Behind the statue on basketballs outside Baller World",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.antoine-bello.single",
+   "album_no": 5,
+   "name": "Antoine Bello",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcn": "White",
+    "noob-vcn": "Standard",
+    "click-vcn": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Neben einer weißen Tasche unter einer grünen Bank an den Plätzen unter der Hochstraße",
+     "locator_en": "Next to a white bag under a green bench at the courts below the flyover",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.christoph-schulz.single",
+   "album_no": 6,
+   "name": "Christoph Schulz",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vcn": "White",
+    "noob-vcn": "Standard",
+    "click-vcn": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Downtown",
+     "locator_de": "Büro des Modegeschäfts Eris, hinter den Umkleiden im ersten Obergeschoss",
+     "locator_en": "Office of the Eris clothes store, behind the second-floor fitting rooms",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.kyle-lewicki.silver",
+   "album_no": 7,
+   "name": "Kyle Lewicki",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcn": "Silver",
+    "noob-vcn": "Silver",
+    "click-vcn": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Südlichste Tribüne an den Basketballplätzen",
+     "locator_en": "Southernmost bleacher at the basketball courts",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.kyle-lewicki.teal",
+   "album_no": 8,
+   "name": "Kyle Lewicki",
+   "variant": "teal",
+   "variant_as_named": {
+    "pp-vcn": "Teal",
+    "noob-vcn": "Teal",
+    "click-vcn": "Teal"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "k-kyle"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Bayside",
+     "locator_de": "Bank im südwestlichen Flur von Dynamix Fitness",
+     "locator_en": "Bench in the south-west hallway of Dynamix Fitness",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.kyle-lewicki.orange",
+   "album_no": 9,
+   "name": "Kyle Lewicki",
+   "variant": "orange",
+   "variant_as_named": {
+    "pp-vcn": "Orange",
+    "noob-vcn": "Orange",
+    "click-vcn": "Orange"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Tisch in einer Ecke oben an der Treppe hinter dem Salon Hair by Clair",
+     "locator_en": "Table in a corner up the stairs behind the Hair by Clair salon",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.beck-r-heffer.silver",
+   "album_no": 10,
+   "name": "Beck R. Heffer",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcn": "Silver",
+    "noob-vcn": "Silver",
+    "click-vcn": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Sims des Bogens auf dem Dach von Te Invito",
+     "locator_en": "Ledge of the arch on the roof of Te Invito",
+     "requirement_de": "Das Dach erreicht man über eine Leiter an der Rückseite.",
+     "requirement_en": "Roof is reached by a ladder at the back.",
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.beck-r-heffer.teal",
+   "album_no": 11,
+   "name": "Beck R. Heffer",
+   "variant": "teal",
+   "variant_as_named": {
+    "pp-vcn": "Teal",
+    "noob-vcn": "Teal",
+    "click-vcn": "Teal"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Downtown",
+     "locator_de": "Sitzreihe oben an der Treppe zum Bahnhof",
+     "locator_en": "Row of seats at the top of the steps to the train station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.beck-r-heffer.orange",
+   "album_no": 12,
+   "name": "Beck R. Heffer",
+   "variant": "orange",
+   "variant_as_named": {
+    "pp-vcn": "Orange",
+    "noob-vcn": "Orange",
+    "click-vcn": "Orange"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Pinnwand über einem PC im Büro von Powell's Construction & Lumber Supply",
+     "locator_en": "Corkboard above a PC in the office of Powell's Construction & Lumber Supply",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.otis-adams.silver",
+   "album_no": 13,
+   "name": "Otis Adams",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcn": "Silver",
+    "noob-vcn": "Silver",
+    "click-vcn": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Downtown",
+     "locator_de": "Spind im Lagerraum an der Südseite der Baustelle CBA Independent",
+     "locator_en": "Locker in the storage room on the south side of the CBA Independent construction site",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.otis-adams.teal",
+   "album_no": 14,
+   "name": "Otis Adams",
+   "variant": "teal",
+   "variant_as_named": {
+    "pp-vcn": "Teal",
+    "noob-vcn": "Teal",
+    "click-vcn": "Teal"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · VCIA",
+     "locator_de": "Auf einem schwarzen Stuhl an der Wand des zentralen Terminals",
+     "locator_en": "On a black chair against the wall of the central terminal",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.otis-adams.orange",
+   "album_no": 15,
+   "name": "Otis Adams",
+   "variant": "orange",
+   "variant_as_named": {
+    "pp-vcn": "Orange",
+    "noob-vcn": "Orange",
+    "click-vcn": "Orange"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Washington Beach",
+     "locator_de": "Balkon im ersten Obergeschoss eines Wohnhauses",
+     "locator_en": "Second-floor balcony of an apartment building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.dylan-ezequiel-mack-jr.bronze",
+   "album_no": 16,
+   "name": "Dylan Ezequiel Mack Jr.",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-vcn": "Bronze (name as written: Dylan Eequiel Mack Jr.)",
+    "noob-vcn": "Bronze",
+    "click-vcn": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Downtown",
+     "locator_de": "Sockel der großen Basketballkorb-Skulptur in der Mitte der Sahara Arena",
+     "locator_en": "Base of the large basketball-hoop sculpture in the centre of Sahara Arena",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.dylan-ezequiel-mack-jr.silver",
+   "album_no": 17,
+   "name": "Dylan Ezequiel Mack Jr.",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcn": "Silver (name as written: Dylan Eequiel Mack Jr.)",
+    "noob-vcn": "Silver",
+    "click-vcn": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "TV-Möbel in einem Haus unter einem Begasungszelt",
+     "locator_en": "TV stand in a house under a fumigation tent",
+     "requirement_de": "Laut Quelle ist die Luft im Haus giftig; nicht lange bleiben.",
+     "requirement_en": "Per the source the air inside is poisonous; do not linger.",
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.dylan-ezequiel-mack-jr.gold",
+   "album_no": 18,
+   "name": "Dylan Ezequiel Mack Jr.",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-vcn": "Gold (name as written: Dylan Eequiel Mack Jr.)",
+    "noob-vcn": "Gold",
+    "click-vcn": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Washington Beach",
+     "locator_de": "Höchstes Dach des Amphitrite-Gebäudes",
+     "locator_en": "Highest roof of the Amphitrite building",
+     "requirement_de": "Wendeltreppe an der Südwestseite, mehrere Treppen, dann Leitern.",
+     "requirement_en": "Spiral staircase on the south-west side, several flights of stairs, then ladders.",
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.nicky-mcvee.bronze",
+   "album_no": 19,
+   "name": "Nicky McVee",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-vcn": "Bronze",
+    "noob-vcn": "Bronze",
+    "click-vcn": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Peacock Bay",
+     "locator_de": "Unter einem weißen Klappstuhl auf dem Dach von The Ortega Rooms",
+     "locator_en": "Under a white folding chair on the roof of The Ortega Rooms",
+     "requirement_de": "Das Dach erreicht man über eine Leiter.",
+     "requirement_en": "Roof is reached by a ladder.",
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.nicky-mcvee.silver",
+   "album_no": 20,
+   "name": "Nicky McVee",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcn": "Silver",
+    "noob-vcn": "Silver",
+    "click-vcn": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-0a949199"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Am Kühlschrank in einem blauen Haus",
+     "locator_en": "On the fridge inside a blue house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.nicky-mcvee.gold",
+   "album_no": 21,
+   "name": "Nicky McVee",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-vcn": "Gold",
+    "noob-vcn": "Gold",
+    "click-vcn": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Neben einer roten Tasche auf dem Dach-Basketballplatz der Beach Rose Apartments",
+     "locator_en": "Next to a red bag on the rooftop basketball court of Beach Rose Apartments",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.leroy-rook.bronze",
+   "album_no": 22,
+   "name": "Leroy Rook",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-vcn": "Bronze",
+    "noob-vcn": "Bronze",
+    "click-vcn": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Tresor im Büro im Obergeschoss der Royal Bay Marina",
+     "locator_en": "Safe in the second-floor office of the Royal Bay Marina",
+     "requirement_de": "Tresorcode 0135 oder Haftbombe laut Quelle.",
+     "requirement_en": "Safe code 0135 or a sticky bomb per the source.",
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.leroy-rook.silver",
+   "album_no": 23,
+   "name": "Leroy Rook",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vcn": "Silver (name as written: Leroy Rock)",
+    "noob-vcn": "Silver",
+    "click-vcn": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · South Vice-Dale County",
+     "locator_de": "Tresor in den Büros der Lagerhalle Apollo Aggregates",
+     "locator_en": "Safe in the offices of the Apollo Aggregates warehouse",
+     "requirement_de": "Karte liegt in einem Tresor; die Quelle nennt keinen Code.",
+     "requirement_en": "Card is inside a safe; no code given by the source.",
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-narcos.leroy-rook.gold",
+   "album_no": 24,
+   "name": "Leroy Rook",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-vcn": "Gold (name as written: Leroy Rock)",
+    "noob-vcn": "Gold",
+    "click-vcn": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Tresor im Schlafzimmerschrank eines cremefarbenen Hauses",
+     "locator_en": "Safe in a bedroom closet of a cream-coloured house",
+     "requirement_de": "Karte liegt in einem Tresor; die Quelle nennt keinen Code.",
+     "requirement_en": "Card is inside a safe; no code given by the source.",
+     "source_refs": [
+      {
+       "source": "pp-vcn",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [],
+ "conflicts": [
+  {
+   "topic": "Schreibweisen der Namen",
+   "details": "PowerPyx: „Dylan Eequiel Mack Jr.“, „Branco Roncevic“, „Leroy Rock“ (Plätze 23, 24) neben „Leroy Rook“ (22). NoobFeed und The Click (sowie Suchtreffer Beebom, GIGA, BeatCop): „Dylan Ezequiel Mack Jr.“, „Branko Roncevic“, „Leroy Rook“. Register folgt der Mehrheit; PowerPyx-Formen als Tippfehler gewertet. Altbestand schreibt „Nicky Mcvee“.",
+   "sources": [
+    "pp-vcn",
+    "noob-vcn",
+    "click-vcn"
+   ]
+  },
+  {
+   "topic": "Bryson Powers (Platz 1): zwei Fundorte",
+   "details": "The Click nennt das Starlet Motel (Waschküche, nur vor „Checking Out“) und als Ersatz die südliche Rettungsschwimmerhütte am Washington Beach; PowerPyx („Vice Beach“) und NoobFeed („Washington Beach“) nur die Hütte. Der BeatCop-Suchtreffer spricht ebenfalls von zwei Positionen. Der Altbestand erwähnt im Starlet Motel zwei verpassbare Karten (Vicki, Victor Maravilla), nicht Bryson Powers.",
+   "sources": [
+    "pp-vcn",
+    "noob-vcn",
+    "click-vcn",
+    "beatcop-vcn"
+   ]
+  },
+  {
+   "topic": "Abweichende Gebietsnamen",
+   "details": "Antoine Bello: PowerPyx „Tequesta“, NoobFeed/The Click „Salton“ (unter der I-97). Otis Adams Orange: PowerPyx „Washington Beach“, NoobFeed/The Click „Washington Island“. Christoph Schulz: PowerPyx/The Click „Downtown“ (Eris in der Sahara Arena), NoobFeed „Shoreline“. Kyle Lewicki Orange: PowerPyx hinter „Hair by Clair“, NoobFeed/The Click hinter „This Grace Boutique“ und „Antheia“. Beck R. Heffer Orange: PowerPyx führt die Zeile unter Kelly County, schreibt aber „Leonard County > Port Gellhorn“; Register: Kelly County.",
+   "sources": [
+    "pp-vcn",
+    "noob-vcn",
+    "click-vcn"
+   ]
+  },
+  {
+   "topic": "Farbnamen",
+   "details": "PowerPyx „White“ für Einzelkarten, NoobFeed „Standard“, The Click ohne Farbe. Register: „single“.",
+   "sources": [
+    "pp-vcn",
+    "noob-vcn",
+    "click-vcn"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "Keine der gelesenen Seiten weist eine eigene Erhebung nach. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität (Name und Variante). Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-vcn",
+    "noob-vcn",
+    "click-vcn"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 24,
+  "identity_listed": 24,
+  "with_two_read_pages": 24,
+  "with_two_read_pages_not_evidently_dependent": 24,
+  "grade_B": 24,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 24,
+  "multi_location_items": 1,
+  "legacy_mapped": 2,
+  "legacy_ids_mapped": 2,
+  "legacy_unmapped": 0,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "Beebom, GIGA, BeatCop, GAMES.GG, Dexerto nur als Suchtreffer.",
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
+ ]
+}

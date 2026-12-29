@@ -1,0 +1,1382 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-right-wing-americas-hero",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "grade_rule": "B = at least two read pages that are not evidently dependent on each other name the same identity (name and variant); C = identity named by read pages that form one evident source chain, or variant unresolved; D = no read page. Independence is not proven for any grade.",
+ "notice": "Identity register candidate; no positions; no publication or map import. Variant \"single\" is an editorial placeholder for cards with one album slot. Locators are own short descriptions of facts stated by the cited source.",
+ "set": {
+  "id": "story.cardset.right-wing-americas-hero",
+  "name": "Right Wing: America's Hero",
+  "target_expected": 36,
+  "target_source": "pp-rw"
+ },
+ "unlock_notes": [
+  {
+   "de": "PowerPyx-Übersicht (allgemein, nicht kartenbezogen): Verschlossene Türen und Garagen setzen Kapitel 3 „Yasmani's Jewelry Jobs“ voraus; gelbe Container öffnen sich nach Kapitel 3 „Meet the Heders“.",
+   "en": "PowerPyx overview (general, not per card): locked doors and garages require Chapter 3 'Yasmani's Jewelry Jobs'; yellow shipping containers open after Chapter 3 'Meet the Heders'.",
+   "source_url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
+  }
+ ],
+ "sources": {
+  "pp-rw": {
+   "name": "PowerPyx: Right Wing: America's Hero Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations/",
+   "published_at": "2026-11-29",
+   "modified_at": "2026-11-29",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "36 entries with album number, cover title, colour and area under county headings; album 24 (Immigrantasma) without colour; album 7 written \"Preident Blunt\"."
+  },
+  "noob-rw": {
+   "name": "NoobFeed: All Right Wing: America's Hero Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-right-wing-americas-hero-collectible-card",
+   "published_at": "2026-12-01",
+   "modified_at": "2026-12-02",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [
+    "pp-rw"
+   ],
+   "evidence": "36 entries with title, colour and area; same route order and county grouping as PowerPyx (1–36 identical sequence), no album numbers; names album 24 as Blue."
+  },
+  "click-rw": {
+   "name": "The Click GG: Right Wing: America's Hero Card Locations – All 36 Cards",
+   "url": "https://www.theclick.gg/?p=134612",
+   "published_at": "2026-11-25",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Right Wing: America's Hero Card Locations – All 36 Cards; 36 rows with title and colour, alphabetical; names slots 6, 22, 28, 35; writes \"Immigrintasma\"; method not stated."
+  },
+  "ps-rw": {
+   "name": "Push Square: card locations (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-right-wing-americas-hero-card-locations",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: work in progress, 7 cards documented (#5 Right Wing, #22 Immigrantasma, #28 Right vs. Left)."
+  },
+  "dex-rw": {
+   "name": "Dexerto wiki: card pages",
+   "url": "https://www.dexerto.com/wikis/gta-6/collectible-cards/right-wing-america-s-hero/",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "wiki",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippets only: President Quinn card 20 white; card 35 titled \"Red White & Boom\"; card titles \"Burning Desire\" and \"Right Vs. Left\" appear."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.right-wing-americas-hero.flamer.red",
+   "album_no": 1,
+   "name": "Flamer",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-rw": "Red",
+    "noob-rw": "Red",
+    "click-rw": "Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-flamer-rot-red-right-wing-america-"
+   ],
+   "occurrences": [
+    {
+     "region": "Lummox County · Grayson",
+     "locator_de": "Regal im Obergeschoss des Williams Guest House",
+     "locator_en": "Shelf upstairs at Williams Guest House",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.flamer.white",
+   "album_no": 2,
+   "name": "Flamer",
+   "variant": "white",
+   "variant_as_named": {
+    "pp-rw": "White",
+    "noob-rw": "White",
+    "click-rw": "White"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-flamer-weiss-white-right-wing-amer"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Pelican River",
+     "locator_de": "Aushangbrett am Kochbereich eines Campingplatzes",
+     "locator_en": "Bulletin board at the cooking area of a campsite",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.flamer.blue",
+   "album_no": 3,
+   "name": "Flamer",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rw": "Blue",
+    "noob-rw": "Blue",
+    "click-rw": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Catalan Key",
+     "locator_de": "Zaun am Steg im Norden der Insel",
+     "locator_en": "Fence on the dock in the north of the key",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.right-wing.red",
+   "album_no": 4,
+   "name": "Right Wing",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-rw": "Red",
+    "noob-rw": "Red",
+    "click-rw": "Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [
+    "k-rightred"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Grassrivers",
+     "locator_de": "Regal im Lagerraum des Personalbereichs im Xero Gas Food Mart",
+     "locator_en": "Storage-room shelf in the staff area of Xero Gas Food Mart",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Vice-Dale County · Bayside",
+     "locator_de": "Tisch im Raum mit Poolspielzeug an der Lobby im Erdgeschoss der Bayside Apartments",
+     "locator_en": "Table in the pool-toy room off the ground-floor lobby of Bayside Apartments",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "click-rw",
+       "locator": "Tabellenzeile „Right Wing (Red)“",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified",
+     "occurrence_note_de": "The Click nennt diese Stelle zuerst und Grassrivers (Xero-Lagerraum) als Alternative; PowerPyx und NoobFeed nennen nur Grassrivers.",
+     "occurrence_note_en": "The Click lists this spot first and Grassrivers (Xero stockroom) as the alternative; PowerPyx and NoobFeed name Grassrivers only."
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.right-wing.white",
+   "album_no": 5,
+   "name": "Right Wing",
+   "variant": "white",
+   "variant_as_named": {
+    "pp-rw": "White",
+    "noob-rw": "White",
+    "click-rw": "White"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [
+    "k-rightwing"
+   ],
+   "occurrences": [
+    {
+     "region": "Lummox County · Dawson Dam",
+     "locator_de": "Aushangbrett vor Redshaw's Gas & General Store",
+     "locator_en": "Bulletin board outside Redshaw's Gas & General Store",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.right-wing.blue",
+   "album_no": 6,
+   "name": "Right Wing",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rw": "Blue",
+    "noob-rw": "Blue",
+    "click-rw": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Gellhorn",
+     "locator_de": "Dach des Wasserturms westlich des Leonida State Prison, neben einem Scharfschützengewehr",
+     "locator_en": "Roof of the water tower west of Leonida State Prison, next to a sniper rifle",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.president-blunt.red",
+   "album_no": 7,
+   "name": "President Blunt",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-rw": "Red (name as written: Preident Blunt)",
+    "noob-rw": "Red",
+    "click-rw": "Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Auf einer Werbetafel zwischen Bäumen, östlich von Moses",
+     "locator_en": "On a billboard among trees, east of Moses",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.president-blunt.white",
+   "album_no": 8,
+   "name": "President Blunt",
+   "variant": "white",
+   "variant_as_named": {
+    "pp-rw": "White",
+    "noob-rw": "White",
+    "click-rw": "White"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Umzäunter Bereich hinter Rusty Town, an einer grünen Wand",
+     "locator_en": "Fenced area behind Rusty Town, against a green wall",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.president-blunt.blue",
+   "album_no": 9,
+   "name": "President Blunt",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rw": "Blue",
+    "noob-rw": "Blue",
+    "click-rw": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Sofa auf einer Wiese mit Kanonen",
+     "locator_en": "Couch in a grassy area with cannons",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.great-uncle-sam.red",
+   "album_no": 10,
+   "name": "Great Uncle Sam",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-rw": "Red",
+    "noob-rw": "Red",
+    "click-rw": "Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Washington Beach",
+     "locator_de": "Personal-WC im Ron Stop'n'Snack",
+     "locator_en": "Staff bathroom of Ron Stop'n'Snack",
+     "requirement_de": "Hinter einer Personaltür.",
+     "requirement_en": "Behind a staff-only door.",
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.great-uncle-sam.white",
+   "album_no": 11,
+   "name": "Great Uncle Sam",
+   "variant": "white",
+   "variant_as_named": {
+    "pp-rw": "White",
+    "noob-rw": "White",
+    "click-rw": "White"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Niedrige Mauer am Eingang der Tiki-Bar Anakala Sam's, Südwestufer des Lake Leonida",
+     "locator_en": "Low wall at the entrance of Anakala Sam's tiki bar, south-west shore of Lake Leonida",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.great-uncle-sam.blue",
+   "album_no": 12,
+   "name": "Great Uncle Sam",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rw": "Blue",
+    "noob-rw": "Blue",
+    "click-rw": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · North Leonard County",
+     "locator_de": "Tisch in einer Garage nördlich des Lake Leonida, neben einem roten Sportwagen",
+     "locator_en": "Table in a garage north of Lake Leonida, beside a red sports car",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.the-educated-woman.red",
+   "album_no": 13,
+   "name": "The Educated Woman",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-rw": "Red",
+    "noob-rw": "Red",
+    "click-rw": "Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Stockyard",
+     "locator_de": "Dach des Gebäudes neben Chido!, auf einer niedrigen Mauer bei einem Gartenstuhl",
+     "locator_en": "Rooftop of the building next to Chido!, on a low wall by a lawn chair",
+     "requirement_de": "Das Dach erreicht man über eine Leiter in der Gasse.",
+     "requirement_en": "Roof is reached by an alley ladder.",
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.the-educated-woman.white",
+   "album_no": 14,
+   "name": "The Educated Woman",
+   "variant": "white",
+   "variant_as_named": {
+    "pp-rw": "White",
+    "noob-rw": "White",
+    "click-rw": "White"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Stufen eines Wohnwagens südlich von Jasons Haus",
+     "locator_en": "Steps of a trailer home south of Jason's home",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.the-educated-woman.blue",
+   "album_no": 15,
+   "name": "The Educated Woman",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rw": "Blue",
+    "noob-rw": "Blue",
+    "click-rw": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Crosstown",
+     "locator_de": "Schreibtisch im Büro des Personalbereichs im Globe Oil Food Center",
+     "locator_en": "Office desk in the staff area of Globe Oil Food Center",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.they.red",
+   "album_no": 16,
+   "name": "They",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-rw": "Red",
+    "noob-rw": "Red",
+    "click-rw": "Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Balsero",
+     "locator_de": "Auf der Werbetafel neben Fresh Mexican Food, bei einem Stuhl",
+     "locator_en": "On the billboard next to Fresh Mexican Food, beside a chair",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.they.white",
+   "album_no": 17,
+   "name": "They",
+   "variant": "white",
+   "variant_as_named": {
+    "pp-rw": "White",
+    "noob-rw": "White",
+    "click-rw": "White"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Peacock Bay",
+     "locator_de": "Am Kühlschrank in Wohnung 006 der Aralia Apartments",
+     "locator_en": "On the fridge in apartment 006 at Aralia Apartments",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.they.blue",
+   "album_no": 18,
+   "name": "They",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rw": "Blue",
+    "noob-rw": "Blue",
+    "click-rw": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Little Cuba",
+     "locator_de": "Kühlschranktür im Pausenraum des Ron Stop'n'Snack",
+     "locator_en": "Fridge door in the staff break room of Ron Stop'n'Snack",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.president-quinn.red",
+   "album_no": 19,
+   "name": "President Quinn",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-rw": "Red",
+    "noob-rw": "Red",
+    "click-rw": "Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Schornstein auf dem Dach eines verfallenen Hauses gegenüber dem LPL-Umspannwerk",
+     "locator_en": "Chimney on the roof of a derelict house opposite the LPL substation",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.president-quinn.white",
+   "album_no": 20,
+   "name": "President Quinn",
+   "variant": "white",
+   "variant_as_named": {
+    "pp-rw": "White",
+    "noob-rw": "White",
+    "click-rw": "White"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Mount Kalaga National Park",
+     "locator_de": "Schreibtisch in einer Rangerhütte",
+     "locator_en": "Desk inside a ranger's hut",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.president-quinn.blue",
+   "album_no": 21,
+   "name": "President Quinn",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rw": "Blue",
+    "noob-rw": "Blue",
+    "click-rw": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Tallaloko",
+     "locator_de": "Oben auf einer Werbetafel nördlich von Tallaloko, direkt an der Leiter",
+     "locator_en": "Top of a billboard north of Tallaloko, right at the ladder",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.immigrantasma.red",
+   "album_no": 22,
+   "name": "Immigrantasma",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-rw": "Red",
+    "noob-rw": "Red",
+    "click-rw": "Red (name as written: Immigrintasma)"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Abismo Key",
+     "locator_de": "Auf der Toilette im Damen-WC der öffentlichen Toiletten im Westen",
+     "locator_en": "On the toilet in the women's room of the public toilets in the west",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.immigrantasma.white",
+   "album_no": 23,
+   "name": "Immigrantasma",
+   "variant": "white",
+   "variant_as_named": {
+    "pp-rw": "White",
+    "noob-rw": "White",
+    "click-rw": "White (name as written: Immigrintasma)"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Kühlschranktür in einem alarmgesicherten Haus",
+     "locator_en": "Fridge door inside an alarmed house",
+     "requirement_de": "Das Haus ist alarmgesichert.",
+     "requirement_en": "The house is alarmed.",
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.immigrantasma.blue",
+   "album_no": 24,
+   "name": "Immigrantasma",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rw": "none stated",
+    "noob-rw": "Blue",
+    "click-rw": "Blue (name as written: Immigrintasma)"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Oben auf dem großen Wasserturm, neben einem Scharfschützengewehr",
+     "locator_en": "Top of the large water tower, next to a sniper rifle",
+     "requirement_de": "Mehrere Leitern sind zu erklimmen.",
+     "requirement_en": "Several ladders must be climbed.",
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.right-wing-s-truck.red",
+   "album_no": 25,
+   "name": "Right Wing's Truck",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-rw": "Red (name as written: Right Wing’s Truck)",
+    "noob-rw": "Red",
+    "click-rw": "Red (name as written: Right Wing’s Truck)"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Frogswater",
+     "locator_de": "Oben auf dem Aussichtsturm des Thrillbilly Mud Club",
+     "locator_en": "Top of the viewing tower at Thrillbilly Mud Club",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 25",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.right-wing-s-truck.white",
+   "album_no": 26,
+   "name": "Right Wing's Truck",
+   "variant": "white",
+   "variant_as_named": {
+    "pp-rw": "White (name as written: Right Wing’s Truck)",
+    "noob-rw": "White",
+    "click-rw": "White (name as written: Right Wing’s Truck)"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Bluegrass",
+     "locator_de": "Blaues Sofa vor einem Haus im Norden",
+     "locator_en": "Blue couch in front of a house in the north",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 26",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.right-wing-s-truck.blue",
+   "album_no": 27,
+   "name": "Right Wing's Truck",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rw": "Blue (name as written: Right Wing’s Truck)",
+    "noob-rw": "Blue",
+    "click-rw": "Blue (name as written: Right Wing’s Truck)"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Lagerregal in einem umzäunten Bereich unter der Tribüne des Ambrosia Raceway Park",
+     "locator_en": "Storage shelf in a fenced area under the bleachers of Ambrosia Raceway Park",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 27",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.right-wing-vs-left-wing.red",
+   "album_no": 28,
+   "name": "Right Wing vs. Left Wing",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-rw": "Red (name as written: Right Wing vs Left Wing)",
+    "noob-rw": "Red",
+    "click-rw": "Red (name as written: Right Wing vs Left Wing)"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-d5513556"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "In einem gelben Autoscooter auf dem verlassenen Gellhorn Family Fun Fair",
+     "locator_en": "In a yellow bumper car at the derelict Gellhorn Family Fun Fair",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 28",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.right-wing-vs-left-wing.white",
+   "album_no": 29,
+   "name": "Right Wing vs. Left Wing",
+   "variant": "white",
+   "variant_as_named": {
+    "pp-rw": "White (name as written: Right Wing vs Left Wing)",
+    "noob-rw": "White",
+    "click-rw": "White (name as written: Right Wing vs Left Wing)"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Millport",
+     "locator_de": "In der Toilette bei Rushwood Logging, südlich des Lake Tallaloko",
+     "locator_en": "Inside the toilet at Rushwood Logging, south of Lake Tallaloko",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 29",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.right-wing-vs-left-wing.blue",
+   "album_no": 30,
+   "name": "Right Wing vs. Left Wing",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rw": "Blue",
+    "noob-rw": "Blue",
+    "click-rw": "Blue (name as written: Right Wing vs Left Wing)"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Auf einem Fass hinter Beachie's Bar",
+     "locator_en": "On a barrel at the rear of Beachie's Bar",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 30",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.flamer-and-right-wing.red",
+   "album_no": 31,
+   "name": "Flamer & Right Wing",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-rw": "Red",
+    "noob-rw": "Red",
+    "click-rw": "Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Tortoise Lake",
+     "locator_de": "Unterer Dachbereich eines verlassenen Gebäudes am See",
+     "locator_en": "Lower rooftop of an abandoned building near the lake",
+     "requirement_de": "Das Dach erreicht man über eine Leiter an der Rückseite.",
+     "requirement_en": "Roof is reached by a ladder at the rear.",
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 31",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.flamer-and-right-wing.white",
+   "album_no": 32,
+   "name": "Flamer & Right Wing",
+   "variant": "white",
+   "variant_as_named": {
+    "pp-rw": "White",
+    "noob-rw": "White",
+    "click-rw": "White"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Hohes Regal neben einer Tür in der Garage eines Hauses im Süden",
+     "locator_en": "High shelf next to a door in the garage of a house in the south",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 32",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.flamer-and-right-wing.blue",
+   "album_no": 33,
+   "name": "Flamer & Right Wing",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rw": "Blue",
+    "noob-rw": "Blue",
+    "click-rw": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Tisch im Pausenraum des Xero Gas Food Mart",
+     "locator_en": "Table in the staff break room of Xero Gas Food Mart",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 33",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.great-uncle-sam-and-president-blunt.red",
+   "album_no": 34,
+   "name": "Great Uncle Sam & President Blunt",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-rw": "Red",
+    "noob-rw": "Red",
+    "click-rw": "Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Emerald Springs",
+     "locator_de": "Boden des Herren-WCs hinter dem Emerald Springs Country Store",
+     "locator_en": "Floor of the men's bathroom behind Emerald Springs Country Store",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 34",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.great-uncle-sam-and-president-blunt.white",
+   "album_no": 35,
+   "name": "Great Uncle Sam & President Blunt",
+   "variant": "white",
+   "variant_as_named": {
+    "pp-rw": "White",
+    "noob-rw": "White",
+    "click-rw": "White"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Auf einer Waschmaschine in einem Wohnwagen im Norden",
+     "locator_en": "On a washing machine in a trailer home in the north",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 35",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.right-wing-americas-hero.great-uncle-sam-and-president-blunt.blue",
+   "album_no": 36,
+   "name": "Great Uncle Sam & President Blunt",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rw": "Blue",
+    "noob-rw": "Blue",
+    "click-rw": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Balsero",
+     "locator_de": "Dach der Lagerhalle Domestic Timbers",
+     "locator_en": "Roof of the Domestic Timbers warehouse",
+     "requirement_de": "Das Dach erreicht man über eine Leiter in der Gasse.",
+     "requirement_en": "Roof is reached by an alley ladder.",
+     "source_refs": [
+      {
+       "source": "pp-rw",
+       "locator": "Albumkarte 36",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [],
+ "conflicts": [
+  {
+   "topic": "Kartentitel im Spiel",
+   "details": "PowerPyx, NoobFeed und The Click benennen die Team-Karten beschreibend („Flamer & Right Wing“, „Great Uncle Sam & President Blunt“, „Right Wing vs. Left Wing“). The Click weist darauf hin, dass Platz 35 im Album als „Red White & Boom“ erscheinen kann; Dexerto-Suchtreffer führen außerdem „Burning Desire“ und „Right Vs. Left“. Welche Titel das Album tatsächlich zeigt, ist nicht belegt; das Register folgt PowerPyx.",
+   "sources": [
+    "pp-rw",
+    "click-rw",
+    "dex-rw"
+   ]
+  },
+  {
+   "topic": "Farbe Albumkarte 24",
+   "details": "PowerPyx nennt bei Immigrantasma (Ambrosia, Wasserturm) keine Farbe; NoobFeed und The Click nennen Blau, was auch die einzige fehlende Farbe der Dreiergruppe 22–24 ist.",
+   "sources": [
+    "pp-rw",
+    "noob-rw",
+    "click-rw"
+   ]
+  },
+  {
+   "topic": "Schreibweisen",
+   "details": "The Click schreibt „Immigrintasma“, PowerPyx/NoobFeed „Immigrantasma“. PowerPyx schreibt Platz 30 „Right Wing vs. Left Wing“, 28/29 ohne Punkt; Platz 7 „Preident Blunt“ (Tippfehler).",
+   "sources": [
+    "pp-rw",
+    "click-rw"
+   ]
+  },
+  {
+   "topic": "Right Wing Rot (Platz 4): zwei Fundorte",
+   "details": "PowerPyx/NoobFeed: Grassrivers, Xero Gas Food Mart, Lagerraum. The Click: Bayside Apartments, Lobby, Raum mit Poolspielzeug – Grassrivers als Alternative. Beide als Vorkommen geführt; der Altbestand (k-rightred) nennt Bayside.",
+   "sources": [
+    "pp-rw",
+    "noob-rw",
+    "click-rw"
+   ]
+  },
+  {
+   "topic": "Abweichende Ortsangaben",
+   "details": "Flamer Weiß: PowerPyx „Pelican River“ (Campingplatz, Kochbereich), The Click „Watson Bay, Paradise RV Park“ (Sanitärgebäude) – Altbestand führt Watson Bay. Flamer & Right Wing Rot: PowerPyx „Tortoise Lake“, The Click „North Capri“. President Blunt Weiß: PowerPyx hinter Rusty Town an grüner Wand, The Click Fensterbank des Restaurants Cor Blimey. Right Wing Weiß: PowerPyx „Dawson Dam“, The Click „Mount Kalaga“. Immigrantasma Rot: The Click vermerkt, andere Berichte nennten die gegenüberliegende Seite desselben Toilettenblocks.",
+   "sources": [
+    "pp-rw",
+    "click-rw"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "NoobFeed folgt der PowerPyx-Route in identischer Reihenfolge und mit denselben Gebietsangaben – erkennbar abhängig, zählt nicht als unabhängige Bestätigung. Keine der gelesenen Seiten weist eine eigene Erhebung nach. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität (Name und Variante). Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-rw",
+    "noob-rw",
+    "click-rw"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 36,
+  "identity_listed": 36,
+  "with_two_read_pages": 36,
+  "with_two_read_pages_not_evidently_dependent": 36,
+  "grade_B": 36,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 36,
+  "multi_location_items": 1,
+  "legacy_mapped": 5,
+  "legacy_ids_mapped": 5,
+  "legacy_unmapped": 0,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "Push Square und Dexerto nur als Suchtreffer.",
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
+ ]
+}

@@ -1,0 +1,1034 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-vice-city-flamingos",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "grade_rule": "B = at least two read pages that are not evidently dependent on each other name the same identity (name and variant); C = identity named by read pages that form one evident source chain, or variant unresolved; D = no read page. Independence is not proven for any grade.",
+ "notice": "Identity register candidate; no positions; no publication or map import. Variant \"single\" is an editorial placeholder for cards with one album slot. Locators are own short descriptions of facts stated by the cited source.",
+ "set": {
+  "id": "story.cardset.vice-city-flamingos",
+  "name": "Vice City Flamingos",
+  "target_expected": 24,
+  "target_source": "pp-vfl"
+ },
+ "unlock_notes": [
+  {
+   "de": "PowerPyx-Übersicht (allgemein, nicht kartenbezogen): Verschlossene Türen und Garagen setzen Kapitel 3 „Yasmani's Jewelry Jobs“ voraus; gelbe Container öffnen sich nach Kapitel 3 „Meet the Heders“.",
+   "en": "PowerPyx overview (general, not per card): locked doors and garages require Chapter 3 'Yasmani's Jewelry Jobs'; yellow shipping containers open after Chapter 3 'Meet the Heders'.",
+   "source_url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
+  },
+  {
+   "de": "Laut Altbestand (public/nachtrag.js) schaltet das komplette Set den Cheat „Bubblegum-Filter“ frei; in diesem Lauf nicht nachgeprüft.",
+   "en": "Per the existing app data the complete set unlocks the Bubblegum filter cheat; not re-checked in this run.",
+   "source_url": null
+  }
+ ],
+ "sources": {
+  "pp-vfl": {
+   "name": "PowerPyx: Vice City Flamingos Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+   "published_at": "2026-11-18",
+   "modified_at": "2026-12-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with album number, player, colour, county and area; single-slot players labelled \"White\"; no placeholders."
+  },
+  "noob-vfl": {
+   "name": "NoobFeed: All Vice City Flamingos Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-all-vice-city-flamingos-collectible-card-locations",
+   "published_at": "2026-11-25",
+   "modified_at": "2026-11-26",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with player, colour and area; no album numbers; single cards \"Standard\"; writes \"Light Blue\"; method not stated."
+  },
+  "click-vfl": {
+   "name": "The Click GG: Vice City Flamingos Card Locations – 24-Card Checklist",
+   "url": "https://www.theclick.gg/?p=134536",
+   "published_at": "2026-11-28",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Vice City Flamingos Card Locations – 24-Card Checklist; 24 rows with player, colour and area; states slots 1–6 by name and the colour order of 7–24; names an alternate pickup for Charlie Spears; method not stated."
+  },
+  "gg-vfl": {
+   "name": "GAMES.GG: All Vice City Flamingos Card Locations",
+   "url": "https://games.gg/grand-theft-auto-vi/guides/all-vice-city-flamingos-card-locations-gta-6/",
+   "published_at": "2026-12-02",
+   "modified_at": "2026-12-02",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 table rows with player, variant and area (own running order, not album numbers); method not stated."
+  },
+  "beebom-vfl": {
+   "name": "Beebom: All GTA 6 Vice City Flamingos Card Locations",
+   "url": "https://beebom.com/gta-6-vice-city-flamingos-collectible-card-locations/",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippets only: list of player/colour/area pairs matching the register (uses \"Light Blue\", \"Standard\")."
+  },
+  "ps-vfl": {
+   "name": "Push Square: card locations (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-vice-city-flamingos-card-locations",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: work in progress, 2 cards (incl. #8 Angel Cienfuegos)."
+  },
+  "dex-vfl": {
+   "name": "Dexerto wiki: card pages",
+   "url": "https://www.dexerto.com/wikis/gta-6/collectible-cards/vice-city-flamingos/",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "wiki",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: Ulysses Whitlock card 23 silver."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.vice-city-flamingos.sammy-woodsworth.single",
+   "album_no": 1,
+   "name": "Sammy Woodsworth",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vfl": "White",
+    "noob-vfl": "Standard",
+    "click-vfl": "not specified",
+    "gg-vfl": "Standard"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-09e5fafc"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Schrank links in einer kleinen freistehenden Garage",
+     "locator_en": "Cabinet on the left inside a small detached garage",
+     "requirement_de": "Die Garage muss laut Quelle aufgebrochen werden.",
+     "requirement_en": "Garage has to be broken open per the source.",
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.jude-flores.single",
+   "album_no": 2,
+   "name": "Jude Flores",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vfl": "White",
+    "noob-vfl": "Standard",
+    "click-vfl": "not specified",
+    "gg-vfl": "Standard"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Terrasse von Apartment 13",
+     "locator_en": "Patio of apartment 13",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.charlie-spears.single",
+   "album_no": 3,
+   "name": "Charlie Spears",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vfl": "White",
+    "noob-vfl": "Standard",
+    "click-vfl": "not specified",
+    "gg-vfl": "Standard"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Little Cuba",
+     "locator_de": "Am Kühlschrank in der Küche eines blauen Hauses",
+     "locator_en": "On the fridge in the kitchen of a blue house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Gelbe Box auf einer Veranda am Wasser",
+     "locator_en": "Yellow box on a waterfront porch",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "click-vfl",
+       "locator": "Tabellenzeile „Charlie Spears“",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified",
+     "occurrence_note_de": "Nur The Click nennt diesen Zweitfundort.",
+     "occurrence_note_en": "Named as an alternate pickup by The Click only."
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.bill-norton.single",
+   "album_no": 4,
+   "name": "Bill Norton",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vfl": "White",
+    "noob-vfl": "Standard",
+    "click-vfl": "not specified",
+    "gg-vfl": "Standard"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Southside",
+     "locator_de": "Backsteinbogen am Balkon im ersten Obergeschoss des E-Z Kwik",
+     "locator_en": "Brick archway on the second-floor balcony of the E-Z Kwik",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.thunder-lee.single",
+   "album_no": 5,
+   "name": "Thunder Lee",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vfl": "White",
+    "noob-vfl": "Standard",
+    "click-vfl": "not specified",
+    "gg-vfl": "Standard"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Bank im Unterstand des Baseballfelds",
+     "locator_en": "Bench in the dugout of the baseball field",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.julian-hall.single",
+   "album_no": 6,
+   "name": "Julian Hall",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-vfl": "White",
+    "noob-vfl": "Standard",
+    "click-vfl": "not specified",
+    "gg-vfl": "Standard"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Balsero",
+     "locator_de": "Auf der Mikrowelle im Pausenraum einer Tankstelle",
+     "locator_en": "On the microwave in the break room of a petrol station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.angel-cienfuegos.silver",
+   "album_no": 7,
+   "name": "Angel Cienfuegos",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vfl": "Silver",
+    "noob-vfl": "Silver",
+    "click-vfl": "Silver",
+    "gg-vfl": "Silver"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-eb89b826"
+   ],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Schrank in der Garage eines Hauses mit grüner Cellerica-Flagge",
+     "locator_en": "Cabinet in the garage of a house flying a green Cellerica flag",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.angel-cienfuegos.pink",
+   "album_no": 8,
+   "name": "Angel Cienfuegos",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-vfl": "Pink",
+    "noob-vfl": "Pink",
+    "click-vfl": "Pink",
+    "gg-vfl": "Pink"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Abismo Key",
+     "locator_de": "Zaunpfosten des Holzdecks hinter den Strandhäusern",
+     "locator_en": "Fence post of the wooden deck behind the beach houses",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.angel-cienfuegos.blue",
+   "album_no": 9,
+   "name": "Angel Cienfuegos",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-vfl": "Blue",
+    "noob-vfl": "Light Blue",
+    "click-vfl": "Light Blue",
+    "gg-vfl": "Light Blue"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Buckskin Swamp",
+     "locator_de": "Auf der Mikrowelle im Personalraum einer Tankstelle",
+     "locator_en": "On the microwave in the staff room of a petrol station",
+     "requirement_de": "Laut Quelle ist ein Einbruch nötig.",
+     "requirement_en": "Break-in required per the source.",
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.elias-delgado.silver",
+   "album_no": 10,
+   "name": "Elias Delgado",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vfl": "Silver",
+    "noob-vfl": "Silver",
+    "click-vfl": "Silver",
+    "gg-vfl": "Silver"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Werkbank in der freistehenden Garage neben JD's Fabrication",
+     "locator_en": "Workbench in the detached garage beside JD's Fabrication",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.elias-delgado.pink",
+   "album_no": 11,
+   "name": "Elias Delgado",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-vfl": "Pink",
+    "noob-vfl": "Pink",
+    "click-vfl": "Pink",
+    "gg-vfl": "Pink"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Unter einem Sofa in der Gasse hinter einem gelben Wohnhaus",
+     "locator_en": "Under a couch in the back alley of a yellow condo building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.elias-delgado.blue",
+   "album_no": 12,
+   "name": "Elias Delgado",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-vfl": "Blue",
+    "noob-vfl": "Light Blue",
+    "click-vfl": "Light Blue",
+    "gg-vfl": "Light Blue"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Emerald Springs",
+     "locator_de": "Geländer einer kleinen Hütte über dem Fluss",
+     "locator_en": "Railing of a small hut over the river",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.harold-toye.silver",
+   "album_no": 13,
+   "name": "Harold Toye",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vfl": "Silver",
+    "noob-vfl": "Silver",
+    "click-vfl": "Silver",
+    "gg-vfl": "Silver"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Grayson",
+     "locator_de": "Unter einem Schaukelstuhl unter einer US-Flagge an der Seite eines Holzhauses",
+     "locator_en": "Under a rocking chair below a US flag at the side of a wooden house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.harold-toye.pink",
+   "album_no": 14,
+   "name": "Harold Toye",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-vfl": "Pink",
+    "noob-vfl": "Pink",
+    "click-vfl": "Pink",
+    "gg-vfl": "Pink"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-224db1fa"
+   ],
+   "occurrences": [
+    {
+     "region": "Leonard County · Vinewood Beach",
+     "locator_de": "Regal in einer kleinen freistehenden Garage neben einem pinken Haus im Süden der Insel",
+     "locator_en": "Shelf in a small detached garage next to a pink house in the south of the island",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.harold-toye.blue",
+   "album_no": 15,
+   "name": "Harold Toye",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-vfl": "Blue",
+    "noob-vfl": "Light Blue",
+    "click-vfl": "Light Blue",
+    "gg-vfl": "Light Blue"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Peacock Bay",
+     "locator_de": "Unter einem Klappstuhl neben einer Garage mit der Aufschrift „Keep Clear“",
+     "locator_en": "Under a folding chair beside a garage marked 'Keep Clear'",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.julian-cruz.bronze",
+   "album_no": 16,
+   "name": "Julian Cruz",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-vfl": "Bronze",
+    "noob-vfl": "Bronze",
+    "click-vfl": "Bronze",
+    "gg-vfl": "Bronze"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Bücherregal in einem Wohnwagen",
+     "locator_en": "Bookshelf in a mobile home",
+     "requirement_de": "Laut Quelle ist ein Einbruch nötig.",
+     "requirement_en": "Break-in required per the source.",
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.julian-cruz.silver",
+   "album_no": 17,
+   "name": "Julian Cruz",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vfl": "Silver",
+    "noob-vfl": "Silver",
+    "click-vfl": "Silver",
+    "gg-vfl": "Silver"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Balkon an der Rückseite eines Gebäudes mit mehreren Läden, über eine Gerüsttreppe",
+     "locator_en": "Rear balcony of a building with several shops, via scaffolding stairs",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.julian-cruz.gold",
+   "album_no": 18,
+   "name": "Julian Cruz",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-vfl": "Gold",
+    "noob-vfl": "Gold",
+    "click-vfl": "Gold",
+    "gg-vfl": "Gold"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-18-julian-cruz-gold-vice-city-flam"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Little Cuba",
+     "locator_de": "Pinnwand in einem kleinen Büro am langen Flur des Spire Theatre, südlich von Yasmanis Laden",
+     "locator_en": "Board in a small office off the long hallway of the Spire Theatre, south of Yasmani's shop",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.mateo-caballero.bronze",
+   "album_no": 19,
+   "name": "Mateo Caballero",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-vfl": "Bronze",
+    "noob-vfl": "Bronze",
+    "click-vfl": "Bronze",
+    "gg-vfl": "Bronze"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Frogswater",
+     "locator_de": "Schlagkäfig 2 neben Dino Golf",
+     "locator_en": "Batting cage 2 next to Dino Golf",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.mateo-caballero.silver",
+   "album_no": 20,
+   "name": "Mateo Caballero",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vfl": "Silver",
+    "noob-vfl": "Silver",
+    "click-vfl": "Silver",
+    "gg-vfl": "Silver"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-20-mateo-caballero-silber-silver-v"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Schlafzimmer eines Hauses direkt nördlich des Ammu-Nation bei Zenon's Pawn Shop",
+     "locator_en": "Bedroom of a house directly north of the Ammu-Nation at Zenon's Pawn Shop",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.mateo-caballero.gold",
+   "album_no": 21,
+   "name": "Mateo Caballero",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-vfl": "Gold",
+    "noob-vfl": "Gold",
+    "click-vfl": "Gold",
+    "gg-vfl": "Gold"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Im Vogelnest oben auf dem Wasserturm von Watson Bay",
+     "locator_en": "Inside the bird's nest on top of the Watson Bay water tower",
+     "requirement_de": "Zwei Leitern sind zu erklimmen.",
+     "requirement_en": "Two ladders must be climbed.",
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.ulysses-whitlock.bronze",
+   "album_no": 22,
+   "name": "Ulysses Whitlock",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-vfl": "Bronze",
+    "noob-vfl": "Bronze",
+    "click-vfl": "Bronze",
+    "gg-vfl": "Bronze"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Kleiner Bau zwischen Nola und Oscar's Seafood, auf der Rückseite",
+     "locator_en": "Small building wedged between Nola and Oscar's Seafood, at the back",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.ulysses-whitlock.silver",
+   "album_no": 23,
+   "name": "Ulysses Whitlock",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-vfl": "Silver",
+    "noob-vfl": "Silver",
+    "click-vfl": "Silver",
+    "gg-vfl": "Silver"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-23-ulysses-whitlock-silber-silver-"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Dach des Gebäudes mit Hubschrauberlandeplatz östlich des Grand Majestic Gym, oben an der Wendeltreppe",
+     "locator_en": "Roof of the helipad building east of Grand Majestic Gym, top of the spiral staircase",
+     "requirement_de": "Das Dach erreicht man mit dem Aufzug im Gebäude.",
+     "requirement_en": "Roof is reached by the elevator inside.",
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.vice-city-flamingos.ulysses-whitlock.gold",
+   "album_no": 24,
+   "name": "Ulysses Whitlock",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-vfl": "Gold",
+    "noob-vfl": "Gold",
+    "click-vfl": "Gold",
+    "gg-vfl": "Gold"
+   },
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Oben auf dem Funkmast über dem Baseballfeld",
+     "locator_en": "Top of the radio tower overlooking the baseball field",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-vfl",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [
+  {
+   "legacy_id": "v9-a4feecfa",
+   "file": "public/community.js",
+   "candidate_item": "story.card.vice-city-flamingos.charlie-spears.single",
+   "reason_de": "Altbestand nennt für Charlie Spears eine verschlossene Kiste in einem gesperrten Gebäude am Hubschrauberlandeplatz neben dem Gellhorn Speedway. Keine gelesene Seite nennt diese Stelle (PowerPyx/NoobFeed/The Click/GAMES.GG: Little Cuba, Kühlschrank; The Click zusätzlich Key Lento, gelbe Box). Möglicher dritter Fundort oder Fehler – nicht zugeordnet."
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Farbnamen",
+   "details": "PowerPyx „Blue“ und „White“ (Einzelkarten), NoobFeed/The Click/GAMES.GG „Light Blue“ und „Standard“ bzw. ohne Farbe. Register: „blue“ und „single“.",
+   "sources": [
+    "pp-vfl",
+    "noob-vfl",
+    "click-vfl",
+    "gg-vfl"
+   ]
+  },
+  {
+   "topic": "Abweichende Gebietsnamen",
+   "details": "Harold Toye Pink: PowerPyx „Vinewood Beach“ (Leonard County), NoobFeed/The Click/GAMES.GG „Waning Sands“ (Altbestand: Waning Sands). Ulysses Whitlock Bronze: NoobFeed schreibt „Capri, Kelly County“, PowerPyx „Mariana County > Capri“. Mateo Caballero Silber: PowerPyx Schlafzimmer, The Click Fensterbank im Schlafzimmer.",
+   "sources": [
+    "pp-vfl",
+    "noob-vfl",
+    "click-vfl",
+    "gg-vfl"
+   ]
+  },
+  {
+   "topic": "Schreibweise Altbestand",
+   "details": "v9-09e5fafc schreibt „Sammy Wordsworth“; alle gelesenen Seiten „Sammy Woodsworth“. Zugeordnet, da Ort (freistehende Garage, Port Gellhorn) passt.",
+   "sources": [
+    "pp-vfl",
+    "noob-vfl",
+    "click-vfl"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "Keine der gelesenen Seiten weist eine eigene Erhebung nach. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität (Name und Variante). Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-vfl",
+    "noob-vfl",
+    "click-vfl",
+    "gg-vfl"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 24,
+  "identity_listed": 24,
+  "with_two_read_pages": 24,
+  "with_two_read_pages_not_evidently_dependent": 24,
+  "grade_B": 24,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 24,
+  "multi_location_items": 1,
+  "legacy_mapped": 6,
+  "legacy_ids_mapped": 6,
+  "legacy_unmapped": 1,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "Beebom, Push Square, Dexerto nur als Suchtreffer; IGN-Wiki (im Altbestand als Quelle geführt) nicht abgerufen.",
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
+ ]
+}

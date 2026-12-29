@@ -1,0 +1,19 @@
+{
+ "schema": "leonida.ingame-report/v1",
+ "mode": "story",
+ "beispiel": true,
+ "hinweis": "MUSTER – keine echte Prüfung. Zeigt nur die Form. Die eine Zeile hat den Status offen und behauptet nichts über das Spiel.",
+ "meldungen": [
+  {
+   "fund_id": "jason-haus",
+   "datum": "2026-12-29",
+   "plattform": "unbekannt",
+   "spielversion": null,
+   "figur": "unbekannt",
+   "kapitel": null,
+   "status": "offen",
+   "abweichung": null,
+   "positionsbeleg": null
+  }
+ ]
+}

@@ -1,0 +1,1953 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-ed-comics-universe",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Identity register candidate; no positions; no publication or map import. 12 characters with three variants each. Variant slug \"light-blue\" follows The Click/NoobFeed; PowerPyx writes \"Blue\", Vandal \"azul\" – the in-game label is not verified. Character 34–36 is \"Right Wing\" at PowerPyx and \"Rightwing\" at The Click/NoobFeed. Primary occurrence text follows PowerPyx; other pages' area wording is kept per source reference.",
+ "set": {
+  "id": "story.cardset.ed-comics-universe",
+  "name": "Ed Comics Universe",
+  "target_expected": 36,
+  "target_source": "pp-edc"
+ },
+ "sources": {
+  "pp-edc": {
+   "name": "PowerPyx: Ed Comics Universe Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+   "published_at": "2026-11-30",
+   "modified_at": "2026-12-01",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "36 entries with album number, character, colour (Blue/Pink/Orange or Bronze/Silver/Gold), county and area; no placeholders; several spelling slips in names.",
+   "retrieval_note": "Fetch service returned a stored copy dated 2026-12-28; no newer live fetch in this run."
+  },
+  "click-edc": {
+   "name": "The Click GG: Ed Comics Universe Card Locations – All 36 Cards",
+   "url": "https://www.theclick.gg/gta-6-ed-comics-universe-card-locations/",
+   "published_at": "2026-11-25",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "36 rows with character, colour (Light Blue/Pink/Orange or Bronze/Silver/Gold), area and landmark; some pickups called 'reported'; method not stated.",
+   "retrieval_note": "Fetch service returned a stored copy dated 2026-12-28; no newer live fetch in this run."
+  },
+  "noob-edc": {
+   "name": "NoobFeed: All ED Comics Universe Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-ed-comics-universe-collectible-card",
+   "published_at": "2026-12-01",
+   "modified_at": "2026-12-02",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "36 entries in the same order as PowerPyx's route, with colour (Light Blue …) and area; no alternatives; no statement on data collection."
+  },
+  "vandal-edc": {
+   "name": "Vandal: Todos los cromos de Universo ED Comics",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/universo-ed-comics",
+   "published_at": "2026-12-28",
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "28 of 36 album slots filled with Spanish names, colour, región and zona; 8 slots marked as coming soon; slot 16 carries 'Cirujano general (azul)', which PowerPyx lists as slot 4."
+  },
+  "ps-edc": {
+   "name": "Push Square: ED Comics Universe Card Locations (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-ed-comics-universe-card-locations",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: states 36 cards, 5 documented so far (incl. #5 General Surgeon; Funny Bones on a water tower in northern Port Gellhorn)."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.ed-comics-universe.capsule.light-blue",
+   "album_no": 1,
+   "album_no_source": "pp-edc",
+   "name": "Capsule",
+   "variant": "light-blue",
+   "variant_as_named": {
+    "pp-edc": "Blue",
+    "click-edc": "Light Blue",
+    "noob-edc": "Light Blue",
+    "vandal-edc": "azul"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Schachtisch in einem Außenbereich nahe einem Fitnessstudio",
+     "locator_en": "Chess table in an outdoor dining area near a gym",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: West Tequesta",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Tequesta",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Tequesta",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.capsule.pink",
+   "album_no": 2,
+   "album_no_source": "pp-edc",
+   "name": "Capsule",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-edc": "Pink",
+    "click-edc": "Pink",
+    "noob-edc": "Pink",
+    "vandal-edc": "rosa"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Auf der Toilette in einem Wohnwagen",
+     "locator_en": "On top of the toilet in a trailer home",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: West Ambrosia",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Ambrosia",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Kelly · Ambrosía",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.capsule.orange",
+   "album_no": 3,
+   "album_no_source": "pp-edc",
+   "name": "Capsule",
+   "variant": "orange",
+   "variant_as_named": {
+    "pp-edc": "Orange",
+    "click-edc": "Orange",
+    "noob-edc": "Orange",
+    "vandal-edc": "naranja"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Niedrige Mauer am Parkplatz einer öffentlichen Toilette",
+     "locator_en": "Low wall at the parking area of public toilets",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: East Belville",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Belville (listed under Vice-Dale County)",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Leonard · Belville",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.general-surgeon.light-blue",
+   "album_no": 4,
+   "album_no_source": "pp-edc",
+   "name": "General Surgeon",
+   "variant": "light-blue",
+   "variant_as_named": {
+    "pp-edc": "Blue",
+    "click-edc": "Light Blue",
+    "noob-edc": "Light Blue",
+    "vandal-edc": "azul"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · West Vice-Dale",
+     "locator_de": "Pinnwand im Personal-Lagerraum einer Tankstelle",
+     "locator_en": "Bulletin board in the staff storage room of a gas station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: West Vice-Dale",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: West Vice-Dale County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Vice-Dale Oeste (dort als Platz 16 geführt)",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.general-surgeon.pink",
+   "album_no": 5,
+   "album_no_source": "pp-edc",
+   "name": "General Surgeon",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-edc": "Pink",
+    "click-edc": "Pink",
+    "noob-edc": "Pink",
+    "vandal-edc": "rosa"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [
+    "v9-696fe37c"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Kühlschranktür in einem Wohnwagen hinter einer Tuning-Werkstatt",
+     "locator_en": "Fridge door in a trailer behind a mod shop",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: South Port Gellhorn",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Port Gellhorn",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Kelly · Port Gellhorn",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.general-surgeon.orange",
+   "album_no": 6,
+   "album_no_source": "pp-edc",
+   "name": "General Surgeon",
+   "variant": "orange",
+   "variant_as_named": {
+    "pp-edc": "Orange",
+    "click-edc": "Orange",
+    "noob-edc": "Orange",
+    "vandal-edc": "naranja"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Regal im Personalbüro eines Truck Stops",
+     "locator_en": "Shelf in the staff office of a truck stop",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: West Hamlet",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Hamlet",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Hamlet",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.diagnosis.light-blue",
+   "album_no": 7,
+   "album_no_source": "pp-edc",
+   "name": "Diagnosis",
+   "variant": "light-blue",
+   "variant_as_named": {
+    "pp-edc": "Blue",
+    "click-edc": "Light Blue",
+    "noob-edc": "Light Blue",
+    "vandal-edc": "azul"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Crosstown",
+     "locator_de": "Küchenzeile in einem Wohnwagen unter dem Highway",
+     "locator_en": "Kitchen bench in a trailer under the highway",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: Bayside/La Perle",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Crosstown",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Crosstown",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.diagnosis.pink",
+   "album_no": 8,
+   "album_no_source": "pp-edc",
+   "name": "Diagnosis",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-edc": "Pink",
+    "click-edc": "Pink",
+    "noob-edc": "Pink",
+    "vandal-edc": "rosa"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · South Vice-Dale",
+     "locator_de": "Plakatwand-Gerüst am Highway zwischen Hamlet und Southside",
+     "locator_en": "Billboard gantry by the highway between Hamlet and Southside",
+     "requirement_de": "Leiter",
+     "requirement_en": "Ladder",
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: Southeast Bluegrass",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: South Vice-Dale County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Vice-Dale Sur",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.diagnosis.orange",
+   "album_no": 9,
+   "album_no_source": "pp-edc",
+   "name": "Diagnosis",
+   "variant": "orange",
+   "variant_as_named": {
+    "pp-edc": "Orange",
+    "click-edc": "Orange",
+    "noob-edc": "Orange",
+    "vandal-edc": "naranja"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Shoeless Keys",
+     "locator_de": "Vogelnest auf dem Dach des Grassrivers-Besucherzentrums",
+     "locator_en": "Bird's nest on the roof of the Grassrivers visitor centre",
+     "requirement_de": "Dach per Hubschrauber erreichbar (Vandal: Fallschirmsprung aus einem Flugzeug)",
+     "requirement_en": "Roof reachable by helicopter (Vandal: parachute from a plane)",
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: Grassrivers",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Grassrivers",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Cayos Descalzos",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.side-effect.light-blue",
+   "album_no": 10,
+   "album_no_source": "pp-edc",
+   "name": "Side Effect",
+   "variant": "light-blue",
+   "variant_as_named": {
+    "pp-edc": "Blue",
+    "click-edc": "Light Blue",
+    "noob-edc": "Light Blue",
+    "vandal-edc": "azul"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [
+    "c-karte-10-side-effect-blau-blue-ed-comics"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Schlafzimmer eines Wohnwagens nordwestlich von Dunks Wohnwagen",
+     "locator_en": "Bedroom of a trailer north-west of Dunk's trailer",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: Central Port Gellhorn",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Port Gellhorn",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Kelly · Port Gellhorn",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.side-effect.pink",
+   "album_no": 11,
+   "album_no_source": "pp-edc",
+   "name": "Side Effect",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-edc": "Pink",
+    "click-edc": "Pink",
+    "noob-edc": "Pink",
+    "vandal-edc": "rosa"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Lake Tallaloko",
+     "locator_de": "Tresen eines Diners östlich des Sees",
+     "locator_en": "Counter of a diner east of the lake",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: East Lummox",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Lake Tallaloko",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Lummox · Tallaloko",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.side-effect.orange",
+   "album_no": 12,
+   "album_no_source": "pp-edc",
+   "name": "Side Effect",
+   "variant": "orange",
+   "variant_as_named": {
+    "pp-edc": "Orange",
+    "click-edc": "Orange",
+    "noob-edc": "Orange",
+    "vandal-edc": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Rockridge",
+     "locator_de": "Boden der Personaltoilette einer Tankstelle",
+     "locator_en": "Floor of a gas station staff toilet",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: Rockridge",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Rockridge",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.vaccerine.light-blue",
+   "album_no": 13,
+   "album_no_source": "pp-edc",
+   "name": "Vaccerine",
+   "variant": "light-blue",
+   "variant_as_named": {
+    "pp-edc": "Blue",
+    "click-edc": "Light Blue",
+    "noob-edc": "Light Blue",
+    "vandal-edc": "azul"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Plakatwand-Gerüst hinter einem Waffenladen",
+     "locator_en": "Billboard gantry behind a gun store",
+     "requirement_de": "Leiter",
+     "requirement_en": "Ladder",
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: East Hamlet",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Hamlet",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Hamlet",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.vaccerine.pink",
+   "album_no": 14,
+   "album_no_source": "pp-edc",
+   "name": "Vaccerine",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-edc": "Pink",
+    "click-edc": "Pink",
+    "noob-edc": "Pink",
+    "vandal-edc": "rosa"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Tola Bay",
+     "locator_de": "Offener Schuppen hinter einem Souvenirladen",
+     "locator_en": "Open shed behind a souvenir shop",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: Northwest Grassrivers",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Tola Bay",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Grassrivers",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.vaccerine.orange",
+   "album_no": 15,
+   "album_no_source": "pp-edc",
+   "name": "Vaccerine",
+   "variant": "orange",
+   "variant_as_named": {
+    "pp-edc": "Orange",
+    "click-edc": "Orange",
+    "noob-edc": "Orange",
+    "vandal-edc": "naranja"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Dach eines Feinkostladens, über eine Leiter in der Gasse",
+     "locator_en": "Rooftop of a deli, via a ladder in the alley",
+     "requirement_de": "Leiter",
+     "requirement_en": "Ladder",
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: Central Capri",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Capri",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Capri",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.dr-placebo.light-blue",
+   "album_no": 16,
+   "album_no_source": "pp-edc",
+   "name": "Dr. Placebo",
+   "variant": "light-blue",
+   "variant_as_named": {
+    "pp-edc": "Blue",
+    "click-edc": "Light Blue",
+    "noob-edc": "Light Blue",
+    "vandal-edc": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-16-dr-placebo-blau-blue-ed-comics-"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Regal in der Garage eines Waschsalons",
+     "locator_en": "Shelf in the garage of a coin laundry",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: La Perle",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: La Perle",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "note_de": "Alt-ID nennt Albumplatz 16 und La Perle wie PowerPyx; Vandal führt unter Platz 16 dagegen General Surgeon (blau)."
+  },
+  {
+   "id": "story.card.ed-comics-universe.dr-placebo.pink",
+   "album_no": 17,
+   "album_no_source": "pp-edc",
+   "name": "Dr. Placebo",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-edc": "Pink",
+    "click-edc": "Pink",
+    "noob-edc": "Pink",
+    "vandal-edc": "rosa"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Bayside",
+     "locator_de": "Regal im Personal-Lager eines Minimarkts",
+     "locator_en": "Shelf in the staff storage of a convenience store",
+     "requirement_de": "Personalbereich",
+     "requirement_en": "Staff-only area",
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: North Bayside",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Bayside",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Bayside",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.dr-placebo.orange",
+   "album_no": 18,
+   "album_no_source": "pp-edc",
+   "name": "Dr. Placebo",
+   "variant": "orange",
+   "variant_as_named": {
+    "pp-edc": "Orange",
+    "click-edc": "Orange",
+    "noob-edc": "Orange",
+    "vandal-edc": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · West Vice-Dale",
+     "locator_de": "Regal in einer verfallenen Garage nahe einem See",
+     "locator_en": "Shelf in a derelict garage near a lake",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: West Vice-Dale",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: West Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.mr-i.light-blue",
+   "album_no": 19,
+   "album_no_source": "pp-edc",
+   "name": "MR.I",
+   "variant": "light-blue",
+   "variant_as_named": {
+    "pp-edc": "Blue",
+    "click-edc": "Light Blue",
+    "noob-edc": "Light Blue",
+    "vandal-edc": "azul"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Buckskin Swamp",
+     "locator_de": "Fass auf einem Steg östlich eines Cafés",
+     "locator_en": "Barrel on a dock east of a café",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: South Buckskin Swamp",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Buckskin Swamp",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Kelly · Pantano de Buckskin",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.mr-i.pink",
+   "album_no": 20,
+   "album_no_source": "pp-edc",
+   "name": "MR.I",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-edc": "Pink",
+    "click-edc": "Pink",
+    "noob-edc": "Pink",
+    "vandal-edc": "rosa"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Decor District",
+     "locator_de": "Gerüst in einem verlassenen Gebäude",
+     "locator_en": "Scaffolding in an abandoned building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: Decor District",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Decor District",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Decor District",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.mr-i.orange",
+   "album_no": 21,
+   "album_no_source": "pp-edc",
+   "name": "MR.I",
+   "variant": "orange",
+   "variant_as_named": {
+    "pp-edc": "Orange",
+    "click-edc": "Orange",
+    "noob-edc": "Orange",
+    "vandal-edc": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Downtown",
+     "locator_de": "Dach, erreichbar über eine Leiter hinter einer eingebrochenen Mauer",
+     "locator_en": "Rooftop reached by a ladder behind a broken wall",
+     "requirement_de": "Leiter",
+     "requirement_en": "Ladder",
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: North Downtown",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Downtown",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.fornicator.light-blue",
+   "album_no": 22,
+   "album_no_source": "pp-edc",
+   "name": "Fornicator",
+   "variant": "light-blue",
+   "variant_as_named": {
+    "pp-edc": "Blue",
+    "click-edc": "Light Blue",
+    "noob-edc": "Light Blue",
+    "vandal-edc": "azul"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Buckskin Swamp",
+     "locator_de": "Aussichtsturm an einer Minigolfanlage bei Bahn 17",
+     "locator_en": "Observation tower at a mini-golf course near hole 17",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: King Gator Adventure Golf",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Buckskin Swamp",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Kelly · Pantano de Buckskin",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.fornicator.pink",
+   "album_no": 23,
+   "album_no_source": "pp-edc",
+   "name": "Fornicator",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-edc": "Pink",
+    "click-edc": "Pink",
+    "noob-edc": "Pink",
+    "vandal-edc": "rosa"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Gellhorn Raceway",
+     "locator_de": "Strand westlich der Rennstrecke, neben einer Couch",
+     "locator_en": "Beach west of the raceway, next to a couch",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: West Gellhorn",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Gellhorn Raceway",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Kelly · Gellhorn",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.fornicator.orange",
+   "album_no": 24,
+   "album_no_source": "pp-edc",
+   "name": "Fornicator",
+   "variant": "orange",
+   "variant_as_named": {
+    "pp-edc": "Orange",
+    "click-edc": "Orange",
+    "noob-edc": "Orange",
+    "vandal-edc": "naranja"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · South Kelly County",
+     "locator_de": "Neben einem Kaugummiautomaten vor einer Tankstelle",
+     "locator_en": "Beside a gumball machine outside a gas station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: South Kelly",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: South Kelly County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Kelly · Kelly Sur",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.funny-bones.light-blue",
+   "album_no": 25,
+   "album_no_source": "pp-edc",
+   "name": "Funny Bones",
+   "variant": "light-blue",
+   "variant_as_named": {
+    "pp-edc": "Blue",
+    "click-edc": "Light Blue",
+    "noob-edc": "Light Blue",
+    "vandal-edc": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Balsero",
+     "locator_de": "Küchenschublade in einem verlassenen Wohnwagen",
+     "locator_en": "Kitchen drawer in an abandoned trailer",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 25",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: South Balsero",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Balsero",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.funny-bones.pink",
+   "album_no": 26,
+   "album_no_source": "pp-edc",
+   "name": "Funny Bones",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-edc": "Pink",
+    "click-edc": "Pink",
+    "noob-edc": "Pink",
+    "vandal-edc": "rosa"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Personaltoilette eines Tankstellen-Shops",
+     "locator_en": "Staff bathroom of a gas-station food centre",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 26",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: Hamlet",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Hamlet",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Hamlet",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.funny-bones.orange",
+   "album_no": 27,
+   "album_no_source": "pp-edc",
+   "name": "Funny Bones",
+   "variant": "orange",
+   "variant_as_named": {
+    "pp-edc": "Orange",
+    "click-edc": "Orange",
+    "noob-edc": "Orange",
+    "vandal-edc": "naranja"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [
+    "v9-cdd293f9"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Oben auf einem Wasserturm im Norden des Orts",
+     "locator_en": "Top of a water tower in the north of town",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 27",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: North Port Gellhorn",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Port Gellhorn",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Kelly · Port Gellhorn",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.femi-nemesis.bronze",
+   "album_no": 28,
+   "album_no_source": "pp-edc",
+   "name": "Femi-Nemesis",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-edc": "Bronze",
+    "click-edc": "Bronze",
+    "noob-edc": "Bronze",
+    "vandal-edc": "bronce"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Maroon Key",
+     "locator_de": "Oben auf einem Turm mit Blick auf das Luftschiff",
+     "locator_en": "On top of a tower overlooking the blimp",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 28",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: Maroon Key",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Maroon Key",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Cayo Cimarrón",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.femi-nemesis.silver",
+   "album_no": 29,
+   "album_no_source": "pp-edc",
+   "name": "Femi-Nemesis",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-edc": "Silver",
+    "click-edc": "Silver",
+    "noob-edc": "Silver",
+    "vandal-edc": "plateado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [
+    "c-karte-29-femi-nemesis-silber-silver-ed-c"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · VCIA",
+     "locator_de": "Auf einer Waschmaschine in einem Wohnwagen",
+     "locator_en": "On a washing machine in a trailer home",
+     "requirement_de": "Vandal: Tür muss aufgebrochen werden",
+     "requirement_en": "Vandal: door must be forced",
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 29",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: East VCIA",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: VCIA",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · AIVC",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Vice-Dale County · VCIA (same trailer)",
+     "locator_de": "Derselbe Wohnwagen, auf einer Kommode statt auf der Waschmaschine",
+     "locator_en": "Same trailer, on a dresser instead of the washing machine",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "variant-spot-reported",
+     "source_refs": [
+      {
+       "source": "click-edc",
+       "locator": "von The Click als gemeldete Abweichung im selben Wohnwagen geführt",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "note_de": "Alt-ID nennt die Kommode (The Click: gemeldete Abweichung), PowerPyx die Waschmaschine – derselbe Wohnwagen."
+  },
+  {
+   "id": "story.card.ed-comics-universe.femi-nemesis.gold",
+   "album_no": 30,
+   "album_no_source": "pp-edc",
+   "name": "Femi-Nemesis",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-edc": "Gold",
+    "click-edc": "Gold",
+    "noob-edc": "Gold",
+    "vandal-edc": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Dach neben einer Werkstatt",
+     "locator_en": "Roof next to a garage",
+     "requirement_de": "Leiter im Bereich einer San4San-Operation",
+     "requirement_en": "Ladder inside a San4San criminal-operation area",
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 30",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: South La Perle",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: La Perle",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.ratface.bronze",
+   "album_no": 31,
+   "album_no_source": "pp-edc",
+   "name": "Ratface",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-edc": "Bronze",
+    "click-edc": "Bronze",
+    "noob-edc": "Bronze",
+    "vandal-edc": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-31-ratface-bronze-ed-comics-univer"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Couch in einem leeren Gebäude gegenüber einem Pay 'n' Spray",
+     "locator_en": "Couch in an empty building opposite a Pay 'n' Spray",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 31",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: South La Perle",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: La Perle",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.ratface.silver",
+   "album_no": 32,
+   "album_no_source": "pp-edc",
+   "name": "Ratface",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-edc": "Silver",
+    "click-edc": "Silver",
+    "noob-edc": "Silver",
+    "vandal-edc": "plateado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Dach hinter einem Tattoo-Studio, über eine Treppe (Vandal: Baugerüst)",
+     "locator_en": "Roof behind a tattoo shop, via stairs (Vandal: scaffold)",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 32",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: Hamlet",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Hamlet",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Hamlet",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.ratface.gold",
+   "album_no": 33,
+   "album_no_source": "pp-edc",
+   "name": "Ratface",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-edc": "Gold",
+    "click-edc": "Gold",
+    "noob-edc": "Gold",
+    "vandal-edc": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Funkturm hinter einer Polizeiwache, über Aufzug und Leiter",
+     "locator_en": "Radio tower behind a police station, via elevator and ladder",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 33",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: Ocean Beach",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Ocean Beach",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.right-wing.bronze",
+   "album_no": 34,
+   "album_no_source": "pp-edc",
+   "name": "Right Wing",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-edc": "Bronze",
+    "click-edc": "Bronze",
+    "noob-edc": "Bronze",
+    "vandal-edc": "bronce"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Tankstellendach, über eine Leiter und einen Sprung über eine Lücke",
+     "locator_en": "Gas station roof, via a ladder and a jump across a gap",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 34",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: North Key Lento",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Key Lento",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Cayo Lento",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.right-wing.silver",
+   "album_no": 35,
+   "album_no_source": "pp-edc",
+   "name": "Right Wing",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-edc": "Silver",
+    "click-edc": "Silver",
+    "noob-edc": "Silver",
+    "vandal-edc": "plateado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Peacock Bay",
+     "locator_de": "Kiste in einer Gasse hinter einem Gebäude",
+     "locator_en": "Crate in an alley behind a building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 35",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: Peacock Bay",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: Peacock Bay",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Bahía de Peacock",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.ed-comics-universe.right-wing.gold",
+   "album_no": 36,
+   "album_no_source": "pp-edc",
+   "name": "Right Wing",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-edc": "Gold",
+    "click-edc": "Gold",
+    "noob-edc": "Gold",
+    "vandal-edc": "dorado"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · VCIA",
+     "locator_de": "Tisch in einer Wohnung einer Apartmentanlage",
+     "locator_en": "Table in an apartment unit",
+     "requirement_de": "Vandal: Tür muss aufgebrochen werden",
+     "requirement_en": "Vandal: door must be forced",
+     "source_refs": [
+      {
+       "source": "pp-edc",
+       "locator": "Albumkarte 36",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-edc",
+       "locator": "Gebiet laut Seite: East VCIA",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-edc",
+       "locator": "Gebiet laut Seite: VCIA",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-edc",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · AIVC",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [],
+ "conflicts": [
+  {
+   "topic": "Farbname Blau / Hellblau",
+   "details": "PowerPyx „Blue“, Vandal „azul“, The Click und NoobFeed „Light Blue“. Register-Slug „light-blue“ ist eine redaktionelle Festlegung; Anzeige im Spiel nicht geprüft.",
+   "sources": [
+    "pp-edc",
+    "vandal-edc",
+    "click-edc",
+    "noob-edc"
+   ]
+  },
+  {
+   "topic": "Albumplatz 4 / 16 bei Vandal",
+   "details": "PowerPyx: Platz 4 = General Surgeon (Blau), Platz 16 = Dr. Placebo (Blau). Vandal lässt Platz 4 leer und führt „Cirujano general (azul)“ als Platz 16. Der Bestand (Alt-ID c-karte-16-dr-placebo…) stützt PowerPyx. Vandal-Angabe als Fehlnummerierung gewertet, nicht als eigene Karte.",
+   "sources": [
+    "pp-edc",
+    "vandal-edc"
+   ]
+  },
+  {
+   "topic": "Diagnosis: Gebiete",
+   "details": "Blau: PowerPyx/NoobFeed/Vandal Crosstown, The Click „Bayside/La Perle“. Pink: PowerPyx/NoobFeed/Vandal südliches Vice-Dale, The Click „Southeast Bluegrass“. Orange: PowerPyx/Vandal Shoeless Keys, The Click/NoobFeed Grassrivers (dasselbe Besucherzentrum).",
+   "sources": [
+    "pp-edc",
+    "click-edc",
+    "noob-edc",
+    "vandal-edc"
+   ]
+  },
+  {
+   "topic": "Kleinere Gebietsabweichungen",
+   "details": "Vaccerine (Pink): Tola Bay vs. Nordwest-Grassrivers. Vaccerine (Orange): The Click nennt in Tabelle und Fließtext zwei verschiedene Dächer in Capri. Side Effect (Pink): Lake Tallaloko vs. East Lummox. Fornicator (Pink): Gellhorn Raceway vs. West Gellhorn. Capsule (Orange): NoobFeed führt Belville unter Vice-Dale County.",
+   "sources": [
+    "pp-edc",
+    "click-edc",
+    "noob-edc",
+    "vandal-edc"
+   ]
+  },
+  {
+   "topic": "Schreibweisen",
+   "details": "PowerPyx: „Diangosis“ (8), „Ring Wing“ (35), „Rat Face“ (31) – als Tippfehler gewertet. „Right Wing“ (PowerPyx) vs. „Rightwing“ (The Click, NoobFeed) offen. Die Figuren Ratface und Right Wing in diesem Set sind nicht die Karten der Sets „The Legends of Ratface“ und „Right Wing: America’s Hero“.",
+   "sources": [
+    "pp-edc",
+    "click-edc",
+    "noob-edc"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "PowerPyx, The Click und NoobFeed nennen dieselben Identitäten. Keine Seite weist eine eigene Erhebung nach; The Click und NoobFeed verwenden dieselben Farbbezeichnungen und fast durchgehend dieselben Gebietsangaben (beide alphabetisch bzw. nach derselben Vorlage sortiert) und sind vermutlich nicht unabhängig voneinander. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität. Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-edc",
+    "click-edc",
+    "noob-edc",
+    "vandal-edc"
+   ]
+  }
+ ],
+ "unlock_conditions": [
+  {
+   "card": "Diagnosis (Orange)",
+   "kind": "vehicle",
+   "de": "Dach nur aus der Luft erreichbar (PowerPyx/NoobFeed: Hubschrauber; Vandal: Fallschirmsprung).",
+   "en": "Roof reachable only from the air (PowerPyx/NoobFeed: helicopter; Vandal: parachute).",
+   "sources": [
+    "pp-edc",
+    "noob-edc",
+    "vandal-edc"
+   ]
+  },
+  {
+   "card": "Femi-Nemesis (Gold)",
+   "kind": "area",
+   "de": "Leiter liegt im Bereich einer San4San-Operation (PowerPyx, NoobFeed).",
+   "en": "The ladder is inside a San4San criminal-operation area (PowerPyx, NoobFeed).",
+   "sources": [
+    "pp-edc",
+    "noob-edc"
+   ]
+  },
+  {
+   "card": "Femi-Nemesis (Silver), Right Wing (Gold)",
+   "kind": "break-in",
+   "de": "Laut Vandal muss jeweils eine Tür aufgebrochen werden.",
+   "en": "Per Vandal a door has to be forced in each case.",
+   "sources": [
+    "vandal-edc"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 36,
+  "identity_listed": 36,
+  "grade_B": 36,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 36,
+  "with_multiple_occurrences": 1,
+  "legacy_mapped": 6,
+  "legacy_ids_total": 6,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt.",
+  "Seiteninhalte wurden über den Abrufdienst als strukturierte Auszüge gelesen, nicht als Rohtext; Einzelwörter (Schreibweisen) können vom Seitentext abweichen.",
+  "YouTube/Reddit nicht ausgewertet.",
+  "Dexerto-Wiki, gta.wiki, finalboss.io, mapmaster.io, actugaming.net, magicgameworld.com nur als Suchtreffer gesehen, nicht gelesen.",
+  "Push Square nur als Suchtreffer (5 Karten dokumentiert).",
+  "Vandal: 8 Albumplätze auf der Seite noch leer."
+ ]
+}

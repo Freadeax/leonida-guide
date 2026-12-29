@@ -1,6 +1,9 @@
 # Changelog
 
 ## 2026-12-29
+- P1-Register als Recherche-Kandidaten (nichts importiert, keine Positionen, keine Änderung an der App): Sammelkarten 480/480 in 18 Sets mit 105 zugeordneten Alt-IDs, Basketballkörbe 100/100, Stuntsprünge 130/130, Grundwaffen 66/66 mit 130 Varianten, Gegenprüfung der Sammlungen. Vier Aufgaben stehen auf `review`; die unabhängige Abnahme der Belege fehlt noch. Ordner `research/*-register-2026-12-29/`.
+- Vorbereitungen: Positions-Audit (`npm run audit:positions`, 41 ohne Position bestätigt), Wirtschaft (31 Einzelclaims, 9 Widersprüche zum Bestand), Routing-Kandidat erneut geprüft mit Integrationsplan, Überführungsplan für den Developer Catalog, Register-Übersicht (`npm run registers`).
+- Ingame-Prüfprotokoll: Schema, Prüfwerkzeug (`npm run ingame`) und Anleitung `docs/INGAME_PROTOKOLL.md`. Es liegt noch keine echte Spielprüfung vor.
 - Glitch „Xbox Series X: 30-fps-Grenze per Quick Resume“ steht jetzt auf „behoben“ (Rockstar, 30.11.: falsche Bildrate nach dem Fortsetzen korrigiert), DE/EN, Quelle Rockstar Support.
 - Quellen- und Patchprüfung (`source-audit`, abgeschlossen): Rockstar-Stand 08.12.2026 bestätigt, Glitch-/Fehlerstatus mit Belegen, alle 96 Adressen ohne HTTP 200 erneut geprüft (70 erreichbar, keine Quelle verschwunden), Kandidat für das Kartenregister „Los Santos Panic“ (24 Identitäten, keine Positionen). Neues Lesewerkzeug `tools/source_recheck.mjs` mit Tests. Keine Änderung an App, Spielinhalten oder Kartenpunkten.
 
