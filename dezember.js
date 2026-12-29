@@ -49,6 +49,10 @@
       g.t = t("Die Handy-Kamera-Methode im Auto funktioniert laut GamesRadar+ seit dem 30.11. nicht mehr.", "GamesRadar+ reports the in-car phone camera method stopped working on Nov 30.");
       delete g.hinweis;
     }
+    if (/Quick Resume/i.test(g.n)) {
+      g.status = "behoben"; g.src.push("rs930");
+      g.t = t("Rockstar hat die falsche Bildrate auf Xbox Series X|S nach dem Fortsetzen am 30.11. korrigiert. Ein offizieller 60-fps-Modus ist das nicht.", "Rockstar fixed the wrong frame rate on Xbox Series X|S after resuming on Nov 30. This is not an official 60 fps mode.");
+    }
     if (g.src.includes("r944f977") && /Handy|phone/i.test(g.n)) {
       g.status = "behoben"; g.src.push("rs930");
       g.t = t("Rockstar hat das Durchfallen beim Öffnen des Handys am 8.12. korrigiert.", "Rockstar fixed clipping through the map while using the phone on Dec 8.");
