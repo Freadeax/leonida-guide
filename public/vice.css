@@ -188,6 +188,26 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .suche-wrap .feld{border-radius:999px;min-height:48px}
 .rund{border-radius:50%;width:48px;height:48px;flex-basis:48px}
 .rund.on{border-color:var(--pink);color:var(--pink)}
+/* Karte: Zurück in der Suchzeile, Arbeitsleiste neben bzw. über den Zoomknöpfen (schnell.js) */
+#k-back[hidden]{display:none}
+#k-back svg{transform:rotate(180deg)}
+#k-dock{position:absolute;z-index:440;right:calc(72px + var(--sar));bottom:calc(16px + var(--sab));display:flex;gap:8px;align-items:center}
+#k-dock button{display:flex;align-items:center;gap:8px;min-height:46px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#0b0716f2;color:var(--txt);font-weight:700;font-size:14px;box-shadow:0 8px 22px #0009}
+#k-dock button svg{width:18px;height:18px;flex-shrink:0;color:var(--pink)}
+#k-dock [data-kdock="offen"] svg{color:var(--tuerkis)}
+@media (hover:hover){#k-dock button:hover,#k-back:hover{border-color:var(--pink)}}
+@media(max-width:1099px){
+  #k-dock{flex-direction:column;right:calc(10px + var(--sar));bottom:calc(124px + var(--sab))}
+  #k-dock button{width:48px;min-height:48px;padding:0;justify-content:center}
+  #k-dock button span{display:none}
+  #k-dock button svg{width:20px;height:20px}
+}
+@media(max-width:600px){
+  #v-karte .oben.mit-zurueck #k-suche:focus{width:calc(100vw - 125px)}
+  #v-karte .oben.mit-zurueck .treffer{left:-104px}
+}
+@media(max-height:510px){#k-dock{display:none}}
+#v-karte:has(#xy-panel:not([hidden])) #k-dock{display:none}
 .treffer{background:var(--bg2);border-color:var(--line);border-radius:16px}
 #karte #k-koord{color:var(--tuerkis);border-radius:999px}
 .modus{background:var(--glow);color:#1b0a1c;font-weight:800}

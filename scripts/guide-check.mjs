@@ -138,6 +138,20 @@ export async function checkGuide(page,url) {
   await page.keyboard.press("Enter");await wait("#blatt.on");
   assert.equal(await page.evaluate(()=>$("#sprung").hidden),true);
   await click('[data-a="zu"]');
+  // Karte: Zurück in der Suchzeile und Arbeitsleiste (Springen, Nächstes offen, Ganze Karte)
+  await page.evaluate(()=>gehe("karte"));await view("karte");
+  await page.waitForFunction(()=>KARTE.map&&KARTE.sichtbar);
+  await wait("#k-back:not([hidden])");
+  await click('#k-dock [data-kdock="offen"]');await wait(".kx-pop");
+  const erster=await page.evaluate(()=>KARTE.map.getCenter());
+  await click('#k-dock [data-kdock="offen"]');
+  await page.waitForFunction(c=>{const m=KARTE.map.getCenter();return m.lat!==c.lat||m.lng!==c.lng;},erster);
+  await click('#k-dock [data-kdock="ganz"]');
+  await page.waitForFunction(()=>!document.querySelector(".kx-pop"));
+  await click('#k-dock [data-kdock="sprung"]');await wait("#sprung:not([hidden])");
+  await page.keyboard.press("Escape");
+  assert.equal(await page.evaluate(()=>$("#sprung").hidden),true);
+  await click("#k-back");await view("fundorte");
   await page.evaluate(()=>gehe("start"));await view("start");await wait(".weiter .chip");
   // Story-Stand: Haken in Kapitel 3 belegt die Hauptaufgaben davor, optionale bleiben offen
   const stand=()=>page.evaluate(()=>({kap:S.einst.kapitel,opt:LH.MISSIONEN.filter(m=>m.opt&&istDone("m:"+m.id)).length,
