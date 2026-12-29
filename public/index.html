@@ -762,7 +762,6 @@ RENDER.geld = () => {
   const sortiert = LH.GELD.filter(g=>!S.einst.strict||canReveal(g)).sort((a, b) => UI.geldSort === "e" ? b.e - a.e : a.kap - b.kap || b.e - a.e);
   const kapAkt = Math.min(+S.einst.kapitel || 1, 6);
   el.innerHTML = `<h1>Geld verdienen</h1><p class="unter">Einfachste Methode je Kapitel, Regeln zum Sichern, alle Methoden und ein Ziel-Rechner. Beträge sind Richtwerte aus Guides.</p>
-  ${Business.panel("money")}
   <h2>Einfachste Methode je Kapitel</h2>
   <div class="kap-geld">${(LH.GELD_KAPITEL || []).filter((g,i)=>!S.einst.strict||S.einst.spoiler||i<kapAkt).map((g, i) => `<div class="karte-box ${i + 1 === kapAkt ? "aktuell" : ""}"><div class="kap">${esc(TX(g.kap))}${i + 1 === kapAkt ? " · " + esc(TX({ de: "du bist hier", en: "you are here" })) : ""}</div>
     <b>${esc(TX(g.titel))}</b><div class="betrag">${esc(TX(g.betrag))}</div><div>${esc(TX(g.text))}</div>
@@ -783,7 +782,8 @@ RENDER.geld = () => {
     </div>
     <div id="g-erg" style="margin-top:12px"></div>
     <p class="hilfe">Rechnet mit dem Mittelwert pro Durchgang. In Kapitel 1 lohnt Farmen nicht – das Bargeld ist am Kapitelende weg.</p>
-  </div>`;
+  </div>
+  ${Business.panel("money")}`;
   Business.mount("money");
   const rechne = () => {
     UI.gIst = $("#g-ist").value; UI.gZiel = $("#g-ziel").value; UI.gKap = $("#g-kap").value;
@@ -884,7 +884,7 @@ RENDER.trophaeen = () => {
   el.innerHTML = `<h1>Trophäen</h1><p class="unter">${d} von ${alle.length} erledigt</p>
     <div class="zeile"><div class="fort" style="height:8px"><i style="width:${Math.round(d / alle.length * 100)}%"></i></div></div>
     <div class="karte-box warn"><b>Verpassbar:</b> „Positive Mental Attitude“ – die Balkon-Meditation in Kapitel 1. <button class="btn klein" data-k="medi-1" style="margin-left:6px">Details</button></div>
-    <div class="karte-box">${esc(LH.TROPHAEEN_INFO)}${S.einst.spoiler ? "" : " Story-Trophäen sind verdeckt – antippen zum Aufdecken."}</div>
+    <div class="karte-box">${esc(LH.TROPHAEEN_INFO)}${S.einst.spoiler ? "" : say(" Story-Trophäen sind verdeckt – antippen zum Aufdecken."," Story trophies are hidden – tap to reveal.")}</div>
     <details class="karte-box"><summary style="cursor:pointer;font-weight:700;min-height:28px">Platin-Roadmap (ca. 200 Std.)</summary>${LH.ROADMAP.map(r => `<p><b>${esc(r[0])}</b><br>${esc(r[1])}</p>`).join("")}${quellenHtml(["gmpl", "pp"])}</details>
     <div class="chips">${[["alle", "Alle"], ["offen", "Offen"], ["erledigt", "Erledigt"], ["verpassbar", "Verpassbar"]].map(([k, n]) => `<button class="chip ${UI.tFilter === k ? "on" : ""}" data-tf="${k}">${n}</button>`).join("")}</div>
     ${sicht.map(t => {
@@ -952,8 +952,8 @@ RENDER.autos = () => {
   const garagen = LH.ORTE.filter(o => o.k === "dienst" && (o.typ === "Garage" || o.typ === trS("Garage")));
   const el = $("#s-autos");
   el.innerHTML = `<h1>Autos & Lager</h1><p class="unter">Wo du Autos loswirst, was sie bringen und wo du sie abstellst.</p>
-    ${Business.panel("cars")}
     <h2>Autos verkaufen</h2>${LH.AUTOS.map(box).join("")}
+    ${Business.panel("cars")}
     <h2>Pay 'n' Spray (${spray.length})</h2>
     <div class="karte-box">${spray.map(o => `<div class="eintrag"><div class="txt" data-o="${o.id}"><div class="titel">${esc(o.n.replace("Pay 'n' Spray – ", ""))}</div><div class="ort">${esc(o.r)}</div></div>${o.p || o.at ? `<button class="btn klein" data-k="${o.id}">Karte</button>` : `<span class="hilfe">Lage offen</span>`}</div>`).join("")}${quellenHtml(["pps"])}</div>
     <h2>Garagen, Safehouses & Werkzeuge</h2>${LH.LAGER.map(box).join("")}
@@ -1194,21 +1194,7 @@ RENDER.optionen = () => {
     ${Object.entries(S.profile).map(([id, p]) => `<div class="eintrag"><input type="radio" name="prof" class="haken" style="border-radius:50%" data-p="${id}" ${id === S.aktiv ? "checked" : ""} aria-label="aktiv">
       <div class="txt"><div class="titel">${esc(p.name)}</div><div class="ort">${Object.keys(p.done).length} Haken · ${Object.keys(p.zahlen || {}).length} Zähler · ${(p.eigen || []).length} eigene Punkte</div></div>
       <button class="btn klein" data-ren="${id}">Umbenennen</button>${Object.keys(S.profile).length > 1 ? `<button class="btn klein" data-del="${id}">Löschen</button>` : ""}</div>`).join("")}
-    <div class="aktionen"><button class="btn" data-neu="1">Neuer Spielstand</button><button class="btn" data-reset="1">Haken im aktiven Spielstand zurücksetzen</button></div>
-    <h2>Export / Import (aktiver Spielstand)</h2>
-    <div class="karte-box">
-      <textarea class="feld" id="o-exp" aria-label="Exportierter Spielstand" readonly>${esc(exp)}</textarea>
-      <div class="aktionen"><button class="btn" data-cp="1">Kopieren</button></div>
-      <textarea class="feld" id="o-imp" placeholder="Exportierten Text hier einfügen…" style="margin-top:12px"></textarea>
-      <div class="aktionen"><button class="btn primaer" data-imp="1">Als neuen Spielstand importieren</button><label class="btn" style="display:inline-flex;align-items:center;justify-content:center">Datei wählen<input type="file" id="o-file" accept=".json,application/json,text/plain" hidden></label></div>
-    </div>
-    <h2 data-noi18n>${say("Spiel und Entwicklerdaten","Game and developer data")}</h2>
-    <div class="karte-box" data-noi18n id="domain-status">
-      ${LeonidaDomains.createRegistry().summary(LANG).map(m => `<div class="eintrag" data-domain="${esc(m.mode)}" data-active="${m.active}"><div class="txt"><div class="titel">${esc(m.title)}</div><div class="ort">${esc(m.detail)}</div></div><span class="badge">${m.active ? say("Aktiv","Active") : say("Nicht aktiv","Inactive")}</span></div>`).join("")}
-      <a href="https://github.com/Freadeax/leonida-guide/blob/main/docs/DEVELOPER_KIT.md" target="_blank" rel="noopener">${say("Developer Kit – Export und Schnittstellen","Developer Kit – export and interfaces")}</a>
-    </div>
-    <h2>Sprache / Language</h2>
-    <div class="karte-box" data-noi18n="1">${sprachSchalter()}<p class="hilfe" style="margin-bottom:0">Deutsch oder Englisch – Inhalte und Oberfläche. Haken und Spielstände bleiben erhalten. / German or English – content and interface. Your checkmarks and saves are kept.</p></div>
+    <div class="aktionen"><button class="btn" data-neu="1">Neuer Spielstand</button></div>
     <h2>Anzeige</h2>
     <div class="karte-box">
       <label class="f-zeile"><span class="name">${say("Spätere Kapitel auch auf Karte und in der Suche ausblenden","Hide later chapters on map and in search")}</span><input type="checkbox" class="schalter" data-e="strict" ${S.einst.strict?"checked":""}></label>
@@ -1216,6 +1202,22 @@ RENDER.optionen = () => {
       <label class="f-zeile"><span class="name">Gebietsnamen auf der Karte</span><input type="checkbox" class="schalter" data-e="gebiete" ${S.einst.gebiete ? "checked" : ""}></label>
       <label class="f-zeile"><span class="name">gtadb-Orte auf der Karte</span><input type="checkbox" class="schalter" data-e="gtadb" ${S.einst.gtadb ? "checked" : ""}></label>
     </div>
+    <h2>Sprache / Language</h2>
+    <div class="karte-box" data-noi18n="1">${sprachSchalter()}<p class="hilfe" style="margin-bottom:0">Deutsch oder Englisch – Inhalte und Oberfläche. Haken und Spielstände bleiben erhalten. / German or English – content and interface. Your checkmarks and saves are kept.</p></div>
+    <h2 data-noi18n>${say("Sichern und übertragen","Back up and transfer")}</h2>
+    <div class="karte-box">
+      <h3>${say("1 · Aktiven Spielstand sichern","1 · Back up the active save")}</h3>
+      <textarea class="feld" id="o-exp" aria-label="Exportierter Spielstand" readonly>${esc(exp)}</textarea>
+      <div class="aktionen"><button class="btn" data-cp="1">Kopieren</button></div>
+    </div>
+    <div class="karte-box">
+      <h3>${say("2 · Sicherung einlesen","2 · Restore a backup")}</h3>
+      <textarea class="feld" id="o-imp" aria-label="Exportierten Text hier einfügen…" placeholder="Exportierten Text hier einfügen…"></textarea>
+      <div class="aktionen"><button class="btn primaer" data-imp="1">Als neuen Spielstand importieren</button><label class="btn" style="display:inline-flex;align-items:center;justify-content:center">Datei wählen<input type="file" id="o-file" accept=".json,application/json,text/plain" hidden></label></div>
+    </div>
+    <details class="fold"><summary>${say("Haken zurücksetzen","Reset checkmarks")}</summary>
+      <p class="hilfe">${say("Entfernt alle Haken im aktiven Spielstand. Eigene Punkte bleiben.","Removes all checkmarks in the active save. Own markers are kept.")}</p>
+      <div class="aktionen"><button class="btn" data-reset="1">Haken im aktiven Spielstand zurücksetzen</button></div></details>
     <h2>${say("Daten und Grenzen","Data and limits")}</h2>
     <div class="road-card" data-noi18n><b>Leonida 12 · Atlas</b>
       <p>${say("Suchgebiete sind aus Kartenvergleichen abgeleitet. Community-Punkte können abweichen. Einige Einträge beschreiben Ereignisse oder Belohnungen ohne festen Ort.","Search areas are estimated from maps. Community pins can vary. Some entries describe events or rewards without a fixed location.")}</p>
@@ -1227,6 +1229,11 @@ RENDER.optionen = () => {
       <p class="hilfe">Fan-Projekt, nicht von Rockstar Games. GTA VI ist eine Marke von Take-Two Interactive.</p>
       <details class="fold"><summary>${say("Quellen","Sources")} · ${Object.keys(LH.QUELLEN).length}</summary>
       <ul style="margin:0;padding-left:18px">${Object.values(LH.QUELLEN).map(q => `<li><a href="${q.url}" target="_blank" rel="noopener">${esc(q.name)}</a></li>`).join("")}</ul></details>
+    </div>
+    <h2 data-noi18n>${say("Spiel und Entwicklerdaten","Game and developer data")}</h2>
+    <div class="karte-box" data-noi18n id="domain-status">
+      ${LeonidaDomains.createRegistry().summary(LANG).map(m => `<div class="eintrag" data-domain="${esc(m.mode)}" data-active="${m.active}"><div class="txt"><div class="titel">${esc(m.title)}</div><div class="ort">${esc(m.detail)}</div></div><span class="badge">${m.active ? say("Aktiv","Active") : say("Nicht aktiv","Inactive")}</span></div>`).join("")}
+      <a href="https://github.com/Freadeax/leonida-guide/blob/main/docs/DEVELOPER_KIT.md" target="_blank" rel="noopener">${say("Developer Kit – Export und Schnittstellen","Developer Kit – export and interfaces")}</a>
     </div>`;
   el.onchange = async e => {
     const t = e.target;

@@ -2,6 +2,8 @@
 ((L, en) => {
   const t = (de, english) => en ? english : de;
   const neu = "2026-12-20";
+  // Eigene deutsche Zusätze in Quellennamen; erst hier, weil nachtrag.js nach der Sprachwahl Quellen ergänzt.
+  if (en) Object.entries(window.I18N_QUELLEN || {}).forEach(([k, name]) => { if (L.QUELLEN[k]) L.QUELLEN[k].name = name; });
   Object.assign(L.QUELLEN, {
     vice8: {name: "VICE · 08.12.", url: "https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/"},
     gr30: {name: "GamesRadar+ · 30.11.", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-latest-money-making-scheme-survived-the-patch-and-im-usd1-million-richer-as-a-result/"},
