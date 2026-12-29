@@ -1,3 +1,16 @@
+# Kurzstand · 29.12.2026 (Abend)
+
+Dieser Abschnitt ist der Einstieg. Darunter folgen der Ausgangsstand vom 28.12. und die Nachträge der einzelnen Läufe; sie stehen nicht in zeitlicher Reihenfolge. Zeitlich: Nachtrag source-audit (PR #24) → 2 (PR #25) → 3 (PR #26) → 4 (PR #27) → 5 (PR #28) → 6 (PR #29).
+
+- Version 14.2.0. main `0dbea69`, `gh-pages` `ad4c7ba`; `build.json` der Live-Seite nennt `0dbea69`. Kein offener PR. Dieser Stand gilt vor dem Übergabe-PR, der nur `docs/handoff` und `CHANGELOG.md` ändert; SHAs danach neu lesen.
+- Am 29.12. auf `0dbea69` erneut ausgeführt: `npm run test:unit` (68 Node, 29 Python, grün), `npm run inventory` (1.723 Vorkommen, 1.682 mit Position, 41 ohne), Roadmap-Check (17 Aufgaben, gültig). `npm run check` (Chromium) und `npm run check:webkit` (WebKit 26.5) am Stand des Übergabe-PRs: je 0 Fehler, 0 Warnungen, 6 Profile × 19 Ansichten. Nicht geprüft: echtes iPad/Handy, Ingame.
+- Aufgaben laut `research/roadmap.json`: sechs `done`; `card-register`, `basketball-register`, `stunt-register`, `weapon-register` auf `review` (Gate `research-evidence` bestanden, Gate `inventory` nicht gelaufen); `map-quality`, `economy-catalog`, `developer-catalog`, `routing-ui`, `ingame-verification` auf `todo`; `online-data-compatibility`, `runtime-adapters` blockiert.
+- Nächste Schritte: siehe Ende von Nachtrag 4 (Empfehlungen der Prüfer übernehmen, dann Alt-ID-Zuordnung als v0.3-Batches).
+- Offene Punkte der Oberfläche: siehe Nachträge 3, 5 und 6.
+- Der Squash-Commit von PR #29 trägt im Titel „14.1.0“; die Version ist 14.2.0.
+- Gemergte Zweige liegen noch auf GitHub und sind von Hand zu löschen (aus der Claude-Umgebung nicht möglich).
+- Maschinenlesbar: [state.json](state.json), Feld `current`.
+
 # Geprüfter Ausgangsstand · 28.12.2026
 
 ## Git und Veröffentlichung
@@ -94,6 +107,7 @@ Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen
 - Tests: `scripts/guide-check.mjs` prüft Leseposition, Zurück, Inhalt und Sprungfenster in allen sechs Profilen.
 - Nicht geprüft: echtes iPad/Handy. In der Karte gibt es weder Kopfleiste noch Arbeitsleiste; dort hilft nur Strg/⌘+K bzw. die Kartensuche.
 - Einzelheiten: `docs/OBERFLAECHE.md`, Abschnitt „Schneller bewegen und arbeiten“.
+
 ## Nachtrag 29.12.2026 (6) · Missionen: Stand und Aufgabenstruktur (14.2.0)
 
 - Auftrag Philipp: Stand leichter festlegen (Aufgabe in Kapitel 3 erledigt ⇒ alle Hauptaufgaben aus Kapitel 1 und 2 fertig), Aufgaben besser gliedern.

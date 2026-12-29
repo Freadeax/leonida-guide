@@ -1,19 +1,9 @@
 {
   "schema": 1,
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "repository": "Freadeax/leonida-guide",
   "baseline_commit": "f7c4f27f5ec69ed7286da9efe8f19ad1c7eaf9c1",
   "baseline_tree": "1f5b9ef36a79e1ef6f810d5b3c127f93bf46f4fd",
-  "release": {
-    "version": "13.0.0",
-    "pr": 22,
-    "tested_pr_head": "1174a09d29bfec6637353c2ccc7b2218f33912ba",
-    "pages_commit": "44915c37e0c1bb433f0cc36e390d24a88d78427b",
-    "live_build_commit": "f7c4f27f5ec69ed7286da9efe8f19ad1c7eaf9c1",
-    "verified_again": true,
-    "proof": "https://github.com/Freadeax/leonida-guide/pull/22",
-    "live_url": "https://freadeax.github.io/leonida-guide/build.json"
-  },
   "inventory": {
     "guide_occurrences": 1723,
     "positioned": 1682,
@@ -43,44 +33,160 @@
     "scope": "Historischer PR- und Main-Beleg; Unit und Live-Build-ID am Ausgangscommit erneut geprüft."
   },
   "next_task": "card-register",
-  "blocked_tasks": [
-    "online-data-compatibility",
-    "runtime-adapters"
-  ],
   "recheck": "Aktuelle Remotes, PRs und Live-Build vor jedem Lauf neu lesen; kein Ingame-Nachweis.",
-  "latest_run": {
+  "baseline_note": "baseline_commit, baseline_tree, inventory und baseline_qa beschreiben den Ausgangsstand vom 28.12.2026 (13.0.0). Der aktuelle Stand steht unter current. next_task und recheck gelten für den aktuellen Stand.",
+  "release_baseline": {
+    "version": "13.0.0",
+    "pr": 22,
+    "tested_pr_head": "1174a09d29bfec6637353c2ccc7b2218f33912ba",
+    "pages_commit": "44915c37e0c1bb433f0cc36e390d24a88d78427b",
+    "live_build_commit": "f7c4f27f5ec69ed7286da9efe8f19ad1c7eaf9c1",
+    "verified_again": true,
+    "proof": "https://github.com/Freadeax/leonida-guide/pull/22",
+    "live_url": "https://freadeax.github.io/leonida-guide/build.json"
+  },
+  "current": {
     "date": "2026-12-29",
-    "task": "source-audit",
-    "status": "done",
-    "main_commit": "8705411d2a0a9bbc22b6e872bb55cb6ab92fb01e",
-    "pages_commit": "cba1ea5b4cbcebd42a7334df2349e59133aaddfc",
-    "pages_build_commit": "8705411d2a0a9bbc22b6e872bb55cb6ab92fb01e",
-    "report": "research/source-audit-2026-12-29/README.md",
-    "latest_official_update": "2026-12-08",
-    "urls_rechecked": 96,
-    "urls_open": 4,
-    "card_pilot": {
-      "set": "Los Santos Panic",
-      "identities": 24,
-      "two_read_sources": 24,
-      "one_read_source": 0,
-      "positions": 0
+    "version": "14.2.0",
+    "main_commit": "0dbea69c125323a1db809b63ee49227a033db23b",
+    "pages_commit": "ad4c7baa8e7a710fed20d660e3d324b663a17a8f",
+    "live_build_commit": "0dbea69c125323a1db809b63ee49227a033db23b",
+    "live_build_read": "build.json der Live-Seite am 29.12.2026 gelesen",
+    "last_pr": 29,
+    "open_prs": 0,
+    "note": "Stand vor dem Übergabe-PR, der nur docs/handoff und CHANGELOG ändert. Main- und Pages-SHA danach neu von GitHub lesen.",
+    "qa": {
+      "unit_node": 68,
+      "unit_python": 29,
+      "unit_scope": "am 29.12.2026 auf 0dbea69 erneut ausgeführt",
+      "browser": "npm run check (Chromium) und npm run check:webkit (WebKit 26.5) am 29.12.2026 am Stand des Übergabe-PRs ausgeführt: je 0 Fehler, 0 Warnungen, 6 Profile × 19 Ansichten",
+      "not_run": [
+        "echtes iPad/Handy",
+        "ingame"
+      ]
     },
-    "not_run": [
-      "verify-deploy aus der Shell (Live-Host gesperrt)",
-      "ingame"
-    ],
-    "url_result": {
-      "ok": 70,
-      "gone": 15,
-      "error": 7,
-      "blocked": 3,
-      "tool_refused": 1
-    },
-    "pr": 24,
-    "browser_qa": {
-      "chromium": "159.0.8154.112, 0 Fehler/0 Warnungen",
-      "webkit": "26.5, 0 Fehler/0 Warnungen"
+    "inventory": {
+      "guide_occurrences": 1723,
+      "positioned": 1682,
+      "unpositioned": 41,
+      "source_keys": 752,
+      "scope": "npm run inventory am 29.12.2026 auf 0dbea69"
     }
-  }
+  },
+  "tasks": {
+    "done": [
+      "orchestrator-core",
+      "domain-boundaries",
+      "developer-export",
+      "maintenance-kernel",
+      "release-acceptance",
+      "source-audit"
+    ],
+    "review": [
+      "card-register",
+      "basketball-register",
+      "stunt-register",
+      "weapon-register"
+    ],
+    "todo": [
+      "map-quality",
+      "economy-catalog",
+      "developer-catalog",
+      "routing-ui",
+      "ingame-verification"
+    ],
+    "blocked": [
+      "online-data-compatibility",
+      "runtime-adapters"
+    ],
+    "source": "research/roadmap.json ist maßgeblich; diese Liste ist eine Kopie vom 29.12.2026"
+  },
+  "next_steps": [
+    "Empfehlungen der Zweitprüfung in die vier Register übernehmen, je Register ein kleiner Zweig",
+    "Alt-ID-Zuordnung und Schreibfehler im Bestand als v0.3-Batches, damit Gate inventory laufen kann",
+    "Grundwaffen als Listeneinträge ohne Karte",
+    "Widersprüche Wirtschaft im Bestand klären",
+    "Schreibweisen und Farbnamen im Spiel prüfen"
+  ],
+  "open_ui": [
+    "Formulare in Geld/Autos und Spielstand nur farblich angepasst",
+    "Karte ohne Kopf- und Arbeitsleiste",
+    "einzelne deutsche Sätze in der englischen Fassung",
+    "Entscheidungen/Enden von Missionen nur als Tricktext"
+  ],
+  "runs_2026-12-29": [
+    {
+      "pr": 24,
+      "task": "source-audit",
+      "result": "done",
+      "main_commit": "88df8a9",
+      "detail": {
+        "date": "2026-12-29",
+        "task": "source-audit",
+        "status": "done",
+        "report": "research/source-audit-2026-12-29/README.md",
+        "latest_official_update": "2026-12-08",
+        "urls_rechecked": 96,
+        "urls_open": 4,
+        "card_pilot": {
+          "set": "Los Santos Panic",
+          "identities": 24,
+          "two_read_sources": 24,
+          "one_read_source": 0,
+          "positions": 0
+        },
+        "not_run": [
+          "verify-deploy aus der Shell (Live-Host gesperrt)",
+          "ingame"
+        ],
+        "url_result": {
+          "ok": 70,
+          "gone": 15,
+          "error": 7,
+          "blocked": 3,
+          "tool_refused": 1
+        },
+        "pr": 24,
+        "browser_qa": {
+          "chromium": "159.0.8154.112, 0 Fehler/0 Warnungen",
+          "webkit": "26.5, 0 Fehler/0 Warnungen"
+        },
+        "base_main_commit": "8705411d2a0a9bbc22b6e872bb55cb6ab92fb01e",
+        "base_pages_commit": "cba1ea5b4cbcebd42a7334df2349e59133aaddfc",
+        "base_pages_build_commit": "8705411d2a0a9bbc22b6e872bb55cb6ab92fb01e"
+      }
+    },
+    {
+      "pr": 25,
+      "task": "P1-Register und Vorbereitungen",
+      "result": "vier Register review",
+      "main_commit": "ed0e258"
+    },
+    {
+      "pr": 26,
+      "task": "Oberfläche v14 Vice",
+      "result": "14.0.0",
+      "main_commit": "c42960f"
+    },
+    {
+      "pr": 27,
+      "task": "Zweitprüfung der vier Register",
+      "result": "research-evidence pass, inventory not-run",
+      "main_commit": "1f4754a"
+    },
+    {
+      "pr": 28,
+      "task": "Schnellzugriff",
+      "result": "14.1.0",
+      "main_commit": "70052f7"
+    },
+    {
+      "pr": 29,
+      "task": "Missionen: Stand und Aufgabenstruktur",
+      "result": "14.2.0",
+      "main_commit": "0dbea69"
+    }
+  ],
+  "stale_branches": "Gemergte Zweige liegen noch auf GitHub (u. a. claude/source-audit-2026-12-29, claude/p1-p3-register-2026-12-29, claude/zweitpruefung-register-2026-12-29, missionen-stand-struktur). Löschen ist aus der Claude-Umgebung nicht möglich; von Hand auf GitHub.",
+  "runs_note": "PR-Nummern und Merge-Commits am 29.12.2026 über die GitHub-API gelesen (PR #25–#29 gemergt)."
 }
