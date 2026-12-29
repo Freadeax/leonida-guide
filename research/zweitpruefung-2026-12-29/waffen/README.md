@@ -45,7 +45,7 @@ Einschränkung für alle Teile: Fast jeder Abruf lieferte eine Zwischenspeicher-
 
 - **Grundwaffen:** 66 = 53 Schuss + 9 Nahkampf + 4 Spreng (PowerPyx, KeenGamer, Alcast, AllThings.How, TheClick, GamesFuze). Klassen 8/5/8/11/6/5/5/2/3 (KeenGamer, TheClick). 100 %: 50 von 66 (PowerPyx ×2, KeenGamer, Alcast, TheClick, GTABase, GamesFuze).
 - **Varianten:** 130 (PowerPyx, KeenGamer, Alcast, Overgear, AllThings.How); 127 + 3 Ultimate (Overgear, GamesFuze-Zählung 127).
-- **Namensabgleich per Skript** (`abgleich.py`, Ergebnis `abgleich-ergebnis.json`): 66/66 Grundwaffen und 130/130 Varianten zugeordnet, nichts fehlend, nichts überzählig, keine Dubletten. Varianten nach Anzahl Herausgeber: 91 auf acht, 25 auf sieben, 13 auf sechs, 1 auf fünf (Donnie's Knife).
+- **Namensabgleich per Skript** (Arbeitsmittel des Prüfers, nicht eingecheckt; aus dem Repo allein nicht nachrechenbar): 66/66 Grundwaffen und 130/130 Varianten zugeordnet, nichts fehlend, nichts überzählig, keine Dubletten. Varianten nach Anzahl Herausgeber: 91 auf acht, 25 auf sieben, 13 auf sechs, 1 auf fünf (Donnie's Knife).
 - **Verpassbar laut PowerPyx:** #6, 18, 27, 31, 41, 57, 76, 84, 98, 112 – stimmt. Overgear: zehn, davon neun gemeinsam; CPD Moreland 850 statt Marabunta Grande Hobo – stimmt.
 - **Bestand:** 130 Datensätze vom Typ Waffe – stimmt. Die 8 fehlenden Varianten (Mahi Nipper .38, Pocketblast DSG, Nightmare KZ-59, Shack Attack W-14, Bae-Luxe's Bat, Candy Suxxx Bat, Donnie's Knife, Cursed Knife) haben keinen Waffen-Datensatz – stimmt; alle acht sind auf Quellenseiten belegt.
 - **Schreibfehler im Bestand:** „1992“, „Dazzler DQ-9“, „Throttler Vero“, „Brontasaurus Bat“, „Bae-Lux's“, „Spangled“, „WCR-1“, „Black Eagle Import Kalinga“ – alle im Bestand gefunden.
@@ -69,7 +69,7 @@ Einschränkung für alle Teile: Fast jeder Abruf lieferte eine Zwischenspeicher-
 13. **Einstufung der Schreibfehler:** Eindeutig falsch sind nur „1992“, „DQ-9“, „Vero“, „Brontasaurus“. „Spangled“, „WCR-1“, „Kalinga“ ohne .50 und „Bae-Lux's“ stehen so auch auf gelesenen Seiten.
 
 ### Grundwaffen
-1. **„DZI Vatra“ / „Haunser H-AT“:** je 4 Seiten gegen PowerPyx („BZI“, „Hauners“). Im Register als Konflikt geführt, die ID folgt aber der Minderheit.
+1. **„DZI Vatra“ / „Haunser H-AT“:** PowerPyx schreibt „DZI“ und „Haunser“, je vier andere Seiten „BZI“ und „Hauners“. Im Register als Konflikt geführt, die ID folgt aber der Minderheit.
 2. **„VOM Feuer“:** vier Seiten „Vom Feuer“; nicht vermerkt.
 3. **Preise DW-9 (1.750 $) und LMG 6 (15.250 $):** nur KeenGamer; Alcast führt beide als „nicht gefunden“.
 4. **W-22-Klasse:** uneins (taktisch gegen Scharfschütze), im Register korrekt als Konflikt geführt.
@@ -102,7 +102,5 @@ Einschränkung für alle Teile: Fast jeder Abruf lieferte eine Zwischenspeicher-
 
 ## Dateien
 
-- `/home/claude/out/waffen/bericht.md` – dieser Bericht
-- `/home/claude/out/waffen/befunde.json` – Befunde je Teil
-- `/home/claude/out/waffen/abgleich.py` – Abgleichskript (nur Namenslisten, keine Rohtexte)
-- `/home/claude/out/waffen/abgleich-ergebnis.json` – Skriptergebnis je Seite
+- `README.md` – dieser Bericht
+- `befunde.json` – Befunde je Teil

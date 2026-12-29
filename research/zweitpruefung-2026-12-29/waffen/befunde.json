@@ -237,7 +237,8 @@
     }
    ],
    "verdict": "pass",
-   "note": "Identität aller 130 Variantennamen bestätigt: 130/130 auf mindestens 2 unabhängigen Herausgebern, 91 auf 8, schwächster Wert 5. Die 8 im Bestand fehlenden Varianten sind bestätigt (keine Fundstelle als Waffen-Datensatz; alle 8 auf Quellenseiten belegt). Stichprobe Erwerb: 26 Varianten, 22 stimmen, 4 abweichend/unklar (Kingpin Heathen, Little Friend, Raul's 1922, Mossy Mediator). 'pass' gilt für Namen und Anzahl; die Erwerbsangaben stützen sich weiter fast nur auf PowerPyx und sind nur stichprobenhaft gegengeprüft. Auflagen vor Import: src-Felder und Kennzahl 10 → 130 berichtigen, 'Spangled' statt 'Sprangled' als Vorgabe, vier Erwerbsangaben korrigieren bzw. als Konflikt führen. Fuzzy-Zuordnung im Skript (Schwelle 0,84), Zuordnungen einzeln gesichtet. Alle Abrufe Zwischenspeicher-Kopien."
+   "note": "Identität aller 130 Variantennamen bestätigt: 130/130 auf mindestens 2 Herausgebern (Unabhängigkeit nicht belegt), 91 auf 8, schwächster Wert 5. Die 8 im Bestand fehlenden Varianten sind bestätigt (keine Fundstelle als Waffen-Datensatz; alle 8 auf Quellenseiten belegt). Stichprobe Erwerb: 26 Varianten, 22 stimmen, 4 abweichend/unklar (Kingpin Heathen, Little Friend, Raul's 1922, Mossy Mediator). 'pass' gilt für Namen und Anzahl; die Erwerbsangaben stützen sich weiter fast nur auf PowerPyx und sind nur stichprobenhaft gegengeprüft. Auflagen vor Import: src-Felder und Kennzahl 10 → 130 berichtigen, 'Spangled' statt 'Sprangled' als Vorgabe, vier Erwerbsangaben korrigieren bzw. als Konflikt führen. Fuzzy-Zuordnung im Skript (Schwelle 0,84), Zuordnungen einzeln gesichtet. Alle Abrufe Zwischenspeicher-Kopien.",
+   "verdict_qualifier": "mit Auflagen vor Import (siehe note)"
   },
   {
    "part": "collections",
