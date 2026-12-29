@@ -1,0 +1,238 @@
+{
+  "schema_version": 3,
+  "batch_id": "map-quality-2026-12-29",
+  "date": "2026-12-29",
+  "base_site_sha256": "4b148faa9fe4bf26c34de0b51c7dc1f81b08bceaf48725211b6b8da2af2c6c8b",
+  "sources": {
+    "mqTgw": {
+      "name": "The Games Wiki – McKittrick Farm",
+      "url": "https://thegameswiki.com/gta6/wiki/mckittrick-farm",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Abschnitte zu Lage, Teil 1 bis 3",
+      "evidence": "Trennt die McKittrick Farm (Kelly County, etwa eine Meile östlich des Starlet Motel, Questlog Frogswater) vom Farm Fix Meth Lab (Leonard County, nördlich von Belville); Van-Abholung am Farm Fix Meth Lab, Abgabe in Kyles Scheune. Gespeicherte Kopie vom 28.12.",
+      "published": "2026-11-19"
+    },
+    "mqGgg": {
+      "name": "GAMES.GG – Kyle / McKittrick Farm",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-kyle-mckittricks-farm-questline-walkthrough/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Abschnitte zur Anfahrt und zum Chemie-Van",
+      "evidence": "Farm in Frogswater nordöstlich des Starlet Motel; Abholung des Vans am Farm Fix Meth Lab nördlich von Belville. Gespeicherte Kopie vom 29.12.",
+      "published": "2026-12-17"
+    },
+    "mqKgf": {
+      "name": "KeenGamer – Farm Fix Meth Lab",
+      "url": "https://www.keengamer.com/articles/guides/gta-6-how-to-complete-farm-fix-meth-lab-illegal-operation/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Abschnitt zur Lage",
+      "evidence": "Farm Fix Meth Lab in Leonard County, nördlich von Belville und östlich von Ambrosia; die McKittrick-Farm-Aufträge werden als etwas anderes genannt. Gespeicherte Kopie vom 29.12.",
+      "published": "2026-12-08"
+    },
+    "mqMgv": {
+      "name": "Magic Game World – Moses' Vamos",
+      "url": "https://www.magicgameworld.com/gta-6-moses-declasse-vamos-garage-code-and-location/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Abschnitte zu Ort und Code",
+      "evidence": "Code 2727 gehört zur Garage des Declasse Vamos für Moses, nordöstlich von Grayson; Abgabe bei Moses in Port Gellhorn.",
+      "published": "2026-11-21"
+    },
+    "mqKgv": {
+      "name": "KeenGamer – Declasse Vamos",
+      "url": "https://www.keengamer.com/articles/guides/gta-6-declasse-vamos-garage-code-and-location/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Abschnitte zu Ort und Code",
+      "evidence": "Code 2727, freistehende Garage an der Rockledge Road östlich von Grayson, Auftrag von Moses. Gespeicherte Kopie vom 29.12.",
+      "published": "2026-11-23"
+    },
+    "mqAth": {
+      "name": "AllThings.How – IAA-Bunker mit Panzer",
+      "url": "https://allthings.how/gta-6-tank-location/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Abschnitt zur Lage der Luke",
+      "evidence": "Luke im Kiefernwald südlich der Schnellstraße, westlich der Kartenbeschriftung Big Pine, nordöstlich eines kleinen Teichs und südwestlich des Waffenladens an der Ausfahrt. Gespeicherte Kopie vom 29.12."
+    },
+    "mqWcb": {
+      "name": "Windows Central – IAA Blacksite",
+      "url": "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-gta-6-presidential-bunker-and-brainwashing-secret-mission-to-get-a-permanent-max-focus-boost",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Abschnitt IAA Blacksite",
+      "evidence": "Luke südlich des Waffenladens in Bäumen, Code 085355; die Brainwasher-Pistole liegt in demselben Bunker.",
+      "published": "2026-12-10"
+    }
+  },
+  "entries": {},
+  "corrections": [
+    {
+      "id": "gang-13",
+      "fields": {
+        "r": "Farm Fix, Leonard County: nördlich der Nordausfahrt von Belville, östlich von Ambrosia"
+      },
+      "en": {
+        "r": "Farm Fix, Leonard County: north of Belville's northern exit, east of Ambrosia"
+      },
+      "src": [
+        "mqTgw",
+        "mqKgf"
+      ],
+      "reason": "Der Bestand setzte das Farm Fix Meth Lab mit der McKittrick Farm gleich. Zwei gelesene Seiten führen beide als getrennte Orte in verschiedenen Countys.",
+      "expected": {
+        "de": {
+          "r": "McKittrick Farm, Mitte Leonard County, nördlich der Nordausfahrt von Belville"
+        },
+        "en": {
+          "r": "McKittrick Farm, central Leonard County, north of Belville's northern exit"
+        },
+        "src": [
+          "ppg",
+          "gmg",
+          "cd788fe",
+          "c1e54be",
+          "c685aaf",
+          "c608b67",
+          "c2d5fb5",
+          "openAtlas"
+        ]
+      }
+    },
+    {
+      "id": "c-kyle-2-collect-chemicals-for-kyle",
+      "fields": {
+        "r": "Abholung: Farm Fix Meth Lab (Final Chapter) nördlich von Belville, Leonard County. Abgabe: Kyles Scheune auf der McKittrick Farm, Kelly County"
+      },
+      "en": {
+        "r": "Pick-up: Farm Fix Meth Lab (Final Chapter) north of Belville, Leonard County. Drop-off: Kyle's barn at McKittrick Farm, Kelly County"
+      },
+      "src": [
+        "mqTgw",
+        "mqGgg"
+      ],
+      "reason": "Abholort und Abgabeort getrennt benannt; das unbenannte Gelände ist laut zwei Seiten das Farm Fix Meth Lab.",
+      "expected": {
+        "de": {
+          "r": "Final-Chapter-Gelände, Leonard County"
+        },
+        "en": {
+          "r": "Final Chapter compound, Leonard County"
+        },
+        "src": [
+          "ceb44a6"
+        ]
+      }
+    },
+    {
+      "id": "c-kyle-3-buddy-check-on-kyle",
+      "fields": {
+        "r": "McKittrick Farm bei Frogswater, Kelly County: etwa eine Meile (nord-)östlich des Starlet Motel"
+      },
+      "en": {
+        "r": "McKittrick Farm near Frogswater, Kelly County: about a mile (north-)east of the Starlet Motel"
+      },
+      "src": [
+        "mqTgw",
+        "mqGgg"
+      ],
+      "reason": "Lage der Farm relativ zum Starlet Motel ergänzt; die Quellen nennen Osten bzw. Nordosten.",
+      "expected": {
+        "de": {
+          "r": "McKittrick Farm, Kelly County"
+        },
+        "en": {
+          "r": "McKittrick Farm, Kelly County"
+        },
+        "src": [
+          "cba05c8"
+        ]
+      }
+    },
+    {
+      "id": "c-garage-mit-74-vamos-randys-wunschliste",
+      "fields": {
+        "n": "Garage mit '74 Vamos (Moses-Auftrag)",
+        "r": "Freistehende Garage an der Rockledge Rd bei Grayson, Südwest-Lummox County",
+        "t": "Code 2727 öffnet die Garage mit dem Declasse Vamos. Der Wagen ist für Moses in Port Gellhorn, nicht für Randys Wunschliste."
+      },
+      "en": {
+        "n": "'74 Vamos garage (Moses request)",
+        "r": "Standalone garage on Rockledge Rd near Grayson, south-west Lummox County",
+        "t": "Code 2727 opens the garage holding the Declasse Vamos. The car is for Moses in Port Gellhorn, not for Randy's Wish List."
+      },
+      "src": [
+        "mqMgv",
+        "mqKgv"
+      ],
+      "reason": "Zwei gelesene Seiten ordnen Code und Garage dem Moses-Auftrag zu und nennen den Ort; die bisherige Zuordnung zu Randy stützen sie nicht.",
+      "expected": {
+        "de": {
+          "n": "Garage mit '74 Vamos (Randys Wunschliste)",
+          "r": "Ort nicht genannt – Hinweis auf Schildern in der Umgebung",
+          "t": "Code 2727 öffnet eine Garage mit dem Vamos aus Randys Wunschliste."
+        },
+        "en": {
+          "n": "'74 Vamos garage (Randy's Wish List)",
+          "r": "Location not given – clue on nearby signs",
+          "t": "Code 2727 opens a garage holding the Vamos from Randy's Wish List."
+        },
+        "src": [
+          "c685aaf",
+          "c1e54be"
+        ]
+      }
+    },
+    {
+      "id": "n-prasident-russo-3-iaa-black-site-luke-mit-baum-t",
+      "fields": {
+        "r": "Kiefernwald bei Big Pine, Nord-Mariana County: südlich der Schnellstraße, südwestlich des Ammu-Nation an der Ausfahrt, westlich der Beschriftung „Big Pine“ und nordöstlich eines kleinen Teichs. Luke im Boden, Tastenfeld an einem Baum"
+      },
+      "en": {
+        "r": "Pine woods near Big Pine, North Mariana County: south of the highway, south-west of the Ammu-Nation by the exit, west of the “Big Pine” label and north-east of a small pond. Hatch in the ground, keypad on a tree"
+      },
+      "src": [
+        "mqAth",
+        "mqWcb"
+      ],
+      "reason": "Lage der Luke genauer beschrieben, zwei gelesene Seiten; keine Koordinate abgeleitet.",
+      "expected": {
+        "de": {
+          "r": "Nord-Mariana County: südlich des Ammu-Nation an der Schnellstraße im Süden von North Mariana County – Luke im Boden, Tastenfeld an einem Baum (Game Rant nennt beim Brainwashing-Teil die Gegend Tola Bay)"
+        },
+        "en": {
+          "r": "North Mariana County: south of the Ammu-Nation on the highway in southern North Mariana County – floor hatch, keypad on a tree"
+        },
+        "src": [
+          "n7588bb",
+          "n8d59b0",
+          "n1c9790",
+          "n629cc8"
+        ]
+      }
+    }
+  ]
+}

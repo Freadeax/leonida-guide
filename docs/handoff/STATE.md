@@ -115,3 +115,9 @@ Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen
 - Datenmodell: Profil erhält `kap` (1–6) und `mv: 3`. `S.einst.kapitel` bleibt der Wert, den Karte, Atlas und Suche lesen, und wird bei jedem Profilwechsel aus `kap` und den Haken gesetzt. Export enthält `kap`, Import übernimmt es.
 - Annahme, nicht belegt: Die Reihenfolge innerhalb eines Kapitels folgt der Quellenliste; parallele Missionsstränge sind dort nicht abgebildet. Deshalb zieht ein einzelner Haken nur frühere Kapitel nach, „Bis hierher erledigt“ ist eine bewusste Wahl des Spielers.
 - Offen: „verschiedene Möglichkeiten“ einer Mission (Entscheidungen, Enden) stehen weiter nur als Tricktext in `LH.MISSION_TIPPS`. Ein eigenes Feld dafür braucht belegte Daten je Mission.
+
+## Nachtrag 29.12.2026 (7) · map-quality: Ortsbezug (14.3.0)
+
+- Basis main `a5f6ad7`. Umgesetzt: `public/ortsbezug.js` (Lage der 41 Einträge ohne Position; Start, Ziel, Zugang), Anzeige in der Ortsansicht (`public/compass.js`), fünf Korrekturen über den Wartungskern v0.3. Kein neuer Pin, keine Kachel geändert. `ortsbezug.js` gehört zur festen Datenladefolge (nach `compass-data.js`, vor `access.js`).
+- Geprüft: 73 Node- und 29 Python-Tests, `npm run check` mit Chromium 0 Fehler/0 Warnungen (6 Profile × 19 Ansichten). WebKit in dieser Umgebung nicht installierbar (`cdn.playwright.dev` gesperrt), deshalb bleibt der PR bis zur Abnahme ein Entwurf.
+- `map-quality` steht auf `review`: Gate `research-evidence` braucht eine Zweitprüfung. Nächster kleiner Schritt: die 17 offenen Lagen, zuerst Tyrone 2 und Kyle 3. Einzelheiten: `research/ortsbezug-2026-12-29/`.
