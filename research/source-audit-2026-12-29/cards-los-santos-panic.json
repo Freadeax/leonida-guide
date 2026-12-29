@@ -1,0 +1,919 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-los-santos-panic",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Identity register candidate; no positions; no publication or map import. Variant \"single\" is an editorial placeholder for players with one album slot; no source names a colour for them.",
+ "set": {
+  "id": "story.cardset.los-santos-panic",
+  "name": "Los Santos Panic",
+  "target_expected": 24,
+  "target_source": "pp-lsp"
+ },
+ "sources": {
+  "pp-lsp": {
+   "name": "PowerPyx: Los Santos Panic Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/",
+   "published_at": "2026-12-01",
+   "modified_at": "2026-12-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with album number, player, county and area; no colour named; no placeholders."
+  },
+  "click-lsp": {
+   "name": "The Click GG: Los Santos Panic Card Locations – 24-Card Checklist",
+   "url": "https://www.theclick.gg/?p=126441",
+   "published_at": "2026-11-28",
+   "modified_at": "2026-12-28",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 rows with player, colour and area; method of data collection not stated; album numbers mostly absent."
+  },
+  "vandal-lsp": {
+   "name": "Vandal: Todos los cromos de Los Santos Panic",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/los-santos-panic",
+   "published_at": "2026-12-24",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "18 of 24 album slots filled (1–4, 7–9, 11–14, 16, 18, 20–24) with colour in Spanish; six marked as coming soon."
+  },
+  "ps-lsp": {
+   "name": "Push Square: Los Santos Panic Card Locations (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-los-santos-panic-card-locations",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: states 24 cards, 3 documented so far."
+  },
+  "noob-lsp": {
+   "name": "NoobFeed: All Los Santos Panic Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-los-santos-panic-collectible-card",
+   "published_at": "2026-11-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with player, colour and area; single cards labelled \"Standard\"; author states the locations were cross-checked against a published checklist, so the list is not an independent survey."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.los-santos-panic.carl-camp.single",
+   "album_no": 1,
+   "name": "Carl Camp",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "not specified",
+    "vandal-lsp": "none stated",
+    "noob-lsp": "Standard"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Tribüne an einem Basketballplatz",
+     "locator_en": "Bleachers by a basketball court",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.lloyd-robinson.single",
+   "album_no": 2,
+   "name": "Lloyd Robinson",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "not specified",
+    "vandal-lsp": "none stated",
+    "noob-lsp": "Standard"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Kontrollraum einer Brücke, Obergeschoss",
+     "locator_en": "Upstairs bridge control room",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.marquise-bernard.single",
+   "album_no": 3,
+   "name": "Marquise Bernard",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "not specified",
+    "vandal-lsp": "none stated",
+    "noob-lsp": "Standard"
+   },
+   "grade": "B",
+   "legacy_ids": [
+    "kl-karte-bernard"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Fass am Steg von Island Dreams",
+     "locator_en": "Barrel by the Island Dreams dock",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.santiago-lopez.single",
+   "album_no": 4,
+   "name": "Santiago Lopez",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "not specified",
+    "vandal-lsp": "none stated",
+    "noob-lsp": "Standard"
+   },
+   "grade": "B",
+   "legacy_ids": [
+    "kl-karte-lopez"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Nachttisch im Schlafzimmer eines Wohnwagens",
+     "locator_en": "Nightstand in a trailer bedroom",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.oluwa-mohammed.single",
+   "album_no": 5,
+   "name": "Oluwa Mohammed",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "not specified",
+    "noob-lsp": "Standard"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Rockridge",
+     "locator_de": "Schreibtisch im Hinterzimmer einer unteren Wohnung",
+     "locator_en": "Desk in the back room of a lower apartment",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.jackson-belton.single",
+   "album_no": 6,
+   "name": "Jackson Belton",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "not specified",
+    "noob-lsp": "Standard"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Little Cuba",
+     "locator_de": "Geländer im Obergeschoss",
+     "locator_en": "Upstairs railing",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.nikkander-orlov.silver",
+   "album_no": 7,
+   "name": "Nikkander Orlov",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Silver",
+    "vandal-lsp": "plateado",
+    "noob-lsp": "Silver"
+   },
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-nikkander-orlov-silber-silver-los-"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Regal in einem Carport",
+     "locator_en": "Shelves in a carport",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.nikkander-orlov.yellow",
+   "album_no": 8,
+   "name": "Nikkander Orlov",
+   "variant": "yellow",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Yellow",
+    "vandal-lsp": "amarillo",
+    "noob-lsp": "Yellow"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Southside",
+     "locator_de": "Geländer einer hinteren Veranda",
+     "locator_en": "Banister of a back porch",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.nikkander-orlov.purple",
+   "album_no": 9,
+   "name": "Nikkander Orlov",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Purple",
+    "vandal-lsp": "morado",
+    "noob-lsp": "Purple"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Tresen in einer Garage",
+     "locator_en": "Counter in a garage",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.jakob-markic.silver",
+   "album_no": 10,
+   "name": "Jakob Markic",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Silver",
+    "noob-lsp": "Silver"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Little Cuba",
+     "locator_de": "Bei Waschmaschinen im Freien",
+     "locator_en": "By outdoor washing machines",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.jakob-markic.yellow",
+   "album_no": 11,
+   "name": "Jakob Markic",
+   "variant": "yellow",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Yellow",
+    "vandal-lsp": "amarillo",
+    "noob-lsp": "Yellow"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · East Lummox County",
+     "locator_de": "Fuß eines Basketballkorbs im Vorgarten",
+     "locator_en": "Base of a basketball hoop on a front lawn",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.jakob-markic.purple",
+   "album_no": 12,
+   "name": "Jakob Markic",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Purple",
+    "vandal-lsp": "morado",
+    "noob-lsp": "Purple"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Bank im Obergeschoss einer Bahnstation",
+     "locator_en": "Bench upstairs in a tram station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.damarion-carter.silver",
+   "album_no": 13,
+   "name": "Damarion Carter",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Silver",
+    "vandal-lsp": "plateado",
+    "noob-lsp": "Silver"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Washington Beach",
+     "locator_de": "Schreibtisch im Freien auf einem Dach",
+     "locator_en": "Outdoor desk on a rooftop",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.damarion-carter.yellow",
+   "album_no": 14,
+   "name": "Damarion Carter",
+   "variant": "yellow",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Yellow",
+    "vandal-lsp": "amarillo",
+    "noob-lsp": "Yellow"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Boden neben einem Stuhl, Aufstieg an einer Werbetafel",
+     "locator_en": "Floor by a chair, reached by a billboard climb",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.damarion-carter.purple",
+   "album_no": 15,
+   "name": "Damarion Carter",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Purple",
+    "noob-lsp": "Purple"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Geländer im ersten Stock beim Aufzug",
+     "locator_en": "Second-floor banister by the elevator",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.chibuike-bello.bronze",
+   "album_no": 16,
+   "name": "Chibuike Bello",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Bronze",
+    "vandal-lsp": "bronce",
+    "noob-lsp": "Bronze"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Kühlschrank in einem Wohnwagen",
+     "locator_en": "Refrigerator in a trailer",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.chibuike-bello.silver",
+   "album_no": 17,
+   "name": "Chibuike Bello",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Silver",
+    "noob-lsp": "Silver"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Little Cuba",
+     "locator_de": "Dach über einem Kreditladen, bei einem Gartenstuhl",
+     "locator_en": "Roof above a loan shop, by a lawn chair",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.chibuike-bello.gold",
+   "album_no": 18,
+   "name": "Chibuike Bello",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Gold",
+    "vandal-lsp": "dorado",
+    "noob-lsp": "Gold"
+   },
+   "grade": "B",
+   "legacy_ids": [
+    "v9-2c33e1b9"
+   ],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Garage, nahe einer Kühlbox",
+     "locator_en": "Garage, near a cooler",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.terrance-ericks.bronze",
+   "album_no": 19,
+   "name": "Terrance Ericks",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Bronze",
+    "noob-lsp": "Bronze"
+   },
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-terrance-ericks-bronze-los-santos-"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Regal in einer Garage",
+     "locator_en": "Shelf in a garage",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.terrance-ericks.silver",
+   "album_no": 20,
+   "name": "Terrance Ericks",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Silver",
+    "vandal-lsp": "plateado",
+    "noob-lsp": "Silver"
+   },
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-terrance-ericks-silber-silver-los-"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Decor District",
+     "locator_de": "Pinnwand in einem Personalraum",
+     "locator_en": "Corkboard in a staff room",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.terrance-ericks.gold",
+   "album_no": 21,
+   "name": "Terrance Ericks",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Gold",
+    "vandal-lsp": "dorado",
+    "noob-lsp": "Gold"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Salton",
+     "locator_de": "Dachkante neben einem Gartenstuhl",
+     "locator_en": "Rooftop edge next to a lawn chair",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.quinton-allen.bronze",
+   "album_no": 22,
+   "name": "Quinton Allen",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Bronze",
+    "vandal-lsp": "bronce",
+    "noob-lsp": "Bronze"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · East Lummox County",
+     "locator_de": "Tresor in einem Wohnwagen",
+     "locator_en": "Safe in a trailer",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.quinton-allen.silver",
+   "album_no": 23,
+   "name": "Quinton Allen",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Silver",
+    "vandal-lsp": "plateado",
+    "noob-lsp": "Silver"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Tresor in einem Motelzimmer",
+     "locator_en": "Safe in a motel room",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-panic.quinton-allen.gold",
+   "album_no": 24,
+   "name": "Quinton Allen",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lsp": "none stated",
+    "click-lsp": "Gold",
+    "vandal-lsp": "dorado",
+    "noob-lsp": "Gold"
+   },
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Emerald Springs",
+     "locator_de": "Tresor in einem verlassenen Haus",
+     "locator_en": "Safe in an abandoned house",
+     "requirement_de": "Tresor muss laut Quelle aufgesprengt werden.",
+     "requirement_en": "Per the source the safe has to be blown open.",
+     "source_refs": [
+      {
+       "source": "pp-lsp",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [],
+ "conflicts": [
+  {
+   "topic": "Gebietsname Karte 11 und 22",
+   "details": "PowerPyx nennt East Lummox County, Vandal Tallaloko, The Click Lake Tallaloko (11) bzw. East Lummox (22). Vermutlich Zone vs. County-Teil; nicht vereinheitlicht.",
+   "sources": [
+    "pp-lsp",
+    "vandal-lsp",
+    "click-lsp"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "Vier redaktionelle Seiten stimmen bei allen 24 Identitäten überein. Keine weist eine eigene Erhebung nach; NoobFeed nennt ausdrücklich den Abgleich mit einer veröffentlichten Liste. Grad B heißt hier: mindestens zwei gelesene Seiten nennen dieselbe Identität. Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-lsp",
+    "vandal-lsp",
+    "click-lsp",
+    "noob-lsp"
+   ]
+  },
+  {
+   "topic": "Schreibweisen bei Vandal",
+   "details": "„Damario Carter“ (14) und „Quinto Allen“ (23) weichen von den übrigen Einträgen derselben Seite und von PowerPyx/The Click ab; als Tippfehler gewertet, nicht als eigene Karten.",
+   "sources": [
+    "vandal-lsp"
+   ]
+  },
+  {
+   "topic": "Variante der sechs Einzelkarten",
+   "details": "Albumplätze 1–6: PowerPyx, The Click und Vandal nennen keine Farbe, NoobFeed schreibt „Standard“. Register führt sie weiter als „single“; ob das Spiel selbst „Standard“ anzeigt, ist nicht belegt.",
+   "sources": [
+    "pp-lsp",
+    "click-lsp",
+    "vandal-lsp",
+    "noob-lsp"
+   ]
+  },
+  {
+   "topic": "Abweichende Gebiete bei NoobFeed",
+   "details": "Carl Camp steht dort unter „Vice City“ (übrige: Ambrosia), Chibuike Bello Gold unter „Vice-Dale County“ (übrige: Waning Sands, Leonard County). Möglich sind Zweitfundorte oder Fehler; nicht als zusätzliche Vorkommen übernommen.",
+   "sources": [
+    "noob-lsp",
+    "pp-lsp",
+    "click-lsp"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 24,
+  "identity_listed": 24,
+  "grade_B": 24,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 24,
+  "legacy_mapped": 6,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "YouTube-Beschreibung (GTA Series Videos, ZF875hxYxDE): Abruf vom Abrufdienst begrenzt, nicht gelesen – keine Videozeitmarken.",
+  "Dexerto-Wiki: Seite zu lang, Kartenliste nicht im gelesenen Teil.",
+  "Push Square und gta.wiki nur als Suchtreffer.",
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
+ ]
+}

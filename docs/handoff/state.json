@@ -42,10 +42,45 @@
     "build_mib": 87.4,
     "scope": "Historischer PR- und Main-Beleg; Unit und Live-Build-ID am Ausgangscommit erneut geprüft."
   },
-  "next_task": "source-audit",
+  "next_task": "card-register",
   "blocked_tasks": [
     "online-data-compatibility",
     "runtime-adapters"
   ],
-  "recheck": "Aktuelle Remotes, PRs und Live-Build vor jedem Lauf neu lesen; kein Ingame-Nachweis."
+  "recheck": "Aktuelle Remotes, PRs und Live-Build vor jedem Lauf neu lesen; kein Ingame-Nachweis.",
+  "latest_run": {
+    "date": "2026-12-29",
+    "task": "source-audit",
+    "status": "done",
+    "main_commit": "8705411d2a0a9bbc22b6e872bb55cb6ab92fb01e",
+    "pages_commit": "cba1ea5b4cbcebd42a7334df2349e59133aaddfc",
+    "pages_build_commit": "8705411d2a0a9bbc22b6e872bb55cb6ab92fb01e",
+    "report": "research/source-audit-2026-12-29/README.md",
+    "latest_official_update": "2026-12-08",
+    "urls_rechecked": 96,
+    "urls_open": 4,
+    "card_pilot": {
+      "set": "Los Santos Panic",
+      "identities": 24,
+      "two_read_sources": 24,
+      "one_read_source": 0,
+      "positions": 0
+    },
+    "not_run": [
+      "verify-deploy aus der Shell (Live-Host gesperrt)",
+      "ingame"
+    ],
+    "url_result": {
+      "ok": 70,
+      "gone": 15,
+      "error": 7,
+      "blocked": 3,
+      "tool_refused": 1
+    },
+    "pr": 24,
+    "browser_qa": {
+      "chromium": "159.0.8154.112, 0 Fehler/0 Warnungen",
+      "webkit": "26.5, 0 Fehler/0 Warnungen"
+    }
+  }
 }

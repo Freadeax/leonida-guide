@@ -2,6 +2,8 @@
 
 **Stand:** 27.12.2026 · **Referenzstand:** `840dcaba5062f78e9d4954586da57970dd8ea375` (Kompass 13)
 
+> **Fortsetzung 29.12.2026:** Patchstand, Glitchstatus, URL-Stichprobe und Karten-Pilot stehen in [research/source-audit-2026-12-29](../research/source-audit-2026-12-29/README.md).
+
 ## Ergebnis und Grenzen
 
 Die bisherige 100%-Liste stimmt in den wichtigen Größen mit aktuellen öffentlichen Guides überein. Das Spiel ist seit dem 19.11.2026 auf PS5 und Xbox Series X|S erhältlich ([Rockstar](https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available)). Die Quellenabfragen stützen keine neue offizielle Versionsnummer nach der am 08.12. aktualisierten [Rockstar-Support-Seite 930.087.001](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s). Alle Fremdbelege sind Recherchebelege, keine selbst ausgeführte Spielprüfung. Konkrete Videozeitmarken stammen aus öffentlich indexierten Kapitelbeschreibungen, nicht aus selbst gesichteten Videoframes. Die exakten Patchstände der meisten Guides sind nicht genannt. Keine Kartenkoordinaten, Kartenbilder oder vollständigen Listen aus Fremdkartendatenbanken übernommen.

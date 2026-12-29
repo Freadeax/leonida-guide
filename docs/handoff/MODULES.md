@@ -33,6 +33,7 @@ Alle Befehle ab Repo-Root. Lesend bedeutet keine Änderung des versionierten Bes
 | inventory.py, maintenance.py, stage.py | siehe ../MAINTENANCE.md | Legacy v0.2; nur historische Nachträge, nicht für neue Recherche |
 | coverage.mjs | npm run coverage | redaktionelle Sollzahlen und technische Altzeilen, keine kanonische Verifikation |
 | orchestrator.mjs | npm run orchestrate -- check / plan --max 4 --prepare / review --report DATEI --output NEU | Abhängigkeiten/Gates, Rollen und Review-Kandidat; keine KI-Aufrufe oder autonome Ausführung |
+| source_recheck.mjs | node tools/source_recheck.mjs --csv WIEDERVORLAGE.csv --bundle EXPORT.json [--output NEU.json] | ordnet manuell geprüfte Quellenadressen den Quellen-IDs und Vorkommen zu; kein Netzabruf, Erreichbarkeit ist kein Wahrheitsbeleg |
 | compass.mjs | node tools/compass.mjs | berechnet access.js und compass.csv aus vorhandenem Graph; nur isoliert ausführen und Diff prüfen |
 | compare_compass.py | python3 tools/compare_compass.py /pfad/zu/locations.json | historischer lizenzierter Snapshot-Abgleich; kein Scraper, keine neue Übernahme ohne Rechte/Review |
 | build_atlas.mjs | node tools/build_atlas.mjs /pfad/zu/locations.json | historischer Atlas-Generator mit redaktioneller Zuordnung; keine fremden Kartenregister neu abgreifen |

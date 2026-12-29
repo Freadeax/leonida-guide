@@ -1,0 +1,1084 @@
+{
+ "schema": "leonida.source-recheck/v1",
+ "urls": 96,
+ "counts": {
+  "ok": 70,
+  "ok-changed": 0,
+  "gone": 15,
+  "blocked": 3,
+  "tool-refused": 1,
+  "error": 7
+ },
+ "perUrl": [
+  {
+   "url": "https://gta6.fbritoferreira.com/l/convenience-store-037/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "convenience-store-037"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "r92ba1b3"
+   ],
+   "otherIds": [
+    "c2ba1b3"
+   ],
+   "records": 4,
+   "replacement": null
+  },
+  {
+   "url": "https://thegameswiki.com/gta6/wiki/missable-content-and-points-of-no-return",
+   "status": "ok",
+   "previousHttp": "429",
+   "sourceIds": [
+    "cb758f9"
+   ],
+   "otherIds": [
+    "n2f428e"
+   ],
+   "records": 1,
+   "replacement": null
+  },
+  {
+   "url": "https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "cdc6bf4",
+    "n15e152"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://alcasthq.com/gta-6-wanted-level/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "al"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://insider-gaming.com/all-criminal-profiles-explained-gta-6/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "igp"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://meowdb.com/gta6/tips",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n8e30bf"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6",
+   "status": "blocked",
+   "previousHttp": "405",
+   "sourceIds": [
+    "sk"
+   ],
+   "otherIds": [],
+   "records": 11,
+   "replacement": null
+  },
+  {
+   "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s",
+   "status": "ok",
+   "previousHttp": "503",
+   "sourceIds": [],
+   "otherIds": [
+    "n7af4fe"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+   "status": "ok",
+   "previousHttp": "503",
+   "sourceIds": [],
+   "otherIds": [
+    "rs930"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gtajim.com/locations/place/under-the-bridge-139/",
+   "status": "ok",
+   "previousHttp": "503",
+   "sourceIds": [],
+   "otherIds": [
+    "alt-under-the-bridge-139"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://outputlag.com/guides/gta-6-randy-wishlist-cars/",
+   "status": "ok",
+   "previousHttp": "500",
+   "sourceIds": [
+    "n50d564"
+   ],
+   "otherIds": [],
+   "records": 4,
+   "replacement": null
+  },
+  {
+   "url": "https://www.ign.com/wikis/gta-6/All_Vice_City_Flamingos_Baseball_Card_Locations",
+   "status": "tool-refused",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "nf8f1bf"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gtajim.com/locations/place/under-the-bridge-180/",
+   "status": "ok",
+   "previousHttp": "503",
+   "sourceIds": [],
+   "otherIds": [
+    "alt-under-the-bridge-180"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://metaforge.app/gta-6/gta-6-stranger-missions",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "c42bbea"
+   ],
+   "otherIds": [],
+   "records": 2,
+   "replacement": null
+  },
+  {
+   "url": "https://sg.news.yahoo.com/23-best-gta-6-easter-191016844.html",
+   "status": "ok",
+   "previousHttp": "429",
+   "sourceIds": [
+    "c8eb273"
+   ],
+   "otherIds": [],
+   "records": 5,
+   "replacement": null
+  },
+  {
+   "url": "https://www.wikigtavi.com/guides/gta-6-random-events-stranger-encounters",
+   "status": "ok",
+   "previousHttp": "429",
+   "sourceIds": [
+    "ce3e1aa"
+   ],
+   "otherIds": [],
+   "records": 1,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/convenience-store-074/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "convenience-store-074"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/gas-station-050/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "gas-station-050"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/gas-station-057/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "gas-station-057"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-glitch-what-works-and-what-to-avoid/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "ggm"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://allthingsgta.com/activities/m7-compound/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "m713"
+   ],
+   "otherIds": [],
+   "records": 2,
+   "replacement": null
+  },
+  {
+   "url": "https://metaforge.app/gta-6/gta-6-money-guide-how-to-make-money-fast",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "mf"
+   ],
+   "otherIds": [
+    "n364bf4"
+   ],
+   "records": 24,
+   "replacement": null
+  },
+  {
+   "url": "https://metaforge.app/gta-6/gta-6-beginner-tips-things-to-do-first",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "mfb"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://metaforge.app/gta-6/gta-6-find-the-lost-drugs-locations",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "mfd"
+   ],
+   "otherIds": [],
+   "records": 1,
+   "replacement": null
+  },
+  {
+   "url": "https://metaforge.app/gta-6/gta-6-magazines-books-comics-locations",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "mfm",
+    "n8365e8"
+   ],
+   "otherIds": [],
+   "records": 3,
+   "replacement": null
+  },
+  {
+   "url": "https://applescoop.org/story/gta-6-update-01-002-002-patch-notes-download-size-ps5-xbox",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n0481d3"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://kantan.news/news/gta-6-players-discover-money-exploit-earning-100000-in-10-minutes",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n05421e"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://keengamer.com/articles/guides/best-gta-6-settings-to-change-first-motion-blur-aim-and-ps5-pro",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n095bff"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://insider-gaming.com/fastest-6-star-wanted-level-gta-6-escape",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n0c1222"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://metaforge.app/gta-6/gta-6-unique-weapons-locations",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n0c7b95"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://www.tweaktown.com/news/114835/first-gta-6-update-fixes-weather-game-crashes-wanted-level-glitches-and-more/index.html",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n15919e"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://metaforge.app/gta-6/what-happens-when-you-die-gta-6",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n188fe2"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://metaforge.app/gta-6/gta-6-randys-wish-list-car-locations",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n229a73"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6ops.com/collectibles/early-treasure-wrecks/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "n37552e"
+   ],
+   "otherIds": [],
+   "records": 21,
+   "replacement": null
+  },
+  {
+   "url": "https://www.tweaktown.com/news/114814/gta-6-already-has-an-infinite-money-glitch-but-many-players-are-skipping-it/index.html",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n37cd56"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://thegameswiki.com/gta6/wiki/hunting",
+   "status": "ok",
+   "previousHttp": "429",
+   "sourceIds": [
+    "n420a79"
+   ],
+   "otherIds": [],
+   "records": 1,
+   "replacement": null
+  },
+  {
+   "url": "https://games.gg/grand-theft-auto-vi/guides/all-cocaine-flamingo-locations-in-gta-6/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n4455f8"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://alcasthq.com/?p=87542",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n47f7e8"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://alcasthq.com/?p=87653",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n4c9a76"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://retrobroker.com/en-US/us/blog/gta-6-teddy-bear-van-money-glitch-guide",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n4faaa2"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://alcasthq.com/gta-6-weapons-list/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "n5614bb"
+   ],
+   "otherIds": [],
+   "records": 3,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6bugs.com/news/gta-6-graphics-downgrade-after-update-01-002-002",
+   "status": "ok",
+   "previousHttp": "000",
+   "sourceIds": [],
+   "otherIds": [
+    "n5e611b"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://www.nacionale.com/en/articles/is-gta-6-playable-on-xbox-series-s-720p-below-30fps-what-to-do",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n5f7328"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://insider-gaming.com/when-do-you-get-new-safehouse-gta-6-explained/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n65f26e"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://www.keengamer.com/articles/guides/gta-6-how-to-lose-the-cops-and-clear-your-wanted-level/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n663fe6"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://thegameswiki.com/gta6/wiki/economy-and-properties",
+   "status": "ok",
+   "previousHttp": "429",
+   "sourceIds": [],
+   "otherIds": [
+    "n66dc5d"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://www.digit.in/features/gaming/gta-6-6-gameplay-tricks-that-can-make-your-time-in-leonida-easier.html/amp/",
+   "status": "ok",
+   "previousHttp": "202",
+   "sourceIds": [],
+   "otherIds": [
+    "n69fb20"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://thegameswiki.com/gta6/wiki/fences",
+   "status": "ok",
+   "previousHttp": "429",
+   "sourceIds": [],
+   "otherIds": [
+    "n6e6948"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://www.fragster.de/gta-6-alle-33-unterwasser-entdeckungen-fuer-100-spielabschluss/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "n6f7b7e"
+   ],
+   "otherIds": [],
+   "records": 21,
+   "replacement": null
+  },
+  {
+   "url": "https://thegameswiki.com/gta6/wiki/how-to-make-money-fast",
+   "status": "ok",
+   "previousHttp": "429",
+   "sourceIds": [],
+   "otherIds": [
+    "n737f4e"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n79ee82"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://thegameswiki.com/gta6/wiki/dubious-provenance",
+   "status": "ok",
+   "previousHttp": "429",
+   "sourceIds": [],
+   "otherIds": [
+    "n81f9fc"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6fg.com/loot/weapons/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "n835c89"
+   ],
+   "otherIds": [],
+   "records": 15,
+   "replacement": null
+  },
+  {
+   "url": "https://meowdb.com/gta6/collectibles/magazines",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "n94e12d"
+   ],
+   "otherIds": [],
+   "records": 1,
+   "replacement": null
+  },
+  {
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "n9a65e4"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://www.keengamer.com/articles/guides/gta-6-unlimited-money-glitch-guide/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "na26ef7"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://stupiddope.com/2026/11/gta-vi-ps5-crash-error-ce-108255-1-explained-sonys-official-fixes-and-why-they-do-not-work-for-everyone/",
+   "status": "ok",
+   "previousHttp": "307",
+   "sourceIds": [],
+   "otherIds": [
+    "naa134e"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://metaforge.app/gta-6/gta-6-wymans-cars-classic-car-locations",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "naa7106"
+   ],
+   "otherIds": [],
+   "records": 14,
+   "replacement": null
+  },
+  {
+   "url": "https://gameblog.fr/jeu-video/ed/soluces/gta-6-fins-liste-guide-soluce-726981",
+   "status": "ok",
+   "previousHttp": "301",
+   "sourceIds": [],
+   "otherIds": [
+    "nafe8e7"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://www.playnews.gg/guides/garages-gta-6-ou-les-trouver-sur-la-carte-de-leonida-et-a-quel-prix",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "nb1d2f1"
+   ],
+   "otherIds": [],
+   "records": 7,
+   "replacement": "https://www.playnews.fr/guides/garages-gta-6-ou-les-trouver-sur-la-carte-de-leonida-et-a-quel-prix"
+  },
+  {
+   "url": "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "nbf2a07"
+   ],
+   "otherIds": [],
+   "records": 6,
+   "replacement": null
+  },
+  {
+   "url": "https://metaforge.app/gta-6/gta-6-best-settings-what-to-change-before-you-play",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "nc5668a"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6bugs.com/bugs/gta-6-steal-the-zorrusso-randy-key-cloner-mission-not-unlocking",
+   "status": "ok",
+   "previousHttp": "000",
+   "sourceIds": [],
+   "otherIds": [
+    "nc7a463"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "nd4cf23"
+   ],
+   "otherIds": [],
+   "records": 2,
+   "replacement": null
+  },
+  {
+   "url": "https://meowdb.com/gta6/glitches",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "nd64f5f"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6fg.com/dont-miss/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "ndcbc28"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://www.keengamer.com/articles/guides/gta-6-15-best-supercars-and-where-to-find-them/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "neab8cd"
+   ],
+   "otherIds": [],
+   "records": 7,
+   "replacement": null
+  },
+  {
+   "url": "https://insider-gaming.com/how-fitness-works-gta-6-strength-cardio-focus/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "nede3e7"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://metaforge.app/gta-6/gta-6-choices-and-consequences",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "nf2db2a"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://readdork.com/gaming/gta-6-walkthrough",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "nf5facd"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://outputlag.com/guides/gta-6-unique-weapons-locations/",
+   "status": "ok",
+   "previousHttp": "500",
+   "sourceIds": [
+    "ol",
+    "cfede0f"
+   ],
+   "otherIds": [],
+   "records": 10,
+   "replacement": null
+  },
+  {
+   "url": "https://alcasthq.com/gta-6-robberies/",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [],
+   "otherIds": [
+    "r919f209"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://xboxplay.games/gta-6/gta-6-all-garage-locations-prices-full-map-guide-77414",
+   "status": "ok",
+   "previousHttp": "403",
+   "sourceIds": [
+    "r924f5ae",
+    "n233fda"
+   ],
+   "otherIds": [],
+   "records": 8,
+   "replacement": null
+  },
+  {
+   "url": "https://thegameswiki.com/gta6/wiki/missable-content-and-points-of-no-return/history/fdb9bf6a-8d02-4c34-abe3-03fc56689663",
+   "status": "ok",
+   "previousHttp": "429",
+   "sourceIds": [],
+   "otherIds": [
+    "r9e8a658"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/race-002/",
+   "status": "error",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "race-002"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/race-006/",
+   "status": "gone",
+   "previousHttp": "503",
+   "sourceIds": [],
+   "otherIds": [
+    "race-006"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://www.sportskeeda.com/esports/all-safe-locker-codes-gta-6",
+   "status": "blocked",
+   "previousHttp": "405",
+   "sourceIds": [
+    "skc"
+   ],
+   "otherIds": [],
+   "records": 3,
+   "replacement": null
+  },
+  {
+   "url": "https://www.sportskeeda.com/esports/all-secret-locations-gta-6",
+   "status": "blocked",
+   "previousHttp": "405",
+   "sourceIds": [
+    "sks"
+   ],
+   "otherIds": [],
+   "records": 2,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-017/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-017"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-018/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-018"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-062/",
+   "status": "error",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-062"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-066/",
+   "status": "error",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-066"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-087/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-087"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-096/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-096"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-125/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-125"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-139/",
+   "status": "error",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-139"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-160/",
+   "status": "error",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-160"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-163/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-163"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-175/",
+   "status": "error",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-175"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-176/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-176"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-178/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-178"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-180/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-180"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-188/",
+   "status": "gone",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-188"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://gta6.fbritoferreira.com/l/under-the-bridge-194/",
+   "status": "error",
+   "previousHttp": "404",
+   "sourceIds": [],
+   "otherIds": [
+    "under-the-bridge-194"
+   ],
+   "records": 0,
+   "replacement": null
+  },
+  {
+   "url": "https://www.wikigtavi.com/guides/gta-6-easter-eggs-secrets",
+   "status": "ok",
+   "previousHttp": "429",
+   "sourceIds": [
+    "wg",
+    "ne45b0a"
+   ],
+   "otherIds": [],
+   "records": 7,
+   "replacement": null
+  }
+ ],
+ "recordsAllSourcesGone": [],
+ "recordsSomeSourcesGone": [],
+ "note": "Erreichbarkeit ist kein Wahrheitsbeleg; blocked/tool-refused/error sagen nichts über die Existenz der Seite."
+}

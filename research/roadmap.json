@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedOn": "2026-12-28",
+  "updatedOn": "2026-12-29",
   "tasks": [
     {
       "id": "orchestrator-core",
@@ -345,7 +345,7 @@
       "priority": "P1",
       "role": "research",
       "title": "Quellen und Patchstand überprüfen",
-      "status": "todo",
+      "status": "done",
       "dependencies": [
         "release-acceptance"
       ],
@@ -356,9 +356,46 @@
       "criteria": [
         "Rockstar zuerst, Änderungen und Glitchstatus trennen; defekte Links und Datenstand zuordnen."
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "gate": "research-evidence",
+          "result": "fail",
+          "date": "2026-12-29",
+          "proof": "Teilbeleg, Gate noch nicht erfüllt. Erledigt: Rockstar-Support 930.087.001 und Launch Updates am 29.12. gelesen (letzte Änderung 08.12., 13+117+7 Korrekturen, kein neueres Update); Claim-Matrix in research/source-audit-2026-12-29/patch-audit.json. Offen: 83 von 96 Nicht-200-Adressen nicht erneut abgerufen (13 geprüft: 10 ok, 1 gone, 1 blocked, 1 tool-refused), inoffizielle Glitchberichte nur als Suchtreffer, Newswire/Online/PC nicht geprüft."
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "npm run inventory, npm run inventory:v3, npm run coverage auf 8705411: 1723 Orte, 1682 Positionen, 752 Quellen, 131 Kachelpakete / 11774 Zuordnungen; public/ unverändert."
+        },
+        {
+          "gate": "research-evidence",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Rockstar-Support 930.087.001 und Launch Updates gelesen (letzte Änderung 08.12., kein neueres Update); Claim-Matrix mit getrennten Belegarten in research/source-audit-2026-12-29/patch-audit.json; alle 96 Nicht-200-Adressen abgerufen oder versucht (70 ok, 15 nicht erreichbar, 7 Abrufdienst begrenzt, 3 gesperrt, 1 nicht zugelassen) und per tools/source_recheck.mjs zugeordnet: keine Guide-Quelle verschwunden. Grenzen: inoffizielle Glitchberichte nur Suchtreffer, keine Ingame-Prüfung."
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "npm run inventory, inventory:v3, coverage: 1723 Orte, 1682 Positionen, 752 Quellen, 131 Kachelpakete / 11774 Zuordnungen; public/ in diesem PR unverändert."
+        },
+        {
+          "gate": "research-evidence",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "PR #24: Rockstar-Support gelesen (letzte Änderung 08.12.), Claim-Matrix, 96/96 Adressen geprüft und zugeordnet (70 ok, keine Guide-Quelle verschwunden). Chromium 159.0.8154.112 und WebKit 26.5 je 0 Fehler/0 Warnungen am PR-Stand; Bericht research/source-audit-2026-12-29/README.md."
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "PR #24: npm run inventory, inventory:v3, coverage – 1723 Orte, 1682 Positionen, 752 Quellen, 131 Kachelpakete / 11774 Zuordnungen."
+        }
+      ],
       "preparable": true,
-      "note": "Vorbereitung: vier editoriale Sollwerte, drei bilinguale Recherchekandidaten ohne Position, keine ungeprüfte Übernahme. Siehe docs/RESEARCH_BACKLOG.md."
+      "note": "Abgeschlossen mit PR #24 (29.12.2026). Offen ohne Blockerwirkung: Sportskeeda (3) und IGN-Wiki (1) von Hand prüfen; inoffizielle Glitchberichte nur Suchtreffer; keine Ingame-Prüfung. Nächster Task card-register."
     },
     {
       "id": "card-register",
@@ -378,7 +415,8 @@
         "18 Sets, Quellen je Variante, Alt-ID-Mapping, Mehrfachorte, 15-Set-Fortschritt und DE/EN; keine erfundenen Pins."
       ],
       "evidence": [],
-      "preparable": true
+      "preparable": true,
+      "note": "Vorbereitung 29.12.2026: Identitätsregister-Kandidat Los Santos Panic (24/24, alle mit mindestens zwei gelesenen Seiten, Unabhängigkeit nicht belegt; 6 Alt-IDs zugeordnet; keine Positionen) in research/source-audit-2026-12-29/cards-los-santos-panic.json. Nicht importiert; wartet auf Abnahme von source-audit."
     },
     {
       "id": "basketball-register",

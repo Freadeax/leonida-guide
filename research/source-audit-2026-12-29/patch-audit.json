@@ -1,0 +1,430 @@
+{
+ "task": "source-audit",
+ "part": "patch-monitor",
+ "date": "2026-12-29",
+ "latest_official": {
+  "version": "Title Update 930.087.001 – Abschnitt [December 8, 2026]",
+  "console_builds_unofficial": "PS5 01.003.001 / Xbox 1.0.3.1 (nur Redaktionen, nicht im Rockstar-Text)",
+  "published": "2026-12-08",
+  "modified": "2026-12-08",
+  "platforms": "PS5, Xbox Series X|S",
+  "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+  "read": "page",
+  "summary_de": "Rockstar führt beide Updates (30.11. und 08.12.) im selben Support-Artikel. Abschnitt 08.12.: 13 Korrekturen (Fully Catered, Power Play, The Cartel Heist; Autosave, Hitzeflimmern, verschmolzene/unsichtbare Figuren, Feststecken in Joey’s Mod Shop, Durchfallen durch die Karte beim Handy, Fahndungsstufen, Store-Kacheln, LOD, Texte). Abschnitt 30.11.: 117 Korrekturen. Kein neuerer Abschnitt.",
+  "summary_en": "Rockstar keeps both updates (Nov 30 and Dec 8) in one support article. Dec 8 section: 13 fixes (Fully Catered, Power Play, The Cartel Heist; autosave, heat haze, merged/invisible models, stuck in Joey’s Mod Shop, clipping through the map with the phone, Wanted levels, store tiles, LOD, text). Nov 30 section: 117 fixes. No newer section."
+ },
+ "versions": [
+  {
+   "version": "Launch Updates [November 23, 2026]",
+   "console_builds_unofficial": "PS5 01.002.002 / Xbox 1.0.2.2",
+   "published": "2026-11-23",
+   "modified": "2026-11-23",
+   "platforms": "PS5, Xbox Series X|S",
+   "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s",
+   "source_kind": "official",
+   "read": "page",
+   "fixes_de": [
+    "mehrere Abstürze",
+    "hängendes Wetter",
+    "Autosave",
+    "ausbleibende Anrufe (auch Story)",
+    "Fahndungsstufe nicht abschüttelbar",
+    "Langhantel im Gym unbenutzbar",
+    "Partner übergibt Taschen nicht zum Verkauf"
+   ],
+   "fixes_en": [
+    "several crashes",
+    "weather stuck",
+    "autosave",
+    "phone calls not triggering (incl. story)",
+    "Wanted level could not be lost",
+    "gym deadlift bar unusable",
+    "partners not handing over bags to sell"
+   ]
+  },
+  {
+   "version": "930.087.001 [November 30, 2026]",
+   "console_builds_unofficial": "PS5 01.003.000 / Xbox 1.0.3.0",
+   "published": "2026-11-30",
+   "modified": "2026-12-08",
+   "platforms": "PS5, Xbox Series X|S",
+   "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+   "source_kind": "official",
+   "read": "page",
+   "fixes_de": [
+    "117 Einträge in 11 Rubriken",
+    "Fortschrittsblocker in allen Kapiteln, u. a. Figurenwechsel nach Missing Tourists, It’s a Date, Tageszeit in Kapitel 2",
+    "falsche Bildrate auf Xbox nach dem Fortsetzen",
+    "Festhängen in der Ego-Ansicht nach Handynutzung",
+    "BuckMe-Zinsen",
+    "Stash Bags nach explodiertem Farbpaket nicht aufnehmbar",
+    "Stuntsprünge wurden nicht gewertet",
+    "unbegrenztes Zombix in einer Mission"
+   ],
+   "fixes_en": [
+    "117 entries in 11 sections",
+    "progress blockers in all chapters incl. character switch after Missing Tourists, It’s a Date, time of day in Chapter 2",
+    "wrong frame rate on Xbox after resuming",
+    "stuck in first-person view after using the phone",
+    "BuckMe interest",
+    "Stash Bags not collectable after exploded dye pack",
+    "stunt jumps not registering",
+    "unlimited Zombix during a mission"
+   ]
+  },
+  {
+   "version": "930.087.001 [December 8, 2026]",
+   "console_builds_unofficial": "PS5 01.003.001 / Xbox 1.0.3.1",
+   "published": "2026-12-08",
+   "modified": "2026-12-08",
+   "platforms": "PS5, Xbox Series X|S",
+   "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+   "source_kind": "official",
+   "read": "page",
+   "fixes_de": [
+    "Fully Catered doppelt gelistet / Absturz beim Abschluss",
+    "Power Play: Fotos und Whiteboard",
+    "The Cartel Heist: Sprengstofftaschen fehlten nach Tod",
+    "Autosave",
+    "Hitzeflimmern",
+    "Figuren verschmolzen oder unsichtbar",
+    "Feststecken in Joey’s Mod Shop",
+    "Durchfallen durch die Karte beim Handy",
+    "Fahndungsstufen falsch angewendet",
+    "Store-Kacheln, LOD, Texte"
+   ],
+   "fixes_en": [
+    "Fully Catered listed twice / crash on completion",
+    "Power Play: photos and whiteboard",
+    "The Cartel Heist: explosive bags missing after death",
+    "autosave",
+    "heat haze",
+    "merged or invisible models",
+    "stuck in Joey’s Mod Shop",
+    "clipping through the map with the phone",
+    "Wanted levels applied incorrectly",
+    "store tiles, LOD, text"
+   ]
+  }
+ ],
+ "no_newer_update": {
+  "status": "confirmed-by-official-page-and-trackers",
+  "basis_de": "Rockstar-Artikel am 29.12. gelesen: „Last Updated: December 8, 2026“, kein neuerer Abschnitt. Mehrere Tracker (Suchtreffer, geprüft 23.–27.12.) nennen 01.003.001 als neuesten Build und bezeichnen kursierende „1.004“-Notizen als unecht.",
+  "sources": [
+   {
+    "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+    "accessed": "2026-12-29",
+    "read": "page"
+   },
+   {
+    "url": "https://gtaviinfo.com/gta-6-patch-notes/",
+    "accessed": "2026-12-29",
+    "read": "snippet"
+   },
+   {
+    "url": "https://www.theclick.gg/gta-6-update-1-004/",
+    "accessed": "2026-12-29",
+    "read": "snippet"
+   },
+   {
+    "url": "https://spawnflux.games/gta-6-update-1-004-fake-patch-notes/",
+    "accessed": "2026-12-29",
+    "read": "snippet"
+   },
+   {
+    "url": "https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html",
+    "accessed": "2026-12-29",
+    "read": "snippet"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "bestand": "glitch",
+   "name": "Ego-Perspektive (inoffiziell)",
+   "status": "fixed-official",
+   "basis_de": "Rockstar 30.11.: Festhängen in der Ego-Ansicht nach Handynutzung behoben. App führt den Eintrag über dezember.js bereits als behoben.",
+   "basis_en": "Rockstar Nov 30: being stuck in first-person view after using the phone was fixed.",
+   "sources": [
+    {
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+     "accessed": "2026-12-29",
+     "read": "page"
+    }
+   ]
+  },
+  {
+   "bestand": "glitch",
+   "name": "Xbox Series X: 30-fps-Grenze per Quick Resume aushebeln (Spiel läuft schneller)",
+   "status": "fixed-official",
+   "basis_de": "Rockstar 30.11.: falsche Bildrate auf Xbox Series X|S nach dem Fortsetzen behoben. Der Text nennt „Quick Resume“ nicht wörtlich. In der App stand der Eintrag noch auf „unklar“; In diesem PR in public/dezember.js korrigiert.",
+   "basis_en": "Rockstar Nov 30: wrong frame rate on Xbox Series X|S after resuming fixed; the text does not say “Quick Resume”.",
+   "sources": [
+    {
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+     "accessed": "2026-12-29",
+     "read": "page"
+    }
+   ]
+  },
+  {
+   "bestand": "glitch",
+   "name": "Xbox: Bildrate mit VRR nicht begrenzt",
+   "status": "unknown",
+   "basis_de": "Kein VRR-Bezug im Rockstar-Text; möglicherweise derselbe Fehler wie oben, nicht belegt.",
+   "basis_en": "No VRR wording in Rockstar’s notes; possibly the same bug, not evidenced.",
+   "sources": [
+    {
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+     "accessed": "2026-12-29",
+     "read": "page"
+    }
+   ]
+  },
+  {
+   "bestand": "glitch",
+   "name": "Rote Scheune: Speichern-und-Laden-Schleife",
+   "status": "reported-fixed-unofficial",
+   "basis_de": "Nicht in Rockstars Text. Ein Suchtreffer (Stack Archive, beruft sich auf GTA BOOM) meldet die Lagerhaus-Schleife bei Apollo Aggregates nach 01.003.000 als beendet. Nur Snippet, eine Quellenkette.",
+   "basis_en": "Not in Rockstar’s notes. One search hit (Stack Archive citing GTA BOOM) reports the Apollo Aggregates warehouse loop dead after 01.003.000. Snippet only, single chain.",
+   "sources": [
+    {
+     "url": "https://stack-archive.com/blog/gta-6-stash-money-glitch-update-1-003-000-what-was-patched-2026/",
+     "accessed": "2026-12-29",
+     "read": "snippet"
+    }
+   ]
+  },
+  {
+   "bestand": "glitch",
+   "name": "Stash-Bag-Duplizierung (fallen lassen/aufheben; in dezember.js geführt)",
+   "status": "reported-fixed-unofficial",
+   "basis_de": "Nicht in Rockstars Text. Sirus Gaming (eigener Test), The Loadout, Playday, VHPG (nennt GamesRadar+-Test) melden: seit 08.12. wirkungslos. Alles Suchtreffer. Player.One nennt den Status „umstritten“.",
+   "basis_en": "Not in Rockstar’s notes. Sirus Gaming (own test), The Loadout, Playday, VHPG (citing GamesRadar+ testing) report it stopped working on Dec 8. Snippets only. Player.One calls the status disputed.",
+   "sources": [
+    {
+     "url": "https://sirusgaming.com/gta-6-update-1-0-3-1-patch-notes/",
+     "accessed": "2026-12-29",
+     "read": "snippet"
+    },
+    {
+     "url": "https://theloadout.com/gta-6-stash-bag-money-exploit-patched",
+     "accessed": "2026-12-29",
+     "read": "snippet"
+    },
+    {
+     "url": "https://www.vhpg.com/gta-6-money-glitches/",
+     "accessed": "2026-12-29",
+     "read": "snippet"
+    },
+    {
+     "url": "https://www.player.one/gta-6-money-glitch-patched-december-update-players-search-new-ways-earn-cash-164777",
+     "accessed": "2026-12-29",
+     "read": "snippet"
+    }
+   ]
+  },
+  {
+   "bestand": "glitch",
+   "name": "Neue Stash-Bag-Methoden nach dem 08.12. (Übergabe/Hocken an der Wand, Leiter)",
+   "status": "reported-still-working",
+   "basis_de": "KeenGamer (Hock-/Übergabe-Methode) und Playday (Leiter-Methode, Test vom 18.12. auf 1.003.001) als Suchtreffer. Prüfen, ob die drei Spielerberichte in dezember.js dieselben Methoden meinen.",
+   "basis_en": "KeenGamer (crouch/handoff method) and Playday (ladder method, tested Dec 18 on 1.003.001), snippets only.",
+   "sources": [
+    {
+     "url": "https://www.keengamer.com/articles/guides/how-to-do-the-new-gta-6-money-duplication-glitch-after-patch-crouch-method/",
+     "accessed": "2026-12-29",
+     "read": "snippet"
+    },
+    {
+     "url": "https://playday.one/2026/12/19/gta-6-new-unlimited-money-glitch-ladder/",
+     "accessed": "2026-12-29",
+     "read": "snippet"
+    }
+   ]
+  },
+  {
+   "bestand": "glitch",
+   "name": "Ladenüberfälle zurücksetzen (ab Marbles)",
+   "status": "unknown",
+   "basis_de": "Kein Beleg in diesem Lauf.",
+   "basis_en": "No evidence in this run.",
+   "sources": []
+  },
+  {
+   "bestand": "glitch",
+   "name": "Pillen-Duplizierung bei Hamlet (ohne Laden)",
+   "status": "unknown",
+   "basis_de": "Kein Beleg in diesem Lauf.",
+   "basis_en": "No evidence in this run.",
+   "sources": []
+  },
+  {
+   "bestand": "glitch",
+   "name": "Advanced Tracker umgehen: Partner fährt das Auto zu Randy",
+   "status": "unknown",
+   "basis_de": "Kein Beleg in diesem Lauf.",
+   "basis_en": "No evidence in this run.",
+   "sources": []
+  },
+  {
+   "bestand": "glitch",
+   "name": "Beutetaschen im Van vervielfachen (Registrierung beim Pay 'n' Spray)",
+   "status": "unknown",
+   "basis_de": "Kein Beleg in diesem Lauf.",
+   "basis_en": "No evidence in this run.",
+   "sources": []
+  },
+  {
+   "bestand": "bug",
+   "name": "„Fully Catered“: Absturz in der Liefer-Zwischensequenz",
+   "status": "unknown",
+   "basis_de": "Rockstar 08.12. behebt Doppeleintrag und Absturz beim ABSCHLUSS von Fully Catered. Ob der Absturz in der Liefer-Zwischensequenz derselbe Fehler ist, sagt der Text nicht.",
+   "basis_en": "Rockstar Dec 8 fixes the duplicate listing and the crash on COMPLETION; the delivery-cutscene crash is not named.",
+   "sources": [
+    {
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+     "accessed": "2026-12-29",
+     "read": "page"
+    }
+   ]
+  },
+  {
+   "bestand": "bug",
+   "name": "Kap. 3: Jason ausgegraut nach „Missing Persons“ (Softlock)",
+   "status": "unknown",
+   "basis_de": "Rockstar 30.11. nennt den Figurenwechsel nach „Missing Tourists“. Der Bestand schreibt „Missing Persons“ – Missionsname prüfen; bei gleichem Fehler wäre der Status fixed-official.",
+   "basis_en": "Rockstar Nov 30 names character switching after “Missing Tourists”; the guide says “Missing Persons” – check the mission name.",
+   "sources": [
+    {
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+     "accessed": "2026-12-29",
+     "read": "page"
+    }
+   ]
+  },
+  {
+   "bestand": "bug",
+   "name": "Kap. 4: Raul ruft nicht an / Kap. 4: Valentina ruft nicht an / Kap. 2: „Afternoon Delight“ – Vicki ruft nicht an",
+   "status": "unknown",
+   "basis_de": "Rockstar 23.11.: ausbleibende Anrufe (auch Story) allgemein behoben; 30.11.: „Story-Missionen wurden nicht verfügbar“ allgemein. Keine der Missionen ist namentlich genannt.",
+   "basis_en": "Rockstar Nov 23 fixed phone calls not triggering in general; none of these missions is named.",
+   "sources": [
+    {
+     "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s",
+     "accessed": "2026-12-29",
+     "read": "page"
+    },
+    {
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+     "accessed": "2026-12-29",
+     "read": "page"
+    }
+   ]
+  },
+  {
+   "bestand": "bug",
+   "name": "Fehler CE-108255-1 / Freeze und Rückfall aufs Dashboard / Absturz in „Pipework“ / „Airport Turbulence“",
+   "status": "unknown",
+   "basis_de": "Rockstar nennt „viele Abstürze“ (23.11., 30.11.) ohne Fehlercode oder Missionsnamen.",
+   "basis_en": "Rockstar lists “many crashes” without error codes or mission names.",
+   "sources": [
+    {
+     "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s",
+     "accessed": "2026-12-29",
+     "read": "page"
+    },
+    {
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+     "accessed": "2026-12-29",
+     "read": "page"
+    }
+   ]
+  },
+  {
+   "bestand": "bug",
+   "name": "übrige als kritisch geführte Missionsfehler (Checking Out, Recalibration, The Final Flush, Impounded Vehicle, Meet the Heders, Car Service, Company Cars, Prolog-Zelle)",
+   "status": "unknown",
+   "basis_de": "Im Rockstar-Text nicht namentlich genannt; der allgemeine Satz zu Fortschrittsblockern reicht nicht für „behoben“.",
+   "basis_en": "Not named in Rockstar’s notes; the generic progress-blocker line is not enough for “fixed”.",
+   "sources": [
+    {
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+     "accessed": "2026-12-29",
+     "read": "page"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Versionsbezeichnung",
+   "repo_says": "Patchliste führt „930.087.001“ mit Datum 30.11.; das Update vom 08.12. steht separat in public/dezember.js.",
+   "found": "Rockstar nutzt EINE Title-Update-Nummer für zwei Auslieferungen; die Konsolen-Builds 01.003.000/1.0.3.0 (30.11.) und 01.003.001/1.0.3.1 (08.12.) stehen nur in Redaktionsberichten. Kein Fehler im Bestand, aber die Build-Nummern fehlen als Filtermerkmal.",
+   "sources": [
+    {
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+     "accessed": "2026-12-29",
+     "read": "page"
+    },
+    {
+     "url": "https://overhypedgamer.com/gta-vi-patch-notes-update-history/",
+     "accessed": "2026-12-29",
+     "read": "snippet"
+    },
+    {
+     "url": "https://playday.one/2026/11/30/gta-6-november-30-update-patch-notes/",
+     "accessed": "2026-12-29",
+     "read": "snippet"
+    }
+   ]
+  },
+  {
+   "topic": "Doppelte Glitch-Einträge",
+   "repo_says": "„Rote Scheune“ steht viermal, „Pillen-Duplizierung“ dreimal, „Ego-Perspektive“ zweimal im generierten Nachtrag mit teils unterschiedlichem Status (aktiv/unklar).",
+   "found": "Korrektur nach Prüfung: Die Rohdaten des generierten Nachtrags enthalten Tagesstände als mehrere Zeilen, die App führt sie beim Laden aber nach Namen zusammen (nachtrag.js) und dezember.js setzt den Status. Angezeigt werden 23 Glitches ohne Dubletten. Kein Handlungsbedarf.",
+   "sources": []
+  },
+  {
+   "topic": "Suchindex-Stand der Rockstar-Seite",
+   "repo_says": "Änderungsdatum 08.12.",
+   "found": "Ein Suchtreffer zeigte noch „Last Updated: November 30“; der direkte Abruf am 29.12. zeigt 08.12. Maßgeblich ist der Abruf.",
+   "sources": [
+    {
+     "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+     "accessed": "2026-12-29",
+     "read": "page"
+    }
+   ]
+  }
+ ],
+ "online_pc": {
+  "online_announced": false,
+  "pc_announced": "not-checked",
+  "basis_de": "Keine offizielle Ankündigung eines Online-Modus gefunden. Mehrere Redaktionen (Suchtreffer, Stand 14.–20.12.) halten fest, dass Rockstar nichts angekündigt hat; ein Kotaku-Bericht vom 09.12. nennt frühestens Sommer 2027 (unbestätigt). Primärquelle dafür ist das Fehlen eines Newswire-Eintrags, das hier nicht direkt geprüft wurde. Roadmap-Blocker bleiben bestehen.",
+  "sources": [
+   {
+    "url": "https://easternherald.com/2026/12/20/gta-vi-online-is-still-unannounced-and-the-loudest-rumors-are-the-weakest/",
+    "accessed": "2026-12-29",
+    "read": "snippet"
+   },
+   {
+    "url": "https://www.dlcompare.com/gaming-news/gta-6-online-report-says-multiplayer-won-t-arrive-before-summer-2027",
+    "accessed": "2026-12-29",
+    "read": "snippet"
+   },
+   {
+    "url": "https://allthings.how/?p=362262",
+    "accessed": "2026-12-29",
+    "read": "snippet"
+   }
+  ]
+ },
+ "not_run": [
+  "Rockstar Newswire nicht direkt geöffnet.",
+  "PC-Ankündigung nicht geprüft.",
+  "Inoffizielle Glitch-Berichte nur als Suchtreffer.",
+  "Basiseinträge LH.BUGS nicht einzeln abgeglichen.",
+  "Keine Ingame-Reproduktion."
+ ]
+}
