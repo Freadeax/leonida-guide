@@ -53,14 +53,16 @@ async function netzZuerst(anfrage, schluessel) {
   } catch { return alt; }
 }
 
-async function kartenpaket(anfrage) {
+async function kartenpaket(anfrage, ereignis) {
   const c = await caches.open(KARTE);
   const da = await c.match(anfrage.url);
   if (da) return da;
   const antwort = await fetch(anfrage);
   if (antwort.ok && antwort.status === 200) {
     const kopie = antwort.clone();
-    c.put(anfrage.url, kopie).catch(() => {}); // voller Speicher darf die Karte nicht stören
+    // an das Ereignis binden, damit der Browser den Service Worker nicht vor dem Schreiben beendet;
+    // voller Speicher darf die Karte nicht stören
+    ereignis.waitUntil(c.put(anfrage.url, kopie).catch(() => {}));
   }
   return antwort;
 }
@@ -75,7 +77,7 @@ self.addEventListener("fetch", (e) => {
     if (pfad === "" || pfad === "index.html") e.respondWith(netzZuerst(anfrage, ORT));
     return;
   }
-  if (pfad.startsWith("tiles/") && pfad !== "tiles/index.json") return e.respondWith(kartenpaket(anfrage));
+  if (pfad.startsWith("tiles/") && pfad !== "tiles/index.json") return e.respondWith(kartenpaket(anfrage, e));
   e.respondWith((async () => {
     if (url.search.startsWith("?v=")) {
       const genau = await (await caches.open(PROGRAMM)).match(anfrage.url);
