@@ -415,9 +415,12 @@ def prepare(original, locations, snap, batch, sitehash):
         new_en={**exp["en"],**c["en"]}
         require(new_de!=exp["de"] or new_en!=exp["en"] or bool(set(c["src"])-set(exp["src"])),
                 f"{section}: keine tatsächliche Korrektur")
-        if section in FIELDS:
-            key=listkey(section,new_de)
-            require(all(listkey(section,other)!=key for i,other in enumerate(n[section]) if i!=hits[0]),
+        # A renamed row must not collide with any runtime row, base files included.
+        keyof=(lambda r: listkey(section,r)) if section in FIELDS else (lambda r: normalized(r.get(allowed[0]) or ""))
+        key=keyof(new_de)
+        if key!=keyof(exp["de"]):
+            others=[other for i,other in enumerate(n[section]) if i!=hits[0]]
+            require(all(keyof(other)!=key for other in [*others,*snap["de"]["lists"].get(section,[])]),
                     f"{section}: Korrektur erzeugt eine Listendublette")
         row.update(c["fields"])
         row["en"]={**row["en"],**c["en"]}
@@ -501,8 +504,15 @@ def verify_changes(before, after, plan, *, derived=False):
                 hits=[i for i,row in enumerate(remaining) if same(row,fix["old"])]
                 require(len(hits)==1, f"{lang}/{section}: zu korrigierender Eintrag fehlt in den Laufzeitdaten oder ist mehrdeutig")
                 del remaining[hits[0]]
-                require(sum(same(row,fix["new"]) for row in actual)==1 and not any(same(row,fix["old"]) for row in actual),
-                        f"{lang}/{section}: Listenkorrektur nicht in finalen Daten")
+                # A correction may leave one language (or, without sources, both observable
+                # texts of it) untouched; the old state can only vanish where it changed.
+                changed=(any(fix["old"][lang][k]!=fix["new"][lang][k] for k in fix["fields"]) or
+                         (with_src and fix["old"]["src"]!=fix["new"]["src"]))
+                if changed:
+                    ok=sum(same(row,fix["new"]) for row in actual)==1 and not any(same(row,fix["old"]) for row in actual)
+                else:
+                    ok=sum(same(row,fix["new"]) for row in actual)==sum(same(row,fix["old"]) for row in old)
+                require(ok, f"{lang}/{section}: Listenkorrektur nicht in finalen Daten")
             require(len(actual)==len(old)+len(plan["lists"].get(section,[])), f"{lang}/{section}: unerwartete Listenlänge")
             pool=list(actual)
             for row in remaining:

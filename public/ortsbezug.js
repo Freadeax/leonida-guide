@@ -72,7 +72,8 @@
     "c-pilot-pete-1-the-last-mile-passing-the-t":{wege:[w("start",null,"Hangar am Sundown Private Airfield (dieser Punkt)","Hangar at Sundown Private Airfield (this point)"),w("ziel",null,"Landebahn südlich von Port Gellhorn","Airstrip south of Port Gellhorn")]},
     "c-st-lucia-lighthouse":{wege:[w("zugang",null,"Nur per Boot","By boat only")]},
   };
-  // Grundwaffen (Batch grundwaffen-2026-12-29): Listeneinträge ohne Karte.
+  // Grundwaffen (Batch grundwaffen-2026-12-29): Listeneinträge ohne Karte. Kein Versprechen für jede Filiale:
+  // die gelesene Quelle nennt Ammu-Nation allgemein und die größte Auswahl bei erweitertem Sortiment.
   for(const id of [
     "waffe-grund-scorpio-nipper-38","waffe-grund-klose-k17","waffe-grund-duke-1922","waffe-grund-girardi-es18",
     "waffe-grund-klose-k17-mcd","waffe-grund-schlamm-drx","waffe-grund-fairview-kalinga-50","waffe-grund-hawk-and-little-38",
@@ -87,17 +88,10 @@
     "waffe-grund-fortune-and-son-laird-350","waffe-grund-fairview-ff-50","waffe-grund-goodwin-lmg-6","waffe-grund-adb-m350",
     "waffe-grund-hillinger-boomer","waffe-grund-h-at","waffe-grund-brass-knuckles","waffe-grund-knife",
     "waffe-grund-switchblade","waffe-grund-flash-grenade","waffe-grund-frag-grenade","waffe-grund-molotov",
-    "waffe-grund-sticky-bomb","waffe-grund-hillinger-m306-tmr","waffe-grund-shrewsbury-sms-01","waffe-grund-girardi-es9"
-  ])L.ORTSBEZUG[id]=e("mehrere",null,...AMMU);
-  for(const id of [
-    "waffe-grund-baseball-bat","waffe-grund-hammer","waffe-grund-golf-club","waffe-grund-wrench"
-  ])L.ORTSBEZUG[id]=e("offen",null,"Liegt in der Spielwelt; die Quellen nennen keine genaue Stelle.","Found in the game world; the sources give no exact spot.");
-  for(const id of [
-    "waffe-grund-wortham-w-22"
-  ])L.ORTSBEZUG[id]=e("verweis","killtelligence","Über Bret Vogels Jagdaufträge, Abgabe bei Bret.","Through Bret Vogel's hunting jobs, handed in at Bret's.");
-  for(const id of [
-    "waffe-grund-heavy-duty-blade","waffe-grund-pool-cue"
-  ])L.ORTSBEZUG[id]=e("offen",null,"Keine gelesene Quelle beschreibt, wie man die Waffe bekommt.","No source read describes how to get this weapon.");
+    "waffe-grund-sticky-bomb","waffe-grund-hillinger-m306-tmr","waffe-grund-shrewsbury-sms-01","waffe-grund-girardi-es9",
+    "waffe-grund-baseball-bat","waffe-grund-hammer","waffe-grund-golf-club","waffe-grund-wrench",
+    "waffe-grund-wortham-w-22","waffe-grund-heavy-duty-blade","waffe-grund-pool-cue"
+  ])L.ORTSBEZUG[id]=e("mehrere",null,"Bei Ammu-Nation; die größte Auswahl haben Läden mit erweitertem Sortiment. Nicht jede Filiale führt jede Waffe.","At Ammu-Nation; stores with expanded inventory have the biggest selection. Not every store carries every weapon.");
   for(const o of L.ORTE){
     const b=L.ORTSBEZUG[o.id];
     if(!b)continue;

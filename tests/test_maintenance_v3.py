@@ -176,6 +176,21 @@ class PlanTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"Listenlänge|Altbestand"):
             m.verify_changes(snap("alt","old",["a"],other),snap("neu","new",["a","b"]),plan)
 
+    def test_verify_accepts_correction_of_one_language(self):
+        # verpassbar keeps no sources at runtime: an unchanged EN text equals old and new state.
+        fix={"section":"verpassbar","fields":("n","t"),
+             "old":{"de":{"n":"Frist","t":"alt"},"en":{"n":"Deadline","t":"same"},"src":["a"]},
+             "new":{"de":{"n":"Frist","t":"neu"},"en":{"n":"Deadline","t":"same"},"src":["a","b"]}}
+        def snap(t_de,t_en="same"):
+            mk=lambda n,t:{"places":[],"refGroups":{},"lists":{"verpassbar":[{"n":n,"t":t}]}}
+            return {"de":mk("Frist",t_de),"en":mk("Deadline",t_en)}
+        plan={"new":{},"corrected":{},"moved":{},"lists":{},"listfixed":[fix]}
+        self.assertTrue(m.verify_changes(snap("alt"),snap("neu"),plan))
+        with self.assertRaisesRegex(ValueError,"Listenkorrektur nicht in finalen Daten"):
+            m.verify_changes(snap("alt"),snap("alt"),plan)
+        with self.assertRaisesRegex(ValueError,"Listenkorrektur nicht in finalen Daten|Altbestand"):
+            m.verify_changes(snap("alt"),snap("neu","changed"),plan)
+
     def test_source_has_no_unverified_extra_keys(self):
         self.b["sources"]["test-v3-source"]["evil"]=True
         with self.assertRaisesRegex(ValueError,"unbekannt/fehlend"):self.prep()
@@ -229,6 +244,18 @@ class RealCheckoutTests(unittest.TestCase):
         self.assertEqual(result["after"]["listen"],result["before"]["listen"])
         self.assertEqual(list(result["files"]),["public/nachtrag.js","research/batches-v3/test-v3-fixture.json"])
         self.assertEqual(m.base_hash(self.site),self.digest)
+
+    def test_list_correction_rename_checks_base_rows(self):
+        old,_,_=m.decode((self.site/"nachtrag.js").read_text(encoding="utf-8"))
+        own={m.listkey("autos",r) for r in old["autos"]}
+        base=next(r for r in self.snapshot["de"]["lists"]["autos"] if m.listkey("autos",r) not in own)
+        row=next(r for r in old["autos"] if r.get("en") and r.get("src"))
+        batch=synthetic_batch(self.digest)
+        batch["entries"]={}
+        batch["list_corrections"]=[{"section":"autos","fields":{"titel":base["titel"]},
+            "en":{"titel":"SYNTHETIC – never publish"},"src":["test-v3-source"],"reason":"Synthetischer Regressionstest",
+            "expected":{"de":{k:row[k] for k in ("titel","text")},"en":{k:row["en"][k] for k in ("titel","text")},"src":row["src"]}}]
+        with self.assertRaisesRegex(ValueError,"Listendublette"):m.process(self.site,batch)
 
     def test_checkout_output_rejected(self):
         with self.assertRaisesRegex(ValueError,"außerhalb"):
