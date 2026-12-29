@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-29
+- Oberfläche v14 „Vice“ (Leonida 14.0.0): neues Erscheinungsbild im GTA-VI-Stil (`public/vice.css`: Nachtviolett, Pink-Orange-Verlauf, schmale kursive Versalschrift ohne externe Schriften), Navigation von 18 Einträgen auf vier feste Ziele (Start, Karte, Suche, Meine Tour) plus drei Sammelbereiche Story, Welt, Wissen mit Reitern in der Kopfleiste; gleiche Leiste auf PC, iPad und Handy (iPad hochkant zeigt die Sammelbereiche unten). Startseite aufgeräumt (Mission, Suche, Spielstand, nächste Runde, Bereiche), Listen als Karten, Filter als einzeilige Wischleiste, Karte und Legende im neuen Stil. Keine Datenänderung, alle Direktlinks bleiben.
 - P1-Register als Recherche-Kandidaten (nichts importiert, keine Positionen, keine Änderung an der App): Sammelkarten 480/480 in 18 Sets mit 105 zugeordneten Alt-IDs, Basketballkörbe 100/100, Stuntsprünge 130/130, Grundwaffen 66/66 mit 130 Varianten, Gegenprüfung der Sammlungen. Vier Aufgaben stehen auf `review`; die unabhängige Abnahme der Belege fehlt noch. Ordner `research/*-register-2026-12-29/`.
 - Vorbereitungen: Positions-Audit (`npm run audit:positions`, 41 ohne Position bestätigt), Wirtschaft (31 Einzelclaims, 9 Widersprüche zum Bestand), Routing-Kandidat erneut geprüft mit Integrationsplan, Überführungsplan für den Developer Catalog, Register-Übersicht (`npm run registers`).
 - Ingame-Prüfprotokoll: Schema, Prüfwerkzeug (`npm run ingame`) und Anleitung `docs/INGAME_PROTOKOLL.md`. Es liegt noch keine echte Spielprüfung vor.

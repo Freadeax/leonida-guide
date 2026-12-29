@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#14161c">
+<meta name="theme-color" content="#0b0716">
 <title>Leonida Helper – GTA VI Karte</title>
 <link rel="stylesheet" href="leaflet.css">
 <link rel="stylesheet" href="MarkerCluster.css">
@@ -259,6 +259,7 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
 <div class="toast" id="toast"></div>
 
 <link rel="stylesheet" href="karte.css">
+<link rel="stylesheet" href="vice.css">
 <script src="domain-core.js"></script>
 <script src="koordinaten.js"></script>
 <script src="leaflet.js"></script>
@@ -422,7 +423,7 @@ function zeige(v) {
   guideBar(v);
   $$(".view").forEach(el => el.classList.toggle("on", el.id === "v-" + v));
   $$("#nav [data-v]").forEach(b => {
-    const active=b.dataset.v===v || (b.dataset.v==="mehr" && MEHR_SEITEN.includes(v));
+    const active=b.dataset.hub ? b.dataset.hub.split(",").includes(v) : b.dataset.v===v || (b.dataset.v==="mehr" && MEHR_SEITEN.includes(v));
     b.classList.toggle("on",active);
     if(active) b.setAttribute("aria-current","page"); else b.removeAttribute("aria-current");
   });
