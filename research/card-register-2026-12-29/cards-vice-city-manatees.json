@@ -60,6 +60,33 @@
    "read": "page",
    "independent_of": [],
    "evidence": "Vice City Manatees Card Locations – 24-Card Checklist; 24 rows with player, colour and area; states slot ranges 7–9 Taufua, 10–12 Morgan, 13–15 Ross, 16–18 Macklerath, 19–21 Brizzolato, 22–24 Rivers and slot 6 Alford; lists Tusi Taufua (Dusty Pink) at the Tequesta gym; method not stated."
+  },
+  "moba-vcm": {
+   "name": "Mobalytics: Collectible Cards Map",
+   "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-collectible-cards-map",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "read_by": "zweitpruefung-2026-12-29",
+   "independent_of": [],
+   "evidence": "Read in the second review (stored copy): 24 of 24; Tusi Taufua as Pink, Green, Silver; writes „Georgie Macklerath“."
+  },
+  "mgw-vcm": {
+   "name": "Magic Game World: Vice City Manatees",
+   "url": "https://www.magicgameworld.com/gta-6-vice-city-manatees-card-locations-ocean-beach-safes/",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "read_by": "zweitpruefung-2026-12-29",
+   "independent_of": [],
+   "evidence": "Read in the second review: album numbers 1–24, slots 1–9 without colour, from 10 with colour; writes „Georgie Macklerath“.",
+   "fetch_copy_retrieved": "2026-12-28"
   }
  },
  "items": [
@@ -339,9 +366,11 @@
    "variant_as_named": {
     "pp-vcm": "none stated",
     "noob-vcm": "Standard",
-    "click-vcm": "Dusty Pink"
+    "click-vcm": "Dusty Pink",
+    "moba-vcm": "Pink",
+    "mgw-vcm": "none stated"
    },
-   "read_pages_naming_identity": 3,
+   "read_pages_naming_identity": 5,
    "read_pages_not_evidently_dependent": 2,
    "grade": "C",
    "legacy_ids": [
@@ -881,11 +910,13 @@
  "conflicts": [
   {
    "topic": "Variante Albumkarte 9 (Tusi Taufua, Tequesta)",
-   "details": "PowerPyx nennt keine Farbe, NoobFeed „Standard“, The Click „Dusty Pink“. Das Muster der übrigen Dreiergruppen (Morgan, Ross: Silber/Grün/Pink) spricht für Pink, belegt ist es nur durch eine gelesene Seite. Register: Variante „unresolved“, Grad B nur für die Identität Platz 9/Spieler/Ort. Der Altbestand (c-karte-9-…) nennt ebenfalls keine Farbe.",
+   "details": "PowerPyx und Magic Game World nennen keine Farbe, NoobFeed „Standard“, The Click „Dusty Pink“, Mobalytics „Pink“. Pink ist damit von zwei gelesenen Seiten genannt, aber keine nennt Platz 9 und Pink zusammen; die Verbindung läuft über den Ort (Tequesta, Grand Majestic Gym) und das Muster der übrigen Dreiergruppen. Register: Variante bleibt „unresolved“, Grad C, bis das Album im Spiel geprüft ist. Der Altbestand (c-karte-9-…) nennt ebenfalls keine Farbe.",
    "sources": [
     "pp-vcm",
     "noob-vcm",
-    "click-vcm"
+    "click-vcm",
+    "moba-vcm",
+    "mgw-vcm"
    ]
   },
   {
@@ -923,6 +954,17 @@
     "noob-vcm",
     "click-vcm"
    ]
+  },
+  {
+   "topic": "Namensvarianten",
+   "details": "Plätze 16–18: „George Macklerath“ (PowerPyx, NoobFeed, The Click) gegen „Georgie Macklerath“ (Mobalytics, Magic Game World). Plätze 7–9: „Tusi Taufua“ auf den gelesenen Seiten; zwei nicht gelesene Suchtreffer (The Click ?p=134538, lorenzone.fr) nennen „Junior Taufua“. Welche Form das Spiel zeigt, ist offen.",
+   "sources": [
+    "pp-vcm",
+    "noob-vcm",
+    "click-vcm",
+    "moba-vcm",
+    "mgw-vcm"
+   ]
   }
  ],
  "metrics": {
@@ -945,5 +987,10 @@
   "Keine weitere Redaktionsseite gesucht (Push Square, Vandal, GIGA, Dexerto für dieses Set nicht geprüft).",
   "NoobFeed: Eintrag 21 (Brizzolato Gold) ohne Beschreibungstext, nur Überschrift und Gebiet.",
   "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
- ]
+ ],
+ "second_review": {
+  "date": "2026-12-29",
+  "report": "research/zweitpruefung-2026-12-29/karten/",
+  "applied": "Mobalytics und Magic Game World ergänzt, Namensvarianten vermerkt, Platz 9 bleibt offen. Mitgezählt sind die beiden neuen Seiten nur bei Platz 9, nicht bei den übrigen Karten."
+ }
 }

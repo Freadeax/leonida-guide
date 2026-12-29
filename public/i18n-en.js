@@ -207,6 +207,77 @@ R(/^([·–] )(.+)$/, (m, a, b) => I18N_DICT[b] ? a + I18N_DICT[b] : m);
 A({ "Unter-Brücke": "Under the bridge", "Messerflug": "Knife flight", "BASE-Sprung": "BASE jump", "Brets Deck": "Bret's deck", "Unterschlupf": "Safehouse", "Nichts gefunden": "Nothing found" }); /* v9 */
 window.I18N_NACHTRAG && window.I18N_NACHTRAG(A, R, { nr, tsd, ca });
 
+/* ------------------------------------------------ Reste (14.3) */
+window.I18N_QUELLEN = {
+"n972008": "Nerdism – GTA 6 Bugs, Errors and Fixes (live, as of 22.11.)",
+"ppst": "PowerPyx (values)",
+"n5f7328": "Nacionale – GTA 6 on Xbox Series S (Digital Foundry figures)",
+"n9c014a": "Vice City DB – Cocaine Flamingos (30 of 125)",
+"n96e5c9": "PowerPyx – Stunt jumps",
+"n44bb20": "ShowGamer – 130 stunt jumps",
+"n616c0e": "Vice City DB – Stunt jumps",
+"n00a8d3": "PowerPyx – BASE jumps",
+"nf8f1bf": "IGN – Vice City Flamingos cards (cited by Vice City DB)",
+"nb44e06": "PowerPyx – GTA 6 All Garage Locations (as of 26.11.2026)",
+"n1b702f": "PowerPyx – Where to buy sniper rifles",
+"ndd87aa": "GTABase – Meteorite map (German)",
+"n95dbef": "VGTimes – Xbox auto-upload and bans (21.11.2026)",
+"n9ceefc": "ShowGamer – GTA 6 Bugs Tracker (updated 21.11.2026)",
+"n09847e": "GTA6 Pocket – Patch Notes (as of 21.11.2026)",
+"n99b263": "GTABase – Hidden packages map (German, 74 places)",
+"n4a7a33": "GTA6BUGS – Live Tracker (as of 24.11.)",
+"nc2181d": "GTA6BUGS #0252 – No call from Raul after Photo Shoot",
+"ncd968e": "GTA6BUGS #0262 – Ch. 4: Raul doesn't call after Heavy Lifting",
+"n3f4b7a": "GTA6BUGS #0232 – Checking Out won't start",
+"nc7a463": "GTA6BUGS #0263 – Randy's Zorrusso mission doesn't unlock",
+"nb7ad0d": "GTA6BUGS #0068 – Weightlifting (LT+RT) doesn't respond",
+"ne0b684": "HeistIntel – GTA 6 trophy list",
+"n7588bb": "Game Rant – President's Bunker (all codes)",
+"n629cc8": "Game Rant – Brainwashing puzzle (President Russo)",
+"n55a89a": "gta6-japan – Brainwasher Easter egg (unconfirmed)",
+"n6b6f8f": "Hold To Reset – Back to the Vice City of 2002",
+"n95b804": "Pro-Gamer.gg (Snapmatic & legendary animals)",
+"nc4f816": "Space4Games (garages and prices)",
+"n8c0e35": "TechWiser (all garages)",
+"nc671f1": "TechWiser (races and payouts)",
+"nfc2f70": "Game Rant (Jason's house after chapter 1)",
+"ne9b395": "Screen Hype (magazines, books & comics)",
+"n8365e8": "MetaForge (magazines, books & comics)",
+"na61ad8": "Push Square: GTA 6 Patch Notes (as of 25.11.2026)",
+"nf477f4": "GameBrief: GTA 6 Patch Notes – What Still Isn't Fixed (as of 25.11.2026)",
+"n862ebc": "gta6.house: GTA 6 Patch Notes – Update History (as of 25.11.2026)",
+"n9cff27": "gtadb – Cocaine Flamingos (50 locations)",
+"n663fe6": "KeenGamer (losing the police)",
+"ne5eadd": "Push Square – Cocaine Flamingo Locations (WIP, as of 29.11.)",
+"nec708a": "tbreak update list (27.11.)",
+"n5e611b": "GTA6BUGS – Graphics after 01.002.002 (28.11.)",
+"nb43c1c": "LibertyCity.net – Stash bag glitch and Pay 'n' Spray duplication (29.11.2026)",
+"n6af777": "PowerPyx (WAiNK curiosities)",
+"n0dd19c": "GTA6BUGS – Softlocks by chapter (collected list)",
+"n88789b": "GTA6BUGS – Safehouse softlock: body in the bed (#0063, as of 25.11.)",
+"nf83273": "GameRiv – Valentina doesn't call in chapter 4 (29.11.2026)",
+"nd64f5f": "MeowDB – GTA 6 Glitches (as of 27.11.2026)",
+"ndd97da": "PowerPyx (magazines, books & comics)",
+"n1e7048": "PowerPyx (WAiNK scan overview)",
+"n290ef4": "PowerPyx (stunt jumps)",
+"n94e12d": "MeowDB (magazines – cover gallery)",
+"ne85417": "GTA6 Guides gta6.tours (magazines & books, text descriptions)",
+"n073543": "GTA6 Guides gta6.tours (curiosities, text descriptions)",
+"n488530": "TheClick (No-Flusher tags, all 15)"
+};
+window.I18N_ADD({
+  "Sichtlinie brechen: um Ecken, durch Gassen, unter Brücken.": "Break line of sight: around corners, through alleys, under bridges.",
+  "Nicht auffallen, in Deckung bleiben und den roten Suchbereich verlassen.": "Keep a low profile, stay in cover and leave the red search area.",
+  "Gegend meiden – mit passender Beschreibung startet die Jagd neu.": "Avoid the area – if you still match the description, the chase starts again.",
+  "Noch nichts ausgewählt.": "Nothing selected yet.",
+  "Auf der Karte zeigen": "Show on map",
+  "Bunkertür": "Bunker door",
+  "Tresor (laut Game-Checklists, E-Mail am Terminal)": "Safe (per Game-Checklists, email on the terminal)",
+  "PS5 (laut Kommentar auch Xbox)": "PS5 (also Xbox, per a comment)"
+});
+window.I18N_R(/^„(.+)“ mit allen Haken und eigenen Punkten wird gelöscht\.$/, "“$1” with all checkmarks and own markers will be deleted.");
+window.I18N_R(/^Alle Haken in „(.+)“ werden entfernt\. Eigene Punkte bleiben\.$/, "All checkmarks in “$1” will be removed. Own markers are kept.");
+
 if (LANG === "en") englischAnwenden();
 })();
 

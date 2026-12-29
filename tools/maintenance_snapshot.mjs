@@ -9,7 +9,7 @@ const expected=[
   "koordinaten.js","data.js","gebiete.js","funde.js","community.js","orte.js",
   "positionen.js","data-en.js","i18n.js","i18n-en.js","nachtrag.js","lage.js",
   "sammelziele.js","dezember.js","atlas-data.js","field-notes.js",
-  "compass-data.js","access.js","symbole.js","legende.js",
+  "compass-data.js","ortsbezug.js","access.js","symbole.js","legende.js",
 ];
 const read=name=>readFileSync(overlay && ["nachtrag.js","lage.js","access.js"].includes(name) &&
   existsSync(join(overlay,name)) ? join(overlay,name) : join(site,name), "utf8");
@@ -65,7 +65,7 @@ const run=lang=>{
   const places=L.ORTE.map(o=>({
     id:o.id,k:o.k,typ:o.typ??null,n:o.n,r:o.r??null,t:o.t??null,
     p:o.p??null,g:o.g??null,anker:o.anker??null,gebiet:o.gebiet??null,
-    at:o.at??null,q:o.q??null,src:o.src??[],access:o.access??null,
+    at:o.at??null,lage:o.lage??null,wege:o.wege??[],q:o.q??null,src:o.src??[],access:o.access??null,
     legend:legend(o),
   }));
   function list(key,transform){return (L[key]||[]).map(o=>({...transform(o),src:o.src||[]}));}

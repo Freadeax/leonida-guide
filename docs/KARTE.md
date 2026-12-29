@@ -19,3 +19,11 @@ Das eigene Suchraster läuft von A bis R nach Osten und von 01 bis 23 nach Süde
 Stand 20.12.2026 haben 1.314 von 1.619 Einträgen eine eigene Position. 181 referenzieren einen Anker, 50 liegen in dessen Nähe und 1.083 sind Näherungen. Es gibt 1.205 verschiedene Koordinatenpaare. 15 der übrigen 305 Einträge verweisen direkt auf einen positionierten Ort. Die Umstellung ändert keine Fundkoordinaten.
 
 `scripts/map-check.mjs` prüft Projektion und Rückweg bei fünf Zoomwerten, alle Feldmitten, Suchformate, Messung, eigene Punkte, Filter, Fortschritt und Links. `scripts/check.mjs` prüft zusätzlich 9.198 Zuordnungen zu lokalen Kacheln. Diese Tests bestätigen die technische Zuordnung. Für eine genauere Fundposition sind zusätzliche Spielbelege nötig.
+
+## Ortsbezug: Lage, Start, Ziel, Zugang
+
+`public/ortsbezug.js` trennt vier Dinge, die nicht dasselbe sind: den Kartenpunkt (`p`), den Straßenpunkt des Modells (`access`), die Lage eines Eintrags ohne Kartenpunkt (`lage`) und die Rollen Start, Ziel, Zugang und Orientierung (`wege`). Die Datei enthält nie Koordinaten.
+
+- `lage` bekommt jeder Eintrag ohne eigene Position und nur dieser: `ohne-ort`, `mehrere`, `verweis` (mit `at` auf einen kartierten Eintrag) oder `offen`.
+- `wege` nur eintragen, wenn die Rolle in einer Quelle des Eintrags steht. `at` nur, wenn der Ort im Bestand kartiert ist, sonst bleibt es beim Text.
+- Bekommt ein Eintrag über den Wartungskern eine Position, seine `lage` hier entfernen. `tests/ortsbezug.test.mjs` prüft das und die Gleichheit von DE und EN.

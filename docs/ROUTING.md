@@ -10,6 +10,14 @@ Stand 20. Dezember 2026 · [Tour öffnen](https://freadeax.github.io/leonida-gui
 4. Eine Etappe öffnen und eine Abzweigung antippen. Auf der Karte führt „Gesamtroute“ zur Übersicht zurück. Rosa folgt Straßen, gelb gestrichelt zeigt im Straßenmodus den Abstand zum Netz. Im Modus Luftlinie verbinden gestrichelte Linien direkt die Stopps.
 5. Bei einer Lücke die Filter lockern oder einen erreichbaren Parkplatz am Ufer als eigenen Stopp setzen. Eine Teilsumme umfasst nur berechnete Etappen.
 
+### Zu Fuß und mit dem Rad: andere Zufahrt
+
+Der Planer nimmt sonst immer den nächsten Straßenpunkt. Liegt dieser an einem nicht verbundenen Straßenstück, meldet er keine Verbindung. Bei genau zwei Stopps ohne Rückweg sucht „Andere Zufahrt am Ziel suchen“ einen verbundenen Straßenpunkt im Umkreis von 180 m. Es entstehen keine neuen Wege: Der gelb gestrichelte Rest bis zum Ort ist ungeprüft, der Rückweg wird nicht berechnet. Technisch: `alternativeAccess:true` in der Anfrage an `road-worker.js`.
+
+### Ohne Netz
+
+Straßendaten und Router werden beim ersten Berechnen geladen und bleiben im Speicher, bis die Seite neu geladen wird. Danach rechnen alle Profile ohne Netz. Beim allerersten Aufruf ohne Netz erscheint „Erneut versuchen“. Ein Neuladen der Seite ohne Netz geht seit dem Service Worker ebenfalls: Router und Straßendaten werden beim ersten Besuch gespeichert (`docs/OFFLINE.md`). Geprüft in `scripts/route-check.mjs`.
+
 Die Zeit ist eine Schätzung aus den Geschwindigkeiten der Straßendaten. Verkehr, Beschleunigung, Ampeln, Abbiegeverbote ohne Daten, gesperrte Tore und Fußwege fehlen. Der Guide kennt die aktuelle Spielerposition nicht. Hinweise entstehen aus Winkeln, Straßennamen und Rampen. Insbesondere an parallelen Fahrbahnen, Brücken und Tunneln kann bei einem zweidimensionalen Ziel die falsche Zufahrt gewählt werden.
 
 ## Wie andere Helfer Informationen aufbereiten

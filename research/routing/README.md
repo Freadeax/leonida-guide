@@ -1,5 +1,7 @@
 # P2 – Routingqualität (vorbereitet, 27.12.2026)
 
+> **Nachtrag 29.12.2026:** Der Kandidat steckt jetzt in `public/road-worker.js`, Standard aus. `road-worker.candidate.js` und `alternative-access-regression.mjs` sind entfallen; die Fälle stehen in `tests/routing.test.mjs`. Der Text darunter ist der Stand vom 27.12.
+
 **Status:** isolierter, reproduzierbarer Audit. Inzwischen im Repo als nicht ausgelieferter Kandidat versioniert; keine Änderung an Straßen-/Wassergraph, Karte, Kacheln oder Ortspositionen. Die Versuche arbeiten ausschließlich mit dem vorhandenen Snapshot `public/roads-20261217.json` und den eingecheckten Ortsdaten. Routen sind Modellrechnungen, keine Ingame-Wegprüfung.
 
 ## Reproduzieren

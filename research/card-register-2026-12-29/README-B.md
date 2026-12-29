@@ -19,15 +19,16 @@ Sortierung der 17 Sets wörtlich nach englischem Namen („The Legends of Ratfac
 | Los Santos Pounders | 24 | 24 | 24 | 24 | 24 / 0 | 6 (+1 offen) | 0 | PowerPyx, NoobFeed, The Click¹ | Farben nur aus Zweitquellen; Topolski Bronze Hamlet vs. Bluegrass |
 | Nine1Nine Dancers | 36 | 36 | 36 | 36 | 36 / 0 | 8 (+2 offen) | 0 | PowerPyx, NoobFeed, The Click | „Red“ vs. „Deep Red“; „Georgina“; Gebietsnamen |
 | Right Wing: America's Hero | 36 | 36 | 36 | 36 | 36 / 0 | 5 (+0 offen) | 1 | PowerPyx, NoobFeed², The Click | Kartentitel im Album offen; Right Wing Rot an zwei Orten; Platz 24 ohne Farbe bei PowerPyx |
-| The Legends of Ratface | 36 | 36 | 36 | 0 | 0 / 36 | 5 (+0 offen) | 0 | PowerPyx, NoobFeed², GAMES.GG² | faktisch eine Quellenkette; Platz 15 Gebäudebeschreibung |
-| Vice City Club de Fútbol | 30 | 30 | 30 | 30 | 30 / 0 | 6 (+1 offen) | 1 | PowerPyx, NoobFeed, The Click¹ | Platz 5 White vs. Teal; Kasimu an zwei Orten; Badge Teal |
+| The Legends of Ratface | 36 | 36 | 36 | 36 | 36 / 0 | 5 (+0 offen) | 0 | PowerPyx, NoobFeed², GAMES.GG², The Click³ | Platz 15 Gebäudebeschreibung; Gebietsnamen Platz 1 und 9 |
+| Vice City Club de Fútbol | 30 | 30 | 30 | 30 | 30 / 0 | 6 (+1 offen) | 1 | PowerPyx, NoobFeed, The Click¹, Vandal (Zweitprüfung) | Platz 5 White vs. Teal; Kasimu an zwei Orten; Badge Teal |
 | Vice City Flamingos | 24 | 24 | 24 | 24 | 24 / 0 | 6 (+1 offen) | 1 | PowerPyx, NoobFeed, The Click, GAMES.GG | „Blue“ vs. „Light Blue“; Charlie Spears Zweit-/Drittfundort |
 | Vice City Manatees | 24 | 24 | 24 | 24 | 23 / 1 | 7 (+1 offen) | 0 | PowerPyx, NoobFeed², The Click | Platz 9 Variante ungeklärt (Standard vs. Dusty Pink) |
 | Vice City Narcos | 24 | 24 | 24 | 24 | 24 / 0 | 2 (+0 offen) | 1 | PowerPyx, NoobFeed, The Click | Namensschreibweisen bei PowerPyx; Bryson Powers an zwei Orten |
-| **Summe** | **234** | **234** | **234** | **198** | **197 / 37** | **45 (+6 offen)** | **4** | | |
+| **Summe** | **234** | **234** | **234** | **234** | **233 / 1** | **45 (+6 offen)** | **4** | | |
 
 ¹ The Click über das Abrufwerkzeug gelesen: Die Antwort fasst die Tabelle zusammen (Pounders) bzw. stammt aus einer gespeicherten Kopie vom 26.12. (Club de Fútbol). Der direkte Download zeigte eine Warteseite und wurde nicht umgangen. Kein wörtlicher Tabellenabgleich.
 ² Erkennbar von PowerPyx abhängig: NoobFeed führt Right Wing und Ratface in exakt der PowerPyx-Routenreihenfolge (36 von 36 Positionen gleich, maschinell verglichen), Manatees in Albumreihenfolge mit PowerPyx-nahen Formulierungen. GAMES.GG übernimmt bei Ratface Platznummern, Gebietsnamen und weitgehend die Ortsbeschreibung.
+³ Erst in der [Zweitprüfung](../zweitpruefung-2026-12-29/karten/README-karten-b.md) gelesen; dadurch Grad C → B.
 
 Sollzahlen stammen aus der PowerPyx-Übersicht und stehen zusätzlich auf jeder der acht Einzelseiten. Namen und Farben aller 234 Einträge wurden per Skript gegen die gespeicherten Seiten von PowerPyx, NoobFeed, The Click und GAMES.GG abgeglichen (bei The Click Pounders/Club gegen die Abrufantwort). Einzige verbleibende Abweichung: Club de Fútbol Platz 5 (siehe unten).
 
@@ -35,19 +36,19 @@ Sollzahlen stammen aus der PowerPyx-Übersicht und stehen zusätzlich auf jeder 
 
 - **PowerPyx**, acht Einzelguides: vollständig, mit Albumnummern. Bei Pounders ohne Farben.
 - **NoobFeed**, acht Guides: vollständig, mit Farben, ohne Albumnummern (Ausnahme Manatees).
-- **The Click**: Nine1Nine, Right Wing, Flamingos, Manatees, Narcos direkt gelesen; Pounders und Club de Fútbol über das Abrufwerkzeug; **Ratface nicht lesbar**.
+- **The Click**: Nine1Nine, Right Wing, Flamingos, Manatees, Narcos direkt gelesen; Pounders und Club de Fútbol über das Abrufwerkzeug; Ratface erst in der Zweitprüfung lesbar.
 - **GAMES.GG**: Ratface und Flamingos.
-- **Nur Suchtreffer** (in den Dateien als `"read":"snippet"`): Push Square (alle sechs gefundenen Seiten sind „work in progress“ mit 1–7 Karten), Dexerto-Wiki, Vandal, ActuGaming, Beebom, GIGA, BeatCop.
+- **Nur Suchtreffer** (in den Dateien als `"read":"snippet"`): Push Square (alle sechs gefundenen Seiten sind „work in progress“ mit 1–7 Karten), Dexerto-Wiki, Vandal (außer Club de Fútbol, in der Zweitprüfung gelesen), ActuGaming, Beebom, GIGA, BeatCop.
 - **Übersicht** `gta-6-all-collectible-card-sets-locations`: über das Abrufwerkzeug aus einer gespeicherten Kopie vom 28.12.
 
 ## 4. Konflikte, die eine Entscheidung brauchen
 
 1. **Pounders – Farben:** PowerPyx nennt keine. Die Zuordnung Farbe ↔ Albumplatz ist aus dem Ortsabgleich mit NoobFeed und den Platzbereichen bei The Click abgeleitet (Muster Silber/Dunkelrot/Gelb und Bronze/Silber/Gold). Suchtreffer von Dexerto und ActuGaming (fünf Karten) passen dazu. Kein Guide nennt Platz und Farbe zusammen für alle 18 Variantenkarten.
-2. **Club de Fútbol Platz 5 (Oskar Wolff):** PowerPyx „White“, NoobFeed und The Click „Teal“ am selben Ort, Vandal-Suchtreffer „turquesa“. Register: Teal.
-3. **Manatees Platz 9 (Tusi Taufua, Tequesta):** PowerPyx ohne Farbe, NoobFeed „Standard“, The Click „Dusty Pink“. Register: Variante `unresolved`, Grad C.
+2. **Club de Fútbol Platz 5 (Oskar Wolff):** PowerPyx „White“, NoobFeed und The Click „Teal“ am selben Ort, Vandal (in der Zweitprüfung gelesen) Nummer 05 „turquesa“. Register: Teal nach Mehrheit der Seiten, im Spiel nicht geprüft.
+3. **Manatees Platz 9 (Tusi Taufua, Tequesta):** PowerPyx ohne Farbe, NoobFeed „Standard“, The Click „Dusty Pink“, Mobalytics „Pink“ (Zweitprüfung). Keine Seite nennt Platz 9 und Pink zusammen. Register: Variante `unresolved`, Grad C.
 4. **Right Wing – Kartentitel:** Die Guides benennen Team-Karten beschreibend. Laut The Click und Dexerto-Suchtreffern zeigt das Album teils eigene Titel („Red White & Boom“ für Platz 35, dazu „Burning Desire“, „Right Vs. Left“). Welche Titel im Spiel stehen, ist offen.
 5. **Farbnamen:** „Red“/„Deep Red“ (Nine1Nine, Pounders), „Pink“/„Dusty Pink“ (Club, Manatees), „Blue“/„Light Blue“ (Flamingos), „White“/„Standard“/ohne Angabe für Einzelkarten. Das Register führt je Quelle die wörtliche Bezeichnung unter `variant_as_named`; die Anzeige im Spiel ist nicht belegt.
-6. **Namensschreibweisen:** PowerPyx schreibt bei Narcos „Leroy Rock“ (Plätze 23/24), „Dylan Eequiel Mack Jr.“, „Branco Roncevic“, bei Nine1Nine einmal „Georgina“, bei Right Wing „Preident Blunt“. Register folgt jeweils der Mehrheit der gelesenen Seiten.
+6. **Namensschreibweisen:** PowerPyx schreibt bei Narcos „Leroy Rock“ (Plätze 23/24), „Dylan Eequiel Mack Jr.“, „Branco Roncevic“, bei Nine1Nine einmal „Georgina“, bei Right Wing „Preident Blunt“. Bei Manatees steht „George Macklerath“ (drei Seiten) gegen „Georgie“ (Mobalytics, Magic Game World). Register folgt jeweils der Mehrheit der gelesenen Seiten.
 7. **Gebietsnamen** weichen zwischen den Seiten häufig ab (z. B. Vinewood Beach/Waning Sands, Rialto Islands/Casanova Island, Tequesta/Salton, Washington Beach/Washington Island). Nicht vereinheitlicht; Details je Datei unter `conflicts`.
 
 ## 5. Mehrfachfundorte und Bedingungen
@@ -79,8 +80,8 @@ Zwei Zuordnungen mit Vorbehalt: `v9-d32d7e2e` (Jesenia Gold: Bestand „Südwest
 
 - Keine Ingame-Prüfung. Plattform und Spielversion aller Guides unbekannt.
 - Keine offizielle Rockstar-Quelle zu Karten, Sets oder der 15-Set-Regel.
-- Keine Seite weist eine eigene Erhebung nach. Ratface beruht faktisch auf einer Quellenkette (PowerPyx).
-- The Click sperrte den direkten Abruf zeitweise (Warteseite). Nicht umgangen; betroffen sind Pounders, Club de Fútbol (Ersatzweg Abrufwerkzeug) und Ratface (nicht gelesen).
+- Keine Seite weist eine eigene Erhebung nach. Bei Ratface hängen NoobFeed und GAMES.GG von PowerPyx ab; The Click und Gaming Deputy haben eigene, teils abweichende Ortsbeschreibungen (etwa Platz 9 „Vice Dock“ statt Downtown). Beide teilen Details und könnten zusammenhängen; Gaming Deputy nutzt Bilder von TechWiser.
+- The Click sperrte den direkten Abruf zeitweise (Warteseite). Nicht umgangen; betroffen sind Pounders, Club de Fútbol (Ersatzweg Abrufwerkzeug) und Ratface (erst in der Zweitprüfung gelesen).
 - Für Manatees wurde keine dritte Redaktion gesucht.
 - Ortstexte folgen PowerPyx. Abweichende Beschreibungen anderer Seiten stehen nur zusammengefasst unter `conflicts`, nicht je Karte.
 - Videos wurden nicht ausgewertet.
@@ -109,6 +110,6 @@ Dateinamen folgen den `set_id` aus `research/coverage-targets.json` (daher `lege
 
 ## 11. Nächster kleinster Schritt
 
-1. The Click für Ratface einmal von Hand im Browser öffnen; damit ließe sich Ratface von C auf B heben.
-2. Manatees Platz 9 und Club Platz 5 an einer dritten Seite mit Albumnummern prüfen (Vandal, GIGA, Dexerto-Einzelseiten).
+1. Erledigt 29.12.2026: Ratface über The Click auf Grad B gehoben, Club Platz 5 über Vandal geklärt.
+2. Manatees Platz 9 und Pounders (Farbe ↔ Platz) im Album des Spiels prüfen.
 3. Vorschlag für `research/roadmap.json` und `CHANGELOG.md` (nicht von mir geändert): `card-register` für diese acht Sets als „Identitäten gelistet, Review offen“ vermerken; Alt-ID-Mapping (45 IDs) als v0.3-Batch einplanen; die sieben Schreibfehler im Bestand als eigene kleine Korrektur.
