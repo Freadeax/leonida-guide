@@ -115,3 +115,10 @@ Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen
 - Datenmodell: Profil erhält `kap` (1–6) und `mv: 3`. `S.einst.kapitel` bleibt der Wert, den Karte, Atlas und Suche lesen, und wird bei jedem Profilwechsel aus `kap` und den Haken gesetzt. Export enthält `kap`, Import übernimmt es.
 - Annahme, nicht belegt: Die Reihenfolge innerhalb eines Kapitels folgt der Quellenliste; parallele Missionsstränge sind dort nicht abgebildet. Deshalb zieht ein einzelner Haken nur frühere Kapitel nach, „Bis hierher erledigt“ ist eine bewusste Wahl des Spielers.
 - Offen: „verschiedene Möglichkeiten“ einer Mission (Entscheidungen, Enden) stehen weiter nur als Tricktext in `LH.MISSION_TIPPS`. Ein eigenes Feld dafür braucht belegte Daten je Mission.
+
+## Nachtrag 29.12.2026 · Oberflächenreste (nach PR #28/#29)
+
+- Deutsche Reste in Englisch beseitigt. Gesucht per Browser-Durchlauf in EN über alle Ansichten, Ortsdetails und Suchtreffer, verglichen mit DE. Eigene deutsche Zusätze in Quellennamen stehen als `I18N_QUELLEN` in `public/i18n-en.js`; Seitentitel deutscher Quellen bleiben.
+- Formulare in Geld, Autos und Spielstand neu geordnet (`public/business.js`, `public/index.html`, `public/vice.css`). Keine Änderung an Rechenlogik, Speicherformat, IDs oder Positionen.
+- README-Link ohne Versionsnummer.
+
