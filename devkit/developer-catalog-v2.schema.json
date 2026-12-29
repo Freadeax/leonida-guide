@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Leonida reference catalog v2",
+  "description": "Entitäten, Vorkommen und Belege. Referenzdaten ohne Spiel-IDs; Kandidaten tragen nie eine Position. Referenzielle Prüfungen (Bestand, Quellen, Zählung, Fingerabdruck) erzwingt devkit/catalog-v2-contract.mjs.",
+  "type": "object",
+  "required": ["schema", "contentSha256", "guide", "registers", "sources", "entities", "stats"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": "leonida.developer-catalog/v2"},
+    "contentSha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "guide": {"$ref": "guide-export.schema.json"},
+    "registers": {"type": "array", "items": {"$ref": "#/$defs/register"}},
+    "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}},
+    "entities": {"type": "array", "items": {"$ref": "#/$defs/entity"}},
+    "stats": {"type": "object", "additionalProperties": false,
+      "required": ["guideOccurrences", "positioned", "entities", "registryEntities", "candidateEntities", "entitiesWithGuideOccurrence", "guideLinks", "candidateOccurrences", "researchSources", "mappedGuideOccurrences", "unmappedGuideOccurrences"],
+      "patternProperties": {"^[a-zA-Z]+$": {"type": "integer", "minimum": 0}}}
+  },
+  "$defs": {
+    "id": {"type": "string", "maxLength": 96, "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$"},
+    "text": {"type": "string", "minLength": 1},
+    "localized": {"type": "object", "required": ["de", "en"], "additionalProperties": false, "properties": {"de": {"$ref": "#/$defs/text"}, "en": {"$ref": "#/$defs/text"}}},
+    "register": {"type": "object", "additionalProperties": false, "required": ["file", "batchId", "date", "status", "subtype", "entries", "conflicts"], "properties": {
+      "file": {"$ref": "#/$defs/text"}, "batchId": {"type": ["string", "null"]}, "date": {"type": ["string", "null"]}, "status": {"type": ["string", "null"]}, "subtype": {"type": "string"}, "entries": {"type": "integer", "minimum": 0}, "conflicts": {"type": "integer", "minimum": 0}}},
+    "source": {"type": "object", "additionalProperties": false, "required": ["id", "name", "url", "kind", "read", "accessedAt", "platform", "version"], "properties": {
+      "id": {"type": "string", "pattern": "^research:[a-zA-Z0-9._-]+$"}, "name": {"$ref": "#/$defs/text"}, "url": {"type": "string", "pattern": "^https://"}, "kind": {"type": ["string", "null"]}, "read": {"type": ["string", "null"]}, "accessedAt": {"type": ["string", "null"]}, "platform": {"type": "string"}, "version": {"type": "string"}}},
+    "guideOccurrence": {"type": "object", "additionalProperties": false, "required": ["type", "uid", "guideId", "relation", "match", "sourceIds"], "properties": {
+      "type": {"const": "guide"}, "uid": {"type": "string", "pattern": "^leonida:place:[a-zA-Z0-9._-]+$"}, "guideId": {"type": "string", "pattern": "^[a-zA-Z0-9._-]+$"},
+      "relation": {"enum": ["reference", "alternate-copy", "related-reference", "register-match"]}, "match": {"type": ["string", "null"]},
+      "sourceIds": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/text"}}}},
+    "candidateOccurrence": {"type": "object", "additionalProperties": false, "required": ["type", "uid", "region", "locator", "requirement", "occurrenceKind", "position", "positionStatus", "evidence"], "properties": {
+      "type": {"const": "candidate"}, "uid": {"type": "string", "pattern": "^leonida:occurrence:[a-z][a-z0-9.-]*#[1-9][0-9]*$"}, "region": {"$ref": "#/$defs/text"}, "locator": {"$ref": "#/$defs/localized"},
+      "requirement": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/localized"}]}, "occurrenceKind": {"$ref": "#/$defs/text"}, "position": {"type": "null"}, "positionStatus": {"$ref": "#/$defs/text"},
+      "evidence": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["sourceId", "locator", "kind"], "properties": {"sourceId": {"type": "string", "pattern": "^research:"}, "locator": {"type": ["string", "null"]}, "kind": {"type": ["string", "null"]}}}}}},
+    "entity": {"type": "object", "additionalProperties": false,
+      "required": ["id", "uid", "kind", "subtype", "name", "nameDerived", "mode", "group", "variant", "verification", "grade", "attributes", "origin", "occurrences", "license", "engineReference", "gameVersion"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "uid": {"type": "string", "pattern": "^leonida:entity:[a-z][a-z0-9.-]*$"},
+        "kind": {"enum": ["building-reference", "item-reference", "vehicle-reference", "place-reference", "service-reference", "collectible-reference", "weapon-reference", "activity-reference"]},
+        "subtype": {"type": ["string", "null"], "pattern": "^[a-z][a-z0-9-]*$"}, "name": {"$ref": "#/$defs/localized"}, "nameDerived": {"type": "boolean"}, "mode": {"const": "story"},
+        "group": {"oneOf": [{"type": "null"}, {"type": "object", "additionalProperties": false, "required": ["id", "name"], "properties": {"id": {"$ref": "#/$defs/id"}, "name": {"$ref": "#/$defs/text"}}}]},
+        "variant": {"type": ["string", "null"]}, "verification": {"enum": ["legacy-guide-reference", "candidate-read", "ingame-reported"]}, "grade": {"enum": ["A", "B", "C", "D", null]},
+        "attributes": {"type": "object", "additionalProperties": {"type": ["string", "number", "boolean", "null"]}},
+        "origin": {"type": "object", "additionalProperties": false, "required": ["type", "file"], "properties": {"type": {"enum": ["registry", "register"]}, "file": {"$ref": "#/$defs/text"}}},
+        "occurrences": {"type": "array", "minItems": 1, "items": {"oneOf": [{"$ref": "#/$defs/guideOccurrence"}, {"$ref": "#/$defs/candidateOccurrence"}]}},
+        "license": {"type": "null"}, "engineReference": {"type": "null"}, "gameVersion": {"type": "null"}}}
+  }
+}

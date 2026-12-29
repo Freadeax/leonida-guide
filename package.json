@@ -21,6 +21,7 @@
     "devkit": "node tools/developer_export.mjs",
     "preflight": "node scripts/preflight.mjs",
     "catalog": "node tools/developer_catalog.mjs",
+    "catalog:v2": "node tools/developer_catalog_v2.mjs",
     "audit:positions": "node tools/position_audit.mjs public",
     "ingame": "node tools/ingame_report.mjs",
     "registers": "node tools/register_summary.mjs",
