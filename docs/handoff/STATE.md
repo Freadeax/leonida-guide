@@ -86,3 +86,11 @@ Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen
 - Nicht geprüft: echtes iPad/Handy, Bedienung mit Finger im Spielalltag. Roadmap-Aufgabe `routing-ui` (Routenprofile, Offline) bleibt `todo`; dieser Lauf deckt nur deren Oberflächenteil ab.
 - Offene Gestaltungspunkte: Formulare in Geld/Autos und Spielstand nur farblich angepasst, nicht neu angeordnet; Englisch enthält weiter einzelne deutsche Sätze (z. B. Spoiler-Hinweis in Missionen).
 - Einzelheiten: `docs/OBERFLAECHE.md`.
+
+## Nachtrag 29.12.2026 (5) · Schnellzugriff v14.1
+
+- Rückmeldung Philipp zu v14: Richtung gut, es fehlten Hilfen, um sich auf der Seite besser zu bewegen und zu arbeiten.
+- Umgesetzt in `public/schnell.js` (neu) und `public/vice.css`: Sprungfenster, Zurück-Knopf, gemerkte Leseposition, Arbeitsleiste (Inhalt, Nächstes offen, Nach oben), „Weitermachen“ auf der Startseite, Tasten am PC. Version 14.1.0. Keine Daten-, Karten- oder Routenänderung.
+- Tests: `scripts/guide-check.mjs` prüft Leseposition, Zurück, Inhalt und Sprungfenster in allen sechs Profilen.
+- Nicht geprüft: echtes iPad/Handy. In der Karte gibt es weder Kopfleiste noch Arbeitsleiste; dort hilft nur Strg/⌘+K bzw. die Kartensuche.
+- Einzelheiten: `docs/OBERFLAECHE.md`, Abschnitt „Schneller bewegen und arbeiten“.
