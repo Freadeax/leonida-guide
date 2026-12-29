@@ -145,7 +145,8 @@
         "public/road-worker.js",
         "public/roads-20261217.json",
         "public/sammelziele.js",
-        "public/symbole.js"
+        "public/symbole.js",
+        "public/vice.css"
       ]
     },
     {

@@ -1,8 +1,23 @@
 # Leonida Guide · Oberfläche und Module
 
-## Orientierung
+## Orientierung (Oberfläche v14 „Vice“, 29.12.2026)
 
-Ohne Fragment öffnet die Seite die Übersicht. Alle bisherigen Direktlinks bleiben erhalten. Auf dem Handy führt die untere Leiste zu Start, Karte, Suche, Meine Tour und Mehr. Am Desktop stehen die Module in einer gruppierten Seitenleiste. Die Kartenansicht verkleinert die Navigation, damit die Karte möglichst viel Platz erhält.
+Ohne Fragment öffnet die Seite die Übersicht. Alle bisherigen Direktlinks (`#missionen`, `#fundorte` …) bleiben erhalten.
+
+Die Navigation hat vier feste Ziele (Start, Karte, Suche, Meine Tour) und drei Sammelbereiche:
+
+| Sammelbereich | Reiter in der Kopfleiste |
+| --- | --- |
+| Story | Missionen, Fortschritt, 100 %, Trophäen |
+| Welt | Fundorte, Geld, Autos & Lager, Jagd & Angeln, Fahndung |
+| Wissen | Tresore & Codes, Cheats, Tipps & Glitches, Neu & Patches |
+
+- PC und iPad quer (ab 900 px Breite): schmale Leiste links, immer gleich, auch in der Karte. Unten in der Leiste steht der Spielstand.
+- iPad hochkant (600–899 px): untere Leiste mit festen Zielen, Sammelbereichen und Spielstand.
+- Handy: untere Leiste mit Start, Karte, Suche, Meine Tour, Mehr. „Mehr“ zeigt alle Bereiche und den Sprachwechsel.
+- Innerhalb eines Sammelbereichs wechseln die Reiter unter bzw. in der Kopfleiste zwischen den Ansichten.
+
+Gestaltung: `public/vice.css` lädt als letztes Stylesheet und legt Farben (`--bg`, `--pink`, `--tuerkis`, `--glow`), die Überschriftenschrift (`--display`, nur Systemschriften) und alle Bauteile fest. Bewegung gibt es nur in der Navigation. Ältere Regeln in `index.html`, `guide.css` und `karte.css` regeln weiter die Anordnung; Farb- und Formänderungen gehören nach `vice.css`.
 
 | Ansicht | Einsatz |
 | --- | --- |
@@ -22,6 +37,6 @@ Ohne Fragment öffnet die Seite die Übersicht. Alle bisherigen Direktlinks blei
 
 ## Wartung
 
-Die Routen stehen in `public/index.html`. `public/guide.js` ergänzt die Ansichten, die Suchziele und die Kartenebene. `public/guide.css` definiert das Layout. Das Panorama ist eine lokale SVG-Grafik ohne externe Abfragen. Das bestehende Speicherformat erhält die optionalen Felder `tour` (Liste von Orts-IDs) und `notiz` (Text). Ältere Exporte bleiben lesbar.
+Die Routen stehen in `public/index.html`. `public/guide.js` ergänzt die Ansichten, die Suchziele und die Kartenebene. `public/guide.css` definiert das Layout, `public/vice.css` das Erscheinungsbild. Die Sammelbereiche stehen in `groups` in `public/guide.js`; ein Navigationsknopf mit `data-hub` gilt für alle Ansichten seines Bereichs. Das Panorama ist eine lokale SVG-Grafik ohne externe Abfragen. Das bestehende Speicherformat erhält die optionalen Felder `tour` (Liste von Orts-IDs) und `notiz` (Text). Ältere Exporte bleiben lesbar.
 
 Die Browserprüfungen in `scripts/guide-check.mjs` und `scripts/map-check.mjs` prüfen unter anderem Navigation, Haken, Suchtreffer, Tourreihenfolge, Neuladen, Kartenwechsel und Profilimport.

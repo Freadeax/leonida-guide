@@ -65,3 +65,12 @@ Nächste Schritte in dieser Reihenfolge: (1) Zweitprüfung der vier Register dur
 
 ## Wiederaufnahme
 Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen. Den hier genannten Release niemals als automatisch gleich dem neuesten Main interpretieren. Die Roadmap ist die aktive Aufgabenliste, der Statusbericht dokumentiert den geprüften Ausgangspunkt.
+
+## Nachtrag 29.12.2026 (3) · Oberfläche v14 „Vice“
+
+- Auftrag Philipp: kompletter Neuaufbau von Oberfläche, Aussehen und Bedienung im GTA-VI-Stil, auf PC, iPad und Handy gleich gut.
+- Umgesetzt: `public/vice.css` (neu, lädt zuletzt), Navigation mit vier festen Zielen und drei Sammelbereichen (`groups`, `navBauen`, `guideBar`, `hubCards` in `public/guide.js`; `data-hub` in `zeige()` in `public/index.html`), Startseite und „Alle Bereiche“ neu geordnet. Version 14.0.0. Keine Daten-, Karten- oder Routenänderung.
+- Geprüft am PR-Stand: `npm run test:unit` (59 Node, 29 Python), `npm run check` (Chromium) und `npm run check:webkit` (WebKit 26.5) je 0 Fehler, 0 Warnungen, 6 Profile × 19 Ansichten. Sichtprüfung per Bildschirmfoto auf 1440×900, 820×1180 und 390×844 in DE und EN.
+- Nicht geprüft: echtes iPad/Handy, Bedienung mit Finger im Spielalltag. Roadmap-Aufgabe `routing-ui` (Routenprofile, Offline) bleibt `todo`; dieser Lauf deckt nur deren Oberflächenteil ab.
+- Offene Gestaltungspunkte: Formulare in Geld/Autos und Spielstand nur farblich angepasst, nicht neu angeordnet; Englisch enthält weiter einzelne deutsche Sätze (z. B. Spoiler-Hinweis in Missionen).
+- Einzelheiten: `docs/OBERFLAECHE.md`.
