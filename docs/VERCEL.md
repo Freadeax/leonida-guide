@@ -33,7 +33,7 @@ Haken, Profile und Touren liegen im Browser und hängen an der Adresse. Pages un
 - [ ] Karte, Suche, Routen und Offline-Betrieb auf echtem iPad, Handy und PC über Vercel geprüft
 - [ ] Spielstand von Pages exportiert und auf Vercel importiert
 - [x] Header und Caching auf der Hauptadresse nachgemessen
-- [ ] Zurückrollen einmal geprobt
+- [x] Zurückrollen einmal geprobt
 - [ ] Übertragungsmenge im Vercel-Konto unauffällig
 - [ ] Endgültige Adresse festgelegt
 
@@ -47,7 +47,7 @@ Geprüft ohne echtes Gerät. Abrufe der Vercel-Adresse liefen über den Vercel-K
 | Browser | `npm run check` (Chromium) am selben Commit lokal: 0 Fehler, 0 Warnungen, 6 Profile × 19 Ansichten, Offline, Barrierefreiheit. Das prüft dieselben Dateien, aber nicht die Auslieferung durch Vercel. |
 | Header | Sicherheits-Header auf allen geprüften Antworten. `build.json` und `tiles/index.json`: `max-age=0, must-revalidate`. Skripte 5 Minuten, Styles 1 Stunde, Kachelpaket `z6_2_2.json` ein Jahr `immutable`. Übertragung mit Brotli. |
 | Spielstand | Export auf einer Adresse, Import auf einer zweiten mit getrenntem Speicher (lokal, Chromium, PC- und iPhone-Profil): Haken und eigener Ort kamen vollständig an und blieben nach Neuladen erhalten. Der echte Weg von Pages nach Vercel steht aus. |
-| Zurückrollen | Nicht geprobt, solange mehrere PRs nacheinander nach `main` gehen; ein Rollback hält die automatische Zuweisung neuer Stände an. |
+| Zurückrollen | Geprobt am 29.12.2026 um 21:48 Berlin mit Philipps Zustimmung: Rollback von `4ecc39d` auf `e833415` wirkte nach wenigen Sekunden (`build.json` gelesen), danach den neuesten Stand wieder zugewiesen; nach rund 30 Sekunden lieferte die Hauptadresse wieder `4ecc39d`. Ob neue Stände von `main` danach wieder von selbst live gehen, zeigt erst der nächste Merge. |
 | Übertragungsmenge | Für den ersten Tag lagen im Konto noch keine Zahlen zum Projekt vor. |
 
 Bekannte Grenze: Auch eine Fehlerantwort unter `/tiles/` (außer `index.json`) trägt den Jahres-Cache. Die App fragt nur Pakete aus `tiles/index.json` ab, und Vercel stellt jeden Stand als Ganzes um. Neue Kachelpfade trotzdem erst verlinken, wenn sie im selben Stand vorhanden sind.
