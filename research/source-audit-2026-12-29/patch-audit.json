@@ -157,7 +157,7 @@
    "bestand": "glitch",
    "name": "Xbox Series X: 30-fps-Grenze per Quick Resume aushebeln (Spiel läuft schneller)",
    "status": "fixed-official",
-   "basis_de": "Rockstar 30.11.: falsche Bildrate auf Xbox Series X|S nach dem Fortsetzen behoben. Der Text nennt „Quick Resume“ nicht wörtlich. In der App stand der Eintrag noch auf „unklar“; Korrektur in eigenem PR.",
+   "basis_de": "Rockstar 30.11.: falsche Bildrate auf Xbox Series X|S nach dem Fortsetzen behoben. Der Text nennt „Quick Resume“ nicht wörtlich. In der App stand der Eintrag noch auf „unklar“; In diesem PR in public/dezember.js korrigiert.",
    "basis_en": "Rockstar Nov 30: wrong frame rate on Xbox Series X|S after resuming fixed; the text does not say “Quick Resume”.",
    "sources": [
     {

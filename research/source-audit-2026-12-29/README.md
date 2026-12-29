@@ -2,7 +2,7 @@
 
 **Aufgabe:** `source-audit` (P1, Rolle research) · **Basis:** main `8705411` · **Ausführung:** Claude (eine Sitzung, Websuche und Seitenabruf; Helfer wurden zweimal extern beendet, die Recherche lief danach sequenziell) · **Status:** zur Abnahme (`review`).
 
-Keine Änderung an `public/`. Kein neuer Kartenpunkt. Keine Ingame-Prüfung. „Gelesen“ heißt: Seite am 29.12. abgerufen und ausgewertet. „Suchtreffer“ heißt: nur Titel und Ausschnitt aus der Websuche gesehen.
+Einzige Änderung an `public/`: ein Glitch-Status in `dezember.js` (siehe Abschnitt 3). Kein neuer Kartenpunkt. Keine Ingame-Prüfung. „Gelesen“ heißt: Seite am 29.12. abgerufen und ausgewertet. „Suchtreffer“ heißt: nur Titel und Ausschnitt aus der Websuche gesehen.
 
 ## 1. Patchstand (offiziell, gelesen)
 
@@ -37,7 +37,7 @@ Zwei Punkte zur Nachprüfung im Bestand:
 ## 3. Auffälligkeiten im Datenbestand
 
 - **Keine doppelten Glitches in der App.** Der generierte Nachtrag enthält Tagesstände als mehrere Rohzeilen („Rote Scheune“ viermal). Die App führt sie beim Laden nach Namen zusammen, `dezember.js` setzt den Status. Angezeigt werden 23 Glitches ohne Dubletten. Eine Bereinigung ist nicht nötig.
-- **Ein Status war überholt:** „Xbox Series X: 30-fps-Grenze per Quick Resume“ stand auf „unklar“, obwohl Rockstar die falsche Bildrate nach dem Fortsetzen am 30.11. behoben hat. Korrektur in eigenem PR (ändert `public/dezember.js`).
+- **Ein Status war überholt:** „Xbox Series X: 30-fps-Grenze per Quick Resume“ stand auf „unklar“, obwohl Rockstar die falsche Bildrate nach dem Fortsetzen am 30.11. behoben hat. In diesem PR korrigiert (`public/dezember.js`, DE/EN, Quelle Rockstar Support).
 - **Build-Nummern fehlen als Merkmal:** Rockstar verwendet eine Title-Update-Nummer für zwei Auslieferungen. Die Konsolen-Builds sind nur redaktionell belegt.
 
 ## 4. Wiedervorlage der 96 Adressen ohne HTTP 200
