@@ -71,8 +71,8 @@ Datei: `research/card-register-2026-12-29/cards-right-wing-americas-hero.json` �
 |---|---|---|---|---|---|
 | Platz 24 Immigrantasma Blue | variant_as_named | blue | PowerPyx ohne Farbe; Mobalytics ebenfalls ohne Farbe; NoobFeed und The Click „Blue“ | PowerPyx, Mobalytics | ja |
 | Platz 2 Flamer White | region | Mariana County · Pelican River | The Click: Watson Bay (Paradise RV Park) | The Click | ja |
-| Platz 31 Flamer & Right Wing Red | region | Mariana County · Tortoise Lake | The Click: North Capri (verlassenes Bürogebäude) | The Click | **nein** |
-| Platz 22 Immigrantasma Red | occurrences | ein Fundort | The Click erwähnt abweichende Berichte (andere Seite desselben Toilettenblocks), ohne zweite Stelle zu nennen | The Click | **nein** |
+| Platz 31 Flamer & Right Wing Red | region | Mariana County · Tortoise Lake | The Click: North Capri (verlassenes Bürogebäude) | The Click | ja |
+| Platz 22 Immigrantasma Red | occurrences | ein Fundort | The Click erwähnt abweichende Berichte (andere Seite desselben Toilettenblocks), ohne zweite Stelle zu nennen | The Click | ja |
 | Platz 35 | name | Great Uncle Sam & President Blunt (White) | The Click: Albumtitel evtl. „Red White & Boom“ | The Click | ja |
 
 ### The Legends of Ratface — pass
@@ -140,7 +140,7 @@ Datei: `research/card-register-2026-12-29/cards-vice-city-flamingos.json` · Ide
 
 ### Vice City Manatees — pass
 
-Datei: `research/card-register-2026-12-29/cards-vice-city-manatees.json` · Identitäten bestätigt: **23/24** · Albumplätze laut PowerPyx: 24/24 · Gebiet wie PowerPyx: 24/24
+Datei: `research/card-register-2026-12-29/cards-vice-city-manatees.json` · Identitäten bestätigt: **23/24** (pass, 1 offen) · Albumplätze laut PowerPyx: 24/24 · Gebiet wie PowerPyx: 24/24
 
 23/24 voll bestätigt; Platz 9: Name, Platz, Ort bestätigt, Variante weiter offen (wie im Register), Pink jetzt von zwei Seiten genannt. Schreibweise George/Georgie nicht im Register vermerkt.
 
@@ -228,11 +228,10 @@ Je Set vier zufällig gezogene Karten: Ortstext und Bedingung im Register gegen 
 1. Ratface: The Click als gelesen nachtragen und Grad neu bewerten.
 2. Club de Fútbol: Vandal von „Suchtreffer“ auf gelesene Seite heben (22 von 30 Plätzen mit Nummer).
 3. Manatees: „Georgie Macklerath“ und „Junior Taufua“ als Namensvarianten unter `conflicts` aufnehmen; Platz 9 mit Mobalytics als zweiter Pink-Quelle.
-4. Right Wing: The-Click-Abweichung bei Platz 31 (North Capri) und Hinweis zu Platz 22 ergänzen.
 
 ## Dateien
 
-- `befunde.json` – maschinenlesbare Fassung
-- `gelesen_1.py`, `gelesen_2.py`, `gelesen_3.py` – strukturierte Lesebefunde (Namen, Varianten, Plätze, Gebiete; keine Seitentexte)
-- `vergleich.py`, `vergleich_roh.json` – Abgleich
-- `dump.py`, `bericht_bauen.py` – Hilfsskripte
+- `befunde-karten-b.json` – maschinenlesbare Fassung
+- Skripte und strukturierte Lesebefunde des Prüfers sind Arbeitsmittel und nicht eingecheckt; der Skriptabgleich ist aus dem Repo allein nicht nachrechenbar.
+
+Nachtrag nach Review (29.12.2026): Die Abweichungen Right Wing Platz 31 und Platz 22 führt das Register bereits unter `conflicts`; die ursprüngliche Einstufung „nicht vermerkt“ und die zugehörige Empfehlung wurden gestrichen. „Albumplätze/Gebiet wie PowerPyx“ heißt Übereinstimmung mit der Quelle des Registers, keine Zweitbestätigung.

@@ -6,13 +6,13 @@ Prüfer: Zweitprüfer Karten A (Claude-Subagent) · Datum: 29.12.2026 · nur les
 
 **9 von 9 Sets „pass“, 222 von 222 Identitäten (Name + Variante) bestätigt.** Keine fehlende, keine überzählige Karte, kein falscher Name, keine falsche Variante, keine falsche Albumnummer. Die sechs gemeldeten Abweichungen betreffen Beschreibungen der Beleglage, nicht die Karten.
 
-Einschränkung: Live abgerufen wurden nur NoobFeed (9 Seiten), Vandal (3), ActuGaming und Push Square (je 1). PowerPyx, The Click, conquestcapped und allthings.how kamen als Zwischenspeicher-Kopien vom 27./28.12. Für Backyard Wrestling, Jack of Hearts, Penetrators, Swingers und Wrath gibt es damit je nur eine Live-Seite.
+Einschränkung: Ohne Hinweis auf eine gespeicherte Kopie kamen nur NoobFeed (9 Seiten), Vandal (3), ActuGaming und Push Square (je 1); ein Live-Abruf ist damit nicht belegt, nur nicht widerlegt. PowerPyx, The Click, conquestcapped und allthings.how kamen als Zwischenspeicher-Kopien vom 27./28.12. Für Backyard Wrestling, Jack of Hearts, Penetrators, Swingers und Wrath gibt es damit je nur eine Live-Seite.
 
 ## Vorgehen
 
 - Je Set PowerPyx, NoobFeed und The Click neu abgerufen, dazu zwei Seiten, die das Register nicht führt: conquestcapped.com (alle 9 Sets) und allthings.how (8 Sets).
 - Zusätzlich Vandal (Hooker, Delights, Ed Comics), ActuGaming und Push Square (Corkers).
-- Abgleich per Skript: `vergleich.py` (Identitäten, Albumnummern, Schreibweisen), `gebiete.py` (Gebietsangaben je Quelle für alle 222 Karten). Eigene Lesebefunde strukturiert unter `gelesen/`.
+- Abgleich per Skript (Identitäten, Albumnummern, Schreibweisen, Gebietsangaben je Quelle für alle 222 Karten). Skripte und strukturierte Lesebefunde sind Arbeitsmittel des Prüfers und nicht eingecheckt; der Abgleich ist aus dem Repo allein nicht nachrechenbar.
 - Gleichgesetzt wurden nur Farb-Benennungen (Blue = Navy Blue bzw. Light Blue, Red = Deep Red, Orange = Bright Orange) und offensichtliche Tippfehler der Seiten.
 
 ## Ergebnis je Set
@@ -188,7 +188,7 @@ Abweichungen:
 - Keine Ingame-Prüfung.
 - Push Square für 8 Sets nicht abgerufen (not-run); nur Los Santos Corkers gelesen.
 - GTABase, gtadb, IGN, Game8, Dexerto, thegameswiki, gtaboom: not-run.
-- The Click: alle 7 im Register geführten ?p=-Adressen am 29.12. nicht abrufbar (client_error); gelesen wurde über die kanonischen Adressen, dort nur Zwischenspeicher-Kopien vom 27./28.12.
+- The Click: alle 7 im Register geführten ?p=-Adressen am 29.12. in diesem Abruf nicht abrufbar (client_error; der Prüfer von Teil B erreichte ?p=-Adressen am selben Tag); gelesen wurde über die kanonischen Adressen, dort nur Zwischenspeicher-Kopien vom 27./28.12.
 - PowerPyx (9 Seiten), conquestcapped, allthings.how: nur Zwischenspeicher-Kopien vom 27./28.12., kein Live-Abruf.
 - allthings.how: Tabelle zu Ed Comics Universe abgeschnitten.
 - PowerPyx Liberty City Swingers: Unterbezirke in meinem Auszug nicht enthalten.
@@ -200,6 +200,6 @@ Abweichungen:
 ## Empfehlungen (nicht umgesetzt)
 
 - Corkers: ActuGaming als gelesene Quelle aufnehmen und `album_no_link` von „inferred“ auf belegt setzen.
-- The-Click-Quellen auf die kanonischen Adressen umstellen; die `?p=`-Adressen sind nicht mehr abrufbar.
+- The-Click-Quellen auf die kanonischen Adressen umstellen; die `?p=`-Adressen waren am 29.12. in diesem Abruf nicht abrufbar.
 - Quellenbeschreibung „no album numbers“ bei click-lcs, click-lcw, click-lsc berichtigen; README-A-Aussage zu den PowerPyx-Farbnamen für Swingers einschränken.
 - conquestcapped und allthings.how als weitere Stütze der Albumnummern prüfen; ihre Unabhängigkeit ist ebenfalls nicht belegt.

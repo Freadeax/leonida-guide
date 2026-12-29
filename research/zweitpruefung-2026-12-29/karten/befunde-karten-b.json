@@ -2,7 +2,7 @@
  "schema": 1,
  "reviewer": "Zweitprüfer Karten B (Claude-Subagent)",
  "date": "2026-12-29",
- "method_note": "Seiten per WebFetch gelesen (Antworten eines Auswertungsmodells, kein Rohtext; „cached“ = Antwort aus gespeicherter Kopie). Vergleich per Skript vergleich.py.",
+ "method_note": "Seiten per WebFetch gelesen (Antworten eines Auswertungsmodells, kein Rohtext; „cached“ = Antwort aus gespeicherter Kopie). Vergleich per Skript (nicht eingecheckt).",
  "sets": [
   {
    "set": "Los Santos Pounders",
@@ -212,7 +212,7 @@
      "register": "Mariana County · Tortoise Lake",
      "found": "The Click: North Capri (verlassenes Bürogebäude)",
      "source": "The Click",
-     "noted_in_register": false
+     "noted_in_register": true
     },
     {
      "card": "Platz 22 Immigrantasma Red",
@@ -220,7 +220,7 @@
      "register": "ein Fundort",
      "found": "The Click erwähnt abweichende Berichte (andere Seite desselben Toilettenblocks), ohne zweite Stelle zu nennen",
      "source": "The Click",
-     "noted_in_register": false
+     "noted_in_register": true
     },
     {
      "card": "Platz 35",
@@ -731,5 +731,6 @@
   "Manatees: „Junior Taufua“ vs. „Tusi Taufua“ und „George“ vs. „Georgie“ Macklerath",
   "Dexerto-Wiki (Antwort abgeschnitten), Push Square (laut Suchtreffer unvollständig, nicht abgerufen), GAMES.GG Flamingos (nicht abgerufen)",
   "Wörtlicher Tabellenabgleich: nicht möglich, da WebFetch nur Auswertungen liefert"
- ]
+ ],
+ "review_note": "Nach Review 29.12.2026 berichtigt: Right Wing Platz 31 und 22 stehen bereits unter conflicts im Register."
 }
