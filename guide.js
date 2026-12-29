@@ -3,31 +3,43 @@ const say=(de,en)=>LANG==="en"?en:de;
 const englishViews={start:"Home",karte:"Map",suche:"Search",tour:"My tour",bilanz:"Progress",missionen:"Missions",hundert:"100 %",trophaeen:"Trophies",fundorte:"Locations",geld:"Money",fahndung:"Wanted",autos:"Cars & storage",jagd:"Hunting & fishing",codes:"Safes & codes",cheats:"Cheats",tipps:"Tips & glitches",neu:"News & patches",optionen:"Save & settings",mehr:"More"};
 const nameOf=id=>say(VIEWS.find(v=>v[0]===id)?.[1],englishViews[id]);
 const glyph=id=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[id]}</svg>`;
+Object.assign(ICON,{
+  story:'<path d="M5 3v18M5 4h12l-2 4 2 4H5"/>',
+  welt:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/>',
+  wissen:'<path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4M9 8h6"/>'
+});
+// Oberfläche v14: vier feste Ziele plus drei Sammelbereiche mit Reitern.
 const groups=[
   [say("Übersicht","Overview"),["start","karte","suche","tour"]],
-  [say("Spielverlauf","Progress"),["bilanz","missionen","hundert","trophaeen"]],
-  [say("Spielwelt","World"),["fundorte","geld","fahndung","autos","jagd"]],
-  [say("Nachschlagen","Reference"),["codes","cheats","tipps","neu","optionen"]]
+  [say("Story","Story"),["missionen","bilanz","hundert","trophaeen"],"story",say("Missionen, 100 % und Trophäen","Missions, 100% and trophies")],
+  [say("Welt","World"),["fundorte","geld","autos","jagd","fahndung"],"welt",say("Fundorte, Geld, Autos, Jagd","Locations, money, cars, hunting")],
+  [say("Wissen","Intel"),["codes","cheats","tipps","neu"],"wissen",say("Codes, Cheats, Tipps und Patches","Codes, cheats, tips and patches")]
 ];
+const groupOf=v=>groups.find(g=>g[1].includes(v));
 function navBauen(){
   const nav=$("#nav");
   nav.setAttribute("data-noi18n","");
   nav.setAttribute("aria-label",say("Hauptnavigation","Main navigation"));
-  for(const [id,,kl] of VIEWS){
-    const group=groups.find(g=>g[1][0]===id);
-    nav.insertAdjacentHTML("beforeend",`${group?`<small>${group[0]}</small>`:""}<button data-v="${id}" class="${kl}" title="${nameOf(id)}">${glyph(id)}<span>${nameOf(id)}</span></button>`);
-  }
+  const add=(id,label,icon,extra="")=>nav.insertAdjacentHTML("beforeend",`<button data-v="${id}" ${extra} title="${label}">${glyph(icon)}<span>${label}</span></button>`);
+  for(const id of groups[0][1])add(id,nameOf(id),id);
+  for(const [label,ids,icon] of groups.slice(1))add(ids[0],label,icon,`class="breit" data-hub="${ids.join(",")}"`);
+  add("optionen",nameOf("optionen"),"optionen",'class="breit nav-end"');
+  add("mehr",nameOf("mehr"),"mehr",'class="schmal"');
   nav.onclick=e=>{const b=e.target.closest("[data-v]");if(b)gehe(b.dataset.v);};
 }
 function guideBar(v){
-  const bar=$("#guide-bar");
+  const bar=$("#guide-bar"),group=groupOf(v),tabs=group&&group!==groups[0];
   bar.hidden=v==="karte";
+  bar.classList.toggle("has-tabs",!!tabs);
   document.title=nameOf(v)+" · Leonida";
   bar.innerHTML=`<a href="#start" class="brand"><i>L</i>LEONIDA</a>
-    <div class="crumb">${groups.find(g=>g[1].includes(v))?.[0]||"Leonida"} <span>/</span> <b>${nameOf(v)}</b></div>
-    <a class="lookup" href="#suche" aria-label="${nameOf("suche")}">${glyph("suche")}<span>${say("Guide durchsuchen","Search guide")}</span><kbd>Ctrl K</kbd></a>
+    <div class="crumb"><b>${tabs?group[0]:nameOf(v)}</b></div>
+    ${tabs?`<nav class="tabs" aria-label="${group[0]}">${group[1].map(id=>`<a href="#${id}"${id===v?' aria-current="page"':""}>${nameOf(id)}</a>`).join("")}</nav>`:""}
+    <a class="lookup" href="#suche" aria-label="${nameOf("suche")}">${glyph("suche")}<span>${say("Suchen","Search")}</span><kbd>Ctrl K</kbd></a>
     <a href="#optionen" class="profile" aria-label="${nameOf("optionen")}"><i>${esc(Array.from(P().name)[0]||"L")}</i><span>${esc(P().name)}</span></a>`;
+  $(".tabs [aria-current]",bar)?.scrollIntoView({block:"nearest",inline:"center"});
 }
+const hubCards=()=>`<div class="hubs">${groups.slice(1).map(([label,ids,icon,hint])=>`<section class="hub hub-${icon}"><a class="hub-head" href="#${ids[0]}">${glyph(icon)}<span><b>${label}</b><small>${hint}</small></span>${glyph("arrow")}</a><div class="hub-links">${ids.map(id=>`<a href="#${id}">${nameOf(id)}</a>`).join("")}</div></section>`).join("")}</div>`;
 let pendingTarget;
 function guideAfter(v){
   const view=$("#v-"+v);
@@ -128,17 +140,17 @@ RENDER.start=()=>{
   $("#s-start").innerHTML=`<div class="panorama">${art}<div class="mission-lead"><small>${m?say("Nächste Mission","Next mission"):say("Alle Pflichtmissionen","All required missions")}</small>
     <h1>${esc(title)}</h1>
     <button class="primary" data-resume>${say("Missionen öffnen","Open missions")}${glyph("arrow")}</button></div></div>
-    ${Atlas.dashboard()}${Compass.panel()}
+    ${Atlas.dashboard()}
     ${heading(say("Dein Spielstand","Your save"),"bilanz")}${metricCards()}
-    ${heading(say("Schnellzugriff","Quick access"),"mehr")}
-    <div class="quick">${[["karte",say("Orte und Koordinaten","Locations and coordinates")],["tour",(Atlas.canSee(next)&&next?.n)||say("Orte vormerken","Save locations")],["codes",say("Zugänge finden","Find access codes")],["tipps",say("Bugs und Lösungen","Bugs and fixes")]].map(([v,h])=>`<a href="#${v}">${glyph(v)}<span><b>${nameOf(v)}</b><small>${esc(h)}</small></span>${glyph("arrow")}</a>`).join("")}</div>
-    ${heading(say("Zuletzt ergänzt","Latest additions"),"neu")}
-    <a class="news-line" href="#neu"><b>${esc(LH.STAND)}</b> ${esc(LH.NEU_LOG[0].punkte.join(" · "))}</a>`;
+    ${Compass.panel()}
+    ${heading(say("Alle Bereiche","All sections"),"mehr")}${hubCards()}
+    <a class="news-line" href="#neu"><b>${say("Stand","Updated")} ${esc(LH.STAND)}</b> ${esc(LH.NEU_LOG[0].punkte.join(" · "))}</a>`;
   Atlas.home();Compass.mount();
   $("[data-resume]").onclick=()=>m&&canReveal(m)?visitMission(m):gehe("missionen");
 };
 RENDER.mehr=()=>{
-  $("#s-mehr").innerHTML=`<div class="kopf-zeile"><h1>${say("Alle Bereiche","All sections")}</h1>${sprachSchalter()}</div>`+groups.map(([label,ids])=>`<h2>${label}</h2><div class="quick">${ids.map(id=>`<a href="#${id}">${glyph(id)}<b>${nameOf(id)}</b>${glyph("arrow")}</a>`).join("")}</div>`).join("");
+  $("#s-mehr").innerHTML=`<div class="kopf-zeile"><h1>${say("Alle Bereiche","All sections")}</h1>${sprachSchalter()}</div>
+    <div class="quick">${[...groups[0][1],"optionen"].map(id=>`<a href="#${id}">${glyph(id)}<b>${nameOf(id)}</b>${glyph("arrow")}</a>`).join("")}</div>${hubCards()}`;
 };
 RENDER.bilanz=()=>{
   const row=(label,d,n,button)=>`<button class="progress-row" ${button}><span>${esc(label)}</span><b>${d} / ${n}</b>${meter(d,n)}</button>`;
