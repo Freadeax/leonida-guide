@@ -4,7 +4,7 @@
  "batch_id": "story-p1-2026-12-29-cards-los-santos-corkers",
  "date": "2026-12-29",
  "status": "review-required",
- "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/red/blue (slots 7–15) and three in bronze/silver/gold (slots 16–24). Slugs \"red\" and \"blue\" are base-colour slugs (the pages read write Deep Red and Navy Blue, see variant_as_named). IMPORTANT: PowerPyx names no colour for this set. Colours come from The Click and NoobFeed; the link between album number (PowerPyx) and colour was made by matching the area per player and is an inference, supported by two existing entries (#16 bronze, #19 bronze) and one search snippet. Primary occurrence text follows PowerPyx.",
+ "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/red/blue (slots 7–15) and three in bronze/silver/gold (slots 16–24). Slugs \"red\" and \"blue\" are base-colour slugs (the pages read write Deep Red and Navy Blue, see variant_as_named). PowerPyx names no colour for this set. Colours come from The Click and NoobFeed; the link between album number and colour was first matched by area and is confirmed for all 18 cards by three pages read in the second review. Primary occurrence text follows PowerPyx.",
  "set": {
   "id": "story.cardset.los-santos-corkers",
   "name": "Los Santos Corkers",
@@ -28,7 +28,7 @@
   },
   "click-lsc": {
    "name": "The Click GG: Los Santos Corkers Card Locations – 24-Card Checklist",
-   "url": "https://www.theclick.gg/?p=134543",
+   "url": "https://www.theclick.gg/gta-6-los-santos-corkers-card-locations/",
    "published_at": "2026-11-28",
    "modified_at": "2026-12-08",
    "accessed_at": "2026-12-29",
@@ -37,7 +37,8 @@
    "kind": "editorial-guide",
    "read": "page",
    "independent_of": [],
-   "evidence": "24 rows with player, colour and area; no album numbers; Chapter 2 warning and replacement copy for Victor Maravilla; method not stated."
+   "evidence": "24 rows with player, colour and area; album number only for Victor Maravilla (2); Chapter 2 warning and replacement copy for Victor Maravilla; method not stated.",
+   "url_first_read": "https://www.theclick.gg/?p=134543"
   },
   "noob-lsc": {
    "name": "NoobFeed: All Los Santos Corkers Collectible Card Locations",
@@ -61,9 +62,10 @@
    "platform": "PS5",
    "version": "unknown",
    "kind": "editorial-guide",
-   "read": "snippet",
+   "read": "page",
    "independent_of": [],
-   "evidence": "Search snippet only: 24 cards, 2 documented; #2 Victor Maravilla on the fridge in the Starlet Motel kitchen, Port Gellhorn."
+   "evidence": "Read in the second review: 24 cards, 2 documented; #2 Victor Maravilla on the fridge in the Starlet Motel kitchen; #18 Gold.",
+   "read_by": "zweitpruefung-2026-12-29"
   },
   "actu-lsc": {
    "name": "ActuGaming: Cartes Los Santos Corkers",
@@ -74,9 +76,38 @@
    "platform": "unknown",
    "version": "unknown",
    "kind": "editorial-guide",
-   "read": "snippet",
+   "read": "page",
    "independent_of": [],
-   "evidence": "Search snippet only: '#5 Xavier Gomez', '#7 Terrence Jackson (Argent)', '#9 Terrence Jackson (Bleu)' – consistent with the inferred slot/colour link."
+   "evidence": "Read in the second review: slot AND colour for all 18 cards 7–24 (silver/red/blue 7–15, bronze/silver/gold 16–24), matching the register.",
+   "read_by": "zweitpruefung-2026-12-29"
+  },
+  "conq-lsc": {
+   "name": "Conquest Capped: Card Locations",
+   "url": "https://conquestcapped.com/guides/gta-6/card-locations/",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "read_by": "zweitpruefung-2026-12-29",
+   "independent_of": [],
+   "evidence": "Read in the second review: slot and colour for cards 7–24, matching the register.",
+   "fetch_copy_retrieved": "2026-12-28"
+  },
+  "ath-lsc": {
+   "name": "AllThings.How: Collectible Cards",
+   "url": "https://allthings.how/games/gta-6/collectible-cards/",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "read_by": "zweitpruefung-2026-12-29",
+   "independent_of": [],
+   "evidence": "Read in the second review: slot and colour for cards 7–24, matching the register.",
+   "fetch_copy_retrieved": "2026-12-27"
   }
  },
  "items": [
@@ -409,7 +440,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.terrence-jackson.red",
@@ -453,7 +484,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.terrence-jackson.blue",
@@ -497,7 +528,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.jonah-clemmons.silver",
@@ -543,7 +574,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.jonah-clemmons.red",
@@ -587,7 +618,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.jonah-clemmons.blue",
@@ -631,7 +662,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.samuel-buono.silver",
@@ -675,7 +706,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.samuel-buono.red",
@@ -719,7 +750,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.samuel-buono.blue",
@@ -763,7 +794,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.franklin-turner.bronze",
@@ -809,7 +840,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area",
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)",
    "note_de": "Alt-ID nennt Albumplatz 16 und Bronze – stützt die abgeleitete Zuordnung Platz↔Farbe."
   },
   {
@@ -854,7 +885,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.franklin-turner.gold",
@@ -898,7 +929,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.carlos-larios.bronze",
@@ -944,7 +975,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area",
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)",
    "note_de": "Alt-ID nennt Albumplatz 19 und Bronze – stützt die abgeleitete Zuordnung Platz↔Farbe."
   },
   {
@@ -989,7 +1020,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.carlos-larios.gold",
@@ -1033,7 +1064,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.anthony-herndon.bronze",
@@ -1077,7 +1108,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.anthony-herndon.silver",
@@ -1121,7 +1152,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   },
   {
    "id": "story.card.los-santos-corkers.anthony-herndon.gold",
@@ -1165,7 +1196,7 @@
      "position_status": "unverified"
     }
    ],
-   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+   "album_no_link": "confirmed: slot and colour named together by actu-lsc, conq-lsc and ath-lsc (second review)"
   }
  ],
  "legacy_unmapped": [
@@ -1178,14 +1209,18 @@
  ],
  "conflicts": [
   {
-   "topic": "Zuordnung Albumplatz ↔ Farbe ist abgeleitet",
-   "details": "PowerPyx nennt Albumplatz und Gebiet, aber keine Farbe. The Click und NoobFeed nennen Farbe und Gebiet, aber keinen Albumplatz. Die Verknüpfung erfolgte je Spieler über das Gebiet (z. B. Terrence Jackson: East Lummox = Platz 7 = Silber). Sie ergibt das Muster Silber/Dunkelrot/Marineblau (7–15) und Bronze/Silber/Gold (16–24), wie bei Liberty City Swingers und Wrath. Gestützt durch zwei Bestandseinträge (#16, #19 Bronze) und einen ActuGaming-Suchtreffer (#7 Silber, #9 Blau). Vor Übernahme an einer Quelle mit Platz und Farbe prüfen.",
+   "topic": "Zuordnung Albumplatz ↔ Farbe (erledigt)",
+   "details": "PowerPyx nennt Albumplatz und Gebiet ohne Farbe, The Click und NoobFeed Farbe und Gebiet ohne Platz. Die zunächst über das Gebiet abgeleitete Zuordnung ist in der Zweitprüfung für alle 18 Karten (7–24) bestätigt: ActuGaming, Conquest Capped und AllThings.How nennen Platz und Farbe zusammen, Push Square nennt #18 als Gold.",
    "sources": [
     "pp-lsc",
     "click-lsc",
     "noob-lsc",
-    "actu-lsc"
-   ]
+    "actu-lsc",
+    "conq-lsc",
+    "ath-lsc",
+    "ps-lsc"
+   ],
+   "status": "resolved"
   },
   {
    "topic": "Victor Maravilla: Fundort",
@@ -1263,9 +1298,12 @@
   "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt.",
   "Seiteninhalte wurden über den Abrufdienst als strukturierte Auszüge gelesen, nicht als Rohtext; Einzelwörter (Schreibweisen) können vom Seitentext abweichen.",
   "YouTube/Reddit nicht ausgewertet.",
-  "Dexerto-Wiki, gta.wiki, finalboss.io, mapmaster.io, actugaming.net, magicgameworld.com nur als Suchtreffer gesehen, nicht gelesen.",
-  "Push Square und ActuGaming nur als Suchtreffer.",
-  "Keine Vandal-Seite zu diesem Set gesucht/gefunden.",
-  "Keine gelesene Seite nennt Albumplatz UND Farbe zugleich."
- ]
+  "Dexerto-Wiki, gta.wiki, finalboss.io, mapmaster.io, magicgameworld.com nur als Suchtreffer gesehen, nicht gelesen.",
+  "Keine Vandal-Seite zu diesem Set gesucht/gefunden."
+ ],
+ "second_review": {
+  "date": "2026-12-29",
+  "report": "research/zweitpruefung-2026-12-29/karten/",
+  "applied": "The Click auf die kanonische Adresse umgestellt (?p=-Adresse in der Zweitprüfung nicht abrufbar). Quellenbeschreibung zu den Albumnummern berichtigt. Zuordnung Platz ↔ Farbe für 18 Karten von „abgeleitet“ auf belegt gesetzt."
+ }
 }

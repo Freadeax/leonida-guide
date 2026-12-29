@@ -3,7 +3,7 @@
 **Aufgabe:** Roadmap `card-register` (480 Sammelkarten-Varianten in 18 Sets), Anteil A: die ersten 9 der 17 Sets ohne „Los Santos Panic“, alphabetisch nach englischem Namen (wörtlich sortiert, „The Legends of Ratface“ steht unter T).
 **Status:** 9 von 9 Sets als Identitätsregister erfasst, `review-required`. Nichts importiert, keine Positionen, keine Änderung an `public/`. Keine Ingame-Prüfung.
 
-Vorbild und Format: `research/source-audit-2026-12-29/cards-los-santos-panic.json`. Zusätzliche Felder in diesen Dateien: `album_no_source`, `read_pages_naming_identity`, `unlock_conditions` (Set-Ebene), `occurrence_kind` bei Zusatzfundorten, `note_de` und – nur bei Los Santos Corkers – `album_no_link`.
+Vorbild und Format: `research/source-audit-2026-12-29/cards-los-santos-panic.json`. Zusätzliche Felder in diesen Dateien: `album_no_source`, `read_pages_naming_identity`, `unlock_conditions` (Set-Ebene), `occurrence_kind` bei Zusatzfundorten, `note_de` `second_review` (eingearbeitete Befunde der Zweitprüfung) und – nur bei Los Santos Corkers – `album_no_link`.
 
 ## 1. Kennzahlen je Set
 
@@ -36,7 +36,7 @@ Vorbild und Format: `research/source-audit-2026-12-29/cards-los-santos-panic.jso
 | Liberty City Penetrators | gelesen, 24/24 | gelesen, 24/24 | gelesen, 24/24 | – | Push Square (1 Karte) |
 | Liberty City Swingers | gelesen, 24/24 | gelesen, 24/24 | gelesen, 24/24 | – | The Tab, Game Checklists |
 | Liberty City Wrath | gelesen, 24/24 | gelesen, 24/24 | gelesen, 24/24 | – | – |
-| Los Santos Corkers | gelesen, 24/24 (ohne Farben) | gelesen, 24/24 | gelesen, 24/24 | – | Push Square, ActuGaming |
+| Los Santos Corkers | gelesen, 24/24 (ohne Farben) | gelesen, 24/24 | gelesen, 24/24 | – | – (ActuGaming und Push Square in der Zweitprüfung gelesen) |
 
 Setliste und Sollzahlen: [PowerPyx-Übersicht](https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/) (gelesen; 18 Sets, 480 Karten, 15 Sets für 100 %), deckungsgleich mit `research/coverage-targets.json`. Rockstar selbst veröffentlicht keine Kartenliste; eine offizielle Quelle gibt es für diese Aufgabe nicht.
 
@@ -44,12 +44,12 @@ Setliste und Sollzahlen: [PowerPyx-Übersicht](https://www.powerpyx.com/gta-6-al
 
 - Jede der 222 Identitäten (Name + Variante) steht auf mindestens zwei gelesenen Seiten, fast immer auf drei.
 - **Unabhängigkeit ist nicht belegt.** Keine Seite beschreibt ihre Erhebung. The Click und NoobFeed benutzen dieselben Farbnamen und fast durchgehend dieselben Gebietsangaben; NoobFeed hat beim Piloten selbst den Abgleich mit einer veröffentlichten Liste genannt. Grad B ist daher nur „von zwei Redaktionsseiten genannt“.
-- **Albumnummern** stammen fast nur von PowerPyx. Bestätigt werden sie für America’s Next Top Hooker (The Click, Vandal), Delights Dancers (Vandal) und teilweise Ed Comics Universe (Vandal, mit einer Abweichung). Bei den übrigen Sets stützt nur der Bestand einzelne Nummern.
-- **Farbnamen sind nicht vereinheitlicht belegt.** PowerPyx schreibt „Blue/Red/Orange“, The Click und NoobFeed „Navy Blue/Deep Red/Bright Orange/Light Blue“. Die Slugs sind seit der Vereinheitlichung vom 29.12.2026 Grundfarben ohne Tonzusatz (`red`, `blue`, `orange`; zuvor folgten sie The Click/NoobFeed); wie das Spiel die Varianten nennt, ist nicht geprüft. Alle Schreibweisen stehen je Karte unter `variant_as_named`.
+- **Albumnummern** stammen im Register fast nur von PowerPyx. Die [Zweitprüfung](../zweitpruefung-2026-12-29/karten/README-karten-a.md) hat sie für alle neun Sets auf mindestens einer weiteren Seite wiedergefunden, bei Ed Comics Universe mit einer Abweichung (Vandal).
+- **Farbnamen sind nicht vereinheitlicht belegt.** PowerPyx schreibt meist „Blue/Red/Orange“ (bei Liberty City Swingers „Navy Blue/Deep Red“), The Click und NoobFeed „Navy Blue/Deep Red/Bright Orange/Light Blue“. Die Slugs sind seit der Vereinheitlichung vom 29.12.2026 Grundfarben ohne Tonzusatz (`red`, `blue`, `orange`; zuvor folgten sie The Click/NoobFeed); wie das Spiel die Varianten nennt, ist nicht geprüft. Alle Schreibweisen stehen je Karte unter `variant_as_named`.
 
 ## 4. Wichtigste Konflikte und Auffälligkeiten
 
-1. **Los Santos Corkers: Zuordnung Albumplatz ↔ Farbe ist abgeleitet.** PowerPyx nennt Platz und Gebiet ohne Farbe, The Click/NoobFeed Farbe und Gebiet ohne Platz. Verknüpft wurde je Spieler über das Gebiet. Zwei Bestandseinträge (#16 und #19 Bronze) und ein ActuGaming-Suchtreffer (#7 Silber, #9 Blau) passen dazu. Vor einer Übernahme an einer Quelle mit Platz **und** Farbe prüfen.
+1. **Los Santos Corkers: Zuordnung Albumplatz ↔ Farbe ist bestätigt.** Sie war zunächst über das Gebiet abgeleitet. In der Zweitprüfung nennen ActuGaming, Conquest Capped und AllThings.How für alle 18 Karten (7–24) Platz und Farbe zusammen, ohne Abweichung.
 2. **Haupt- und Ausweichorte sind je Seite vertauscht:** Kalvyn, Chastity (Hooker), J.D. Wild (Backyard), Vicki, Amber (Delights), Victor Maravilla (Corkers), Juan Carlos Garcia, Garth Buxton (Swingers), D'Angelou Miles (Penetrators). Alle genannten Orte stehen als getrennte Vorkommen im Register; welcher Ort gesichert ist, bleibt offen.
 3. **Vandal weicht ab:** Perla und Cleo (Delights) liegen dort in Key Lento statt in Balsero bzw. am Kalaga Reservoir; Crystal (Hooker) in Port Gellhorn mit eigener Zugangsbedingung; bei Ed Comics führt Vandal „General Surgeon (blau)“ auf Platz 16 statt 4.
 4. **Gebietsnamen streuen** (Zone, Insel, Landmarke oder County): z. B. Beverly Silber (südliches Vice-Dale vs. „Bluegrass“), Noah Marcus Gold (Mile Zero Air Station vs. Riquezas Keys), Malena Lila (Buckskin Swamp vs. Emerald Springs), Ricardo Zamudio (Balsero vs. Emerald Springs bei NoobFeed). Nicht vereinheitlicht.
@@ -88,14 +88,14 @@ Geprüft wurden `public/community.js`, `funde.js`, `nachtrag.js`, `data.js`, `or
 
 - Keine Ingame-Prüfung, keine Plattform- oder Versionsangabe in den Guides.
 - Ausgewertet wurden strukturierte Auszüge des Abrufdiensts, nicht der Rohtext. Einzelne Schreibweisen und Kurzbeschreibungen können vom Seitentext abweichen; vor einem Import Stichproben am Original nehmen.
-- Push Square, Dexerto, gta.wiki, ActuGaming, The Tab, Magic Game World, finalboss.io, mapmaster.io: nur Suchtreffer, nicht gelesen. Keine Seite hat den Abruf gesperrt.
+- Push Square und ActuGaming (außer für Los Santos Corkers, dort in der Zweitprüfung gelesen), Dexerto, gta.wiki, The Tab, Magic Game World, finalboss.io, mapmaster.io: nur Suchtreffer, nicht gelesen. Keine Seite hat den Abruf gesperrt.
 - Vandal nur für drei Sets gelesen (dort 63 von 78 Plätzen gefüllt); für die übrigen sechs Sets nicht gesucht.
 - YouTube und Reddit nicht ausgewertet. GameStar, GIGA und GamesRadar tauchten in den Suchen zu diesen Sets nicht mit Kartenlisten auf.
 - Ortsbeschreibungen sind eigene Kurzfassungen (DE/EN) ohne Koordinaten; Eigennamen von Geschäften wurden meist weggelassen.
 
 ## 8. Nächster kleinster Schritt
 
-1. Los Santos Corkers: eine Seite mit Albumplatz **und** Farbe lesen (ActuGaming oder Vandal) und die abgeleitete Zuordnung bestätigen oder korrigieren.
+1. Erledigt 29.12.2026: Los Santos Corkers, Albumplatz und Farbe bestätigt (Zweitprüfung).
 2. Je Set drei Stichproben am PowerPyx-Original (Name, Nummer, Gebiet) gegen den Auszug prüfen.
 3. Erledigt 29.12.2026 als redaktionelle Festlegung: Slug ist die Grundfarbe ohne Tonzusatz (siehe README.md, Punkt 2). Offen bleibt der Blick ins Album im Spiel; ergibt er andere Bezeichnungen, werden die Slugs erneut angepasst.
 4. Dubletten im Bestand prüfen: J.D. Wild, D'Angelou Miles, Juan Carlos Garcia.

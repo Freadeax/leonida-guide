@@ -1009,6 +1009,14 @@
     "click-vfl",
     "gg-vfl"
    ]
+  },
+  {
+   "topic": "Ulysses Whitlock Bronze (Platz 22): County",
+   "details": "PowerPyx: Mariana County · Capri. NoobFeed: „Capri, Kelly County“.",
+   "sources": [
+    "pp-vfl",
+    "noob-vfl"
+   ]
   }
  ],
  "metrics": {
@@ -1030,5 +1038,10 @@
  "not_run": [
   "Beebom, Push Square, Dexerto nur als Suchtreffer; IGN-Wiki (im Altbestand als Quelle geführt) nicht abgerufen.",
   "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
- ]
+ ],
+ "second_review": {
+  "date": "2026-12-29",
+  "report": "research/zweitpruefung-2026-12-29/karten/",
+  "applied": "County-Abweichung bei Platz 22 vermerkt."
+ }
 }

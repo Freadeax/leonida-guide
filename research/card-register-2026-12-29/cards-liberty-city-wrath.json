@@ -28,7 +28,7 @@
   },
   "click-lcw": {
    "name": "The Click GG: Liberty City Wrath Card Locations – 24-Card Checklist",
-   "url": "https://www.theclick.gg/?p=134542",
+   "url": "https://www.theclick.gg/gta-6-liberty-city-wrath-card-locations/",
    "published_at": "2026-11-28",
    "modified_at": "2026-12-08",
    "accessed_at": "2026-12-29",
@@ -37,7 +37,8 @@
    "kind": "editorial-guide",
    "read": "page",
    "independent_of": [],
-   "evidence": "24 rows with player, colour and area; no album numbers; no alternatives; method not stated."
+   "evidence": "24 rows with player, colour and area; album slot ranges per player (7–9 … 22–24) and slot 21 for Robbie Stine (Gold); no alternatives; method not stated.",
+   "url_first_read": "https://www.theclick.gg/?p=134542"
   },
   "noob-lcw": {
    "name": "NoobFeed: All Liberty City Wrath Collectible Card Locations",
@@ -1200,5 +1201,10 @@
   "Dexerto-Wiki, gta.wiki, finalboss.io, mapmaster.io, actugaming.net, magicgameworld.com nur als Suchtreffer gesehen, nicht gelesen.",
   "Keine Push-Square- oder Vandal-Seite zu diesem Set gelesen.",
   "Albumnummern stammen allein von PowerPyx (Bestand stützt 2, 11, 20)."
- ]
+ ],
+ "second_review": {
+  "date": "2026-12-29",
+  "report": "research/zweitpruefung-2026-12-29/karten/",
+  "applied": "The Click auf die kanonische Adresse umgestellt (?p=-Adresse in der Zweitprüfung nicht abrufbar). Quellenbeschreibung zu den Albumnummern berichtigt."
+ }
 }
