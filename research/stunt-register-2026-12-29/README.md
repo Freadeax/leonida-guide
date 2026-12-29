@@ -16,8 +16,10 @@ Kein Import, keine Positionen, keine Ingame-Prüfung. „Gelesen“ heißt: Seit
 | [The Click](https://www.theclick.gg/gta-6-stunt-jump-locations/) | 25.11./08.12. | 130 Namen je County, Startangaben zu 22 |
 | [Neon Lights Media](https://www.neonlightsmedia.com/blog/gta-6-stunt-jumps) | 16.12. | 130 Namen, eigene Nummern Nord→Süd, kaum Details |
 | [TheGamesWiki](https://thegameswiki.com/gta6/wiki/stunt-jumps) | 05.12. | 130 Zeilen mit Gebiet, Ortsnotiz, Zusatzaufgabe; KI-gestützt entworfen, ohne Quellen |
+| [Gamertag Mythras](https://gamertagmythras.com/blog/gta-6/gta-6-stunt-jump-locations) | unbekannt | 130 Namen je County; laut Seite aus PowerPyx, Mobalytics und Metaforge zusammengestellt (in der Zweitprüfung gelesen) |
+| [AllThings.How](https://allthings.how/gta-6-stunt-jump-locations/) | unbekannt | 130 Nummern mit Gebiet, fast ohne Namen (in der Zweitprüfung gelesen) |
 
-Nicht ausgewertet: NRMgamingHD-Video. Nur Suchtreffer: allthings.how, MetaForge, FinalBoss, Dexerto, LibertyCity, Vice City DB.
+Nicht ausgewertet: NRMgamingHD-Video. Nur Suchtreffer: MetaForge, FinalBoss, Dexerto, LibertyCity, Vice City DB.
 
 ## Zahlen
 
@@ -42,19 +44,20 @@ Nicht ausgewertet: NRMgamingHD-Video. Nur Suchtreffer: allthings.how, MetaForge,
 
 | Art | Soll | Beleg |
 |---|---:|---|
-| Unter Brücken | 202 | alle vier gelesenen Seiten |
-| Messerflug | 40 | alle vier gelesenen Seiten |
-| BASE-Sprung | 25 | alle vier gelesenen Seiten |
+| Unter Brücken | 202 | alle sechs gelesenen Seiten |
+| Messerflug | 40 | alle sechs gelesenen Seiten |
+| BASE-Sprung | 25 | alle sechs gelesenen Seiten |
 
-130 + 202 + 40 + 25 = 397. 300 für 100 %, 250 für „Cunning Stunts“, 50 Sprünge für den Nitro-Cheat (The Click, Neon Lights Media, TheGamesWiki; PowerPyx nennt die 50 nicht). Keine der Einzellisten dieser drei Arten wurde heute gelesen; ob die vier Seiten die Aufteilung unabhängig erhoben haben, ist nicht belegt. Keine Rockstar-Angabe gelesen.
+130 + 202 + 40 + 25 = 397. 300 für 100 %, 250 für „Cunning Stunts“, 50 Sprünge für den Nitro-Cheat (alle außer PowerPyx). AllThings.How nennt weder 397 noch 300. Keine der Einzellisten dieser drei Arten wurde heute gelesen; ob die sechs Seiten die Aufteilung unabhängig erhoben haben, ist nicht belegt. Keine Rockstar-Angabe gelesen.
 
 ## Konflikte
 
-- **Schreibweisen:** `Thundergulf` (PowerPyx, The Click) gegen `Thundergolf` (Neon Lights Media, TheGamesWiki); `Peacock Estate` gegen `Peacock Estates`.
+- **Schreibweisen:** `Thundergulf` (PowerPyx, The Click) gegen `Thundergolf` (Neon Lights Media, TheGamesWiki, Gamertag Mythras). Die Mehrheit schreibt „Thundergolf“, der Registername ist vorläufig; `Peacock Estate` gegen `Peacock Estates`.
+- **Starlet Motel Construction:** Gebiet ungeklärt (Port Gellhorn, nur „Starlet Motel“ oder Frogswater).
 - **TheGamesWiki:** eigene County-Tabelle 53/16/13/19/29 widerspricht den eigenen Zeilen (55/17/13/16/29).
 - **LibertyCity-Karte** (nur Suchtreffer): 134 Marker.
 - **Apollo Aggregates:** Alt-Eintrag `v9-8ad92a64` („über die Calderone Ave“) vermutet „South“; TheGamesWiki ordnet die Calderone Ave dem Sprung „Quarry“ zu.
-- **Backlog-Punkt Howe Dairy / doppeltes South Ambrosia Water Treatment:** In den vier gelesenen Listen steht jeder Name genau einmal. Das Video wurde nicht geprüft; der Konflikt liegt dort.
+- **Backlog-Punkt Howe Dairy / doppeltes South Ambrosia Water Treatment:** In den vier gezählten Listen steht jeder Name genau einmal. Das Video wurde nicht geprüft; der Konflikt liegt dort.
 - **West Vice-Dale County Broken Bridge:** laut TheGamesWiki an der County-Grenze zu Kelly.
 
 ## Grenzen
@@ -63,6 +66,10 @@ Nicht ausgewertet: NRMgamingHD-Video. Nur Suchtreffer: allthings.how, MetaForge,
 - „Richtung“ ist fast immer das überquerte Objekt, keine Himmelsrichtung.
 - Die deutsche Fassung der Zusatzaufgaben ist eine Arbeitsübersetzung per Wortliste und teils gemischtsprachig.
 - Kein Sprung ist als Start-/Landepaar verortet; für fahrbare Routen reicht das nicht.
+
+## Zweitprüfung (29.12.2026)
+
+Die Befunde aus [der Zweitprüfung](../zweitpruefung-2026-12-29/koerbe-stunts/README.md) sind eingearbeitet: zwei weitere Seiten als gelesen geführt, fünf fehlende Gebiete nachgetragen (Saputka River, beide Key Lento Bridges, beide Richard Barebone Overpasses), ein Gebiet auf „ungeklärt“ gesetzt. Die Belohnung für alle 130 Sprünge nennen zwei Seiten. „Name in 4 gelesenen Listen“ zählt weiter nur die vier ursprünglichen Listen, weil Gamertag Mythras von PowerPyx abhängt.
 
 ## Nächster kleinster Schritt
 
