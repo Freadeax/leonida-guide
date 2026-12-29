@@ -93,7 +93,7 @@ Regeln:
 - **Unbekannt bleibt leer:** `license`, `engineReference`, `gameVersion` sind `null`; kein Kandidat erhält eine Position; die Belegstufe (`grade`) wird unverändert übernommen. Konflikte stehen als Anzahl je Register in `registers[]`, entschieden wird im Register.
 - Neue Orte gelangen weiterhin nur über den Wartungskern v0.3 in den Guide, nicht über den Katalog.
 
-Stand nach Schritt 2 (alle vier Register, gemessen auf `main` 4ecc39d): 909 Entitäten (3 Verzeichnis, 480 Karten, 100 Körbe, 130 Sprünge, 66 Waffen, 130 Waffenvarianten), 276 mit Guide-Vorkommen, 289 Guide-Verweise auf 256 verschiedene Guide-Datensätze, 928 Kandidaten-Vorkommen, 127 Recherchequellen aus 21 Registerdateien. Zwei Übersichtsdateien ohne Einträge (`sets-overview.json`, `collections.json`) haben bewusst keinen Übersetzer. Folgeschritte: Wirtschaftsdaten als eigener Baustein „Aussage“; Filter, CSV und Beispielmodul. Das ist keine P2-Freigabe.
+Stand nach Schritt 2 (alle vier Register, gemessen auf `main` e6fe4b7): 909 Entitäten (3 Verzeichnis, 480 Karten, 100 Körbe, 130 Sprünge, 66 Waffen, 130 Waffenvarianten), 276 mit Guide-Vorkommen, 289 Guide-Verweise auf 256 verschiedene Guide-Datensätze, 928 Kandidaten-Vorkommen, 127 Recherchequellen aus 21 Registerdateien. Zwei Übersichtsdateien ohne Einträge (`sets-overview.json`, `collections.json`) haben bewusst keinen Übersetzer. Folgeschritte: Wirtschaftsdaten als eigener Baustein „Aussage“; Filter, CSV und Beispielmodul. Das ist keine P2-Freigabe.
 
 ### Besonderheiten je Register (Schritt 2)
 
