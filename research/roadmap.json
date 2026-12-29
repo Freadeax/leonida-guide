@@ -628,7 +628,7 @@
       ],
       "evidence": [],
       "preparable": true,
-      "note": "Vorbereitung 29.12.2026: 31 Einzelclaims (8 auf zwei gelesenen Seiten), Randy-Kette und freie Verkäufe getrennt modelliert, 9 Widersprüche zwischen Bestand und Quellen gelistet; kein Guide nennt einen Patchstand. Nichts importiert. research/economy-catalog-2026-12-29/."
+      "note": "Vorbereitung 29.12.2026: 31 Einzelclaims (8 auf zwei gelesenen Seiten), Randy-Kette und freie Verkäufe getrennt modelliert, 9 Widersprüche zwischen Bestand und Quellen gelistet; kein Guide nennt einen Patchstand. Nichts importiert. research/economy-catalog-2026-12-29/. Stand später am 29.12.: die 9 Widersprüche sind entschieden, soweit ohne Wartungskern möglich, mit unabhängiger Gegenprüfung; App-Texte korrigiert (research/economy-resolution-2026-12-29/). Offen: Art-Feld im Katalog, Listeneinträge in nachtrag.js, Glitch-Status Rote Scheune, Ingame."
     },
     {
       "id": "developer-catalog",

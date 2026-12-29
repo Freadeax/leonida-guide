@@ -115,3 +115,9 @@ Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen
 - Datenmodell: Profil erhält `kap` (1–6) und `mv: 3`. `S.einst.kapitel` bleibt der Wert, den Karte, Atlas und Suche lesen, und wird bei jedem Profilwechsel aus `kap` und den Haken gesetzt. Export enthält `kap`, Import übernimmt es.
 - Annahme, nicht belegt: Die Reihenfolge innerhalb eines Kapitels folgt der Quellenliste; parallele Missionsstränge sind dort nicht abgebildet. Deshalb zieht ein einzelner Haken nur frühere Kapitel nach, „Bis hierher erledigt“ ist eine bewusste Wahl des Spielers.
 - Offen: „verschiedene Möglichkeiten“ einer Mission (Entscheidungen, Enden) stehen weiter nur als Tricktext in `LH.MISSION_TIPPS`. Ein eigenes Feld dafür braucht belegte Daten je Mission.
+
+## Nachtrag 29.12.2026 (7) · Widersprüche in der Wirtschaft
+
+- Neun Widersprüche und der Zweifel zu Southside Storage entschieden, mit Gegenprüfung durch einen getrennten Prüfer: [research/economy-resolution-2026-12-29](../../research/economy-resolution-2026-12-29/README.md).
+- App-Texte in `data.js`, `data-en.js`, `community.js` korrigiert. Keine Ingame-Prüfung.
+- Offen: Listeneinträge in `nachtrag.js` nennen weiter Pauschalen (Wartung 0.3 korrigiert keine Listeneinträge), Art-Feld für den Katalog, Glitch-Status Rote Scheune. `economy-catalog` bleibt `todo` (Abhängigkeit `map-quality`).
