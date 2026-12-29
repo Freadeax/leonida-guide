@@ -139,5 +139,24 @@ export async function checkGuide(page,url) {
   assert.equal(await page.evaluate(()=>$("#sprung").hidden),true);
   await click('[data-a="zu"]');
   await page.evaluate(()=>gehe("start"));await view("start");await wait(".weiter .chip");
+  // Story-Stand: Haken in Kapitel 3 belegt die Hauptaufgaben davor, optionale bleiben offen
+  const stand=()=>page.evaluate(()=>({kap:S.einst.kapitel,opt:LH.MISSIONEN.filter(m=>m.opt&&istDone("m:"+m.id)).length,
+    offenDavor:LH.MISSIONEN.filter(m=>!m.opt&&m.kap<S.einst.kapitel&&!istDone("m:"+m.id)).length,n:Object.keys(P().done).filter(k=>k.startsWith("m:")).length}));
+  await page.evaluate(()=>{for(const k of Object.keys(P().done))if(k.startsWith("m:"))delete P().done[k];P().kap=1;standAbgleichen();Object.assign(UI,{mUndo:null,mOffen:"alle",mArt:"alle",mSuche:"",mNurOffen:false,mNurTipps:false});gehe("missionen");RENDER.missionen();});
+  await view("missionen");
+  assert.equal(await page.locator("#s-missionen .m-teil").count(),10);
+  await click('[data-m="m3-1"]');
+  const haupt12=await page.evaluate(()=>LH.MISSIONEN.filter(m=>!m.opt&&m.kap<3).length);
+  assert.deepEqual(await stand(),{kap:3,opt:0,offenDavor:0,n:haupt12+1});
+  await click("#s-missionen [data-undo]");
+  assert.deepEqual(await stand(),{kap:1,opt:0,offenDavor:1,n:0});
+  await page.selectOption("#m-kap","2");
+  assert.deepEqual(await stand(),{kap:2,opt:0,offenDavor:0,n:await page.evaluate(()=>LH.MISSIONEN.filter(m=>!m.opt&&m.kap<2).length)});
+  await click('.mkopf[data-md="m2-3"]');await click('[data-bis="m2-3"]');
+  assert.deepEqual(await page.evaluate(()=>["m2-1","m2-2","m2-3"].map(id=>istDone("m:"+id))),[true,true,true]);
+  await click('[data-mo="reihe"]');
+  assert.equal(await page.locator("#s-missionen .m-teil").count(),0);
+  await page.reload();await view("missionen");
+  assert.deepEqual(await page.evaluate(()=>[S.einst.kapitel,P().kap,S.einst.mReihe]),[2,2,true]);
   await page.evaluate(()=>{localStorage.removeItem("leonida-helper-v3");localStorage.removeItem("leonida-verlauf");});
 }

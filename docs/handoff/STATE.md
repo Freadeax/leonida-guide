@@ -94,3 +94,10 @@ Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen
 - Tests: `scripts/guide-check.mjs` prüft Leseposition, Zurück, Inhalt und Sprungfenster in allen sechs Profilen.
 - Nicht geprüft: echtes iPad/Handy. In der Karte gibt es weder Kopfleiste noch Arbeitsleiste; dort hilft nur Strg/⌘+K bzw. die Kartensuche.
 - Einzelheiten: `docs/OBERFLAECHE.md`, Abschnitt „Schneller bewegen und arbeiten“.
+## Nachtrag 29.12.2026 (6) · Missionen: Stand und Aufgabenstruktur (14.2.0)
+
+- Auftrag Philipp: Stand leichter festlegen (Aufgabe in Kapitel 3 erledigt ⇒ alle Hauptaufgaben aus Kapitel 1 und 2 fertig), Aufgaben besser gliedern.
+- Umgesetzt: `public/fortschritt.js` (neu, vor dem Hauptskript geladen), Missionsansicht in `public/index.html` neu (`missionsStand`, `missionenAbhaken`, `standAbgleichen`), `mArt` in `visitMission` (`public/guide.js`). Keine Änderung an Missionsdaten oder IDs.
+- Datenmodell: Profil erhält `kap` (1–6) und `mv: 3`. `S.einst.kapitel` bleibt der Wert, den Karte, Atlas und Suche lesen, und wird bei jedem Profilwechsel aus `kap` und den Haken gesetzt. Export enthält `kap`, Import übernimmt es.
+- Annahme, nicht belegt: Die Reihenfolge innerhalb eines Kapitels folgt der Quellenliste; parallele Missionsstränge sind dort nicht abgebildet. Deshalb zieht ein einzelner Haken nur frühere Kapitel nach, „Bis hierher erledigt“ ist eine bewusste Wahl des Spielers.
+- Offen: „verschiedene Möglichkeiten“ einer Mission (Entscheidungen, Enden) stehen weiter nur als Tricktext in `LH.MISSION_TIPPS`. Ein eigenes Feld dafür braucht belegte Daten je Mission.
