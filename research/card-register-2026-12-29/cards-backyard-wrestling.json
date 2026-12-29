@@ -28,7 +28,7 @@
   },
   "click-byw": {
    "name": "The Click GG: Backyard Wrestling Card Locations – All 12 Cards",
-   "url": "https://www.theclick.gg/?p=134586",
+   "url": "https://www.theclick.gg/gta-6-backyard-wrestling-card-locations/",
    "published_at": "2026-11-25",
    "modified_at": "2026-12-08",
    "accessed_at": "2026-12-29",
@@ -37,7 +37,8 @@
    "kind": "editorial-guide",
    "read": "page",
    "independent_of": [],
-   "evidence": "12 rows with wrestler and area; no album numbers; four alternative pickups attributed to unnamed 'community maps' or a 'documented location'; method not stated."
+   "evidence": "12 rows with wrestler and area; no album numbers; four alternative pickups attributed to unnamed 'community maps' or a 'documented location'; method not stated.",
+   "url_first_read": "https://www.theclick.gg/?p=134586"
   },
   "noob-byw": {
    "name": "NoobFeed: All 12 Backyard Wrestling Collectible Card Locations",
@@ -700,7 +701,7 @@
   },
   {
    "topic": "Gebietsnamen",
-   "details": "Cherry O'Glade: PowerPyx „Seabell Avenue“, The Click/NoobFeed „Breakwater Quarry“. Luke X: PowerPyx „Mount Kalaga National Park“, The Click/NoobFeed „South West Lummox County“. Axel Hughes: PowerPyx ordnet Ambrosia dem Leonard County zu (sonst Kelly County); Dexerto-Suchtreffer nennt Port Gellhorn.",
+   "details": "Cherry O'Glade: PowerPyx „Seabell Avenue“, The Click/NoobFeed „Breakwater Quarry“, Conquest Capped (Zweitprüfung) „Watson Bay“. Luke X: PowerPyx „Mount Kalaga National Park“, The Click/NoobFeed „South West Lummox County“. Axel Hughes: PowerPyx ordnet Ambrosia dem Leonard County zu (sonst Kelly County); Dexerto-Suchtreffer nennt Port Gellhorn.",
    "sources": [
     "pp-byw",
     "click-byw",
@@ -747,5 +748,10 @@
   "Push Square nur als Suchtreffer.",
   "Keine Vandal-Seite zu diesem Set gesucht/gefunden.",
   "Albumnummern stammen allein von PowerPyx (Dexerto-Suchtreffer bestätigt nur Platz 10 = L.Heavy)."
- ]
+ ],
+ "second_review": {
+  "date": "2026-12-29",
+  "report": "research/zweitpruefung-2026-12-29/karten/",
+  "applied": "The Click auf die kanonische Adresse umgestellt (?p=-Adresse bei Prüfer A nicht abrufbar)."
+ }
 }
