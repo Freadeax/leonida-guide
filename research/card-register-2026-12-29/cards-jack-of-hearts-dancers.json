@@ -4,7 +4,7 @@
  "batch_id": "story-p1-2026-12-29-cards-jack-of-hearts-dancers",
  "date": "2026-12-29",
  "status": "review-required",
- "notice": "Identity register candidate; no positions; no publication or map import. 12 dancers with three variants each: slots 1–18 in red/purple/pink, slots 19–36 in bronze/silver/gold. Variant slug \"deep-red\" follows The Click/NoobFeed; PowerPyx writes \"Red\" – the in-game label is not verified. Primary occurrence text follows PowerPyx; other pages' area wording is kept per source reference.",
+ "notice": "Identity register candidate; no positions; no publication or map import. 12 dancers with three variants each: slots 1–18 in red/purple/pink, slots 19–36 in bronze/silver/gold. Variant slug \"red\" is a base-colour slug (The Click/NoobFeed write Deep Red, see variant_as_named); PowerPyx writes \"Red\" – the in-game label is not verified. Primary occurrence text follows PowerPyx; other pages' area wording is kept per source reference.",
  "set": {
   "id": "story.cardset.jack-of-hearts-dancers",
   "name": "Jack of Hearts Dancers",
@@ -68,11 +68,11 @@
  },
  "items": [
   {
-   "id": "story.card.jack-of-hearts-dancers.kadisha.deep-red",
+   "id": "story.card.jack-of-hearts-dancers.kadisha.red",
    "album_no": 1,
    "album_no_source": "pp-joh",
    "name": "Kadisha",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-joh": "Red",
     "click-joh": "Deep Red",
@@ -200,11 +200,11 @@
    "note_de": "Alt-ID und The Click/NoobFeed: Wohnwagen am Ostrand des Flughafens; PowerPyx nennt Salton (unter dem Freeway). Vermutlich derselbe Ort mit anderer Gebietszuordnung."
   },
   {
-   "id": "story.card.jack-of-hearts-dancers.kelly.deep-red",
+   "id": "story.card.jack-of-hearts-dancers.kelly.red",
    "album_no": 4,
    "album_no_source": "pp-joh",
    "name": "Kelly",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-joh": "Red",
     "click-joh": "Deep Red",
@@ -331,11 +331,11 @@
    ]
   },
   {
-   "id": "story.card.jack-of-hearts-dancers.christel.deep-red",
+   "id": "story.card.jack-of-hearts-dancers.christel.red",
    "album_no": 7,
    "album_no_source": "pp-joh",
    "name": "Christel",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-joh": "Red",
     "click-joh": "Deep Red/Red",
@@ -462,11 +462,11 @@
    ]
   },
   {
-   "id": "story.card.jack-of-hearts-dancers.brianna-blue.deep-red",
+   "id": "story.card.jack-of-hearts-dancers.brianna-blue.red",
    "album_no": 10,
    "album_no_source": "pp-joh",
    "name": "Brianna Blue",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-joh": "Red",
     "click-joh": "Deep Red/Red",
@@ -593,11 +593,11 @@
    ]
   },
   {
-   "id": "story.card.jack-of-hearts-dancers.malena.deep-red",
+   "id": "story.card.jack-of-hearts-dancers.malena.red",
    "album_no": 13,
    "album_no_source": "pp-joh",
    "name": "Malena",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-joh": "Red",
     "click-joh": "Deep Red/Red",
@@ -722,11 +722,11 @@
    ]
   },
   {
-   "id": "story.card.jack-of-hearts-dancers.jemila.deep-red",
+   "id": "story.card.jack-of-hearts-dancers.jemila.red",
    "album_no": 16,
    "album_no_source": "pp-joh",
    "name": "Jemila",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-joh": "Red",
     "click-joh": "Deep Red",
@@ -1644,7 +1644,7 @@
  "conflicts": [
   {
    "topic": "Farbname Rot / Dunkelrot",
-   "details": "PowerPyx „Red“, NoobFeed „Deep Red“, The Click teils „Deep Red“, teils „Deep Red/Red“. Register-Slug „deep-red“ ist eine redaktionelle Festlegung; Anzeige im Spiel nicht geprüft. Der Bestand führt die Karten als „Rot“.",
+   "details": "PowerPyx „Red“, NoobFeed „Deep Red“, The Click teils „Deep Red“, teils „Deep Red/Red“. Register-Slug „red“ (Grundfarbe, bis 29.12.2026 „deep-red“) ist eine redaktionelle Festlegung; Anzeige im Spiel nicht geprüft. Der Bestand führt die Karten als „Rot“.",
    "sources": [
     "pp-joh",
     "click-joh",

@@ -4,7 +4,7 @@
  "batch_id": "story-p1-2026-12-29-cards-ed-comics-universe",
  "date": "2026-12-29",
  "status": "review-required",
- "notice": "Identity register candidate; no positions; no publication or map import. 12 characters with three variants each. Variant slug \"light-blue\" follows The Click/NoobFeed; PowerPyx writes \"Blue\", Vandal \"azul\" – the in-game label is not verified. Character 34–36 is \"Right Wing\" at PowerPyx and \"Rightwing\" at The Click/NoobFeed. Primary occurrence text follows PowerPyx; other pages' area wording is kept per source reference.",
+ "notice": "Identity register candidate; no positions; no publication or map import. 12 characters with three variants each. Variant slug \"blue\" is a base-colour slug (The Click/NoobFeed write Light Blue, see variant_as_named); PowerPyx writes \"Blue\", Vandal \"azul\" – the in-game label is not verified. Character 34–36 is \"Right Wing\" at PowerPyx and \"Rightwing\" at The Click/NoobFeed. Primary occurrence text follows PowerPyx; other pages' area wording is kept per source reference.",
  "set": {
   "id": "story.cardset.ed-comics-universe",
   "name": "Ed Comics Universe",
@@ -82,11 +82,11 @@
  },
  "items": [
   {
-   "id": "story.card.ed-comics-universe.capsule.light-blue",
+   "id": "story.card.ed-comics-universe.capsule.blue",
    "album_no": 1,
    "album_no_source": "pp-edc",
    "name": "Capsule",
-   "variant": "light-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-edc": "Blue",
     "click-edc": "Light Blue",
@@ -229,11 +229,11 @@
    ]
   },
   {
-   "id": "story.card.ed-comics-universe.general-surgeon.light-blue",
+   "id": "story.card.ed-comics-universe.general-surgeon.blue",
    "album_no": 4,
    "album_no_source": "pp-edc",
    "name": "General Surgeon",
-   "variant": "light-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-edc": "Blue",
     "click-edc": "Light Blue",
@@ -378,11 +378,11 @@
    ]
   },
   {
-   "id": "story.card.ed-comics-universe.diagnosis.light-blue",
+   "id": "story.card.ed-comics-universe.diagnosis.blue",
    "album_no": 7,
    "album_no_source": "pp-edc",
    "name": "Diagnosis",
-   "variant": "light-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-edc": "Blue",
     "click-edc": "Light Blue",
@@ -525,11 +525,11 @@
    ]
   },
   {
-   "id": "story.card.ed-comics-universe.side-effect.light-blue",
+   "id": "story.card.ed-comics-universe.side-effect.blue",
    "album_no": 10,
    "album_no_source": "pp-edc",
    "name": "Side Effect",
-   "variant": "light-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-edc": "Blue",
     "click-edc": "Light Blue",
@@ -669,11 +669,11 @@
    ]
   },
   {
-   "id": "story.card.ed-comics-universe.vaccerine.light-blue",
+   "id": "story.card.ed-comics-universe.vaccerine.blue",
    "album_no": 13,
    "album_no_source": "pp-edc",
    "name": "Vaccerine",
-   "variant": "light-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-edc": "Blue",
     "click-edc": "Light Blue",
@@ -816,11 +816,11 @@
    ]
   },
   {
-   "id": "story.card.ed-comics-universe.dr-placebo.light-blue",
+   "id": "story.card.ed-comics-universe.dr-placebo.blue",
    "album_no": 16,
    "album_no_source": "pp-edc",
    "name": "Dr. Placebo",
-   "variant": "light-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-edc": "Blue",
     "click-edc": "Light Blue",
@@ -956,11 +956,11 @@
    ]
   },
   {
-   "id": "story.card.ed-comics-universe.mr-i.light-blue",
+   "id": "story.card.ed-comics-universe.mr-i.blue",
    "album_no": 19,
    "album_no_source": "pp-edc",
    "name": "MR.I",
-   "variant": "light-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-edc": "Blue",
     "click-edc": "Light Blue",
@@ -1098,11 +1098,11 @@
    ]
   },
   {
-   "id": "story.card.ed-comics-universe.fornicator.light-blue",
+   "id": "story.card.ed-comics-universe.fornicator.blue",
    "album_no": 22,
    "album_no_source": "pp-edc",
    "name": "Fornicator",
-   "variant": "light-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-edc": "Blue",
     "click-edc": "Light Blue",
@@ -1245,11 +1245,11 @@
    ]
   },
   {
-   "id": "story.card.ed-comics-universe.funny-bones.light-blue",
+   "id": "story.card.ed-comics-universe.funny-bones.blue",
    "album_no": 25,
    "album_no_source": "pp-edc",
    "name": "Funny Bones",
-   "variant": "light-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-edc": "Blue",
     "click-edc": "Light Blue",
@@ -1841,7 +1841,7 @@
  "conflicts": [
   {
    "topic": "Farbname Blau / Hellblau",
-   "details": "PowerPyx „Blue“, Vandal „azul“, The Click und NoobFeed „Light Blue“. Register-Slug „light-blue“ ist eine redaktionelle Festlegung; Anzeige im Spiel nicht geprüft.",
+   "details": "PowerPyx „Blue“, Vandal „azul“, The Click und NoobFeed „Light Blue“. Register-Slug „blue“ (Grundfarbe, bis 29.12.2026 „light-blue“) ist eine redaktionelle Festlegung; Anzeige im Spiel nicht geprüft.",
    "sources": [
     "pp-edc",
     "vandal-edc",

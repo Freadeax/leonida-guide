@@ -334,10 +334,10 @@
    ]
   },
   {
-   "id": "story.card.los-santos-pounders.sione-apa.deep-red",
+   "id": "story.card.los-santos-pounders.sione-apa.red",
    "album_no": 8,
    "name": "Sione Apa",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-lsp2": "none stated",
     "noob-lsp2": "Deep Red",
@@ -435,10 +435,10 @@
    ]
   },
   {
-   "id": "story.card.los-santos-pounders.dravy-mease.deep-red",
+   "id": "story.card.los-santos-pounders.dravy-mease.red",
    "album_no": 11,
    "name": "Dravy Mease",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-lsp2": "none stated",
     "noob-lsp2": "Deep Red",
@@ -534,10 +534,10 @@
    ]
   },
   {
-   "id": "story.card.los-santos-pounders.maximus-goldbart.deep-red",
+   "id": "story.card.los-santos-pounders.maximus-goldbart.red",
    "album_no": 14,
    "name": "Maximus Goldbart",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-lsp2": "none stated",
     "noob-lsp2": "Deep Red",
@@ -925,7 +925,7 @@
   },
   {
    "topic": "Farbname Rot / Dunkelrot",
-   "details": "NoobFeed schreibt „Deep Red“, The Click (laut Abrufantwort) bei Sione Apa „Red“, bei Mease und Goldbart „Deep Red“; der Altbestand führt Karte 8 als „Rot“. Register: „deep-red“. Die Anzeige im Spiel ist nicht belegt.",
+   "details": "NoobFeed schreibt „Deep Red“, The Click (laut Abrufantwort) bei Sione Apa „Red“, bei Mease und Goldbart „Deep Red“; der Altbestand führt Karte 8 als „Rot“. Register: „red“ (Grundfarbe, bis 29.12.2026 „deep-red“). Die Anzeige im Spiel ist nicht belegt.",
    "sources": [
     "noob-lsp2",
     "click-lsp2"

@@ -4,7 +4,7 @@
  "batch_id": "story-p1-2026-12-29-cards-los-santos-corkers",
  "date": "2026-12-29",
  "status": "review-required",
- "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/deep-red/navy-blue (slots 7–15) and three in bronze/silver/gold (slots 16–24). IMPORTANT: PowerPyx names no colour for this set. Colours come from The Click and NoobFeed; the link between album number (PowerPyx) and colour was made by matching the area per player and is an inference, supported by two existing entries (#16 bronze, #19 bronze) and one search snippet. Primary occurrence text follows PowerPyx.",
+ "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/red/blue (slots 7–15) and three in bronze/silver/gold (slots 16–24). IMPORTANT: PowerPyx names no colour for this set. Colours come from The Click and NoobFeed; the link between album number (PowerPyx) and colour was made by matching the area per player and is an inference, supported by two existing entries (#16 bronze, #19 bronze) and one search snippet. Primary occurrence text follows PowerPyx.",
  "set": {
   "id": "story.cardset.los-santos-corkers",
   "name": "Los Santos Corkers",
@@ -412,11 +412,11 @@
    "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
   },
   {
-   "id": "story.card.los-santos-corkers.terrence-jackson.deep-red",
+   "id": "story.card.los-santos-corkers.terrence-jackson.red",
    "album_no": 8,
    "album_no_source": "pp-lsc",
    "name": "Terrence Jackson",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-lsc": "none stated (slot and area only)",
     "click-lsc": "Deep Red",
@@ -456,11 +456,11 @@
    "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
   },
   {
-   "id": "story.card.los-santos-corkers.terrence-jackson.navy-blue",
+   "id": "story.card.los-santos-corkers.terrence-jackson.blue",
    "album_no": 9,
    "album_no_source": "pp-lsc",
    "name": "Terrence Jackson",
-   "variant": "navy-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-lsc": "none stated (slot and area only)",
     "click-lsc": "Navy Blue",
@@ -546,11 +546,11 @@
    "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
   },
   {
-   "id": "story.card.los-santos-corkers.jonah-clemmons.deep-red",
+   "id": "story.card.los-santos-corkers.jonah-clemmons.red",
    "album_no": 11,
    "album_no_source": "pp-lsc",
    "name": "Jonah Clemmons",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-lsc": "none stated (slot and area only)",
     "click-lsc": "Deep Red",
@@ -590,11 +590,11 @@
    "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
   },
   {
-   "id": "story.card.los-santos-corkers.jonah-clemmons.navy-blue",
+   "id": "story.card.los-santos-corkers.jonah-clemmons.blue",
    "album_no": 12,
    "album_no_source": "pp-lsc",
    "name": "Jonah Clemmons",
-   "variant": "navy-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-lsc": "none stated (slot and area only)",
     "click-lsc": "Navy Blue",
@@ -678,11 +678,11 @@
    "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
   },
   {
-   "id": "story.card.los-santos-corkers.samuel-buono.deep-red",
+   "id": "story.card.los-santos-corkers.samuel-buono.red",
    "album_no": 14,
    "album_no_source": "pp-lsc",
    "name": "Samuel Buono",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-lsc": "none stated (slot and area only)",
     "click-lsc": "Deep Red",
@@ -722,11 +722,11 @@
    "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
   },
   {
-   "id": "story.card.los-santos-corkers.samuel-buono.navy-blue",
+   "id": "story.card.los-santos-corkers.samuel-buono.blue",
    "album_no": 15,
    "album_no_source": "pp-lsc",
    "name": "Samuel Buono",
-   "variant": "navy-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-lsc": "none stated (slot and area only)",
     "click-lsc": "Navy Blue",
