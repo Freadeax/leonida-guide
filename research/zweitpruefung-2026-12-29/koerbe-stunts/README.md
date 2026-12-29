@@ -1,7 +1,7 @@
 # Zweitprüfung Körbe / Stunts · 29.12.2026
 
 Prüfer: Zweitprüfer Körbe/Stunts (Claude-Subagent), Rolle research, nur lesend. Geprüft: `research/basketball-register-2026-12-29/` und `research/stunt-register-2026-12-29/` (Repo-Stand `c42960f`, nichts geändert).
-Methode: Seiten am 29.12.2026 selbst über den Abrufdienst geholt; der Dienst liefert eine Auswertung, keinen Rohtext, und teils gespeicherte Kopien (unten als `cached` mit Datum). Eigene Lesung liegt als strukturierte Liste in `lesung_koerbe.py` / `lesung_stunts.py`, Abgleich per `pruef_koerbe.py` / `pruef_stunts.py` (Ergebnisse `abgleich_*.json`). Bilder, Karten, Videos und das Spiel selbst wurden nicht geprüft.
+Methode: Seiten am 29.12.2026 selbst über den Abrufdienst geholt; der Dienst liefert eine Auswertung, keinen Rohtext, und teils gespeicherte Kopien (unten als `cached` mit Datum). Eigene Lesung als strukturierte Liste, Abgleich per Skript; beides sind Arbeitsmittel des Prüfers und nicht eingecheckt, die Skriptergebnisse sind aus dem Repo allein nicht nachrechenbar. Bilder, Karten, Videos und das Spiel selbst wurden nicht geprüft.
 
 Legende: **bestätigt** / **abweichend** / **nicht prüfbar**.
 
@@ -123,7 +123,7 @@ Abweichend: Starlet Motel Construction (siehe unten).
 ### Abweichungen (einzeln)
 
 1. **Starlet Motel Construction** – `area: Port Gellhorn (src tgw)`. In meiner TheGamesWiki-Lesung ist das Gebiet nur „Starlet Motel“; allthings.how (neu) ordnet genau diesen Sprung Frogswater zu. Gebiet daher ungeklärt.
-2. **README „Belohnung für alle 130 (Berserker Sanchez) – nur diese eine Quelle“** (Neon Lights Media): allthings.how nennt die Berserker Sanchez ebenfalls; gamertagmythras bestätigt aus den Update-Notizen 930.087.001 nur, dass es eine Belohnung gibt. Aussage überholt.
+2. **`jumps.json`, `sources.nlm.evidence`: „Belohnung für alle 130 (Berserker Sanchez) – nur diese eine Quelle“** (Neon Lights Media): allthings.how nennt die Berserker Sanchez ebenfalls; gamertagmythras bestätigt aus den Update-Notizen 930.087.001 nur, dass es eine Belohnung gibt. Aussage überholt.
 3. **Fehlende Gebiete trotz Quelle**: Bei Saputka River (TheGamesWiki: Frogswater), Key Lento Bridge West/East (Abismo Key–Key Lento) und Richard Barebone Overpass (State Park) ist `area` leer, obwohl die Seite ein Gebiet nennt. Lücke, kein Fehler.
 4. **„Thundergulf“ als Registername**: siehe oben, Mehrheit der Listen schreibt „Thundergolf“.
 5. **allthings.how-Gebietszählung** (je 7 in Dawson Dam, Frogswater, Ocean Beach, Breakwater Quarry) verwendet andere Gebietsnamen als TheGamesWiki (z. B. Dawson Dam, Stockyard, Shoeless Keys); ohne Namen je Nummer nicht auf die 130 abbildbar – als zweite Gebietsquelle derzeit unbrauchbar.
@@ -138,11 +138,3 @@ Abweichend: Starlet Motel Construction (siehe unten).
 ### Urteil Gate `research-evidence`: **pass** (als Kandidat `review-required`, nicht importreif)
 
 Alle 130 Namen samt County sind per Skript gegen vier selbst gelesene Listen (plus eine fünfte, abhängige) ohne fehlende oder überzählige Namen bestätigt; die Zahlen 202/40/25 und 397/300/250 stehen übereinstimmend in fünf bis sechs gelesenen Seiten. Offene Punkte (Thundergulf/-golf, Gebiet Starlet Motel, fehlende Rockstar-Angabe, Ortsdetails aus nur einer KI-gestützten Wiki-Seite) sind im Register überwiegend selbst ausgewiesen.
-
----
-
-## Hinweise zum Arbeitsordner
-
-- `stunts_gelesen.txt` und `stunts_tgw.txt` lagen nach der Unterbrechung im Ordner; ich habe sie in diesem Lauf nicht bewusst erzeugt. Geprüft: Sie enthalten nur Namenslisten (Quelle, Nummer, Name, County, gekürztes Gebiet), keinen Seitentext. Eine Gruppe darin (`@mf`) bezieht sich auf eine Seite, die ich nicht gelesen habe; meine Befunde stützen sich ausschließlich auf `lesung_*.py`.
-- Zwischendurch war das Abrufkontingent erschöpft; der dritte Vandal-Abruf (Detailfragen zu 19 Einträgen) wurde danach nachgeholt.
-- Keine Rohtexte gespeichert, nichts im Repo geändert, keine schreibenden git-Befehle.
