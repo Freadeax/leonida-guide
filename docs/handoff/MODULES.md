@@ -64,7 +64,7 @@ Export nicht in public ablegen. Siehe [Developer Kit](../DEVELOPER_KIT.md) und [
 |---|---|
 | scripts/preflight.mjs | npm run preflight: tatsächlicher Start beider Browser |
 | scripts/check.mjs | npm run check (Chromium) / npm run check:webkit: Syntax, Daten, Build, Browser, Offline, A11y und Größenbudget |
-| scripts/guide-check.mjs / map-check.mjs | Guide/UI/Profile/Navigation und Kartenintegration; über Hauptsuite |
+| scripts/guide-check.mjs / map-check.mjs / route-check.mjs | Guide/UI/Profile/Navigation, Kartenintegration, Routenprofile mit Netzausfall; über Hauptsuite |
 | scripts/road-check.mjs | node scripts/road-check.mjs: Graph-/Routingregression, A* vs. Dijkstra |
 | tests/*.test.mjs und tests/test_*.py | npm run test:unit: Vertrags-, Orchestrator-, Coverage-, Wartungs-, Staging-, Domain-, Release-Guard-Tests |
 | scripts/build.mjs | npm run build: public → dist, Inhalts-Hashes und Build-ID |

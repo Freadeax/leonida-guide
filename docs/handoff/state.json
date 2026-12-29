@@ -92,14 +92,16 @@
       "map-quality",
       "economy-catalog",
       "developer-catalog",
-      "routing-ui",
       "ingame-verification"
     ],
     "blocked": [
       "online-data-compatibility",
       "runtime-adapters"
     ],
-    "source": "research/roadmap.json ist maßgeblich; diese Liste ist eine Kopie vom 29.12.2026"
+    "source": "research/roadmap.json ist maßgeblich; diese Liste ist eine Kopie vom 29.12.2026",
+    "in_progress": [
+      "routing-ui"
+    ]
   },
   "next_steps": [
     "Empfehlungen der Zweitprüfung in die vier Register übernehmen, je Register ein kleiner Zweig",
