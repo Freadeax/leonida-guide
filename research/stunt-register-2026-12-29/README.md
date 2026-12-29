@@ -52,7 +52,7 @@ Nicht ausgewertet: NRMgamingHD-Video. Nur Suchtreffer: MetaForge, FinalBoss, Dex
 
 ## Konflikte
 
-- **Schreibweisen:** `Thundergulf` (PowerPyx, The Click) gegen `Thundergolf` (Neon Lights Media, TheGamesWiki, Gamertag Mythras). Die Mehrheit schreibt „Thundergolf“, der Registername ist vorläufig; `Peacock Estate` gegen `Peacock Estates`.
+- **Schreibweisen:** `Thundergulf` (PowerPyx, The Click) gegen `Thundergolf` (Neon Lights Media, TheGamesWiki, Gamertag Mythras). Drei der fünf Listen schreiben „Thundergolf“, darunter Gamertag Mythras, das nach eigener Angabe aus PowerPyx, Mobalytics und Metaforge zusammengestellt ist (die beiden letzten wurden nicht gelesen); der Registername ist vorläufig; `Peacock Estate` gegen `Peacock Estates`.
 - **Starlet Motel Construction:** Gebiet ungeklärt (Port Gellhorn, nur „Starlet Motel“ oder Frogswater).
 - **TheGamesWiki:** eigene County-Tabelle 53/16/13/19/29 widerspricht den eigenen Zeilen (55/17/13/16/29).
 - **LibertyCity-Karte** (nur Suchtreffer): 134 Marker.
