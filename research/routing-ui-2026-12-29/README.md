@@ -2,6 +2,8 @@
 
 **Status:** Vorbereitung zur Roadmap-Aufgabe `routing-ui` (P2). Kein Eingriff in `public/`. Der Kandidat `research/routing/road-worker.candidate.js` bleibt ein nicht ausgelieferter Entwurf. Routen sind Modellrechnungen, keine Ingame-Wegprüfung.
 
+> **Nachtrag 29.12.2026:** Schritte 1–4 und 6 des Plans sind umgesetzt (in einem gemeinsamen PR, ein Commit je Teil). Offen sind WebKit, Schritt 5 (echtes Gerät) und Schritt 7 (Boot). Der Text darunter ist der Stand vor der Umsetzung.
+
 ## Was heute gelaufen ist
 
 Alle Kommandos vom Repo-Wurzelverzeichnis, Node v22.24.0, Bestand dieses Checkouts.

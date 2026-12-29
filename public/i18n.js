@@ -60,6 +60,8 @@ function englischAnwenden() {
   const O = E.orte || {};
   L.ORTE.forEach(o => {
     const e = Object.assign({}, O[o.id] || {}, o.en || {});
+    /* community.js hängt „Nachtrag: …“ an; die englische Fassung steht in o.v9en */
+    if (o.v9en && o.t) o.t = o.t.replace(/\s*Nachtrag: [\s\S]*$/, "");
     if (e.n) o.n = e.n; else o.n = trS(o.n);
     if (e.r) o.r = e.r; else if (o.r) o.r = trS(o.r);
     if (e.t) o.t = e.t; else if (o.t) o.t = trS(o.t);
@@ -68,6 +70,7 @@ function englischAnwenden() {
     if (o.waffen) o.waffen = o.waffen.map(trS);
     if (o.typ) o.typ = trS(o.typ);
     if (o.geb) o.geb = trS(o.geb);
+    if (o.v9en) o.t = (o.t ? o.t + " " : "") + "Update: " + o.v9en;
   });
   /* Untertypen und Gebiete */
   if (L.TYP_STANDARD) Object.keys(L.TYP_STANDARD).forEach(k => L.TYP_STANDARD[k] = trS(L.TYP_STANDARD[k]));

@@ -39,7 +39,7 @@
     },
     {
       "id": "release-and-checks",
-      "count": 9,
+      "count": 10,
       "paths": [
         "scripts/build.mjs",
         "scripts/check.mjs",
@@ -49,6 +49,7 @@
         "scripts/publish.mjs",
         "scripts/release-guard.mjs",
         "scripts/road-check.mjs",
+        "scripts/route-check.mjs",
         "scripts/verify-deploy.mjs"
       ]
     },
@@ -93,13 +94,11 @@
     },
     {
       "id": "routing-candidate",
-      "count": 5,
+      "count": 3,
       "paths": [
         "research/routing/README.md",
-        "research/routing/alternative-access-regression.mjs",
         "research/routing/audit-results.json",
-        "research/routing/current-limitations-regression.mjs",
-        "research/routing/road-worker.candidate.js"
+        "research/routing/current-limitations-regression.mjs"
       ]
     },
     {
@@ -152,7 +151,7 @@
     },
     {
       "id": "tests",
-      "count": 10,
+      "count": 11,
       "paths": [
         "tests/catalog.test.mjs",
         "tests/coverage.test.mjs",
@@ -161,6 +160,7 @@
         "tests/module-contract.test.mjs",
         "tests/orchestrator.test.mjs",
         "tests/release-guard.test.mjs",
+        "tests/routing.test.mjs",
         "tests/test_maintenance.py",
         "tests/test_maintenance_v3.py",
         "tests/test_stage.py"
