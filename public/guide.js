@@ -63,7 +63,7 @@ function jump(v,selector,filter){
   pendingTarget={v,selector,filter};gehe(v);
 }
 function visitMission(m){
-  Object.assign(UI,{mSuche:"",mNurTipps:false,mNurOffen:false,mOffen:m.kap,mDet:{[m.id]:true}});
+  Object.assign(UI,{mSuche:"",mNurTipps:false,mNurOffen:false,mArt:"alle",mOffen:m.kap,mDet:{[m.id]:true}});
   jump("missionen",'[data-m="'+m.id+'"]');
 }
 const cleanTour=value=>Array.isArray(value)?[...new Set(value.filter(id=>typeof id==="string"))]:[];

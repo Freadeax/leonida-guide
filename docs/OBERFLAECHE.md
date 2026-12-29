@@ -29,6 +29,8 @@ Gestaltung: `public/vice.css` lädt als letztes Stylesheet und legt Farben (`--b
 
 ## Hinweise zur Benutzung
 
+- Missionen, Stand festlegen: Kapitel wählen, eine Mission abhaken oder in einer aufgeklappten Mission „Bis hierher erledigt“. Ein Haken in Kapitel 3 belegt alle Hauptaufgaben aus Prolog, Kapitel 1 und 2. Optionale Aufgaben bleiben offen, weil sie verpasst worden sein können. „Letzten Schritt zurücknehmen“ macht genau einen Schritt rückgängig. Das Kapitel lässt sich nicht unter den Stand der Haken stellen. Logik: `public/fortschritt.js`, Tests `tests/fortschritt.test.mjs`, Browserprüfung am Ende von `scripts/guide-check.mjs`.
+- Missionen, Ordnung: je Kapitel „Hauptaufgaben“ und „Optionale Aufgaben“ getrennt mit eigenen Zählern; „Spielreihenfolge“ zeigt die frühere durchgehende Liste. Die Wahl wird gespeichert (`S.einst.mReihe`).
 - Strg+K bzw. Cmd+K öffnet die Suche. Mehrere Wörter dürfen an unterschiedlichen Stellen im Eintrag vorkommen. Ein Klick öffnet den passenden Eintrag. Esc im Suchfeld entfernt Suchtext und Kategorie.
 - Die Suchergebnisse schließen bei aktivem Spoilerschutz spätere Missionen und verborgene Story-Trophäen aus. Freitexte anderer Module können Handlungshinweise enthalten.
 - „Zur Tour“ steht im Kartenfenster, in den Ortsdetails und bei Fundorten in der Suche bereit. Bei „Tour auf Karte“ steht die Zahl für die Reihenfolge. Ein Plus kennzeichnet mehrere Stopps mit identischen Koordinaten. Antippen öffnet die Auswahl.

@@ -201,6 +201,13 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
 .badge.b-tipp{background:rgba(61,220,132,.16);color:var(--gruen);border-color:rgba(61,220,132,.4)}
 .badge.b-wer{background:var(--bg3)}
 .m-werkzeug{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.m-teil{display:flex;align-items:baseline;gap:8px;margin:14px 0 2px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mut)}
+.m-teil span{font-weight:400;letter-spacing:0;text-transform:none}
+.m-stand .fort{margin:10px 0 4px;flex:none}
+.m-stand ol{margin:6px 0 0;padding-left:20px}.m-stand li{margin:4px 0}
+.m-wahl{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:8px 0 0}
+.m-wahl .hilfe{flex:0 0 auto;min-width:64px}
+@media(max-width:700px){.m-wahl{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:3px 1px}.m-wahl::-webkit-scrollbar{display:none}.m-wahl .chip{flex:0 0 auto}.m-wahl .hilfe{min-width:0}}
 /* ------- Geld je Kapitel ------- */
 .kap-geld{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin-top:10px}
 .kap-geld .karte-box{margin:0}
@@ -261,6 +268,7 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
 <link rel="stylesheet" href="karte.css">
 <link rel="stylesheet" href="vice.css">
 <script src="domain-core.js"></script>
+<script src="fortschritt.js"></script>
 <script src="koordinaten.js"></script>
 <script src="leaflet.js"></script>
 <script src="leaflet.markercluster.js"></script>
@@ -309,7 +317,7 @@ const SKEY = "leonida-helper-v3";
 function laden() {
   let d = null;
   try { d = JSON.parse(localStorage.getItem(SKEY) || "null"); } catch (e) { d = null; }
-  if (!d || !d.profile) d = { aktiv: "p1", profile: { p1: { name: "Hauptspielstand", done: {}, eigen: [], mv: 2 } } };
+  if (!d || !d.profile) d = { aktiv: "p1", profile: { p1: { name: "Hauptspielstand", done: {}, eigen: [], mv: 3 } } };
   d.einst = Object.assign({ spoiler: false, kapitel: 1, gebiete: true, gtadb: false, nurOffen: false, aus: {}, ausTyp: {}, stadt: "" }, d.einst || {});
   if (!d.profile[d.aktiv]) d.aktiv = Object.keys(d.profile)[0];
   Object.values(d.profile).forEach(migriere);
@@ -322,11 +330,20 @@ function migriere(p) {
     const id=LH.FLAMINGO_ROUTE[Number(key.slice(9))-1]?.[1];
     if(id){if(value)p.done["o:"+id]=1;delete p.done[key];}
   }
-  if ((p.mv || 1) >= 2) return p;
-  for (let n = 40; n >= 6; n--) if (p.done["m:m4-" + n]) { delete p.done["m:m4-" + n]; p.done["m:m4-" + (n + 1)] = 1; }
-  p.mv = 2; return p;
+  if ((p.mv || 1) < 2) for (let n = 40; n >= 6; n--) if (p.done["m:m4-" + n]) { delete p.done["m:m4-" + n]; p.done["m:m4-" + (n + 1)] = 1; }
+  /* v15: Haken in einem späteren Kapitel belegt die Hauptaufgaben der Kapitel davor */
+  if ((p.mv || 1) < 3) LeonidaFortschritt.luecken(LH.MISSIONEN, p.done || {}).forEach(k => { p.done[k] = 1; });
+  p.mv = 3; return p;
 }
 let S = laden();
+/* Kapitel gehört zum Spielstand (p.kap) und fällt nie hinter die Haken zurück; S.einst.kapitel bleibt der Wert, den alle Ansichten lesen. */
+function standAbgleichen() {
+  const p = S.profile[S.aktiv];
+  p.kap = Math.max(+p.kap || 1, LeonidaFortschritt.kapitel(LH.MISSIONEN, p.done));
+  const neu = S.einst.kapitel !== p.kap; S.einst.kapitel = p.kap; return neu;
+}
+if (!S.profile[S.aktiv].kap) S.profile[S.aktiv].kap = Math.min(Math.max(+S.einst.kapitel || 1, 1), 6);
+standAbgleichen();
 function speichern() {
   try { localStorage.setItem(SKEY, JSON.stringify(S)); return true; }
   catch { toast(LANG === "en" ? "Save failed. Export your progress." : "Speichern fehlgeschlagen. Bitte Spielstand exportieren."); return false; }
@@ -667,6 +684,7 @@ $("#blatt").onclick = async e => {
   }
 };
 function allesNeu() {
+  standAbgleichen();
   markerAktualisieren();
   hideTour();
   const v = $(".view.on").id.slice(2); guideBar(v); if (v !== "karte" && RENDER[v]) RENDER[v]();
@@ -946,79 +964,135 @@ RENDER.autos = () => {
 
 /* ---- Missionen ---- */
 function missionTipp(m) { return (LH.MISSION_TIPPS || {})[m.n] || null; }
+/* Nach jeder Änderung an Haken oder Kapitel: Stand ableiten, speichern, bei neuem Kapitel Karte und Spoiler-Schutz nachziehen. */
+function missionsStand(kapNeu) {
+  if (kapNeu) P().kap = Math.max(kapNeu, LeonidaFortschritt.kapitel(LH.MISSIONEN, P().done));
+  if (standAbgleichen()) { UI.mAuf = {}; UI.aufgedeckt = {}; UI.mOffen = null; KARTE.map?.closePopup(); $("#k-treffer").replaceChildren(); markerAktualisieren(); }
+  speichern();
+}
+/* Mehrere Haken in einem Schritt setzen; der Schritt lässt sich einmal zurücknehmen. */
+function missionenAbhaken(keys, kapNeu) {
+  const neu = keys.filter(k => !P().done[k]);
+  UI.mUndo = neu.length || kapNeu ? { keys: neu, kap: P().kap } : null;
+  neu.forEach(k => { P().done[k] = 1; });
+  missionsStand(kapNeu);
+  return neu.length;
+}
 RENDER.missionen = () => {
-  const el = $("#s-missionen");
-  UI.mAuf = UI.mAuf || {}; UI.mDet = UI.mDet || {}; UI.mOffen = UI.mOffen ?? null;
-  const kapAkt = +S.einst.kapitel || 1;
-  const alle = LH.MISSIONEN, d = alle.filter(m => istDone("m:" + m.id)).length;
+  const el = $("#s-missionen"), F = LeonidaFortschritt;
+  UI.mAuf = UI.mAuf || {}; UI.mDet = UI.mDet || {}; UI.mOffen = UI.mOffen ?? null; UI.mArt = UI.mArt || "alle";
+  const kapAkt = +S.einst.kapitel || 1, kapZeige = Math.min(kapAkt, 5);
+  const alle = LH.MISSIONEN, done = P().done, d = alle.filter(m => istDone("m:" + m.id)).length;
+  const pflicht = alle.filter(m => !m.opt), pflichtDone = pflicht.filter(m => istDone("m:" + m.id)).length;
   const q = (UI.mSuche || "").trim().toLowerCase();
   const passt = m => (!UI.mNurTipps || missionTipp(m)) && (!UI.mNurOffen || !istDone("m:" + m.id)) &&
+    (UI.mArt === "alle" || (UI.mArt === "opt") === m.opt) &&
     (!q || (canReveal(m)||UI.mAuf[m.id]) && [m.n, m.alt].join(" ").toLowerCase().includes(q));
   const naechste = alle.find(m => !m.opt && !istDone("m:" + m.id));
   const mitTipps = alle.filter(missionTipp).length;
-  let h = `<div class="kopf-zeile"><div><h1>Missionen</h1><p class="unter">${d} von ${alle.length} erledigt · ${mitTipps} mit Tricks</p></div></div>
+  const kapName = TX(LH.KAPITEL_NAMEN), bAkt = F.bilanz(alle, done, kapZeige);
+  const kapText = k => k === 6 ? say("Story beendet", "Story finished") : say("Kapitel ", "Chapter ") + k;
+  const minKap = F.kapitel(alle, done);
+  let h = `<div class="kopf-zeile"><div><h1>Missionen</h1><p class="unter">${d} ${say("von","of")} ${alle.length} ${say("erledigt","done")} · ${mitTipps} ${say("mit Tricks","with tricks")}</p></div></div>
     <details class="fold"><summary>${say("Reihenfolge und Quellen","Order and sources")}</summary><p>${esc(TX(LH.MISSIONEN_INFO))}</p>${quellenHtml(["gmm", "pp"])}</details>
-    <div class="karte-box"><label class="zeile" style="gap:10px"><span style="flex:1"><b>Ich bin in</b><div class="hilfe">Missionen späterer Kapitel bleiben verdeckt (Spoiler-Schutz). Antippen deckt einzeln auf.</div></span>
-      <select class="feld" id="m-kap" style="width:auto;min-width:170px">${[1, 2, 3, 4, 5, 6].map(k => `<option value="${k}" ${kapAkt === k ? "selected" : ""}>${k === 6 ? "Story beendet" : "Kapitel " + k}</option>`).join("")}</select></label></div>`;
+    <div class="karte-box m-stand" id="m-stand"><div class="zeile" style="gap:10px"><span style="flex:1"><b>${say("Dein Stand","Your progress")}: ${kapText(kapAkt)}</b>
+      <div class="hilfe">${kapAkt === 6 ? "" : `${say("Hauptaufgaben in diesem Kapitel","Main tasks in this chapter")} ${bAkt.hauptDone}/${bAkt.haupt} · `}${say("insgesamt","overall")} ${pflichtDone}/${pflicht.length}</div></span>
+      <select class="feld" id="m-kap" aria-label="${say("Aktuelles Kapitel","Current chapter")}" data-noi18n="1" style="width:auto;min-width:170px">${[1, 2, 3, 4, 5, 6].map(k => `<option value="${k}" ${kapAkt === k ? "selected" : ""} ${k < minKap ? "disabled" : ""}>${kapText(k)}</option>`).join("")}</select></div>
+      <div class="fort" role="img" aria-label="${say("Hauptaufgaben insgesamt","Main tasks overall")} ${pflichtDone}/${pflicht.length}"><i style="width:${Math.round(pflichtDone / pflicht.length * 100)}%"></i></div>
+      ${UI.mUndo ? `<div class="aktionen"><button class="btn klein" data-undo="1">${say("Letzten Schritt zurücknehmen","Undo last step")}${UI.mUndo.keys.length ? ` (${UI.mUndo.keys.length} ${say("Haken","ticks")})` : ""}</button></div>` : ""}
+      <details class="fold"><summary>${say("So legst du den Stand fest","How to set your progress")}</summary><ol>
+        <li>${say("<b>Kapitel wählen:</b> Alle Hauptaufgaben der Kapitel davor werden abgehakt.","<b>Pick a chapter:</b> all main tasks of earlier chapters get ticked.")}</li>
+        <li>${say("<b>Eine Mission abhaken:</b> Liegt sie in Kapitel 3, gelten die Hauptaufgaben aus Kapitel 1 und 2 als erledigt. Das Kapitel stellt sich selbst ein.","<b>Tick a mission:</b> if it is in chapter 3, the main tasks of chapters 1 and 2 count as done. The chapter updates itself.")}</li>
+        <li>${say("<b>„Bis hierher erledigt“</b> in einer aufgeklappten Mission: hakt alle Hauptaufgaben bis zu dieser Mission ab, auch im selben Kapitel.","<b>“Done up to here”</b> inside an opened mission: ticks every main task up to that mission, including the same chapter.")}</li>
+      </ol><p class="hilfe">${say("Optionale Aufgaben werden nie automatisch abgehakt, weil du sie verpasst haben kannst. Missionen späterer Kapitel bleiben verdeckt (Spoiler-Schutz).","Optional tasks are never ticked automatically because you may have missed them. Missions of later chapters stay hidden (spoiler protection).")}</p></details></div>`;
   if (naechste && !q) {
     const verdeckt = !S.einst.spoiler && naechste.kap > kapAkt;
-    h += `<div class="karte-box" style="border-color:var(--pink)"><div class="hilfe">Nächste Pflichtmission</div>
+    h += `<div class="karte-box" style="border-color:var(--pink)"><div class="hilfe">${say("Nächste Hauptaufgabe","Next main task")}</div>
       <div class="zeile" style="gap:10px;margin-top:4px"><b style="flex:1">${verdeckt?say("Verdeckte Mission","Hidden mission"):esc(naechste.n)}${!verdeckt&&naechste.alt ? ` <span class="hilfe">(${esc(naechste.alt)})</span>` : ""}</b>
       <span class="badge">${esc(TX(LH.KAPITEL_NAMEN)[naechste.kap] || "")}</span><button class="btn klein" data-zu="${naechste.id}">Anzeigen</button></div></div>`;
   }
-  h += `<div class="m-werkzeug"><input class="feld" id="m-suche" type="search" placeholder="Mission suchen…" value="${esc(UI.mSuche || "")}" style="flex:1;min-width:180px">
-    <button class="chip ${UI.mNurTipps ? "on" : ""}" data-mf="tipps">Nur mit Tricks</button><button class="chip ${UI.mNurOffen ? "on" : ""}" data-mf="offen">Nur offene</button>
-    <button class="chip" data-mf="alle">Alle aufklappen</button></div>`;
-  const kapName = TX(LH.KAPITEL_NAMEN);
+  const chip = (wert, an, de, en, attr = "mf") => `<button class="chip ${an ? "on" : ""}" data-${attr}="${wert}" aria-pressed="${!!an}">${say(de, en)}</button>`;
+  h += `<div class="m-werkzeug"><input class="feld" id="m-suche" type="search" placeholder="Mission suchen…" value="${esc(UI.mSuche || "")}" style="flex:1;min-width:180px"></div>
+    <div class="m-wahl"><span class="hilfe">${say("Ordnung","Order")}</span>${chip("gruppe", !S.einst.mReihe, "Getrennt nach Art", "Split by type", "mo")}${chip("reihe", S.einst.mReihe, "Spielreihenfolge", "Game order", "mo")}</div>
+    <div class="m-wahl"><span class="hilfe">${say("Zeigen","Show")}</span>${chip("alle", UI.mArt === "alle", "Alle", "All", "ma")}${chip("haupt", UI.mArt === "haupt", "Hauptaufgaben", "Main tasks", "ma")}${chip("opt", UI.mArt === "opt", "Optionale", "Optional", "ma")}
+      ${chip("offen", UI.mNurOffen, "Nur offene", "Open only")}${chip("tipps", UI.mNurTipps, "Nur mit Tricks", "With tricks only")}<button class="chip" data-mf="alle">${say("Alle aufklappen","Expand all")}</button></div>`;
+  const zeile = (m, k) => {
+    const verdeckt = !S.einst.spoiler && k > kapAkt && !UI.mAuf[m.id];
+    const tp = missionTipp(m), fertig = istDone("m:" + m.id), auf = UI.mDet[m.id] && !verdeckt;
+    const wer = verdeckt?"":m.wer === "J" ? "Jason" : m.wer === "L" ? "Lucia" : "";
+    let det = "";
+    if (auf) {
+      const zeilen = [];
+      if (m.alt) zeilen.push(["Kartenmarker", esc(m.alt)]);
+      if (wer) zeilen.push(["Figur", "nur " + wer]);
+      if (tp && tp.start) zeilen.push(["Start", esc(TX(tp.start))]);
+      if (tp && tp.lohn) zeilen.push(["Belohnung", esc(TX(tp.lohn))]);
+      if (tp && tp.codes) zeilen.push(["Codes", tp.codes.map(c => `${esc(c[0])} <code>${esc(c[1])}</code>`).join(" · ")]);
+      zeilen.push(["Art", m.opt ? say("optional – zählt nicht zum Story-Stand", "optional – does not count toward story progress") : say("Hauptaufgabe", "Main task")]);
+      const tipps = tp ? (tp[LANG] || tp.de || []) : [];
+      const bis = F.bisHier(alle, done, m.id).length;
+      det = `<div class="m-detail">${zeilen.length ? `<dl>${zeilen.map(z => `<dt>${z[0]}</dt><dd>${z[1]}</dd>`).join("")}</dl>` : ""}
+        ${tipps.length ? `<b>Tricks</b><ul>${tipps.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : `<div class="hilfe">Keine besonderen Tricks bekannt – einfach der Story folgen.</div>`}
+        ${bis ? `<div class="aktionen"><button class="btn klein" data-bis="${m.id}">${say("Bis hierher erledigt","Done up to here")} (${bis})</button></div>` : ""}
+        ${Atlas.missionLinks(m)}${tp ? quellenHtml(LH.MISSION_QUELLEN) : ""}</div>`;
+    }
+    return `<div class="mission"><div class="eintrag ${fertig ? "fertig" : ""}"><input type="checkbox" class="haken" data-m="${m.id}" ${fertig ? "checked" : ""} aria-label="erledigt">
+      <div class="txt mkopf" data-md="${m.id}" data-sp="${verdeckt ? m.id : ""}"><div class="titel">${verdeckt?`<button class="btn klein" data-sp="${m.id}">${say("Mission aufdecken","Reveal mission")}</button>`:esc(m.n)}</div>${!verdeckt&&m.alt ? `<div class="ort">${esc(m.alt)}</div>` : ""}</div>
+      ${wer ? `<span class="badge b-wer">${wer}</span>` : ""}${m.opt ? '<span class="badge">optional</span>' : ""}${tp ? '<span class="badge b-tipp">Tipp</span>' : ""}${tp && tp.v ? '<span class="badge b-v">!</span>' : ""}
+      <span class="pfeil" data-md="${m.id}">${verdeckt ? "" : auf ? "▾" : "▸"}</span></div>${det}</div>`;
+  };
   [0, 1, 2, 3, 4, 5].forEach(k => {
-    const ms = alle.filter(m => m.kap === k), md = ms.filter(m => istDone("m:" + m.id)).length;
-    const sicht = ms.filter(passt);
+    const b = F.bilanz(alle, done, k), sicht = alle.filter(m => m.kap === k && passt(m));
     if (!sicht.length) return;
-    const offen = q || UI.mNurTipps ? true : UI.mOffen === null ? (k === Math.min(kapAkt, 5) || (k === 0 && kapAkt === 1)) : UI.mOffen === k || UI.mOffen === "alle";
-    h += `<div class="gruppe-kopf" data-mk="${k}" style="cursor:pointer"><h2>${offen ? "▾" : "▸"} ${esc(kapName[k])}</h2><div class="fort"><i style="width:${Math.round(md / ms.length * 100)}%"></i></div><span class="hilfe">${md}/${ms.length}</span></div>`;
+    const offen = q || UI.mNurTipps ? true : UI.mOffen === null ? (k === kapZeige || (k === 0 && kapAkt === 1)) : UI.mOffen === k || UI.mOffen === "alle";
+    h += `<div class="gruppe-kopf" data-mk="${k}" data-auf="${offen ? 1 : 0}" style="cursor:pointer"><h2>${offen ? "▾" : "▸"} ${esc(kapName[k])}${b.fertig ? " ✓" : ""}</h2><div class="fort"><i style="width:${Math.round(b.hauptDone / (b.haupt || 1) * 100)}%"></i></div>
+      <span class="hilfe">${b.hauptDone}/${b.haupt}${b.opt ? ` · ${say("optional","optional")} ${b.optDone}/${b.opt}` : ""}</span></div>`;
     if (!offen) return;
-    h += sicht.map(m => {
-      const verdeckt = !S.einst.spoiler && k > kapAkt && !UI.mAuf[m.id];
-      const tp = missionTipp(m), fertig = istDone("m:" + m.id), auf = UI.mDet[m.id] && !verdeckt;
-      const wer = verdeckt?"":m.wer === "J" ? "Jason" : m.wer === "L" ? "Lucia" : "";
-      let det = "";
-      if (auf) {
-        const zeilen = [];
-        if (m.alt) zeilen.push(["Kartenmarker", esc(m.alt)]);
-        if (wer) zeilen.push(["Figur", "nur " + wer]);
-        if (tp && tp.start) zeilen.push(["Start", esc(TX(tp.start))]);
-        if (tp && tp.lohn) zeilen.push(["Belohnung", esc(TX(tp.lohn))]);
-        if (tp && tp.codes) zeilen.push(["Codes", tp.codes.map(c => `${esc(c[0])} <code>${esc(c[1])}</code>`).join(" · ")]);
-        if (m.opt) zeilen.push(["Art", "optional"]);
-        const tipps = tp ? (tp[LANG] || tp.de || []) : [];
-        det = `<div class="m-detail">${zeilen.length ? `<dl>${zeilen.map(z => `<dt>${z[0]}</dt><dd>${z[1]}</dd>`).join("")}</dl>` : ""}
-          ${tipps.length ? `<b>Tricks</b><ul>${tipps.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : `<div class="hilfe">Keine besonderen Tricks bekannt – einfach der Story folgen.</div>`}
-          ${Atlas.missionLinks(m)}${tp ? quellenHtml(LH.MISSION_QUELLEN) : ""}</div>`;
-      }
-      return `<div class="mission"><div class="eintrag ${fertig ? "fertig" : ""}"><input type="checkbox" class="haken" data-m="${m.id}" ${fertig ? "checked" : ""} aria-label="erledigt">
-        <div class="txt mkopf" data-md="${m.id}" data-sp="${verdeckt ? m.id : ""}"><div class="titel">${verdeckt?`<button class="btn klein" data-sp="${m.id}">${say("Mission aufdecken","Reveal mission")}</button>`:esc(m.n)}</div>${!verdeckt&&m.alt ? `<div class="ort">${esc(m.alt)}</div>` : ""}</div>
-        ${wer ? `<span class="badge b-wer">${wer}</span>` : ""}${m.opt ? '<span class="badge">optional</span>' : ""}${tp ? '<span class="badge b-tipp">Tipp</span>' : ""}${tp && tp.v ? '<span class="badge b-v">!</span>' : ""}
-        <span class="pfeil" data-md="${m.id}">${verdeckt ? "" : auf ? "▾" : "▸"}</span></div>${det}</div>`;
-    }).join("");
+    if (S.einst.mReihe) { h += sicht.map(m => zeile(m, k)).join(""); return; }
+    [[false, say("Hauptaufgaben","Main tasks"), b.hauptDone, b.haupt], [true, say("Optionale Aufgaben","Optional tasks"), b.optDone, b.opt]].forEach(([opt, titel, z, n]) => {
+      const teil = sicht.filter(m => m.opt === opt);
+      if (teil.length) h += `<div class="m-teil">${titel} <span>${z}/${n}</span></div>` + teil.map(m => zeile(m, k)).join("");
+    });
   });
   h += `<h2>Strangers & Freaks</h2><div class="karte-box">${esc(LH.STRANGERS_INFO)}</div>
     <div class="tab-scroll"><table><thead><tr><th>Kap.</th><th>Person</th><th>Missionen</th><th>Belohnung</th></tr></thead><tbody>
     ${LH.STRANGERS.filter(r=>S.einst.spoiler||r[0]<=kapAkt).map(r => `<tr><td>${r[0]}</td><td><b>${esc(r[1])}</b>${r[4] ? `<div class="hilfe">${esc(r[4])}</div>` : ""}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join("")}
     </tbody></table></div>${quellenHtml(["gmsf"])}`;
   el.innerHTML = h;
-  $("#m-kap").onchange = e => { S.einst.kapitel = +e.target.value; UI.mAuf={};UI.aufgedeckt={};KARTE.map?.closePopup();$("#k-treffer").replaceChildren();markerAktualisieren(); speichern(); UI.mOffen = null; RENDER.missionen(); };
+  const bereich = (von, bis) => von === bis ? kapName[von] : `${kapName[von]} – ${kapName[bis]}`;
+  $("#m-kap").onchange = e => {
+    const k = +e.target.value, n = missionenAbhaken(F.davor(alle, P().done, k), k);
+    if (n) toast(say(`${n} Hauptaufgaben vor ${kapText(k)} abgehakt`, `${n} main tasks before ${kapText(k)} ticked`));
+    RENDER.missionen();
+  };
   const ms = $("#m-suche"); ms.oninput = () => { UI.mSuche = ms.value; const p = ms.selectionStart; RENDER.missionen(); const n = $("#m-suche"); n.focus(); try { n.setSelectionRange(p, p); } catch (e) {} };
   el.onclick = e => {
     const t = e.target;
     if (t.matches("input")) return;
-    const kk = t.closest("[data-mk]"); if (kk) { const k = +kk.dataset.mk; const war = kk.textContent.trim().startsWith("▾"); UI.mOffen = war ? -1 : k; RENDER.missionen(); return; }
+    if (t.closest("[data-undo]") && UI.mUndo) { UI.mUndo.keys.forEach(k => { delete P().done[k]; }); P().kap = UI.mUndo.kap; UI.mUndo = null; missionsStand(); toast(say("Zurückgenommen", "Undone")); RENDER.missionen(); return; }
+    const bis = t.closest("[data-bis]"); if (bis) { const n = missionenAbhaken(F.bisHier(alle, P().done, bis.dataset.bis)); toast(say(`${n} Aufgaben abgehakt`, `${n} tasks ticked`)); RENDER.missionen(); return; }
+    const kk = t.closest("[data-mk]"); if (kk) { UI.mOffen = kk.dataset.auf === "1" ? -1 : +kk.dataset.mk; RENDER.missionen(); return; }
+    const mo = t.closest("[data-mo]"); if (mo) { S.einst.mReihe = mo.dataset.mo === "reihe"; speichern(); RENDER.missionen(); return; }
+    const ma = t.closest("[data-ma]"); if (ma) { UI.mArt = ma.dataset.ma; RENDER.missionen(); return; }
     const mf = t.closest("[data-mf]");
     if (mf) { const f = mf.dataset.mf; if (f === "tipps") UI.mNurTipps = !UI.mNurTipps; else if (f === "offen") UI.mNurOffen = !UI.mNurOffen; else { UI.mOffen = "alle"; LH.MISSIONEN.forEach(m => { if (missionTipp(m)) UI.mDet[m.id] = 1; }); } RENDER.missionen(); return; }
-    const zu = t.closest("[data-zu]"); if (zu) { const m = LH.MISSIONEN.find(x => x.id === zu.dataset.zu); UI.mOffen = m.kap; UI.mAuf[m.id] = 1; UI.mDet[m.id] = 1; RENDER.missionen(); setTimeout(() => { const z = $(`[data-md="${m.id}"]`); if (z) z.scrollIntoView({ block: "center" }); }, 30); return; }
+    const zu = t.closest("[data-zu]"); if (zu) { const m = LH.MISSIONEN.find(x => x.id === zu.dataset.zu); UI.mOffen = m.kap; UI.mArt = "alle"; UI.mAuf[m.id] = 1; UI.mDet[m.id] = 1; RENDER.missionen(); setTimeout(() => { const z = $(`[data-md="${m.id}"]`); if (z) z.scrollIntoView({ block: "center" }); }, 30); return; }
     const sp = t.closest("[data-sp]"); if (sp && sp.dataset.sp) { UI.mAuf[sp.dataset.sp] = 1; RENDER.missionen(); return; }
     const md = t.closest("[data-md]"); if (md) { const id = md.dataset.md; UI.mDet[id] = !UI.mDet[id]; RENDER.missionen(); }
   };
-  el.onchange = e => { if (e.target.dataset.m) { setDone("m:" + e.target.dataset.m, e.target.checked); RENDER.missionen(); } };
+  el.onchange = e => {
+    const id = e.target.dataset.m; if (!id) return;
+    const m = alle.find(x => x.id === id);
+    if (e.target.checked) {
+      const extra = F.nachziehen(alle, P().done, id);
+      missionenAbhaken(["m:" + id, ...extra]);
+      if (extra.length) toast(say(`Dazu ${extra.length} Hauptaufgaben aus ${bereich(0, m.kap - 1)} abgehakt`, `Also ticked ${extra.length} main tasks from ${bereich(0, m.kap - 1)}`));
+    } else {
+      UI.mUndo = null; setDone("m:" + id, false);
+      if (!m.opt && m.kap < kapAkt) toast(say("Haken entfernt. Dein Kapitel bleibt bei " + kapText(kapAkt) + ".", "Tick removed. Your chapter stays at " + kapText(kapAkt) + "."));
+    }
+    RENDER.missionen();
+  };
 };
 
 /* ---- 100 % ---- */
@@ -1164,10 +1238,10 @@ RENDER.optionen = () => {
   };
   el.onclick = async e => {
     const t = e.target;
-    if (t.dataset.neu) { const r = await dialog({ titel: "Neuer Spielstand", felder: [{ ph: "Name, z. B. Cheat-Save" }], ok: "Anlegen" }); if (r && r[0].trim()) { const id = "p" + Date.now().toString(36); S.profile[id] = { name: r[0].trim(), done: {}, eigen: [], mv: 2 }; S.aktiv = id; speichern(); allesNeu(); RENDER.optionen(); } }
+    if (t.dataset.neu) { const r = await dialog({ titel: "Neuer Spielstand", felder: [{ ph: "Name, z. B. Cheat-Save" }], ok: "Anlegen" }); if (r && r[0].trim()) { const id = "p" + Date.now().toString(36); S.profile[id] = { name: r[0].trim(), done: {}, eigen: [], mv: 3 }; S.aktiv = id; speichern(); allesNeu(); RENDER.optionen(); } }
     if (t.dataset.ren) { const p = S.profile[t.dataset.ren]; const r = await dialog({ titel: "Umbenennen", felder: [{ wert: p.name }], ok: "Speichern" }); if (r && r[0].trim()) { p.name = r[0].trim(); speichern(); RENDER.optionen(); } }
     if (t.dataset.del) { const p = S.profile[t.dataset.del]; if (await dialog({ titel: "Spielstand löschen?", html: `<p>„${esc(p.name)}“ mit allen Haken und eigenen Punkten wird gelöscht.</p>`, ok: "Löschen", gefahr: true })) { delete S.profile[t.dataset.del]; if (!S.profile[S.aktiv]) S.aktiv = Object.keys(S.profile)[0]; speichern(); allesNeu(); RENDER.optionen(); } }
-    if (t.dataset.reset) { if (await dialog({ titel: "Haken zurücksetzen?", html: `<p>Alle Haken in „${esc(P().name)}“ werden entfernt. Eigene Punkte bleiben.</p>`, ok: "Zurücksetzen", gefahr: true })) { P().done = {}; speichern(); allesNeu(); RENDER.optionen(); } }
+    if (t.dataset.reset) { if (await dialog({ titel: "Haken zurücksetzen?", html: `<p>Alle Haken in „${esc(P().name)}“ werden entfernt. Eigene Punkte bleiben.</p>`, ok: "Zurücksetzen", gefahr: true })) { P().done = {}; P().kap = 1; speichern(); allesNeu(); RENDER.optionen(); } }
     if (t.dataset.cp) kopieren($("#o-exp").value);
     if (t.dataset.imp) importieren($("#o-imp").value);
   };
@@ -1182,7 +1256,7 @@ function importieren(txt) {
           typeof o.n === "string" && LeonidaXY.valid([o.x,o.y]) && !ORT[o.id])))) throw new Error("kein Spielstand");
     if (p.eigen && new Set(p.eigen.map(o=>o.id)).size!==p.eigen.length) throw new Error("Doppelte Punkt-ID");
     const id = "p" + Date.now().toString(36);
-    S.profile[id] = migriere({ name: (p.name || "Import") + " (Import)", done: p.done, eigen: Array.isArray(p.eigen) ? p.eigen : [], zahlen: p.zahlen || {}, tour: cleanTour(p.tour), ...placeData(p), checks:Compass.clean(p), business:Business.clean(p.business), notiz: typeof p.notiz==="string"?p.notiz:"", mv: p.mv || 1 });
+    S.profile[id] = migriere({ name: (p.name || "Import") + " (Import)", done: p.done, eigen: Array.isArray(p.eigen) ? p.eigen : [], zahlen: p.zahlen || {}, tour: cleanTour(p.tour), ...placeData(p), checks:Compass.clean(p), business:Business.clean(p.business), notiz: typeof p.notiz==="string"?p.notiz:"", kap: Math.min(Math.max(Math.trunc(+p.kap) || 1, 1), 6), mv: p.mv || 1 });
     const vorher = S.aktiv;
     S.aktiv = id;
     if (!speichern()) { S.aktiv = vorher; delete S.profile[id]; return; }
