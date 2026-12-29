@@ -25,6 +25,13 @@ const Compass=(()=>{
       "collectible-card-026":T("Am Fuß des Turms in den Schuppen gehen.","Enter the shed at the foot of the tower.")
     })[o.atlas?.ref]||"";
   }
+  const LAGE=()=>({"ohne-ort":T("Kein fester Ort.","No fixed place."),mehrere:T("Mehrere Orte, deshalb kein einzelner Punkt.","Several places, so no single point."),
+    verweis:T("Keine eigene Position, Karte zeigt einen verknüpften Ort.","No own position, the map shows a linked place."),offen:T("Lage noch nicht belegt.","Location not confirmed yet.")});
+  // Start, Ziel und Zugang sind eigene Angaben und ersetzen nie den Kartenpunkt.
+  const ways=o=>{
+    const name={start:T("Start","Start"),ziel:T("Ziel","Destination"),zugang:T("Zugang","Access"),orientierung:T("Orientierung","Landmark")};
+    return o.wege?.length?`<ul class="wege">${o.wege.map(v=>`<li><b>${name[v.rolle]}:</b> ${esc(v.text)}${v.at&&v.at!==o.id&&Atlas.canSee(ORT[v.at])?` <button class="btn klein" data-place="${esc(v.at)}">${esc(ORT[v.at].n)} ↗</button>`:""}</li>`).join("")}</ul>`:"";
+  };
   const opts=(arr,v)=>arr.map((n,i)=>`<option value="${i}" ${v===i?"selected":""}>${n}</option>`).join("");
   function field(o){
     if(o.eigen)return "";
@@ -34,7 +41,8 @@ const Compass=(()=>{
     return `<section class="road-card compass" data-noi18n>
       <b>${T("Vor Ort prüfen","Field check")}</b>
       ${o.shift>=100?`<small>${T("Community-Punkt verschoben um ca.","Community pin moved by about")} ${o.shift} m · ${T("vorher","previously")} ${o.previous.join(", ")}</small>`:""}
-      ${!o.p?`<small>${T("Keine eigene Position belegt.","No coordinate on record.")}</small>`:car?`<ol><li>${esc(road)||T("Straßenpunkt","Road point")} · ${x}, ${y}</li><li>${gap} m ${dir} · ${T("Luftlinie ab Straße, Zugang vor Ort prüfen","straight from road, check access on site")}</li>${note?"<li>"+note+"</li>":""}</ol>
+      ${ways(o)}
+      ${!o.p?`<small>${LAGE()[o.lage]||T("Keine eigene Position belegt.","No coordinate on record.")} ${esc(LH.ORTSBEZUG[o.id]?.grund||"")}</small>`:car?`<ol><li>${esc(road)||T("Straßenpunkt","Road point")} · ${x}, ${y}</li><li>${gap} m ${dir} · ${T("Luftlinie ab Straße, Zugang vor Ort prüfen","straight from road, check access on site")}</li>${note?"<li>"+note+"</li>":""}</ol>
        ${car===1?`<small>${T("Hin- und Rückfahrt ab Jasons Haus nicht gesichert.","Round trip from Jason’s house unconfirmed.")}</small>`:""}`:
        `<p>${T("Kein geeigneter Straßenpunkt im 180-m-Radius.","No suitable road access within 180 m.")} ${note} ${T("Im Routenplaner Boot oder Helikopter versuchen.","Try boat or helicopter in the route planner.")}</p>`}
       ${o.access?`<details class="fold reach"><summary>${T("Erreichbarkeit im Modell ab Jasons Haus","Model reach from Jason’s house")}</summary><ul><li>${T("Auto","Car")}: ${reach(car)}</li><li>${T("Zu Fuß","On foot")}: ${reach(walk)}</li><li>${T("Fahrrad","Bicycle")}: ${reach(cycle)}</li></ul><small>${T("Gerechnet auf Straßendaten, nicht im Spiel geprüft. Geh- und Radwege fehlen.","Calculated on road data, not checked in game. Footpaths and bike paths are missing.")}</small></details>`:""}
@@ -72,7 +80,7 @@ const Compass=(()=>{
     const n=visible.filter(o=>checks[o.id]===1).length;
     $("#review-count").textContent=T("Prüfliste öffnen · Ingame bestätigt","Review list · Confirmed in game")+" "+n+" / "+visible.length;
     const f=+$("#review-filter").value;
-    const list=visible.filter(o=>f===4?!o.p:f===5?o.shift>=100:f===6?o.access?.[0]===0:f===7?o.shift===null:(checks[o.id]||0)===f);
+    const list=visible.filter(o=>f===4?!o.p&&!["ohne-ort","mehrere"].includes(o.lage):f===5?o.shift>=100:f===6?o.access?.[0]===0:f===7?o.shift===null:(checks[o.id]||0)===f);
     if(offset>=list.length)offset=0;
     $("#review-list").innerHTML=`<p>${list.length?offset+1+"–"+Math.min(offset+10,list.length)+" / "+list.length:"0"}</p><div class="aktionen">${list.slice(offset,offset+10).map(button).join("")}</div>
       <div class="aktionen"><button class="btn klein" id="rev-prev" ${offset?"":"disabled"}>← ${T("Zurück","Back")}</button><button class="btn klein" id="rev-next" ${offset+10<list.length?"":"disabled"}>${T("Weiter","Next")} →</button></div>`;

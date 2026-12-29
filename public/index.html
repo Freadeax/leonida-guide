@@ -288,6 +288,7 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
 <script src="atlas-data.js"></script>
 <script src="field-notes.js"></script>
 <script src="compass-data.js"></script>
+<script src="ortsbezug.js"></script>
 <script src="access.js"></script>
 <script>
 "use strict";
@@ -388,7 +389,7 @@ function badges(o) {
   if (o.q) h += `<span class="badge b-${o.q}">${QTXT[o.q]}</span> `;
   if (o.p) h += `<span class="badge">${o.eigen ? (LANG==="en"?"Own pin":"Eigener Punkt") : GTXT[o.g ?? 0]}</span> <span class="badge">${LeonidaXY.label(o.p)}</span>`;
   else if (o.at && ORT[o.at]) h += `<span class="badge">Ort: ${esc(ORT[o.at].n)}</span>`;
-  else if (o.k !== "eigen") h += `<span class="badge">nicht auf der Karte</span>`;
+  else if (o.k !== "eigen") h += `<span class="badge">${o.lage==="ohne-ort" ? (LANG==="en"?"No fixed place":"Kein fester Ort") : o.lage==="mehrere" ? (LANG==="en"?"Several places":"Mehrere Orte") : "nicht auf der Karte"}</span>`;
   return h;
 }
 function quellenHtml(src) {

@@ -586,7 +586,7 @@
       "priority": "P1",
       "role": "map-routing",
       "title": "Georeferenzierung und sichere Straßenanschlüsse",
-      "status": "todo",
+      "status": "review",
       "dependencies": [
         "weapon-register"
       ],
@@ -605,10 +605,40 @@
           "result": "pass",
           "date": "2026-12-29",
           "proof": "npm run test:unit auf dem Zweig claude/p1-p3-register-2026-12-29: 59 Node + 29 Python, 0 Fehler; node tools/register_summary.mjs: 23 Dateien ohne Fehler."
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "npm run test:unit auf claude/project-thread-5dngga: 73 Node + 29 Python, 0 Fehler (5 neue Tests in tests/ortsbezug.test.mjs)."
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "npm run inventory und Wartungskern v0.3 (Batch map-quality-2026-12-29, fünf Korrekturen): 1723 Orte, 1682 Positionen, access.js unverändert."
+        },
+        {
+          "gate": "tile-integrity",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Kein Diff unter public/tiles; 131 Pakete, 11774 Zuordnungen."
+        },
+        {
+          "gate": "research-evidence",
+          "result": "fail",
+          "date": "2026-12-29",
+          "proof": "Unabhängige Zweitprüfung von Head 4466552: Kern der 5 Korrekturen gestützt; 3 Nachbesserungen (KeenGamer falsch zugeordnet und Gegenbeleg; Randy-Verneinung ohne Beleg und CODES_EXTRA widersprüchlich; Tola-Bay-Widerspruch entfernt)."
+        },
+        {
+          "gate": "research-evidence",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Nachprüfung Head db37648: drei Befunde behoben (research/zweitpruefung-map-quality-2026-12-29/NACHPRUEFUNG.md); Korrekturen und ausgewählte Verweise geprüft, offen/mehrere/ohne-ort nicht; keine Ingame-Prüfung."
         }
       ],
       "preparable": true,
-      "note": "Vorbereitung 29.12.2026: tools/position_audit.mjs (npm run audit:positions) mit Tests; 41 ohne Position bestätigt (14 davon 100-%-relevant, etwa ein Dutzend ohne sinnvollen Einzelort), 20 mit uneinigen Quellen, 138 ohne Autozugang im Modell. Kein Feld für Start/Ziel/Zugang im Bestand. Keine Position gesetzt. research/map-quality-2026-12-29/."
+      "note": "Stand 29.12.2026: Lage aller 41 Einträge ohne Position eingeordnet (5 ohne festen Ort, 9 mehrere Orte, 10 Verweis, 17 offen), Start/Ziel/Zugang als eigenes Feld in public/ortsbezug.js, fünf Ortsangaben korrigiert. Kein neuer Pin. Zweitprüfung bestanden (Nachprüfung am Head db37648); nicht geprüft: Einordnungen offen, mehrere, ohne-ort. Offen: 17 offene Lagen, 138 Einträge ohne Autozugang. research/ortsbezug-2026-12-29/."
     },
     {
       "id": "economy-catalog",
