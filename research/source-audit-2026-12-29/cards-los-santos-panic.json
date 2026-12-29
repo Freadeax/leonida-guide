@@ -61,6 +61,18 @@
    "read": "snippet",
    "independent_of": [],
    "evidence": "Search snippet only: states 24 cards, 3 documented so far."
+  },
+  "noob-lsp": {
+   "name": "NoobFeed: All Los Santos Panic Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-los-santos-panic-collectible-card",
+   "published_at": "2026-11-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with player, colour and area; single cards labelled \"Standard\"; author states the locations were cross-checked against a published checklist, so the list is not an independent survey."
   }
  },
  "items": [
@@ -72,7 +84,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "not specified",
-    "vandal-lsp": "none stated"
+    "vandal-lsp": "none stated",
+    "noob-lsp": "Standard"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -103,7 +116,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "not specified",
-    "vandal-lsp": "none stated"
+    "vandal-lsp": "none stated",
+    "noob-lsp": "Standard"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -134,7 +148,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "not specified",
-    "vandal-lsp": "none stated"
+    "vandal-lsp": "none stated",
+    "noob-lsp": "Standard"
    },
    "grade": "B",
    "legacy_ids": [
@@ -167,7 +182,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "not specified",
-    "vandal-lsp": "none stated"
+    "vandal-lsp": "none stated",
+    "noob-lsp": "Standard"
    },
    "grade": "B",
    "legacy_ids": [
@@ -199,7 +215,8 @@
    "variant": "single",
    "variant_as_named": {
     "pp-lsp": "none stated",
-    "click-lsp": "not specified"
+    "click-lsp": "not specified",
+    "noob-lsp": "Standard"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -229,7 +246,8 @@
    "variant": "single",
    "variant_as_named": {
     "pp-lsp": "none stated",
-    "click-lsp": "not specified"
+    "click-lsp": "not specified",
+    "noob-lsp": "Standard"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -260,7 +278,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "Silver",
-    "vandal-lsp": "plateado"
+    "vandal-lsp": "plateado",
+    "noob-lsp": "Silver"
    },
    "grade": "B",
    "legacy_ids": [
@@ -293,7 +312,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "Yellow",
-    "vandal-lsp": "amarillo"
+    "vandal-lsp": "amarillo",
+    "noob-lsp": "Yellow"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -324,7 +344,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "Purple",
-    "vandal-lsp": "morado"
+    "vandal-lsp": "morado",
+    "noob-lsp": "Purple"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -354,9 +375,10 @@
    "variant": "silver",
    "variant_as_named": {
     "pp-lsp": "none stated",
-    "click-lsp": "Silver"
+    "click-lsp": "Silver",
+    "noob-lsp": "Silver"
    },
-   "grade": "C",
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -385,7 +407,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "Yellow",
-    "vandal-lsp": "amarillo"
+    "vandal-lsp": "amarillo",
+    "noob-lsp": "Yellow"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -416,7 +439,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "Purple",
-    "vandal-lsp": "morado"
+    "vandal-lsp": "morado",
+    "noob-lsp": "Purple"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -447,7 +471,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "Silver",
-    "vandal-lsp": "plateado"
+    "vandal-lsp": "plateado",
+    "noob-lsp": "Silver"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -478,7 +503,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "Yellow",
-    "vandal-lsp": "amarillo"
+    "vandal-lsp": "amarillo",
+    "noob-lsp": "Yellow"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -508,9 +534,10 @@
    "variant": "purple",
    "variant_as_named": {
     "pp-lsp": "none stated",
-    "click-lsp": "Purple"
+    "click-lsp": "Purple",
+    "noob-lsp": "Purple"
    },
-   "grade": "C",
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -539,7 +566,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "Bronze",
-    "vandal-lsp": "bronce"
+    "vandal-lsp": "bronce",
+    "noob-lsp": "Bronze"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -569,9 +597,10 @@
    "variant": "silver",
    "variant_as_named": {
     "pp-lsp": "none stated",
-    "click-lsp": "Silver"
+    "click-lsp": "Silver",
+    "noob-lsp": "Silver"
    },
-   "grade": "C",
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -600,7 +629,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "Gold",
-    "vandal-lsp": "dorado"
+    "vandal-lsp": "dorado",
+    "noob-lsp": "Gold"
    },
    "grade": "B",
    "legacy_ids": [
@@ -632,9 +662,10 @@
    "variant": "bronze",
    "variant_as_named": {
     "pp-lsp": "none stated",
-    "click-lsp": "Bronze"
+    "click-lsp": "Bronze",
+    "noob-lsp": "Bronze"
    },
-   "grade": "C",
+   "grade": "B",
    "legacy_ids": [
     "c-karte-terrance-ericks-bronze-los-santos-"
    ],
@@ -665,7 +696,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "Silver",
-    "vandal-lsp": "plateado"
+    "vandal-lsp": "plateado",
+    "noob-lsp": "Silver"
    },
    "grade": "B",
    "legacy_ids": [
@@ -698,7 +730,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "Gold",
-    "vandal-lsp": "dorado"
+    "vandal-lsp": "dorado",
+    "noob-lsp": "Gold"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -729,7 +762,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "Bronze",
-    "vandal-lsp": "bronce"
+    "vandal-lsp": "bronce",
+    "noob-lsp": "Bronze"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -760,7 +794,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "Silver",
-    "vandal-lsp": "plateado"
+    "vandal-lsp": "plateado",
+    "noob-lsp": "Silver"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -791,7 +826,8 @@
    "variant_as_named": {
     "pp-lsp": "none stated",
     "click-lsp": "Gold",
-    "vandal-lsp": "dorado"
+    "vandal-lsp": "dorado",
+    "noob-lsp": "Gold"
    },
    "grade": "B",
    "legacy_ids": [],
@@ -828,19 +864,12 @@
   },
   {
    "topic": "Unabhängigkeit der Quellen",
-   "details": "Drei redaktionelle Seiten stimmen überein, eine eigene Erhebung (Spielszene, Methode) weist aber keine nach. Grad B bedeutet hier: zwei gelesene Seiten nennen dieselbe Identität; echte Unabhängigkeit ist nicht belegt.",
+   "details": "Vier redaktionelle Seiten stimmen bei allen 24 Identitäten überein. Keine weist eine eigene Erhebung nach; NoobFeed nennt ausdrücklich den Abgleich mit einer veröffentlichten Liste. Grad B heißt hier: mindestens zwei gelesene Seiten nennen dieselbe Identität. Echte Unabhängigkeit ist nicht belegt.",
    "sources": [
     "pp-lsp",
     "vandal-lsp",
-    "click-lsp"
-   ]
-  },
-  {
-   "topic": "Variante der sechs Einzelkarten",
-   "details": "Für Albumplätze 1–6 nennt keine gelesene Seite eine Farbe; ein Suchtreffer (NoobFeed) schreibt bei Carl Camp „Standard“. Nicht als Variante übernommen.",
-   "sources": [
-    "pp-lsp",
-    "click-lsp"
+    "click-lsp",
+    "noob-lsp"
    ]
   },
   {
@@ -849,13 +878,32 @@
    "sources": [
     "vandal-lsp"
    ]
+  },
+  {
+   "topic": "Variante der sechs Einzelkarten",
+   "details": "Albumplätze 1–6: PowerPyx, The Click und Vandal nennen keine Farbe, NoobFeed schreibt „Standard“. Register führt sie weiter als „single“; ob das Spiel selbst „Standard“ anzeigt, ist nicht belegt.",
+   "sources": [
+    "pp-lsp",
+    "click-lsp",
+    "vandal-lsp",
+    "noob-lsp"
+   ]
+  },
+  {
+   "topic": "Abweichende Gebiete bei NoobFeed",
+   "details": "Carl Camp steht dort unter „Vice City“ (übrige: Ambrosia), Chibuike Bello Gold unter „Vice-Dale County“ (übrige: Waning Sands, Leonard County). Möglich sind Zweitfundorte oder Fehler; nicht als zusätzliche Vorkommen übernommen.",
+   "sources": [
+    "noob-lsp",
+    "pp-lsp",
+    "click-lsp"
+   ]
   }
  ],
  "metrics": {
   "target_expected": 24,
   "identity_listed": 24,
-  "grade_B": 20,
-  "grade_C": 4,
+  "grade_B": 24,
+  "grade_C": 0,
   "grade_D": 0,
   "with_occurrence": 24,
   "legacy_mapped": 6,
@@ -863,8 +911,9 @@
   "ingame_verified": 0
  },
  "not_run": [
-  "YouTube-Beschreibung (GTA Series Videos, ZF875hxYxDE) nicht abgerufen – keine Videozeitmarken in diesem Lauf.",
-  "Push Square, NoobFeed, Dexerto-Wiki, gta.wiki nur als Suchtreffer gesehen, nicht gelesen.",
+  "YouTube-Beschreibung (GTA Series Videos, ZF875hxYxDE): Abruf vom Abrufdienst begrenzt, nicht gelesen – keine Videozeitmarken.",
+  "Dexerto-Wiki: Seite zu lang, Kartenliste nicht im gelesenen Teil.",
+  "Push Square und gta.wiki nur als Suchtreffer.",
   "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
  ]
 }

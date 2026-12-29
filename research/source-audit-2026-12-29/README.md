@@ -1,6 +1,6 @@
 # Quellen- und Patchprüfung · 29.12.2026
 
-**Aufgabe:** `source-audit` (P1, Rolle research) · **Basis:** main `8705411` · **Ausführung:** Claude (eine Sitzung, Websuche und Seitenabruf; Helfer wurden zweimal extern beendet, die Recherche lief danach sequenziell) · **Status:** in Arbeit, nicht abgenommen.
+**Aufgabe:** `source-audit` (P1, Rolle research) · **Basis:** main `8705411` · **Ausführung:** Claude (eine Sitzung, Websuche und Seitenabruf; Helfer wurden zweimal extern beendet, die Recherche lief danach sequenziell) · **Status:** zur Abnahme (`review`).
 
 Keine Änderung an `public/`. Kein neuer Kartenpunkt. Keine Ingame-Prüfung. „Gelesen“ heißt: Seite am 29.12. abgerufen und ausgewertet. „Suchtreffer“ heißt: nur Titel und Ausschnitt aus der Websuche gesehen.
 
@@ -36,35 +36,41 @@ Zwei Punkte zur Nachprüfung im Bestand:
 
 ## 3. Auffälligkeiten im Datenbestand
 
-- **Doppelte Glitch-Zeilen im generierten Nachtrag:** „Rote Scheune“ viermal, „Pillen-Duplizierung“ dreimal, „Ego-Perspektive“ zweimal, teils mit unterschiedlichem Status. Tagesstände wurden angehängt statt fortgeschrieben. Bereinigung nur über das Wartungswerkzeug.
-- **Build-Nummern fehlen als Merkmal:** Rockstar verwendet eine Title-Update-Nummer für zwei Auslieferungen. Für Filter nach Version wären die Konsolen-Builds eindeutiger; sie sind aber nur redaktionell belegt.
+- **Keine doppelten Glitches in der App.** Der generierte Nachtrag enthält Tagesstände als mehrere Rohzeilen („Rote Scheune“ viermal). Die App führt sie beim Laden nach Namen zusammen, `dezember.js` setzt den Status. Angezeigt werden 23 Glitches ohne Dubletten. Eine Bereinigung ist nicht nötig.
+- **Ein Status war überholt:** „Xbox Series X: 30-fps-Grenze per Quick Resume“ stand auf „unklar“, obwohl Rockstar die falsche Bildrate nach dem Fortsetzen am 30.11. behoben hat. Korrektur in eigenem PR (ändert `public/dezember.js`).
+- **Build-Nummern fehlen als Merkmal:** Rockstar verwendet eine Title-Update-Nummer für zwei Auslieferungen. Die Konsolen-Builds sind nur redaktionell belegt.
 
 ## 4. Wiedervorlage der 96 Adressen ohne HTTP 200
 
-Geprüft wurden 13 Adressen als Stichprobe, je eine pro auffälliger Domain: [url-recheck.csv](url-recheck.csv), Zuordnung zu Quellen und Vorkommen: [url-recheck-impact.json](url-recheck-impact.json) (erzeugt mit `tools/source_recheck.mjs`).
+Alle 96 Adressen wurden abgerufen oder der Abruf versucht: [url-recheck.csv](url-recheck.csv), Zuordnung zu Quellen und Vorkommen: [url-recheck-impact.json](url-recheck-impact.json) (`tools/source_recheck.mjs`).
 
-| Ergebnis | Anzahl |
-|---|---:|
-| Inhalt vorhanden | 10 |
-| nicht erreichbar (gta6.fbritoferreira.com) | 1 |
-| Website sperrt automatische Abrufe (Sportskeeda) | 1 |
-| Abruf vom Werkzeug nicht zugelassen (IGN) | 1 |
+| Ergebnis | Anzahl | Bedeutung |
+|---|---:|---|
+| Inhalt vorhanden | 70 | frühere 403/429/5xx waren Abrufsperren |
+| nicht erreichbar | 15 | einzelne Ortsseiten bei gta6.fbritoferreira.com |
+| nicht gelesen (Abrufdienst begrenzt) | 7 | weitere Ortsseiten derselben Domain |
+| Website sperrt automatische Abrufe | 3 | Sportskeeda |
+| Abruf vom Werkzeug nicht zugelassen | 1 | IGN-Wiki |
 
-- Die früheren 403/429/500/503 bei MetaForge, The Games Wiki, KeenGamer, AlcastHQ, Insider Gaming, MeowDB, GTA Jim, Output Lag und Rockstar Support waren Abrufsperren, keine toten Seiten. Das gilt für die jeweils geprüfte Adresse, nicht automatisch für alle Adressen der Domain.
-- `gta6.fbritoferreira.com` bleibt nicht erreichbar. Das betrifft 22 Ortsseiten-Links; laut Kompass gibt es für 20 davon einen Alternativlink.
-- Kein Guide-Vorkommen verliert durch die Stichprobe seine einzige Quelle.
-- **Offen: 83 Adressen.** Reihenfolge für den nächsten Lauf: restliche 21 von gta6.fbritoferreira.com (entscheiden, ob die Links entfernt werden), dann die Einzeladressen, dann die übrigen Adressen der bereits als erreichbar erkannten Domains.
+- **Keine Quelle des Guides ist verschwunden.** Alle 70 erreichbaren Adressen zeigen thematisch passenden Inhalt. Kein Guide-Eintrag verliert seine einzige Quelle.
+- Die 22 Adressen bei gta6.fbritoferreira.com sind keine Quellen, sondern Ortsseiten-Links im Atlas. Die Domain selbst funktioniert (Gegenprobe `ammu-nation-002` gelesen); es fehlen dort nur diese einzelnen Seiten. Die App bietet für solche Orte bereits den Ersatzlink zu GTA Jim an.
+- playnews.gg leitet auf playnews.fr weiter; der Inhalt ist dort vorhanden.
+- Offen bleiben nur die drei Sportskeeda-Adressen und das IGN-Wiki: Diese lassen sich mit diesem Werkzeug nicht prüfen, sie müssen einmal von Hand im Browser geöffnet werden.
 
 ## 5. Vorbereitung `card-register`: Pilot Los Santos Panic
 
 Kandidat: [cards-los-santos-panic.json](cards-los-santos-panic.json). Nicht importiert, keine Positionen.
 
 - 24 von 24 Karten gelistet (12 Spieler: sechs mit einem Albumplatz, sechs mit drei Farbvarianten).
-- 20 Karten stützen sich auf zwei gelesene Seiten, 4 auf eine (Albumplätze 10, 15, 17, 19: Farbe nur bei The Click).
-- Farbschema laut Quellen: Orlov, Markic, Carter in Silber/Gelb/Lila; Bello, Ericks, Allen in Bronze/Silber/Gold.
+- **Alle 24 stützen sich jetzt auf mindestens zwei gelesene Seiten.** Die vier zuvor schwächeren Plätze (10, 15, 17, 19) bestätigt NoobFeed mit derselben Farbe wie The Click.
+- Farbschema: Orlov, Markic, Carter in Silber/Gelb/Lila; Bello, Ericks, Allen in Bronze/Silber/Gold.
 - Sechs Alt-IDs zugeordnet, alle widerspruchsfrei: Bernard (3), Lopez (4), Orlov Silber (7), Bello Gold (18), Ericks Bronze (19), Ericks Silber (20).
-- Quellen: [PowerPyx](https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/) (24 Einträge mit Albumnummer, ohne Farbe), [The Click](https://www.theclick.gg/?p=126441) (24 Zeilen mit Farbe, Methode nicht genannt), [Vandal](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/los-santos-panic) (18 von 24 Plätzen mit Farbe).
-- Grenzen: Keine der drei Seiten weist eine eigene Erhebung nach, echte Unabhängigkeit ist also nicht belegt. Die Videobeschreibung von GTA Series Videos wurde nicht abgerufen. Gebietsnamen bei Karte 11 und 22 weichen ab (East Lummox / Tallaloko).
+- Quellen: [PowerPyx](https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/), [The Click](https://www.theclick.gg/?p=126441), [Vandal](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/los-santos-panic) (18 von 24), [NoobFeed](https://www.noobfeed.com/articles/gta-6-los-santos-panic-collectible-card).
+- Grenzen: Keine Seite weist eine eigene Erhebung nach; NoobFeed nennt ausdrücklich den Abgleich mit einer veröffentlichten Liste. Echte Unabhängigkeit ist damit nicht belegt. Die Videobeschreibung von GTA Series Videos war nicht abrufbar. NoobFeed nennt bei Carl Camp und Bello Gold andere Gebiete als die übrigen Seiten.
+
+## 5a. Online-Modus
+
+Keine offizielle Ankündigung gefunden (nur Suchtreffer von Redaktionen, Stand 14.–20.12.). Die Roadmap-Blocker `online-data-compatibility` und `runtime-adapters` bleiben bestehen.
 
 ## 6. Prüfungen in diesem Lauf
 
@@ -80,8 +86,7 @@ Kandidat: [cards-los-santos-panic.json](cards-los-santos-panic.json). Nicht impo
 
 ## 7. Nächste kleinste Schritte
 
-1. Restliche 83 Adressen abrufen und `url-recheck.csv` ergänzen; danach `source-audit` zur Abnahme stellen.
-2. Offizielle Online-/PC-Ankündigungen und Newswire prüfen (Blocker `online-data-compatibility`).
-3. Karten-Pilot: zweite Farbquelle für die Plätze 10, 15, 17, 19; Videobeschreibung als Metadatenbeleg; dann Alt-ID-Mapping als v0.3-Batch planen.
-4. Doppelte Glitch-Zeilen über das Wartungswerkzeug bereinigen (eigener kleiner PR mit voller Browserabnahme).
-5. WebKit-Abnahme in einer Umgebung mit Browser-Download nachholen, erst dann mergen.
+1. WebKit-Abnahme nachholen. In der Claude-Cloud-Umgebung ist `cdn.playwright.dev` gesperrt; entweder die Domain in den Netzwerkeinstellungen erlauben oder die Abnahme lokal ausführen. Danach PR mergen, Zweig löschen, `npm run publish`.
+2. `source-audit` nach dem Merge auf `done` setzen; dann ist `card-register` freigegeben.
+3. Karten-Pilot als Vorlage für die übrigen 17 Sets verwenden; Alt-ID-Mapping als v0.3-Batch planen. Für echte Unabhängigkeit fehlt weiterhin ein Videobeleg oder eine Ingame-Prüfung.
+4. Sportskeeda (3) und IGN-Wiki (1) einmal von Hand im Browser prüfen.

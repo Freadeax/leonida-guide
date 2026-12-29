@@ -157,7 +157,7 @@
    "bestand": "glitch",
    "name": "Xbox Series X: 30-fps-Grenze per Quick Resume aushebeln (Spiel läuft schneller)",
    "status": "fixed-official",
-   "basis_de": "Rockstar 30.11.: falsche Bildrate auf Xbox Series X|S nach dem Fortsetzen behoben. Der Text nennt „Quick Resume“ nicht wörtlich.",
+   "basis_de": "Rockstar 30.11.: falsche Bildrate auf Xbox Series X|S nach dem Fortsetzen behoben. Der Text nennt „Quick Resume“ nicht wörtlich. In der App stand der Eintrag noch auf „unklar“; Korrektur in eigenem PR.",
    "basis_en": "Rockstar Nov 30: wrong frame rate on Xbox Series X|S after resuming fixed; the text does not say “Quick Resume”.",
    "sources": [
     {
@@ -382,7 +382,7 @@
   {
    "topic": "Doppelte Glitch-Einträge",
    "repo_says": "„Rote Scheune“ steht viermal, „Pillen-Duplizierung“ dreimal, „Ego-Perspektive“ zweimal im generierten Nachtrag mit teils unterschiedlichem Status (aktiv/unklar).",
-   "found": "Tagesstände wurden als neue Zeilen angehängt statt den Eintrag fortzuschreiben. Bereinigung nur über das Wartungswerkzeug, nicht von Hand.",
+   "found": "Korrektur nach Prüfung: Die Rohdaten des generierten Nachtrags enthalten Tagesstände als mehrere Zeilen, die App führt sie beim Laden aber nach Namen zusammen (nachtrag.js) und dezember.js setzt den Status. Angezeigt werden 23 Glitches ohne Dubletten. Kein Handlungsbedarf.",
    "sources": []
   },
   {
@@ -399,22 +399,32 @@
   }
  ],
  "online_pc": {
-  "online_announced": "not-checked",
+  "online_announced": false,
   "pc_announced": "not-checked",
-  "basis_de": "In diesem Lauf nicht recherchiert. Ein Suchtreffer (Neon Lights Media) hält fest, dass die Patchnotizen weder PC noch GTA Online erwähnen. Blocker der Roadmap bleiben unverändert.",
+  "basis_de": "Keine offizielle Ankündigung eines Online-Modus gefunden. Mehrere Redaktionen (Suchtreffer, Stand 14.–20.12.) halten fest, dass Rockstar nichts angekündigt hat; ein Kotaku-Bericht vom 09.12. nennt frühestens Sommer 2027 (unbestätigt). Primärquelle dafür ist das Fehlen eines Newswire-Eintrags, das hier nicht direkt geprüft wurde. Roadmap-Blocker bleiben bestehen.",
   "sources": [
    {
-    "url": "https://www.neonlightsmedia.com/blog/gta-6-title-update-930-087-001-patch-notes",
+    "url": "https://easternherald.com/2026/12/20/gta-vi-online-is-still-unannounced-and-the-loudest-rumors-are-the-weakest/",
+    "accessed": "2026-12-29",
+    "read": "snippet"
+   },
+   {
+    "url": "https://www.dlcompare.com/gaming-news/gta-6-online-report-says-multiplayer-won-t-arrive-before-summer-2027",
+    "accessed": "2026-12-29",
+    "read": "snippet"
+   },
+   {
+    "url": "https://allthings.how/?p=362262",
     "accessed": "2026-12-29",
     "read": "snippet"
    }
   ]
  },
  "not_run": [
-  "Rockstar Newswire nicht separat durchsucht.",
-  "Offizielle Online-/PC-Ankündigungen nicht geprüft.",
-  "Unoffizielle Glitch-Berichte nur als Suchtreffer, Artikel nicht einzeln gelesen.",
-  "Basiseinträge LH.BUGS in public/data.js nicht einzeln abgeglichen (nur die 17 kritischen Nachtrags-Bugs gruppiert).",
+  "Rockstar Newswire nicht direkt geöffnet.",
+  "PC-Ankündigung nicht geprüft.",
+  "Inoffizielle Glitch-Berichte nur als Suchtreffer.",
+  "Basiseinträge LH.BUGS nicht einzeln abgeglichen.",
   "Keine Ingame-Reproduktion."
  ]
 }
