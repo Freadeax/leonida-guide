@@ -1,6 +1,6 @@
 # Kurzstand · 29.12.2026 (Abend)
 
-Dieser Abschnitt ist der Einstieg. Darunter folgen der Ausgangsstand vom 28.12. und die Nachträge der einzelnen Läufe; sie stehen nicht in zeitlicher Reihenfolge. Zeitlich: Nachtrag source-audit (PR #24) → 2 (PR #25) → 3 (PR #26) → 4 (PR #27) → 5 (PR #28) → 6 (PR #29).
+Dieser Abschnitt ist der Einstieg. Darunter folgen der Ausgangsstand vom 28.12. und die Nachträge der einzelnen Läufe; sie stehen nicht in zeitlicher Reihenfolge. Zeitlich: Nachtrag source-audit (PR #24) → 2 (PR #25) → 3 (PR #26) → 4 (PR #27) → 5 (PR #28) → 6 (PR #29) → 7 (Basketball-Register).
 
 - Version 14.2.0. main `0dbea69`, `gh-pages` `ad4c7ba`; `build.json` der Live-Seite nennt `0dbea69`. Kein offener PR. Dieser Stand gilt vor dem Übergabe-PR, der nur `docs/handoff` und `CHANGELOG.md` ändert; SHAs danach neu lesen.
 - Am 29.12. auf `0dbea69` erneut ausgeführt: `npm run test:unit` (68 Node, 29 Python, grün), `npm run inventory` (1.723 Vorkommen, 1.682 mit Position, 41 ohne), Roadmap-Check (17 Aufgaben, gültig). `npm run check` (Chromium) und `npm run check:webkit` (WebKit 26.5) am Stand des Übergabe-PRs: je 0 Fehler, 0 Warnungen, 6 Profile × 19 Ansichten. Nicht geprüft: echtes iPad/Handy, Ingame.
@@ -121,3 +121,9 @@ Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen
 - Datenmodell: Profil erhält `kap` (1–6) und `mv: 3`. `S.einst.kapitel` bleibt der Wert, den Karte, Atlas und Suche lesen, und wird bei jedem Profilwechsel aus `kap` und den Haken gesetzt. Export enthält `kap`, Import übernimmt es.
 - Annahme, nicht belegt: Die Reihenfolge innerhalb eines Kapitels folgt der Quellenliste; parallele Missionsstränge sind dort nicht abgebildet. Deshalb zieht ein einzelner Haken nur frühere Kapitel nach, „Bis hierher erledigt“ ist eine bewusste Wahl des Spielers.
 - Offen: „verschiedene Möglichkeiten“ einer Mission (Entscheidungen, Enden) stehen weiter nur als Tricktext in `LH.MISSION_TIPPS`. Ein eigenes Feld dafür braucht belegte Daten je Mission.
+
+## Nachtrag 29.12.2026 (7) · Basketball-Register berichtigt
+
+- Basis `origin/main` `a5f6ad7`. Erster Teil von Schritt (1) aus Nachtrag 4: Empfehlungen der Zweitprüfung in `basketball-register` übernommen. Karten, Stunts und Waffen stehen noch aus.
+- Sieben Einstufungen herabgesetzt (sechs `match.click`, eine `match.pp`), pindrop.gg als gelesene Seite ergänzt, Kennzahlen neu: 80 auf ≥2 Seiten, 40 auf ≥3 Seiten eindeutig, 44 PowerPyx-Nummern fest, 56 offen. Alle 100 IDs unverändert.
+- `tests/basketball_register.test.mjs` rechnet die Kennzahlen aus den Einträgen nach. Keine neue Recherche, keine Änderung an `public/`, kein Import, keine Position, keine Ingame-Prüfung. Gate `inventory` bleibt `not-run`, Status `review`.

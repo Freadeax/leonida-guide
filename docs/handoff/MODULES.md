@@ -36,6 +36,7 @@ Alle Befehle ab Repo-Root. Lesend bedeutet keine Änderung des versionierten Bes
 | source_recheck.mjs | node tools/source_recheck.mjs --csv WIEDERVORLAGE.csv --bundle EXPORT.json [--output NEU.json] | ordnet manuell geprüfte Quellenadressen den Quellen-IDs und Vorkommen zu; kein Netzabruf, Erreichbarkeit ist kein Wahrheitsbeleg |
 | position_audit.mjs | npm run audit:positions [-- --output NEU.json] | listet Vorkommen ohne Position, mit uneinigen Quellen oder ohne Modell-Zugang samt Prioritätsstufe; setzt keine Position |
 | register_summary.mjs | npm run registers | liest die Register-Kandidaten unter research/, prüft Form und Verbot von Koordinatenfeldern, zählt; prüft keinen Wahrheitsgehalt |
+| legacy_links.mjs | npm run registers:legacy | gleicht Alt-IDs der Register-Kandidaten mit dem Bestand ab; lesend, Exit 1 bei unbekannter oder doppelt vergebener ID; bewertet nicht die inhaltliche Richtigkeit |
 | ingame_report.mjs | npm run ingame -- BERICHT.json | prüft einen Ingame-Bericht gegen devkit/ingame-report.schema.json und vorhandene Fund-IDs; importiert nichts, ändert keinen Status |
 | compass.mjs | node tools/compass.mjs | berechnet access.js und compass.csv aus vorhandenem Graph; nur isoliert ausführen und Diff prüfen |
 | compare_compass.py | python3 tools/compare_compass.py /pfad/zu/locations.json | historischer lizenzierter Snapshot-Abgleich; kein Scraper, keine neue Übernahme ohne Rechte/Review |
