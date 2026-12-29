@@ -28,7 +28,7 @@
   },
   "click-lcs": {
    "name": "The Click GG: Liberty City Swingers Card Locations – 24-Card Checklist",
-   "url": "https://www.theclick.gg/?p=134541",
+   "url": "https://www.theclick.gg/gta-6-liberty-city-swingers-card-locations/",
    "published_at": "2026-11-28",
    "modified_at": "2026-12-08",
    "accessed_at": "2026-12-29",
@@ -37,7 +37,8 @@
    "kind": "editorial-guide",
    "read": "page",
    "independent_of": [],
-   "evidence": "24 rows with player, colour and area; no album numbers; several pickups called 'reported'/'not independently confirmed'; mission notes for Ichiro Yamada (Silver) and Garth Buxton."
+   "evidence": "24 rows with player, colour and area; album slot ranges per player (7–9, 10–12, 13–15, 16–18, 19–21, 22–24) and slot 23 for Ichiro Yamada (Silver); several pickups called 'reported'/'not independently confirmed'; mission notes for Ichiro Yamada (Silver) and Garth Buxton.",
+   "url_first_read": "https://www.theclick.gg/?p=134541"
   },
   "noob-lcs": {
    "name": "NoobFeed: All Liberty City Swingers Collectible Card Locations",
@@ -1269,5 +1270,10 @@
   "Game Checklists und The Tab nicht gelesen (nur Repo-Notiz bzw. Suchtreffer).",
   "Keine Push-Square- oder Vandal-Seite zu diesem Set gelesen.",
   "Albumnummern stammen allein von PowerPyx (Bestand stützt 2, 4, 21)."
- ]
+ ],
+ "second_review": {
+  "date": "2026-12-29",
+  "report": "research/zweitpruefung-2026-12-29/karten/",
+  "applied": "The Click auf die kanonische Adresse umgestellt (?p=-Adresse bei Prüfer A nicht abrufbar). Quellenbeschreibung zu den Albumnummern berichtigt."
+ }
 }

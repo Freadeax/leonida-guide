@@ -28,7 +28,7 @@
   },
   "click-anth": {
    "name": "The Click GG: America’s Next Top Hooker Card Locations – All 24 Cards",
-   "url": "https://www.theclick.gg/?p=134593",
+   "url": "https://www.theclick.gg/gta-6-americas-next-top-hooker-card-locations/",
    "published_at": "2026-11-25",
    "modified_at": "2026-12-08",
    "accessed_at": "2026-12-29",
@@ -37,7 +37,8 @@
    "kind": "editorial-guide",
    "read": "page",
    "independent_of": [],
-   "evidence": "24 rows with name, colour and area; album numbers given in a numbering summary; method of data collection not stated; one alternative marked as reported/unconfirmed."
+   "evidence": "24 rows with name, colour and area; album numbers given in a numbering summary; method of data collection not stated; one alternative marked as reported/unconfirmed.",
+   "url_first_read": "https://www.theclick.gg/?p=134593"
   },
   "noob-anth": {
    "name": "NoobFeed: All America’s Next Top Hooker Collectible Card Locations",
@@ -1441,5 +1442,10 @@
   "Dexerto-Wiki, gta.wiki, finalboss.io, mapmaster.io, actugaming.net, magicgameworld.com nur als Suchtreffer gesehen, nicht gelesen.",
   "Push Square nur als Suchtreffer (1 Karte dokumentiert).",
   "Vandal: Albumplätze 1, 6 und 16 auf der Seite noch leer."
- ]
+ ],
+ "second_review": {
+  "date": "2026-12-29",
+  "report": "research/zweitpruefung-2026-12-29/karten/",
+  "applied": "The Click auf die kanonische Adresse umgestellt (?p=-Adresse bei Prüfer A nicht abrufbar)."
+ }
 }
