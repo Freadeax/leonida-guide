@@ -10,6 +10,7 @@ const Roads=(()=>{
     return settings().roundTrip&&stops.length>1?[...stops,stops[0]]:stops;
   };
   const anchor=o=>o.p?o:ORT[o.at];
+  const onFoot=()=>["walk","cycle"].includes(settings().mode);
   const options=()=>({...settings(),short:settings().mode==="short"});
   function request(stops,opt){
     const points=stops.map(o=>anchor(o)?.p||null),key=JSON.stringify([points,opt]);
@@ -18,7 +19,7 @@ const Roads=(()=>{
     cache=new Promise(resolve=>{
       try{
         if(!worker){
-          worker=new Worker("road-worker.js?v=20261221a");
+          worker=new Worker("road-worker.js?v=20261229a");
           worker.onmessage=({data})=>{
             if(data.result.error)cacheKey=null;
             jobs.get(data.id)?.(data.result);jobs.delete(data.id);
@@ -61,12 +62,16 @@ const Roads=(()=>{
       const a=os[i],b=os[i+1];
       const caption=`${i+1} → ${i+2} · ${esc(b.n)}`;
       if(l.error){
-        const reason=l.error==="limit"?T("Suchgrenze erreicht. Zwischenstopp setzen.","Search limit reached. Add a stop."):terrain?T("Keine durchgehende Verbindung. Position oder Wasserzugang (220 m) prüfen.","No connection. Check coordinates or water access (220 m)."):!anchor(a)?.p||!anchor(b)?.p?T("Position fehlt","Missing position"):l.error==="access"?
+        const reason=l.error==="limit"?T("Wassersuche abgebrochen, die Etappe ist zu lang. Das heißt nicht, dass es keinen Weg gibt. Zwischenstopp auf dem Wasser setzen.","Water search stopped, this leg is too long. A path may still exist. Add a stop on the water."):terrain?T("Keine durchgehende Verbindung. Position oder Wasserzugang (220 m) prüfen.","No connection. Check coordinates or water access (220 m)."):!anchor(a)?.p||!anchor(b)?.p?T("Position fehlt","Missing position"):l.error==="access"?
           T("Kein passender Straßenzugang innerhalb von 180 m. Prüfe Wasserlage oder Filter.","No suitable road access within 180 m. Check water or filters."):
+          onFoot()?r.legs.length>1?T("Im Modell nicht verbunden. Geh- und Radwege fehlen in den Straßendaten. Diese Etappe mit dem Auto prüfen.","Not connected in the model. Footpaths and bike paths are missing from the road data. Try this leg by car."):
+            settings().alternativeAccess?T("Auch über eine andere Zufahrt am Ziel nicht verbunden. Geh- und Radwege fehlen in den Straßendaten. Strecke mit dem Auto prüfen.","Not connected via another road point at the destination either. Footpaths and bike paths are missing from the road data. Try driving."):
+            T("Im Modell nicht verbunden. Oben „Andere Zufahrt am Ziel suchen“ einschalten oder die Strecke mit dem Auto prüfen.","Not connected in the model. Turn on “Try another road point at the destination” above or try driving."):
           T("Netze getrennt oder Fahrtrichtung blockiert. Filter prüfen.","Disconnected network or direction blocked. Check filters.");
         return `<div class="road-error">${caption}<br>${reason}</div>`;
       }
-      return `<details class="fold"><summary><span>${caption}<small>${fmt(l.meters)} · ≈ ${time(l.seconds)}</small></span></summary>
+      const detour=r.stops[i+1].alternativeAccess?`<p class="road-caution" data-alternative>${T("Andere Zufahrt gewählt, weil der nächste Straßenpunkt nicht verbunden ist. Ungeprüfter Zuweg zum Ziel:","Another road point is used because the nearest one is not connected. Unverified path to the destination:")} ${fmt(r.stops[i+1].gap)} ${T("Luftlinie, auf der Karte gelb gestrichelt.","straight line, dashed yellow on the map.")}</p>`:"";
+      return `${detour}<details class="fold"><summary><span>${caption}<small>${fmt(l.meters)} · ≈ ${time(l.seconds)}</small></span></summary>
         <p>${esc(a.n)} → ${esc(b.n)}</p>
         <p class="hilfe">${T("Abstand zum Netz an Start und Ziel","Start and end offsets")} · ${fmt(r.stops[i].gap)} / ${fmt(r.stops[i+1].gap)}</p>
         ${l.warnings.length?`<p class="road-caution">${l.warnings.map(w=>w==="private"?T("Privatzufahrt","Private access"):T("Unbefestigter Weg","Dirt road")).join(" · ")}</p>`:""}
@@ -81,16 +86,22 @@ const Roads=(()=>{
       <select class="feld" data-road="mode" aria-label="${T("Berechnung","Mode")}">
         ${[["fast",T("Schnellste Fahrt","Fastest drive")],["short",T("Kürzeste Strecke","Shortest drive")],["walk",T("Zu Fuß","Walk")],["cycle",T("Fahrrad","Bicycle")],["boat",T("Boot · Wasserraster","Boat · water grid")],["air",T("Helikopter · Direktflug","Helicopter · direct")],["direct",T("Luftlinie","Straight line")]].map(([k,v])=>`<option value="${k}" ${opt.mode===k?"selected":""}>${v}</option>`).join("")}
       </select></div>
-      <div class="road-choices">${toggle("roundTrip","Zurück zum Start","Return to start")}${toggle("remaining","Nur offene Stopps","Unfinished only")}${["direct","boat","air"].includes(opt.mode)?"":(["walk","cycle"].includes(opt.mode)?"":toggle("noHighway","Ohne Schnellstraßen","No highways"))+toggle("paved","Ohne Feldwege","No dirt roads")+toggle("publicOnly","Ohne Privatwege","No private roads")}</div>
+      <div class="road-choices">${toggle("roundTrip","Zurück zum Start","Return to start")}${toggle("remaining","Nur offene Stopps","Unfinished only")}${["direct","boat","air"].includes(opt.mode)?"":(["walk","cycle"].includes(opt.mode)?"":toggle("noHighway","Ohne Schnellstraßen","No highways"))+toggle("paved","Ohne Feldwege","No dirt roads")+toggle("publicOnly","Ohne Privatwege","No private roads")+(onFoot()&&n===2?toggle("alternativeAccess","Andere Zufahrt am Ziel suchen","Try another road point at the destination"):"")}</div>
       <small>${({walk:T("5 km/h auf Straßen in beide Richtungen. Keine Gehwegdaten.","5 km/h on roads in both directions. No sidewalk data."),cycle:T("18 km/h, auf Feldwegen 10,8. Keine Schnellstraßen. Radwege fehlen.","18 km/h, dirt 10.8. No highways. Bike paths omitted."),boat:T("43,2 km/h auf 10-m-Wasserraster. Brücken, Wassertiefe und Hindernisse vor Ort prüfen.","43.2 km/h on a 10 m water grid. Check bridges, depth and obstacles."),air:T("162 km/h Luftlinie. Höhe, Landeplätze und Hindernisse ungeprüft.","162 km/h straight line. Terrain, landing and obstacles unchecked.")})[opt.mode]||""}</small>
+      ${onFoot()&&n>2?`<small>${T("Die Suche nach einer anderen Zufahrt gibt es nur bei genau zwei Stopps ohne Rückweg.","Searching for another road point works only with exactly two stops and no return.")}</small>`:""}
       <div id="road-report" aria-live="polite"></div>
       <div class="aktionen">${n>=4&&n<=25&&!opt.remaining&&!["direct","air","boat"].includes(opt.mode)&&n===tourIds().length?`<button class="btn klein" id="road-opt">${T("Zwischenstopps optimieren","Optimize intermediate stops")}</button>`:""}
       ${tourIds().length>1?`<button class="btn klein" id="road-reverse">${T("Reihenfolge umkehren","Reverse stops")}</button>`:""}
       <button class="btn klein" id="road-pick">${T("Auf Karte wählen","Pick on map")}</button></div>
       <div id="road-preview"></div>
+      <details class="fold" id="road-limits"><summary>${T("Was das Modell nicht weiß","What the model does not know")}</summary><ul>
+        <li>${T("Einbahnstraßen gelten für Auto und Rad, zu Fuß nicht. Abbiegeverbote stehen nicht in den Daten.","One-way roads apply to cars and bikes, not on foot. Turn restrictions are not in the data.")}</li>
+        <li>${T("Ein Ort braucht eine Straße im Umkreis von 180 m, für das Boot Wasser im Umkreis von 220 m. Sonst gibt es keine Route.","A place needs a road within 180 m, or water within 220 m for boats. Otherwise there is no route.")}</li>
+        <li>${T("Geh- und Radwege fehlen. Zu Fuß und mit dem Rad sind deshalb viele Orte im Modell nicht verbunden.","Footpaths and bike paths are missing, so many places are not connected on foot or by bike.")}</li>
+        <li>${T("Nach dem ersten Berechnen einer Straßen- oder Bootsroute rechnet der Planer ohne Netz weiter, bis du die Seite neu lädst.","Once a road or boat route has been calculated, the planner works offline until you reload the page.")}</li></ul></details>
       <small>${T("Straßennetz vom 17.12.2026 · gefiltert und gerundet","Road network dated Dec 17, 2026 · filtered and rounded")} · ${credit}</small></section>`;
   }
-  function failure(){return T("Routendaten nicht verfügbar. Erneut laden oder Luftlinie wählen.","Route data unavailable. Reload or choose straight line.");}
+  function failure(){return T("Routendaten nicht verfügbar. Netz prüfen oder Luftlinie wählen.","Route data unavailable. Check your connection or choose straight line.");}
   function mount(){
     const os=selected(),opt=options(),box=$("#road-report"),preview=$("#road-preview");
     const draw=$("[data-draw]");
@@ -120,7 +131,11 @@ const Roads=(()=>{
     box.textContent=T("Berechne Straßenroute …","Calculating road route …");
     request(os,opt).then(r=>{
       if(!box.isConnected)return;
-      if(r.error){box.textContent=failure();return;}
+      if(r.error){
+        box.innerHTML=`<p>${failure()}</p><button class="btn klein" id="road-retry">${T("Erneut versuchen","Try again")}</button>`;
+        $("#road-retry").onclick=()=>RENDER.tour();
+        return;
+      }
       box.innerHTML=`<strong>${total(r)}</strong>
         <small>${T("Modellzeit ohne Verkehr und Zuwege.","Model time excludes traffic and access gaps.")}</small>
         ${os.some(o=>!o.eigen&&anchor(o)?.g<2)?`<div class="road-caution">${T("Enthält ungefähre Kartenpositionen.","Includes approximate positions.")}</div>`:""}

@@ -266,28 +266,29 @@ th{color:var(--mut);font-weight:600;font-size:12.5px;cursor:pointer;user-select:
 <div class="toast" id="toast"></div>
 
 <link rel="stylesheet" href="karte.css?v=b4e80b4bf0">
-<link rel="stylesheet" href="vice.css?v=ba23c63a59">
+<link rel="stylesheet" href="vice.css?v=6fa4a2654d">
 <script src="domain-core.js?v=b7493745fc"></script>
 <script src="fortschritt.js?v=12b1881136"></script>
 <script src="koordinaten.js?v=4df710e674"></script>
 <script src="leaflet.js?v=db49d009c8"></script>
 <script src="leaflet.markercluster.js?v=1e4e1d2297"></script>
-<script src="data.js?v=05afc5e1f9"></script>
+<script src="data.js?v=4a69087966"></script>
 <script src="gebiete.js?v=7d24089a6b"></script>
 <script src="funde.js?v=46e588e469"></script>
-<script src="community.js?v=692402af2d"></script>
+<script src="community.js?v=75717b4495"></script>
 <script src="orte.js?v=7ce8a234ca"></script>
 <script src="positionen.js?v=65c8875ce4"></script>
-<script src="data-en.js?v=3cfeaa774d"></script>
-<script src="i18n.js?v=e15971d700"></script>
-<script src="i18n-en.js?v=63d11a4960"></script>
-<script src="nachtrag.js?v=996af953e1"></script>
+<script src="data-en.js?v=e83729eb43"></script>
+<script src="i18n.js?v=f270792cc6"></script>
+<script src="i18n-en.js?v=516ac0eff7"></script>
+<script src="nachtrag.js?v=2b5d145760"></script>
 <script src="lage.js?v=34c775e43d"></script>
 <script src="sammelziele.js?v=60629cd3cd"></script>
-<script src="dezember.js?v=e7ebdf1d7f"></script>
+<script src="dezember.js?v=6d21c4fcf5"></script>
 <script src="atlas-data.js?v=49ac428006"></script>
 <script src="field-notes.js?v=25a247d6e3"></script>
 <script src="compass-data.js?v=eff45dbad3"></script>
+<script src="ortsbezug.js?v=d425bda15e"></script>
 <script src="access.js?v=512b9886f7"></script>
 <script>
 "use strict";
@@ -388,7 +389,7 @@ function badges(o) {
   if (o.q) h += `<span class="badge b-${o.q}">${QTXT[o.q]}</span> `;
   if (o.p) h += `<span class="badge">${o.eigen ? (LANG==="en"?"Own pin":"Eigener Punkt") : GTXT[o.g ?? 0]}</span> <span class="badge">${LeonidaXY.label(o.p)}</span>`;
   else if (o.at && ORT[o.at]) h += `<span class="badge">Ort: ${esc(ORT[o.at].n)}</span>`;
-  else if (o.k !== "eigen") h += `<span class="badge">nicht auf der Karte</span>`;
+  else if (o.k !== "eigen") h += `<span class="badge">${o.lage==="ohne-ort" ? (LANG==="en"?"No fixed place":"Kein fester Ort") : o.lage==="mehrere" ? (LANG==="en"?"Several places":"Mehrere Orte") : "nicht auf der Karte"}</span>`;
   return h;
 }
 function quellenHtml(src) {
@@ -761,7 +762,6 @@ RENDER.geld = () => {
   const sortiert = LH.GELD.filter(g=>!S.einst.strict||canReveal(g)).sort((a, b) => UI.geldSort === "e" ? b.e - a.e : a.kap - b.kap || b.e - a.e);
   const kapAkt = Math.min(+S.einst.kapitel || 1, 6);
   el.innerHTML = `<h1>Geld verdienen</h1><p class="unter">Einfachste Methode je Kapitel, Regeln zum Sichern, alle Methoden und ein Ziel-Rechner. Beträge sind Richtwerte aus Guides.</p>
-  ${Business.panel("money")}
   <h2>Einfachste Methode je Kapitel</h2>
   <div class="kap-geld">${(LH.GELD_KAPITEL || []).filter((g,i)=>!S.einst.strict||S.einst.spoiler||i<kapAkt).map((g, i) => `<div class="karte-box ${i + 1 === kapAkt ? "aktuell" : ""}"><div class="kap">${esc(TX(g.kap))}${i + 1 === kapAkt ? " · " + esc(TX({ de: "du bist hier", en: "you are here" })) : ""}</div>
     <b>${esc(TX(g.titel))}</b><div class="betrag">${esc(TX(g.betrag))}</div><div>${esc(TX(g.text))}</div>
@@ -782,7 +782,8 @@ RENDER.geld = () => {
     </div>
     <div id="g-erg" style="margin-top:12px"></div>
     <p class="hilfe">Rechnet mit dem Mittelwert pro Durchgang. In Kapitel 1 lohnt Farmen nicht – das Bargeld ist am Kapitelende weg.</p>
-  </div>`;
+  </div>
+  ${Business.panel("money")}`;
   Business.mount("money");
   const rechne = () => {
     UI.gIst = $("#g-ist").value; UI.gZiel = $("#g-ziel").value; UI.gKap = $("#g-kap").value;
@@ -883,7 +884,7 @@ RENDER.trophaeen = () => {
   el.innerHTML = `<h1>Trophäen</h1><p class="unter">${d} von ${alle.length} erledigt</p>
     <div class="zeile"><div class="fort" style="height:8px"><i style="width:${Math.round(d / alle.length * 100)}%"></i></div></div>
     <div class="karte-box warn"><b>Verpassbar:</b> „Positive Mental Attitude“ – die Balkon-Meditation in Kapitel 1. <button class="btn klein" data-k="medi-1" style="margin-left:6px">Details</button></div>
-    <div class="karte-box">${esc(LH.TROPHAEEN_INFO)}${S.einst.spoiler ? "" : " Story-Trophäen sind verdeckt – antippen zum Aufdecken."}</div>
+    <div class="karte-box">${esc(LH.TROPHAEEN_INFO)}${S.einst.spoiler ? "" : say(" Story-Trophäen sind verdeckt – antippen zum Aufdecken."," Story trophies are hidden – tap to reveal.")}</div>
     <details class="karte-box"><summary style="cursor:pointer;font-weight:700;min-height:28px">Platin-Roadmap (ca. 200 Std.)</summary>${LH.ROADMAP.map(r => `<p><b>${esc(r[0])}</b><br>${esc(r[1])}</p>`).join("")}${quellenHtml(["gmpl", "pp"])}</details>
     <div class="chips">${[["alle", "Alle"], ["offen", "Offen"], ["erledigt", "Erledigt"], ["verpassbar", "Verpassbar"]].map(([k, n]) => `<button class="chip ${UI.tFilter === k ? "on" : ""}" data-tf="${k}">${n}</button>`).join("")}</div>
     ${sicht.map(t => {
@@ -951,8 +952,8 @@ RENDER.autos = () => {
   const garagen = LH.ORTE.filter(o => o.k === "dienst" && (o.typ === "Garage" || o.typ === trS("Garage")));
   const el = $("#s-autos");
   el.innerHTML = `<h1>Autos & Lager</h1><p class="unter">Wo du Autos loswirst, was sie bringen und wo du sie abstellst.</p>
-    ${Business.panel("cars")}
     <h2>Autos verkaufen</h2>${LH.AUTOS.map(box).join("")}
+    ${Business.panel("cars")}
     <h2>Pay 'n' Spray (${spray.length})</h2>
     <div class="karte-box">${spray.map(o => `<div class="eintrag"><div class="txt" data-o="${o.id}"><div class="titel">${esc(o.n.replace("Pay 'n' Spray – ", ""))}</div><div class="ort">${esc(o.r)}</div></div>${o.p || o.at ? `<button class="btn klein" data-k="${o.id}">Karte</button>` : `<span class="hilfe">Lage offen</span>`}</div>`).join("")}${quellenHtml(["pps"])}</div>
     <h2>Garagen, Safehouses & Werkzeuge</h2>${LH.LAGER.map(box).join("")}
@@ -1193,21 +1194,7 @@ RENDER.optionen = () => {
     ${Object.entries(S.profile).map(([id, p]) => `<div class="eintrag"><input type="radio" name="prof" class="haken" style="border-radius:50%" data-p="${id}" ${id === S.aktiv ? "checked" : ""} aria-label="aktiv">
       <div class="txt"><div class="titel">${esc(p.name)}</div><div class="ort">${Object.keys(p.done).length} Haken · ${Object.keys(p.zahlen || {}).length} Zähler · ${(p.eigen || []).length} eigene Punkte</div></div>
       <button class="btn klein" data-ren="${id}">Umbenennen</button>${Object.keys(S.profile).length > 1 ? `<button class="btn klein" data-del="${id}">Löschen</button>` : ""}</div>`).join("")}
-    <div class="aktionen"><button class="btn" data-neu="1">Neuer Spielstand</button><button class="btn" data-reset="1">Haken im aktiven Spielstand zurücksetzen</button></div>
-    <h2>Export / Import (aktiver Spielstand)</h2>
-    <div class="karte-box">
-      <textarea class="feld" id="o-exp" aria-label="Exportierter Spielstand" readonly>${esc(exp)}</textarea>
-      <div class="aktionen"><button class="btn" data-cp="1">Kopieren</button></div>
-      <textarea class="feld" id="o-imp" placeholder="Exportierten Text hier einfügen…" style="margin-top:12px"></textarea>
-      <div class="aktionen"><button class="btn primaer" data-imp="1">Als neuen Spielstand importieren</button><label class="btn" style="display:inline-flex;align-items:center;justify-content:center">Datei wählen<input type="file" id="o-file" accept=".json,application/json,text/plain" hidden></label></div>
-    </div>
-    <h2 data-noi18n>${say("Spiel und Entwicklerdaten","Game and developer data")}</h2>
-    <div class="karte-box" data-noi18n id="domain-status">
-      ${LeonidaDomains.createRegistry().summary(LANG).map(m => `<div class="eintrag" data-domain="${esc(m.mode)}" data-active="${m.active}"><div class="txt"><div class="titel">${esc(m.title)}</div><div class="ort">${esc(m.detail)}</div></div><span class="badge">${m.active ? say("Aktiv","Active") : say("Nicht aktiv","Inactive")}</span></div>`).join("")}
-      <a href="https://github.com/Freadeax/leonida-guide/blob/main/docs/DEVELOPER_KIT.md" target="_blank" rel="noopener">${say("Developer Kit – Export und Schnittstellen","Developer Kit – export and interfaces")}</a>
-    </div>
-    <h2>Sprache / Language</h2>
-    <div class="karte-box" data-noi18n="1">${sprachSchalter()}<p class="hilfe" style="margin-bottom:0">Deutsch oder Englisch – Inhalte und Oberfläche. Haken und Spielstände bleiben erhalten. / German or English – content and interface. Your checkmarks and saves are kept.</p></div>
+    <div class="aktionen"><button class="btn" data-neu="1">Neuer Spielstand</button></div>
     <h2>Anzeige</h2>
     <div class="karte-box">
       <label class="f-zeile"><span class="name">${say("Spätere Kapitel auch auf Karte und in der Suche ausblenden","Hide later chapters on map and in search")}</span><input type="checkbox" class="schalter" data-e="strict" ${S.einst.strict?"checked":""}></label>
@@ -1215,6 +1202,22 @@ RENDER.optionen = () => {
       <label class="f-zeile"><span class="name">Gebietsnamen auf der Karte</span><input type="checkbox" class="schalter" data-e="gebiete" ${S.einst.gebiete ? "checked" : ""}></label>
       <label class="f-zeile"><span class="name">gtadb-Orte auf der Karte</span><input type="checkbox" class="schalter" data-e="gtadb" ${S.einst.gtadb ? "checked" : ""}></label>
     </div>
+    <h2>Sprache / Language</h2>
+    <div class="karte-box" data-noi18n="1">${sprachSchalter()}<p class="hilfe" style="margin-bottom:0">Deutsch oder Englisch – Inhalte und Oberfläche. Haken und Spielstände bleiben erhalten. / German or English – content and interface. Your checkmarks and saves are kept.</p></div>
+    <h2 data-noi18n>${say("Sichern und übertragen","Back up and transfer")}</h2>
+    <div class="karte-box">
+      <h3>${say("1 · Aktiven Spielstand sichern","1 · Back up the active save")}</h3>
+      <textarea class="feld" id="o-exp" aria-label="Exportierter Spielstand" readonly>${esc(exp)}</textarea>
+      <div class="aktionen"><button class="btn" data-cp="1">Kopieren</button></div>
+    </div>
+    <div class="karte-box">
+      <h3>${say("2 · Sicherung einlesen","2 · Restore a backup")}</h3>
+      <textarea class="feld" id="o-imp" aria-label="Exportierten Text hier einfügen…" placeholder="Exportierten Text hier einfügen…"></textarea>
+      <div class="aktionen"><button class="btn primaer" data-imp="1">Als neuen Spielstand importieren</button><label class="btn" style="display:inline-flex;align-items:center;justify-content:center">Datei wählen<input type="file" id="o-file" accept=".json,application/json,text/plain" hidden></label></div>
+    </div>
+    <details class="fold"><summary>${say("Haken zurücksetzen","Reset checkmarks")}</summary>
+      <p class="hilfe">${say("Entfernt alle Haken im aktiven Spielstand. Eigene Punkte bleiben.","Removes all checkmarks in the active save. Own markers are kept.")}</p>
+      <div class="aktionen"><button class="btn" data-reset="1">Haken im aktiven Spielstand zurücksetzen</button></div></details>
     <h2>${say("Daten und Grenzen","Data and limits")}</h2>
     <div class="road-card" data-noi18n><b>Leonida 12 · Atlas</b>
       <p>${say("Suchgebiete sind aus Kartenvergleichen abgeleitet. Community-Punkte können abweichen. Einige Einträge beschreiben Ereignisse oder Belohnungen ohne festen Ort.","Search areas are estimated from maps. Community pins can vary. Some entries describe events or rewards without a fixed location.")}</p>
@@ -1226,6 +1229,11 @@ RENDER.optionen = () => {
       <p class="hilfe">Fan-Projekt, nicht von Rockstar Games. GTA VI ist eine Marke von Take-Two Interactive.</p>
       <details class="fold"><summary>${say("Quellen","Sources")} · ${Object.keys(LH.QUELLEN).length}</summary>
       <ul style="margin:0;padding-left:18px">${Object.values(LH.QUELLEN).map(q => `<li><a href="${q.url}" target="_blank" rel="noopener">${esc(q.name)}</a></li>`).join("")}</ul></details>
+    </div>
+    <h2 data-noi18n>${say("Spiel und Entwicklerdaten","Game and developer data")}</h2>
+    <div class="karte-box" data-noi18n id="domain-status">
+      ${LeonidaDomains.createRegistry().summary(LANG).map(m => `<div class="eintrag" data-domain="${esc(m.mode)}" data-active="${m.active}"><div class="txt"><div class="titel">${esc(m.title)}</div><div class="ort">${esc(m.detail)}</div></div><span class="badge">${m.active ? say("Aktiv","Active") : say("Nicht aktiv","Inactive")}</span></div>`).join("")}
+      <a href="https://github.com/Freadeax/leonida-guide/blob/main/docs/DEVELOPER_KIT.md" target="_blank" rel="noopener">${say("Developer Kit – Export und Schnittstellen","Developer Kit – export and interfaces")}</a>
     </div>`;
   el.onchange = async e => {
     const t = e.target;
@@ -1274,12 +1282,12 @@ $("#k-lang").onclick = () => setzeSprache(LANG === "en" ? "de" : "en");
 <script src="kartenwerkzeuge.js?v=879bd744bc"></script>
 <script src="karte2.js?v=d737c134c5"></script>
 <script src="guide.js?v=43f0d2a607"></script>
-<script src="navigation.js?v=ab6bfd3c20"></script>
+<script src="navigation.js?v=cc0735125d"></script>
 <script src="collections.js?v=ded1580950"></script>
 <script src="reports.js?v=b99fe6b380"></script>
 <script src="atlas.js?v=ba5eccfe5b"></script>
-<script src="business.js?v=1467c33370"></script>
-<script src="compass.js?v=734e061b22"></script>
+<script src="business.js?v=464675e6d4"></script>
+<script src="compass.js?v=a94d3c026c"></script>
 <script src="schnell.js?v=5d29dd61d3"></script>
 <script>
 navBauen(); zeige(location.hash.slice(1));
