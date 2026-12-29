@@ -92,7 +92,7 @@ test('Varianten-Slugs: Grundfarbe ohne Tonzusatz, id endet auf variant', () => {
   assert.equal(r.ok, false); assert.match(r.fehler[0], /Varianten-Slug/);
 });
 
-test('Kartenregister im Repo: ein Slug je Farbe über alle Sets, keine doppelten IDs', () => {
+test('Kartenregister im Repo: kein Varianten-Slug mit Tonzusatz, keine doppelten IDs, 480 Karten in 18 Dateien', () => {
   const research = fileURLToPath(new URL('../research', import.meta.url));
   const karten = findFiles(research).filter(p => /cards-.*\.json$/.test(p));
   assert.equal(karten.length, 18);

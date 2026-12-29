@@ -45,7 +45,7 @@ Setliste und Sollzahlen: [PowerPyx-Übersicht](https://www.powerpyx.com/gta-6-al
 - Jede der 222 Identitäten (Name + Variante) steht auf mindestens zwei gelesenen Seiten, fast immer auf drei.
 - **Unabhängigkeit ist nicht belegt.** Keine Seite beschreibt ihre Erhebung. The Click und NoobFeed benutzen dieselben Farbnamen und fast durchgehend dieselben Gebietsangaben; NoobFeed hat beim Piloten selbst den Abgleich mit einer veröffentlichten Liste genannt. Grad B ist daher nur „von zwei Redaktionsseiten genannt“.
 - **Albumnummern** stammen fast nur von PowerPyx. Bestätigt werden sie für America’s Next Top Hooker (The Click, Vandal), Delights Dancers (Vandal) und teilweise Ed Comics Universe (Vandal, mit einer Abweichung). Bei den übrigen Sets stützt nur der Bestand einzelne Nummern.
-- **Farbnamen sind nicht vereinheitlicht belegt.** PowerPyx schreibt „Blue/Red/Orange“, The Click und NoobFeed „Navy Blue/Deep Red/Bright Orange/Light Blue“. Die Slugs folgen The Click/NoobFeed; wie das Spiel die Varianten nennt, ist nicht geprüft. Alle Schreibweisen stehen je Karte unter `variant_as_named`.
+- **Farbnamen sind nicht vereinheitlicht belegt.** PowerPyx schreibt „Blue/Red/Orange“, The Click und NoobFeed „Navy Blue/Deep Red/Bright Orange/Light Blue“. Die Slugs sind seit der Vereinheitlichung vom 29.12.2026 Grundfarben ohne Tonzusatz (`red`, `blue`, `orange`; zuvor folgten sie The Click/NoobFeed); wie das Spiel die Varianten nennt, ist nicht geprüft. Alle Schreibweisen stehen je Karte unter `variant_as_named`.
 
 ## 4. Wichtigste Konflikte und Auffälligkeiten
 
@@ -97,7 +97,7 @@ Geprüft wurden `public/community.js`, `funde.js`, `nachtrag.js`, `data.js`, `or
 
 1. Los Santos Corkers: eine Seite mit Albumplatz **und** Farbe lesen (ActuGaming oder Vandal) und die abgeleitete Zuordnung bestätigen oder korrigieren.
 2. Je Set drei Stichproben am PowerPyx-Original (Name, Nummer, Gebiet) gegen den Auszug prüfen.
-3. Entscheiden, welche Farb-Slugs gelten sollen (PowerPyx-Namen oder The-Click/NoobFeed-Namen) – am besten nach einem Blick ins Album im Spiel.
+3. Erledigt 29.12.2026 als redaktionelle Festlegung: Slug ist die Grundfarbe ohne Tonzusatz (siehe README.md, Punkt 2). Offen bleibt der Blick ins Album im Spiel; ergibt er andere Bezeichnungen, werden die Slugs erneut angepasst.
 4. Dubletten im Bestand prüfen: J.D. Wild, D'Angelou Miles, Juan Carlos Garcia.
 
 ## 9. Prüfungen in diesem Lauf

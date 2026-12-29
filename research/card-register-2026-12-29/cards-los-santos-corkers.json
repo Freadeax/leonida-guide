@@ -4,7 +4,7 @@
  "batch_id": "story-p1-2026-12-29-cards-los-santos-corkers",
  "date": "2026-12-29",
  "status": "review-required",
- "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/red/blue (slots 7–15) and three in bronze/silver/gold (slots 16–24). IMPORTANT: PowerPyx names no colour for this set. Colours come from The Click and NoobFeed; the link between album number (PowerPyx) and colour was made by matching the area per player and is an inference, supported by two existing entries (#16 bronze, #19 bronze) and one search snippet. Primary occurrence text follows PowerPyx.",
+ "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/red/blue (slots 7–15) and three in bronze/silver/gold (slots 16–24). Slugs \"red\" and \"blue\" are base-colour slugs (the pages read write Deep Red and Navy Blue, see variant_as_named). IMPORTANT: PowerPyx names no colour for this set. Colours come from The Click and NoobFeed; the link between album number (PowerPyx) and colour was made by matching the area per player and is an inference, supported by two existing entries (#16 bronze, #19 bronze) and one search snippet. Primary occurrence text follows PowerPyx.",
  "set": {
   "id": "story.cardset.los-santos-corkers",
   "name": "Los Santos Corkers",
