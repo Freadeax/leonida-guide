@@ -34,7 +34,7 @@
   },
   "next_task": "card-register",
   "recheck": "Aktuelle Remotes, PRs und Live-Build vor jedem Lauf neu lesen; kein Ingame-Nachweis.",
-  "baseline_note": "baseline_commit, baseline_tree, inventory und baseline_qa beschreiben den Ausgangsstand vom 28.12.2026 (13.0.0). Der aktuelle Stand steht unter current.",
+  "baseline_note": "baseline_commit, baseline_tree, inventory und baseline_qa beschreiben den Ausgangsstand vom 28.12.2026 (13.0.0). Der aktuelle Stand steht unter current. next_task und recheck gelten für den aktuellen Stand.",
   "release_baseline": {
     "version": "13.0.0",
     "pr": 22,
@@ -59,7 +59,7 @@
       "unit_node": 68,
       "unit_python": 29,
       "unit_scope": "am 29.12.2026 auf 0dbea69 erneut ausgeführt",
-      "browser": "check (Chromium) und check:webkit (26.5) grün am Stand von PR #29; siehe STATE.md Nachtrag 6",
+      "browser": "npm run check (Chromium) und npm run check:webkit (WebKit 26.5) am 29.12.2026 am Stand des Übergabe-PRs ausgeführt: je 0 Fehler, 0 Warnungen, 6 Profile × 19 Ansichten",
       "not_run": [
         "echtes iPad/Handy",
         "ingame"
@@ -124,9 +124,6 @@
         "date": "2026-12-29",
         "task": "source-audit",
         "status": "done",
-        "main_commit": "8705411d2a0a9bbc22b6e872bb55cb6ab92fb01e",
-        "pages_commit": "cba1ea5b4cbcebd42a7334df2349e59133aaddfc",
-        "pages_build_commit": "8705411d2a0a9bbc22b6e872bb55cb6ab92fb01e",
         "report": "research/source-audit-2026-12-29/README.md",
         "latest_official_update": "2026-12-08",
         "urls_rechecked": 96,
@@ -153,7 +150,10 @@
         "browser_qa": {
           "chromium": "159.0.8154.112, 0 Fehler/0 Warnungen",
           "webkit": "26.5, 0 Fehler/0 Warnungen"
-        }
+        },
+        "base_main_commit": "8705411d2a0a9bbc22b6e872bb55cb6ab92fb01e",
+        "base_pages_commit": "cba1ea5b4cbcebd42a7334df2349e59133aaddfc",
+        "base_pages_build_commit": "8705411d2a0a9bbc22b6e872bb55cb6ab92fb01e"
       }
     },
     {
@@ -187,5 +187,6 @@
       "main_commit": "0dbea69"
     }
   ],
-  "stale_branches": "Gemergte Zweige liegen noch auf GitHub (u. a. claude/source-audit-2026-12-29, claude/p1-p3-register-2026-12-29, claude/zweitpruefung-register-2026-12-29, missionen-stand-struktur). Löschen ist aus der Claude-Umgebung nicht möglich; von Hand auf GitHub."
+  "stale_branches": "Gemergte Zweige liegen noch auf GitHub (u. a. claude/source-audit-2026-12-29, claude/p1-p3-register-2026-12-29, claude/zweitpruefung-register-2026-12-29, missionen-stand-struktur). Löschen ist aus der Claude-Umgebung nicht möglich; von Hand auf GitHub.",
+  "runs_note": "PR-Nummern und Merge-Commits am 29.12.2026 über die GitHub-API gelesen (PR #25–#29 gemergt)."
 }
