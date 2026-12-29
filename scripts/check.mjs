@@ -2,7 +2,7 @@ import "./road-check.mjs";
 import {checkGuide} from "./guide-check.mjs";
 import {checkMap} from "./map-check.mjs";
 // npm run check – läuft vor jedem Merge.
-// 1 Syntax  2 Datentests  3 Build  4 Größenbudget  5 Browser  6 Offline  7 Barrierefreiheit
+// 1 Syntax  2 Datentests  3 Build  4 Größenbudget  5 Browser  6 Offline (nur eigene Dateien)  6b Start ohne Netz  7 Barrierefreiheit
 import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join, extname } from "node:path";
 import { execFileSync } from "node:child_process";
@@ -217,6 +217,82 @@ else {
     else ok(`Karte lädt ohne fremde Server (${kacheln} Kachelpakete)`);
     if (fremd.length) warn(`fremde Anfragen blockiert: ${[...new Set(fremd.map((u) => new URL(u).host))].join(", ")}`);
     await c.close();
+  }
+
+  /* Start ohne Netz: Seite einmal laden, Server abschalten, neu laden. Dazu eine neue Fassung einspielen.
+     Geprüft unter einem Unterpfad (wie GitHub Pages) und an der Wurzel (wie Vercel). */
+  schritt("Start ohne Netz · " + engine);
+  for (const [wo, basis] of [["Unterpfad", "/leonida-guide/"], ["Wurzel", "/"]]) {
+    const lage = { aus: false, neu: false };
+    const srv = createServer((req, res) => {
+      if (lage.aus) return req.socket.destroy();
+      const roh = decodeURIComponent(req.url.split("?")[0]);
+      if (!roh.startsWith(basis)) { res.writeHead(404); return res.end(); }
+      const pfad = join("dist", roh.slice(basis.length - 1).replace(/\/$/, "/index.html"));
+      if (!pfad.startsWith("dist") || !existsSync(pfad)) { res.writeHead(404); return res.end(); }
+      let inhalt = readFileSync(pfad);
+      if (lage.neu && pfad === join("dist", "sw.js")) inhalt = inhalt.toString().replace(/const FASSUNG = "[^"]*"/, 'const FASSUNG = "pruefung2"');
+      if (lage.neu && pfad === join("dist", "index.html")) inhalt = inhalt.toString().replace("<head>", '<head><meta name="lh-pruefung" content="2">');
+      res.writeHead(200, { "content-type": TYP[extname(pfad)] || "application/octet-stream", "cache-control": "no-cache" }); res.end(inhalt);
+    }).listen(0);
+    const U = `http://127.0.0.1:${srv.address().port}${basis}`;
+    const c = await browser.newContext(geraete[2][1]); const p = await c.newPage(); const err = [];
+    p.on("pageerror", (e) => err.push(e.message));
+    const fassungen = () => p.evaluate(async () => (await caches.keys()).filter((k) => k.startsWith("leonida-shell-")));
+    const gesteuert = () => p.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 20000 });
+    try {
+      await p.goto(U + "#karte");
+      if (!(await p.evaluate(() => LeonidaOffline.kann))) throw new Error("Browser ohne Service Worker");
+      await p.evaluate(() => LeonidaOffline.bereit()); await gesteuert();
+      await p.reload(); await p.waitForSelector("#v-karte.on"); await p.waitForTimeout(2500); // Kartenpakete der Startansicht merken
+      const liste = JSON.parse(readFileSync("dist/sw.js", "utf8").match(/const DATEIEN = (\[.*?\]);/)[1]);
+      const fehlt = await p.evaluate(async (liste) => {
+        const c = await caches.open((await caches.keys()).find((k) => k.startsWith("leonida-shell-")));
+        const out = []; for (const f of liste) if (!(await c.match(new URL(f, document.baseURI).href))) out.push(f); return out;
+      }, liste);
+      if (fehlt.length) throw new Error("nicht gespeichert: " + fehlt.slice(0, 4).join(", "));
+
+      lage.aus = true;
+      await p.reload(); await p.waitForSelector("#v-karte.on", { timeout: 15000 }); await p.waitForTimeout(2000);
+      const ohne = await p.evaluate(async (strassen) => ({
+        orte: (window.LH && LH.ORTE || []).length, pakete: KACHEL.cache.size, pins: document.querySelectorAll(".kx-pin, .marker-cluster").length,
+        strassen: await fetch(strassen).then((r) => r.ok && r.json()).then((j) => !!j).catch(() => false),
+        worker: await fetch("road-worker.js?v=x").then((r) => r.ok).catch(() => false),
+      }), readdirSync("dist").find((f) => /^roads-.*\.json$/.test(f)));
+      for (const v of views) { await p.evaluate((v) => { location.hash = v; }, v); await p.waitForTimeout(100); }
+      await p.waitForSelector("#off-programm[data-bereit=true]", { state: "attached", timeout: 5000 });
+      if (ohne.orte < 50 || !ohne.pins) throw new Error("ohne Netz keine Orte/Pins");
+      if (!ohne.pakete) throw new Error("ohne Netz kein Kartenpaket aus dem Speicher");
+      if (!ohne.strassen || !ohne.worker) throw new Error("ohne Netz fehlen Straßennetz oder Routenrechner");
+
+      // neue Fassung: mit Netz sofort sichtbar, danach auch ohne Netz, alter Speicher entfernt
+      lage.aus = false; lage.neu = true;
+      await p.goto(U + "?neu=1#start");
+      if (!(await p.$('meta[name="lh-pruefung"]'))) throw new Error("neue Fassung kommt mit Netz nicht sofort an");
+      await p.evaluate(async () => (await navigator.serviceWorker.getRegistration()).update());
+      for (let i = 0; ; i++) {
+        const k = await fassungen();
+        if (k.length === 1 && k[0] === "leonida-shell-pruefung2") break;
+        if (i > 120) throw new Error("neue Fassung wurde nicht übernommen");
+        await p.waitForTimeout(250);
+      }
+      lage.aus = true;
+      await p.reload(); await p.waitForSelector("#v-start.on", { timeout: 15000 });
+      if (!(await p.$('meta[name="lh-pruefung"]'))) throw new Error("ohne Netz erscheint nach Aktualisierung die alte Fassung");
+      const karte = await p.evaluate(async () => (await (await caches.open("leonida-tiles-v1")).keys()).length);
+      if (!karte) throw new Error("gespeicherte Kartenpakete sind nach der Aktualisierung weg");
+
+      // ganze Karte auf Wunsch speichern und wieder löschen
+      lage.aus = false;
+      await p.evaluate(() => LeonidaOffline.allesSpeichern());
+      const voll = await p.evaluate(() => LeonidaOffline.stand());
+      if (!voll.alle || voll.da !== voll.alle) throw new Error(`ganze Karte: nur ${voll.da} von ${voll.alle} Paketen gespeichert`);
+      await p.evaluate(() => LeonidaOffline.karteLoeschen());
+      if ((await p.evaluate(() => LeonidaOffline.stand())).da) throw new Error("gespeicherte Karte ließ sich nicht löschen");
+      if (err.length) throw new Error("JS-Fehler: " + err[0]);
+      ok(`${wo}: Neustart ohne Netz mit ${ohne.orte} Orten, ${ohne.pakete} Kartenpaketen, Routenrechner; neue Fassung übernommen; ganze Karte (${voll.alle} Pakete) gespeichert und gelöscht`);
+    } catch (e) { fail(`Start ohne Netz (${wo}): ${e.message.split("\n")[0]} ${(await fassungen().catch(() => [])).join(",")}`); }
+    await c.close(); srv.closeAllConnections?.(); srv.close();
   }
 
   schritt("Barrierefreiheit");
