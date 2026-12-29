@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {checkRegister, checkText, findFiles, summarize, CONTAINERS} from '../tools/register_summary.mjs';
+import {checkRegister, checkText, findFiles, summarize, variantenfehler, CONTAINERS} from '../tools/register_summary.mjs';
 
 const quelle = {name: 'Q', url: 'https://example.org/', accessed_at: '2026-12-29', read: 'page'};
 const gut = o => ({schema: 'x', mode: 'story', status: 'review-required', sources: {q1: quelle}, items: [{id: 'a', position: null}], ...o});
@@ -78,4 +78,28 @@ test('echter Pilot Los Santos Panic besteht die Minimalregeln', () => {
   assert.equal(r.behaelter, 'items');
   assert.equal(r.eintraege, JSON.parse(fs.readFileSync(p, 'utf8')).items.length);
   assert.ok(r.quellen >= 2);
+});
+
+test('Varianten-Slugs: Grundfarbe ohne Tonzusatz, id endet auf variant', () => {
+  assert.equal(variantenfehler({id: 'story.card.s.n.red', variant: 'red'}), null);
+  assert.equal(variantenfehler({id: 'story.card.s.n.single', variant: 'single'}), null);
+  assert.equal(variantenfehler({id: 'ohne-variante'}), null);
+  for (const v of ['deep-red', 'navy-blue', 'bright-orange', 'light-blue']) assert.match(variantenfehler({id: 'story.card.s.n.' + v, variant: v}), /Tonzusatz/);
+  assert.match(variantenfehler({id: 'story.card.s.n.deep-red', variant: 'red'}), /endet nicht/);
+  assert.match(variantenfehler({id: 'x.Red', variant: 'Red'}), /kein Slug/);
+  assert.equal(variantenfehler({id: 'story.card.s.n.slot-9', variant: 'unresolved'}), null);
+  const r = checkRegister(gut({items: [{id: 'story.card.s.n.deep-red', variant: 'deep-red', position: null}]}));
+  assert.equal(r.ok, false); assert.match(r.fehler[0], /Varianten-Slug/);
+});
+
+test('Kartenregister im Repo: kein Varianten-Slug mit Tonzusatz, keine doppelten IDs, 480 Karten in 18 Dateien', () => {
+  const research = fileURLToPath(new URL('../research', import.meta.url));
+  const karten = findFiles(research).filter(p => /cards-.*\.json$/.test(p));
+  assert.equal(karten.length, 18);
+  const ids = new Set(); let n = 0;
+  for (const p of karten) for (const it of JSON.parse(fs.readFileSync(p, 'utf8')).items) {
+    assert.equal(variantenfehler(it), null, path.basename(p) + ' ' + it.id);
+    assert.equal(ids.has(it.id), false, 'doppelte id ' + it.id); ids.add(it.id); n++;
+  }
+  assert.equal(n, 480);
 });

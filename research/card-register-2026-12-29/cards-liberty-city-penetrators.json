@@ -4,7 +4,7 @@
  "batch_id": "story-p1-2026-12-29-cards-liberty-city-penetrators",
  "date": "2026-12-29",
  "status": "review-required",
- "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/navy-blue/bright-orange (slots 7–15) and three in bronze/silver/gold (slots 16–24). Slugs \"navy-blue\" and \"bright-orange\" follow The Click/NoobFeed; PowerPyx writes \"Blue\" and \"Orange\" – in-game labels not verified. Primary occurrence text follows PowerPyx.",
+ "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/blue/orange (slots 7–15) and three in bronze/silver/gold (slots 16–24). Slugs \"blue\" and \"orange\" are base-colour slugs (The Click/NoobFeed write Navy Blue and Bright Orange, see variant_as_named); PowerPyx writes \"Blue\" and \"Orange\" – in-game labels not verified. Primary occurrence text follows PowerPyx.",
  "set": {
   "id": "story.cardset.liberty-city-penetrators",
   "name": "Liberty City Penetrators",
@@ -391,11 +391,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-penetrators.alexander-avain.navy-blue",
+   "id": "story.card.liberty-city-penetrators.alexander-avain.blue",
    "album_no": 8,
    "album_no_source": "pp-lcp",
    "name": "Alexander Avain",
-   "variant": "navy-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-lcp": "Blue",
     "click-lcp": "Navy Blue",
@@ -437,11 +437,11 @@
    "note_de": "Alt-ID führt die Farbe als „Blau“ (wie PowerPyx)."
   },
   {
-   "id": "story.card.liberty-city-penetrators.alexander-avain.bright-orange",
+   "id": "story.card.liberty-city-penetrators.alexander-avain.orange",
    "album_no": 9,
    "album_no_source": "pp-lcp",
    "name": "Alexander Avain",
-   "variant": "bright-orange",
+   "variant": "orange",
    "variant_as_named": {
     "pp-lcp": "Orange",
     "click-lcp": "Bright Orange",
@@ -525,11 +525,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-penetrators.remy-herbert.navy-blue",
+   "id": "story.card.liberty-city-penetrators.remy-herbert.blue",
    "album_no": 11,
    "album_no_source": "pp-lcp",
    "name": "Remy Herbert",
-   "variant": "navy-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-lcp": "Blue",
     "click-lcp": "Navy Blue",
@@ -568,11 +568,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-penetrators.remy-herbert.bright-orange",
+   "id": "story.card.liberty-city-penetrators.remy-herbert.orange",
    "album_no": 12,
    "album_no_source": "pp-lcp",
    "name": "Remy Herbert",
-   "variant": "bright-orange",
+   "variant": "orange",
    "variant_as_named": {
     "pp-lcp": "Orange",
     "click-lcp": "Bright Orange",
@@ -656,11 +656,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-penetrators.rion-yapa.navy-blue",
+   "id": "story.card.liberty-city-penetrators.rion-yapa.blue",
    "album_no": 14,
    "album_no_source": "pp-lcp",
    "name": "Rion Yapa",
-   "variant": "navy-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-lcp": "Blue",
     "click-lcp": "Navy Blue",
@@ -699,11 +699,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-penetrators.rion-yapa.bright-orange",
+   "id": "story.card.liberty-city-penetrators.rion-yapa.orange",
    "album_no": 15,
    "album_no_source": "pp-lcp",
    "name": "Rion Yapa",
-   "variant": "bright-orange",
+   "variant": "orange",
    "variant_as_named": {
     "pp-lcp": "Orange",
     "click-lcp": "Bright Orange",

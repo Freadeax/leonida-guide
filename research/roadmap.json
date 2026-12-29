@@ -432,10 +432,16 @@
           "result": "pass",
           "date": "2026-12-29",
           "proof": "npm run test:unit auf dem Zweig claude/p1-p3-register-2026-12-29: 59 Node + 29 Python, 0 Fehler; node tools/register_summary.mjs: 23 Dateien ohne Fehler."
+        },
+        {
+          "gate": "research-evidence",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Zweitprüfung durch zwei Prüfer, die die Erstellung nicht gesehen haben: research/zweitpruefung-2026-12-29/karten/. 479 von 480 Identitäten auf mindestens zwei selbst gelesenen Seiten bestätigt (Teil A 222/222, Teil B und Pilot 257/258; offen Manatees Platz 9). Kein fehlender, überzähliger oder falscher Name. Corkers Farbe-Albumplatz durch ActuGaming gestützt, Club de Fútbol Platz 5 Teal gestützt, für Ratface liegt eine zweite lesbare Seite vor (Grad neu zu bewerten, Zusammenhang der Seiten ungeklärt). Pounders Farbe-Albumplatz weiter abgeleitet. Einschränkung: Abrufe über einen zusammenfassenden Dienst, überwiegend Zwischenspeicher-Kopien vom 25.–29.12.; Unabhängigkeit der Seiten nicht belegt; keine Ingame-Prüfung. Skripte der Prüfer nicht eingecheckt. Bericht von einem getrennten Reviewer gegen das Register gegengelesen (erst fail, nach Korrektur pass)."
         }
       ],
       "preparable": true,
-      "note": "29.12.2026: Identitätsregister für alle 18 Sets als Kandidat: 480/480 Karten (24 Pilot + 222 + 234), jede auf mindestens zwei gelesenen Seiten genannt, 105 Alt-IDs widerspruchsfrei zugeordnet, 19 Mehrfachfundorte, 15-Set-Rechnung 372 bestätigt. Offen: Unabhängigkeit der Quellen nicht belegt (Ratface 36x Grad C, eine Quellenkette), Farbe-Albumplatz bei Corkers und Pounders abgeleitet, Farb-Slugs zwischen den Dateien uneinheitlich (red/deep-red, blue/navy-blue, orange/bright-orange), keine Positionen, kein Import. Dateien: research/card-register-2026-12-29/ und research/source-audit-2026-12-29/cards-los-santos-panic.json."
+      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden; Farb-Slugs vereinheitlicht (Grundfarbe ohne Tonzusatz: red, blue, orange; früher deep-red, navy-blue, light-blue, bright-orange; Regel und Test in tools/register_summary.mjs). Weiter offen bis done: Gate inventory (Alt-ID-Zuordnung als v0.3-Batch, kein Import erfolgt), Empfehlungen der Prüfer ins Register übernehmen (ActuGaming/The Click/Vandal als gelesene Quellen, Ratface-Grad, Namensvarianten Manatees), Pounders Farbe-Albumplatz, Manatees Platz 9, keine Positionen, keine Ingame-Prüfung. Dateien: research/card-register-2026-12-29/, research/source-audit-2026-12-29/cards-los-santos-panic.json, research/zweitpruefung-2026-12-29/karten/."
     },
     {
       "id": "basketball-register",
@@ -472,10 +478,16 @@
           "result": "pass",
           "date": "2026-12-29",
           "proof": "npm run test:unit auf dem Zweig claude/p1-p3-register-2026-12-29: 59 Node + 29 Python, 0 Fehler; node tools/register_summary.mjs: 23 Dateien ohne Fehler."
+        },
+        {
+          "gate": "research-evidence",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Zweitprüfung: research/zweitpruefung-2026-12-29/koerbe-stunts/. 100 Körbe, Verteilung 18/49/14/14/5, 90 für 100 % und Treffer statt Besuch auf fünf selbst gelesenen Seiten bestätigt (pindrop.gg neu). Von 82 als eindeutig geführten Einträgen 80 nachvollzogen. Einschränkung: Abrufe über einen zusammenfassenden Dienst, teils Zwischenspeicher-Kopien vom 25.–29.12.; Unabhängigkeit der Seiten nicht belegt; keine Ingame-Prüfung. Skripte der Prüfer nicht eingecheckt. Bericht von einem getrennten Reviewer gegen das Register gegengelesen (erst fail, nach Korrektur pass)."
         }
       ],
       "preparable": true,
-      "note": "29.12.2026: Kandidat mit 100/100 Körben (County 18/49/14/14/5 in vier Listen gleich), 82 von mindestens zwei gelesenen Seiten eindeutig, fremde Nummern getrennt, Regel Treffer statt Besuch, 7 Alt-IDs. Offen: 55 PowerPyx-Nummern nicht zuordenbar, 31 Körbe in 11 Mehrkorb-Anlagen nicht einzeln beschrieben, 19 Konfliktvermerke, keine Positionen. research/basketball-register-2026-12-29/. Abhängigkeit card-register noch nicht done."
+      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden. Vor einem Import zu berichtigen: Einstufung match.click bei sechs Einträgen (Starfish Island Nord 2, lummox-tallaloko-boatyard-wall, Peach-Palm-Garage, Barnacle-Hinterhof, Bare With Me) und match.pp beim Wohnwagen Port Gellhorn; README-Satz zum Fallschirm am Hoteldach; Ambrosia steht 2:1 für Reservoir St. Weiter offen: 55 PowerPyx-Nummern, 31 Körbe in Mehrkorb-Anlagen, keine Positionen, Gate inventory. Abhängigkeit card-register noch nicht done."
     },
     {
       "id": "stunt-register",
@@ -512,10 +524,16 @@
           "result": "pass",
           "date": "2026-12-29",
           "proof": "npm run test:unit auf dem Zweig claude/p1-p3-register-2026-12-29: 59 Node + 29 Python, 0 Fehler; node tools/register_summary.mjs: 23 Dateien ohne Fehler."
+        },
+        {
+          "gate": "research-evidence",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Zweitprüfung: research/zweitpruefung-2026-12-29/koerbe-stunts/. 130/130 Namen und County 17/55/13/29/16 per Skript gegen PowerPyx und The Click ohne Abweichung, drei weitere Listen mit den vermerkten Varianten; 202/40/25 und 397/300/250 auf fünf bis sechs gelesenen Seiten, keine Rockstar-Angabe. Einschränkung: Abrufe über einen zusammenfassenden Dienst, überwiegend Zwischenspeicher-Kopien vom 25.–29.12.; Unabhängigkeit der Seiten nicht belegt; keine Ingame-Prüfung. Skripte der Prüfer nicht eingecheckt. Bericht von einem getrennten Reviewer gegen das Register gegengelesen (erst fail, nach Korrektur pass)."
         }
       ],
       "preparable": true,
-      "note": "29.12.2026: Kandidat mit 130/130 Sprungnamen (vier gelesene Listen deckungsgleich), Start für 108, Richtung 53, Landung 27, alle drei nur für 9. Ortsdetails bei 106 Sprüngen nur von einer schwachen Seite (TheGamesWiki, KI-gestützt, in sich widersprüchlich) – Suchhinweis, kein Befund. 202/40/25 und 397/300/250 bestätigt. research/stunt-register-2026-12-29/."
+      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden. Vor einem Import zu klären: Thundergulf gegen Thundergolf (drei Listen schreiben -golf), Gebiet Starlet Motel Construction (Port Gellhorn nicht gedeckt, allthings.how nennt Frogswater), leere area bei fünf Sprüngen (Saputka River, Key Lento Bridge West und East, Richard Barebone Overpass North und South), Hinweis Berserker Sanchez hat eine zweite Seite. Ortsdetails von 106 Sprüngen weiter nur von einer schwachen Seite. Gate inventory offen."
     },
     {
       "id": "weapon-register",
@@ -552,10 +570,16 @@
           "result": "pass",
           "date": "2026-12-29",
           "proof": "npm run test:unit auf dem Zweig claude/p1-p3-register-2026-12-29: 59 Node + 29 Python, 0 Fehler; node tools/register_summary.mjs: 23 Dateien ohne Fehler."
+        },
+        {
+          "gate": "research-evidence",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Zweitprüfung: research/zweitpruefung-2026-12-29/waffen/. 66/66 Grundwaffen auf fünf Herausgebern, 130/130 Varianten auf mindestens fünf Herausgebern, Sammlungszahlen 125/100, 108/100, 33, 15 je auf mindestens zwei Herausgebern. Varianten mit Auflagen. Einschränkung: Abrufe über einen zusammenfassenden Dienst, überwiegend Zwischenspeicher-Kopien vom 25.–29.12.; Unabhängigkeit der Seiten nicht belegt; keine Ingame-Prüfung. Skripte der Prüfer nicht eingecheckt. Bericht von einem getrennten Reviewer gegen das Register gegengelesen (erst fail, nach Korrektur pass)."
         }
       ],
       "preparable": true,
-      "note": "29.12.2026: Kandidat mit 66/66 Grundwaffen (auf drei gelesenen Seiten) und 130/130 Varianten (nur 10 auf zwei Seiten). Bestand: 129 von 130 Waffen-Orten zugeordnet, deckt 122 Varianten und nur 3 Grundwaffen ab; 8 Varianten fehlen, Schreibfehler im Bestand gelistet. Sammlungen Flamingos 125/100, WAiNK 108/100, Unterwasser 33, Brets Decks 15 gegengeprüft. Schreibweisen vor ID-Festlegung im Spielmenü prüfen. research/weapon-register-2026-12-29/."
+      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden, Varianten mit Auflagen vor Import: Kennzahl 'nur 10 Varianten auf zwei Seiten' ist falsch (130), src-Felder ergänzen; Spangled statt Sprangled und Nite Raptor als Vorgabe; BZI/DZI, Hauners/Haunser, Vom/VOM Feuer, WCR1/WCR-1 am Spielmenü klären, erst dann IDs einfrieren; vier Erwerbsangaben berichtigen oder als Konflikt führen (Kingpin Heathen, Little Friend W-10, Raul's 1922, Mossy Mediator); Preisnotiz Vice City Heathen streichen; Bestandsquelle ist data.js 18, gebiete.js 104, community.js 8, nicht funde.js; Cursed Knife existiert als Easter-Egg-Eintrag in nachtrag.js. Gate inventory offen."
     },
     {
       "id": "map-quality",

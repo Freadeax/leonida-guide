@@ -9,6 +9,9 @@
 //   2. status ist ein nicht leerer Text (Kandidaten sollen "review-required" tragen → sonst Warnung)
 //   3. sources ist ein nicht leeres Objekt
 //   4. nirgends ein Koordinatenfeld mit Wert (p, g, lat, lng, … ) und kein position ≠ null
+//   5. Kartenvarianten: "variant" ist ein Grundfarben-Slug ohne Tonzusatz (red statt deep-red, blue statt
+//      navy-blue/light-blue, orange statt bright-orange) und die id endet auf "." + variant (außer bei variant "unresolved"). Die wörtliche
+//      Bezeichnung je Quelle gehört nach variant_as_named. Redaktionelle Regel, keine Aussage über das Spielmenü.
 // Tolerant: Einträge dürfen unter cards, entries, items, hoops, jumps oder weapons stehen.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -16,6 +19,17 @@ import {fileURLToPath} from 'node:url';
 
 export const CONTAINERS = Object.freeze(['cards', 'entries', 'items', 'hoops', 'jumps', 'weapons']);
 export const KOORDINATENFELDER = Object.freeze(['p', 'g', 'x', 'y', 'z', 'lat', 'lng', 'lon', 'latitude', 'longitude', 'coords', 'coordinates', 'koordinaten', 'xy', 'pos']);
+export const TONZUSAETZE = Object.freeze(['deep', 'navy', 'bright', 'light', 'dark', 'dusty', 'pale']);
+const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+// Liefert einen Fehlertext oder null. Einträge ohne Textfeld "variant" werden nicht geprüft.
+export function variantenfehler(eintrag) {
+  if (!eintrag || typeof eintrag !== 'object' || typeof eintrag.variant !== 'string') return null;
+  const v = eintrag.variant;
+  if (!SLUG.test(v)) return 'variant "' + v + '" ist kein Slug';
+  if (TONZUSAETZE.includes(v.split('-')[0]) && v.includes('-')) return 'variant "' + v + '" trägt einen Tonzusatz; Grundfarbe verwenden';
+  if (v !== 'unresolved' && typeof eintrag.id === 'string' && !eintrag.id.endsWith('.' + v)) return 'id "' + eintrag.id + '" endet nicht auf variant "' + v + '"';
+  return null;
+}
 const istObjekt = v => v !== null && typeof v === 'object' && !Array.isArray(v);
 
 // Sucht verbotene Felder in beliebiger Tiefe. Schlüssel unter "sources" sind frei gewählte
@@ -47,6 +61,8 @@ export function checkRegister(data) {
   // Andere Listen auf oberster Ebene werden nur genannt, nicht als Einträge gezählt.
   const andere = Object.fromEntries(Object.entries(data).filter(([k, v]) => !CONTAINERS.includes(k) && Array.isArray(v) && v.length && v.every(istObjekt)).map(([k, v]) => [k, v.length]));
   if (!vorhanden.length) warnungen.push('keine Eintragsliste gefunden (' + CONTAINERS.join(', ') + ')' + (Object.keys(andere).length ? '; andere Listen: ' + Object.entries(andere).map(([k, n]) => k + ' ' + n).join(', ') : ''));
+  const varianten = vorhanden.flatMap(k => data[k]).map(variantenfehler).filter(Boolean);
+  if (varianten.length) fehler.push('Varianten-Slug: ' + varianten.slice(0, 3).join('; ') + (varianten.length > 3 ? ' (+' + (varianten.length - 3) + ')' : ''));
   const behaelter = vorhanden[0] ?? null;
   const zaehleRead = art => quellen ? quellen.filter(q => istObjekt(q) && q.read === art).length : 0;
   return {

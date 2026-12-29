@@ -4,7 +4,7 @@
  "batch_id": "story-p1-2026-12-29-cards-liberty-city-wrath",
  "date": "2026-12-29",
  "status": "review-required",
- "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/deep-red/navy-blue (slots 7–15) and three in bronze/silver/gold (slots 16–24). Slugs \"deep-red\" and \"navy-blue\" follow The Click/NoobFeed; PowerPyx writes \"Red\"/\"Deep Red\" and \"Blue\" – in-game labels not verified. Primary occurrence text follows PowerPyx.",
+ "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/red/blue (slots 7–15) and three in bronze/silver/gold (slots 16–24). Slugs \"red\" and \"blue\" are base-colour slugs (The Click/NoobFeed write Deep Red and Navy Blue, see variant_as_named); PowerPyx writes \"Red\"/\"Deep Red\" and \"Blue\" – in-game labels not verified. Primary occurrence text follows PowerPyx.",
  "set": {
   "id": "story.cardset.liberty-city-wrath",
   "name": "Liberty City Wrath",
@@ -358,11 +358,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-wrath.christian-yee.deep-red",
+   "id": "story.card.liberty-city-wrath.christian-yee.red",
    "album_no": 8,
    "album_no_source": "pp-lcw",
    "name": "Christian Yee",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-lcw": "Red",
     "click-lcw": "Deep Red",
@@ -401,11 +401,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-wrath.christian-yee.navy-blue",
+   "id": "story.card.liberty-city-wrath.christian-yee.blue",
    "album_no": 9,
    "album_no_source": "pp-lcw",
    "name": "Christian Yee",
-   "variant": "navy-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-lcw": "Blue",
     "click-lcw": "Navy Blue",
@@ -487,11 +487,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-wrath.anthony-poke-ii.deep-red",
+   "id": "story.card.liberty-city-wrath.anthony-poke-ii.red",
    "album_no": 11,
    "album_no_source": "pp-lcw",
    "name": "Anthony Poke II",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-lcw": "Red",
     "click-lcw": "Deep Red",
@@ -533,11 +533,11 @@
    "note_de": "Alt-ID führt die Farbe als „Rot“ (wie PowerPyx)."
   },
   {
-   "id": "story.card.liberty-city-wrath.anthony-poke-ii.navy-blue",
+   "id": "story.card.liberty-city-wrath.anthony-poke-ii.blue",
    "album_no": 12,
    "album_no_source": "pp-lcw",
    "name": "Anthony Poke II",
-   "variant": "navy-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-lcw": "Blue",
     "click-lcw": "Navy Blue",
@@ -619,11 +619,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-wrath.james-bowery.deep-red",
+   "id": "story.card.liberty-city-wrath.james-bowery.red",
    "album_no": 14,
    "album_no_source": "pp-lcw",
    "name": "James Bowery",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-lcw": "Deep Red",
     "click-lcw": "Deep Red",
@@ -662,11 +662,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-wrath.james-bowery.navy-blue",
+   "id": "story.card.liberty-city-wrath.james-bowery.blue",
    "album_no": 15,
    "album_no_source": "pp-lcw",
    "name": "James Bowery",
-   "variant": "navy-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-lcw": "Blue",
     "click-lcw": "Navy Blue",

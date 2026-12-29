@@ -4,7 +4,7 @@
  "batch_id": "story-p1-2026-12-29-cards-liberty-city-swingers",
  "date": "2026-12-29",
  "status": "review-required",
- "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/deep-red/navy-blue (slots 7–15) and three in bronze/silver/gold (slots 16–24). All three pages read use the same colour names. Primary occurrence text follows PowerPyx; other pages' area wording is kept per source reference.",
+ "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/red/blue (slots 7–15) and three in bronze/silver/gold (slots 16–24). Slugs \"red\" and \"blue\" are base-colour slugs (the pages read write Deep Red and Navy Blue, see variant_as_named). All three pages read use the same colour names. Primary occurrence text follows PowerPyx; other pages' area wording is kept per source reference.",
  "set": {
   "id": "story.cardset.liberty-city-swingers",
   "name": "Liberty City Swingers",
@@ -423,11 +423,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-swingers.mario-rugama.deep-red",
+   "id": "story.card.liberty-city-swingers.mario-rugama.red",
    "album_no": 8,
    "album_no_source": "pp-lcs",
    "name": "Mario Rugama",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-lcs": "Deep Red",
     "click-lcs": "Deep Red",
@@ -466,11 +466,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-swingers.mario-rugama.navy-blue",
+   "id": "story.card.liberty-city-swingers.mario-rugama.blue",
    "album_no": 9,
    "album_no_source": "pp-lcs",
    "name": "Mario Rugama",
-   "variant": "navy-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-lcs": "Navy Blue",
     "click-lcs": "Navy Blue",
@@ -552,11 +552,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-swingers.duke-king.deep-red",
+   "id": "story.card.liberty-city-swingers.duke-king.red",
    "album_no": 11,
    "album_no_source": "pp-lcs",
    "name": "Duke King",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-lcs": "Deep Red",
     "click-lcs": "Deep Red",
@@ -595,11 +595,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-swingers.duke-king.navy-blue",
+   "id": "story.card.liberty-city-swingers.duke-king.blue",
    "album_no": 12,
    "album_no_source": "pp-lcs",
    "name": "Duke King",
-   "variant": "navy-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-lcs": "Navy Blue",
     "click-lcs": "Navy Blue",
@@ -681,11 +681,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-swingers.christian-freeman.deep-red",
+   "id": "story.card.liberty-city-swingers.christian-freeman.red",
    "album_no": 14,
    "album_no_source": "pp-lcs",
    "name": "Christian Freeman",
-   "variant": "deep-red",
+   "variant": "red",
    "variant_as_named": {
     "pp-lcs": "Deep Red",
     "click-lcs": "Deep Red",
@@ -724,11 +724,11 @@
    ]
   },
   {
-   "id": "story.card.liberty-city-swingers.christian-freeman.navy-blue",
+   "id": "story.card.liberty-city-swingers.christian-freeman.blue",
    "album_no": 15,
    "album_no_source": "pp-lcs",
    "name": "Christian Freeman",
-   "variant": "navy-blue",
+   "variant": "blue",
    "variant_as_named": {
     "pp-lcs": "Navy Blue",
     "click-lcs": "Navy Blue",

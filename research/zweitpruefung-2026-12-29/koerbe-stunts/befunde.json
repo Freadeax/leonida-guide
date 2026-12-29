@@ -1,0 +1,221 @@
+{
+ "schema": 1,
+ "reviewer": "Zweitprüfer Körbe/Stunts (Claude-Subagent)",
+ "date": "2026-12-29",
+ "registers": [
+  {
+   "register": "basketball",
+   "pages_read": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/",
+     "result": "cached 2026-12-28; 100 Nummern, 18/49/14/14/5, 90 für 100 %, Wurf nötig"
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-basketball-hoop-locations/",
+     "result": "ok; 63 Unterpunkte = 100, 18/49/14/14/5, 90, Treffer nötig, Basketball Pro = 100"
+    },
+    {
+     "url": "https://vandal.elespanol.com/guias-amp/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/canastas-de-baloncesto",
+     "result": "ok; #01–#100, 18/14/49/14/5 (M/K/VD/Leo/Lum), 90, Treffer nötig"
+    },
+    {
+     "url": "https://www.pushsquare.com/guides/gta-6-basketball-hoop-locations",
+     "result": "cached 2026-12-28; WIP, 15 Einträge, Treffer nötig, 90 nicht genannt"
+    },
+    {
+     "url": "https://meowdb.com/gta6/collectibles/basketball-hoops",
+     "result": "ok; 100 Nummern mit County, 18/49/14/5/14 (M/VD/Leo/Lum/K), 90, Basketball Pro"
+    },
+    {
+     "url": "https://pindrop.gg/gta-6/checklists/basketball-hoops",
+     "result": "cached 2026-12-28; NEU (nicht im Register gelesen); 85 Einträge = 100 Körbe, 18/49/14/14/5, 90, Treffer nötig"
+    },
+    {
+     "url": "https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP",
+     "result": "blocked/abgeschnitten (cached 2026-12-28): nur Navigation, Tabelle nicht im Abruf"
+    }
+   ],
+   "expected": 100,
+   "confirmed": 80,
+   "deviations": [
+    {
+     "entry": "story.hoop.lummox-tallaloko-boatyard-wall",
+     "field": "match.click / landmark",
+     "register": "eindeutig; Overkeel Boatyard & Marina",
+     "found": "Vandal #98 nennt weder Overkeel noch Bootshof/Marina (Tidewater Drive, Lagerhalle am Steg) → nach Legende 'ausschluss'",
+     "source": "Vandal, The Click, pindrop"
+    },
+    {
+     "entry": "story.hoop.vice-dale-starfish-north-garage",
+     "field": "match.click",
+     "register": "eindeutig",
+     "found": "gemeinsam nur Lage 'Norden', kein gemeinsamer Eigenname",
+     "source": "Vandal #67, The Click"
+    },
+    {
+     "entry": "story.hoop.vice-dale-starfish-north-court",
+     "field": "match.click",
+     "register": "eindeutig",
+     "found": "gemeinsam nur Lage 'Norden', kein gemeinsamer Eigenname",
+     "source": "Vandal #68, The Click"
+    },
+    {
+     "entry": "story.hoop.mariana-kl-peach-palm-garage",
+     "field": "landmark / match.click",
+     "register": "Kurve Peach Palm Dr / Scuttlebutt Dr; click eindeutig",
+     "found": "Vandal #02 nennt nur Peach Palm Drive, The Click nur Scuttlebutt; Verbindung allein über Push Square",
+     "source": "Vandal, The Click, Push Square"
+    },
+    {
+     "entry": "story.hoop.mariana-kl-barnacle-backyard",
+     "field": "match.click",
+     "register": "eindeutig",
+     "found": "Vandal nur Barnacle Beauties, The Click nur Red Lotus; Verbindung allein über Push Square",
+     "source": "Vandal #06, The Click, Push Square"
+    },
+    {
+     "entry": "story.hoop.vice-dale-balsero-bare-with-me",
+     "field": "match.click",
+     "register": "eindeutig",
+     "found": "Vandal #65 nennt keinen Clubnamen (Nachtlokal, NW 15th St, Parkplatztreppe); Zuordnung nur über Beschreibung",
+     "source": "Vandal, The Click, PowerPyx #42"
+    },
+    {
+     "entry": "story.hoop.lummox-kalaga-forest-mill-shed",
+     "field": "locator",
+     "register": "roter Schuppen, links an der Wand",
+     "found": "Vandal #97 nennt weder Farbe noch innen; Detail aus PowerPyx/The Click",
+     "source": "Vandal, PowerPyx #99"
+    },
+    {
+     "entry": "story.hoop.mariana-watson-pelican-river",
+     "field": "locator",
+     "register": "kleine Hütte",
+     "found": "Vandal #12: Vorgarten eines Hauses; Hütte aus The Click/PowerPyx",
+     "source": "Vandal, The Click, PowerPyx #14"
+    },
+    {
+     "entry": "story.hoop.mariana-capri-jackals-track",
+     "field": "landmark",
+     "register": "Jackal's Track and Football Field",
+     "found": "Vandal #15 nennt den Namen nicht (nur Laufbahn/Sportfeld); Name aus PowerPyx/The Click",
+     "source": "Vandal, PowerPyx #15"
+    },
+    {
+     "entry": "story.hoop.lummox-millport-chestnut-drive",
+     "field": "landmark",
+     "register": "Grünes Haus",
+     "found": "Vandal #100 nennt keine Farbe; Farbe aus The Click",
+     "source": "Vandal, The Click"
+    },
+    {
+     "entry": "story.hoop.kelly-pg-tanglewood-trailer",
+     "field": "match.pp",
+     "register": "pp 93 eindeutig",
+     "found": "PowerPyx #93 ohne Ortsnamen; pindrop führt zwei Wohnwagen-/Wohnmobil-Stellen in Port Gellhorn → nicht eindeutig",
+     "source": "PowerPyx, pindrop"
+    },
+    {
+     "entry": "README Konflikt 'Zugang'",
+     "field": "Text",
+     "register": "Hoteldach Washington Beach: Fallschirm (Vandal)",
+     "found": "Vandal nennt Fallschirm nur für die Gefängnisse, fürs Hotel keinen Zugang (hoops.json korrekt)",
+     "source": "Vandal"
+    },
+    {
+     "entry": "story.hoop.kelly-ambrosia-lakewood-way",
+     "field": "Konflikt Ambrosia",
+     "register": "Vandal: Lakewood Way; The Click: 2× Reservoir St",
+     "found": "pindrop führt ebenfalls 2× Reservoir Street → 2:1 gegen die Basisliste",
+     "source": "pindrop"
+    },
+    {
+     "entry": "progress_rule.all_for_challenge",
+     "field": "Belegliste",
+     "register": "The Click, MeowDB, FinalBoss-Suchtreffer",
+     "found": "Vandal nennt die Herausforderung ebenfalls (spanischer Name)",
+     "source": "Vandal"
+    }
+   ],
+   "verdict": "pass",
+   "note": "Gesamtzahl 100, Verteilung 18/49/14/14/5, 90 für 100 % und 'Treffer statt Besuch' von ≥4 selbst gelesenen Seiten bestätigt; Registerstatistik 82/44/45 nachgerechnet. 'confirmed' = Einträge mit gemeinsamem benanntem Merkmal oder Anlagengröße in ≥2 selbst gelesenen Seiten (Register: 82). County/Ortsteil gegen Vandal 100/100. Nicht prüfbar: Bilder/Karten, GameTrek-Tabelle, 55 offene PowerPyx-Nummern, Reihenfolge in Mehrkorb-Anlagen, Spiel selbst. Pass gilt für den Kandidatenstatus review-required, nicht für Import."
+  },
+  {
+   "register": "stunt",
+   "pages_read": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/",
+     "result": "cached 2026-12-28; 130 Namen, 17/55/13/29/16; 397=130+202+40+25, 300, 250"
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-stunt-jump-locations/",
+     "result": "cached 2026-12-25; 130 Namen je County, 22 Startangaben; 397/202/40/25/300/250/50"
+    },
+    {
+     "url": "https://www.neonlightsmedia.com/blog/gta-6-stunt-jumps",
+     "result": "cached 2026-12-28; 130 Namen nummeriert; Thundergolf, Peacock Estates; 397/300/250/50"
+    },
+    {
+     "url": "https://thegameswiki.com/gta6/wiki/stunt-jumps",
+     "result": "ok; 130 Zeilen in zwei Abrufen; Thundergolf; KI-gestützt; County-Tabelle 53/16/13/19/29 gegen Zeilen 55/17/13/16/29"
+    },
+    {
+     "url": "https://gamertagmythras.com/blog/gta-6/gta-6-stunt-jump-locations",
+     "result": "cached 2026-12-28; NEU; 130 Namen je County, Thundergolf; Zahlen PowerPyx/Push Square/Mobalytics zugeschrieben; nicht unabhängig"
+    },
+    {
+     "url": "https://allthings.how/gta-6-stunt-jump-locations/",
+     "result": "ok; NEU als gelesen; 130 Nummern nur mit Gebiet; nennt 202/40/25/250/50, nicht 397/300; Berserker Sanchez"
+    }
+   ],
+   "expected": 130,
+   "confirmed": 130,
+   "deviations": [
+    {
+     "entry": "story.stuntjump.leonard-thundergulf",
+     "field": "name",
+     "register": "Thundergulf",
+     "found": "Thundergolf in Neon Lights Media, TheGamesWiki, gamertagmythras (dort auch Mobalytics/Metaforge genannt); Thundergulf nur PowerPyx, The Click",
+     "source": "NLM, TGW, gamertagmythras"
+    },
+    {
+     "entry": "Peacock Estate",
+     "field": "name",
+     "register": "Peacock Estate",
+     "found": "Peacock Estates nur bei Neon Lights Media (im Register vermerkt)",
+     "source": "NLM"
+    },
+    {
+     "entry": "Starlet Motel Construction",
+     "field": "area",
+     "register": "Port Gellhorn (src tgw)",
+     "found": "TheGamesWiki-Gebiet in eigener Lesung 'Starlet Motel'; allthings.how ordnet den Sprung Frogswater zu",
+     "source": "TGW, allthings.how"
+    },
+    {
+     "entry": "jumps.json sources.nlm.evidence",
+     "field": "Belohnung alle 130",
+     "register": "Berserker Sanchez – nur diese eine Quelle",
+     "found": "allthings.how nennt die Berserker Sanchez ebenfalls",
+     "source": "allthings.how"
+    },
+    {
+     "entry": "Saputka River; Key Lento Bridge West/East; Richard Barebone Overpass North/South",
+     "field": "area",
+     "register": "null",
+     "found": "TheGamesWiki nennt ein Gebiet (Frogswater; Abismo Key–Key Lento; Richard Barebone State Park)",
+     "source": "TGW"
+    },
+    {
+     "entry": "other_stunt_types / progress_requirement",
+     "field": "Belegart",
+     "register": "202/40/25, 397/300/250 aus vier Ratgeberseiten",
+     "found": "Zahlen in 5–6 gelesenen Seiten gleich; keine Rockstar-Angabe, gamertagmythras leitet sie aus PowerPyx/Push Square/Mobalytics ab; allthings.how nennt 397 und 300 nicht",
+     "source": "gamertagmythras, allthings.how"
+    }
+   ],
+   "verdict": "pass",
+   "note": "Per Skript: PowerPyx und The Click 130/130 ohne fehlende, überzählige oder anders geschriebene Namen, County und Nummern identisch; NLM/TGW/gamertagmythras 130/130 mit den bekannten Varianten. 202 = Unter Brücken, 40 = Messerflüge, 25 = BASE-Sprünge, 397 = Summe aller Stunts, 300 = für 100 %, 250 = Trophäe Cunning Stunts, 50 = Sprünge für Unlimited-Nitrous-Cheat. Nicht prüfbar: Einzellisten der drei anderen Stuntarten, Video, Karten, Ortsdetails (106 nur aus TheGamesWiki), Ingame-Schreibweise. Pass gilt für den Kandidatenstatus review-required, nicht für Import."
+  }
+ ]
+}

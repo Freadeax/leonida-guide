@@ -9,6 +9,6 @@ Aufgabe `card-register` (P1). Kandidaten, Status `review-required`: nichts impor
 
 Vor einer Übernahme zu klären:
 1. Unabhängige Zweitprüfung der Belege. Keine gelesene Seite weist eine eigene Erhebung nach; „The Legends of Ratface“ ist faktisch eine Quellenkette (36× Grad C).
-2. Farb-Slugs vereinheitlichen: Teil A und B nutzen teils `red`/`deep-red`, `blue`/`navy-blue`, `orange`/`bright-orange`. Die wörtliche Bezeichnung je Quelle steht in `variant_as_named`.
+2. Erledigt 29.12.2026: Farb-Slugs sind vereinheitlicht. Regel: `variant` ist die Grundfarbe ohne Tonzusatz (`red`, `blue`, `orange`; früher teils `deep-red`, `navy-blue`, `light-blue`, `bright-orange`), die ID endet auf den Slug. In keinem Set gibt es zwei Töne derselben Grundfarbe. Die wörtliche Bezeichnung je Quelle steht unverändert in `variant_as_named`; wie das Spiel die Varianten nennt, ist nicht geprüft. `npm run registers` und der Unit-Test lehnen Tonzusätze ab.
 3. Farbe ↔ Albumplatz bei Los Santos Corkers und Los Santos Pounders ist über das Gebiet abgeleitet.
 4. Einzelkonflikte: Club de Fútbol Platz 5 (White gegen Teal), Manatees Platz 9 (Variante offen).

@@ -1,0 +1,320 @@
+{
+ "schema": 1,
+ "reviewer": "Zweitprüfer Waffen (Claude-Subagent)",
+ "date": "2026-12-29",
+ "parts": [
+  {
+   "part": "base-weapons",
+   "pages_read": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-weapons",
+     "result": "cached (Kopie 28.12.) – 53/9/4 + 130 Namen, 50 von 66 für 100 %"
+    },
+    {
+     "url": "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+     "result": "cached (Kopie 28.12.) – 66 Grundwaffen mit Preis/Erwerb; Variantentabellen mit 129 Namen"
+    },
+    {
+     "url": "https://alcasthq.com/gta-6-weapons-list/",
+     "result": "cached (Kopie 28.12.) – 66 Grundwaffen, 130 Variantennamen"
+    },
+    {
+     "url": "https://allthings.how/gta-6-how-many-weapons-guns-melee-explosives-variants/",
+     "result": "cached (Kopie 27.12.) – NEU, nicht im Register: 66 + 130 Namen, Zähler aus dem Spielmenü"
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-all-weapons-list/",
+     "result": "cached (Kopie 28.12.) – NEU, nicht im Register: 66 Grundwaffen nach Klassen, 50/66"
+    },
+    {
+     "url": "https://www.gtabase.com/weapons/gta-6/",
+     "result": "nicht abgerufen – Suchtreffer zeigt weiter die Vorab-Seite"
+    }
+   ],
+   "expected": 66,
+   "confirmed": 66,
+   "deviations": [
+    {
+     "entry": "DZI Vatra",
+     "field": "name",
+     "register": "DZI Vatra",
+     "found": "BZI Vatra",
+     "source": "KeenGamer, Alcast, AllThings.How, TheClick (4 gegen 1 PowerPyx); im Register als Konflikt geführt, ID aber nach PowerPyx"
+    },
+    {
+     "entry": "Haunser H-AT",
+     "field": "name",
+     "register": "Haunser H-AT",
+     "found": "Hauners H-AT",
+     "source": "KeenGamer, Alcast, AllThings.How, TheClick (4 gegen 1); Konflikt geführt, ID nach PowerPyx"
+    },
+    {
+     "entry": "VOM Feuer VF5 / VF5C / VF-G1",
+     "field": "name",
+     "register": "VOM Feuer",
+     "found": "Vom Feuer",
+     "source": "KeenGamer, Alcast, AllThings.How, TheClick; im Register nicht als Abweichung vermerkt"
+    },
+    {
+     "entry": "Wortham W-22",
+     "field": "class",
+     "register": "tactical-rifle",
+     "found": "Scharfschützengewehr (Alcast, GamesFuze) gegen taktisch/Kleinwild (KeenGamer, TheClick)",
+     "source": "Alcast zählt 4 taktische + 6 Scharfschützen statt 5/5; Konflikt im Register geführt"
+    },
+    {
+     "entry": "README Kennzahlen",
+     "field": "Preisbeleg",
+     "register": "Alcast nennt dieselben Beträge",
+     "found": "Alcast führt Schlamm DW-9 und Goodwin LMG 6 als 'nicht gefunden'; KeenGamer nennt 1.750 $ / 15.250 $ – diese zwei Preise haben nur eine Quelle",
+     "source": "Alcast, KeenGamer"
+    }
+   ],
+   "verdict": "pass",
+   "note": "Alle 66 Namen auf 5 Seiten von 5 Herausgebern, Aufteilung 53/9/4 und Schwelle 50/66 auf 6 Seiten (dazu GTABase-100, GamesFuze). Klassen 8/5/8/11/6/5/5/2/3 auf KeenGamer und TheClick bestätigt. Stichprobe Erwerb/Preis (12 Grundwaffen) ohne Abweichung. Auflage: Schreibweise BZI/Hauners/Vom vor dem Einfrieren der IDs am Spielmenü klären – die Mehrheit spricht gegen die gewählte PowerPyx-Fassung. Alle Abrufe waren Zwischenspeicher-Kopien, keine Ingame-Prüfung."
+  },
+  {
+   "part": "variants",
+   "pages_read": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-weapons",
+     "result": "cached (Kopie 28.12.) – 53/9/4 + 130 Namen, 50 von 66 für 100 %"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations",
+     "result": "cached (Kopie 28.12.) – in zwei Teilen vollständig gelesen, #1–130 mit Erwerb"
+    },
+    {
+     "url": "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+     "result": "cached (Kopie 28.12.) – 66 Grundwaffen mit Preis/Erwerb; Variantentabellen mit 129 Namen"
+    },
+    {
+     "url": "https://alcasthq.com/gta-6-weapons-list/",
+     "result": "cached (Kopie 28.12.) – 66 Grundwaffen, 130 Variantennamen"
+    },
+    {
+     "url": "https://overgear.com/guides/gta-6/unique-weapons-locations/",
+     "result": "cached (Kopie 28.12.) – alle 130 Varianten in Tabellen (10 verpassbar + 16 Belohnung + 101 Region + 3 Ultimate)"
+    },
+    {
+     "url": "https://allthings.how/gta-6-how-many-weapons-guns-melee-explosives-variants/",
+     "result": "cached (Kopie 27.12.) – NEU, nicht im Register: 66 + 130 Namen, Zähler aus dem Spielmenü"
+    },
+    {
+     "url": "https://gamesfuze.com/gta-6-wiki/weapons/",
+     "result": "cached (Kopie 28.12.) – im Register nur Suchtreffer: 127 Unique-Namen, in sich uneinheitliche Zählung"
+    },
+    {
+     "url": "https://meowdb.com/gta6/unique-weapons",
+     "result": "cached (ohne Abrufzeit, Stand der Seite 22.11.) – NEU: 109 von 130 Namen"
+    },
+    {
+     "url": "https://www.altchar.com/guides/grand-theft-auto-6-all-unique-weapons-and-their-locations-aFx9t7u4EV7n",
+     "result": "cached (Kopie 28.12.) – NEU: 101 Namen, viele Tippfehler"
+    }
+   ],
+   "expected": 130,
+   "confirmed": 130,
+   "deviations": [
+    {
+     "entry": "Kennzahl variants_named_by_two_read_publishers",
+     "field": "metrics",
+     "register": "10",
+     "found": "130 (jede Variante auf mindestens 5 Herausgebern; 130 auch dann, wenn man nur die im Register als gelesen geführten Seiten zählt)",
+     "source": "KeenGamer (129 Namen), Alcast (130), Overgear (130) – das Register wertet diese Seiten nur für 10 Varianten aus"
+    },
+    {
+     "entry": "sources.og-unique",
+     "field": "evidence",
+     "register": "Table of ten missable variants",
+     "found": "Seite führt alle 130 Varianten mit Ort, Laden und Preis",
+     "source": "Overgear"
+    },
+    {
+     "entry": "sources.kg-weapons / alcast-weapons",
+     "field": "evidence",
+     "register": "nur Grundwaffen ausgewertet",
+     "found": "beide Seiten enthalten vollständige Variantenlisten",
+     "source": "KeenGamer, Alcast"
+    },
+    {
+     "entry": "Sprangled Vatra",
+     "field": "name",
+     "register": "Sprangled Vatra",
+     "found": "Spangled Vatra",
+     "source": "KeenGamer, Alcast, Overgear, AllThings.How, GamesFuze, NiaDB, AltChar (7 gegen 1 PowerPyx)"
+    },
+    {
+     "entry": "Star Sprangled 556",
+     "field": "name",
+     "register": "Star Sprangled 556",
+     "found": "Star Spangled 556",
+     "source": "dieselben 7 Seiten gegen PowerPyx"
+    },
+    {
+     "entry": "NITE Raptor K17",
+     "field": "name",
+     "register": "NITE Raptor K17",
+     "found": "Nite Raptor K17",
+     "source": "alle Seiten außer PowerPyx"
+    },
+    {
+     "entry": "Iron & Oak WCR1",
+     "field": "name",
+     "register": "Iron & Oak WCR1",
+     "found": "Iron & Oak WCR-1 (KeenGamer, Alcast, Overgear, GamesFuze, AltChar) gegen WCR1 (PowerPyx, AllThings.How, NiaDB)",
+     "source": "5 gegen 3 – uneins"
+    },
+    {
+     "entry": "legacy_price_deviations",
+     "field": "Vice City Heathen",
+     "register": "keine gelesene Quelle nennt einen Preis",
+     "found": "5.150 $ bei Prestige Firearms – deckt sich mit dem Bestand",
+     "source": "PowerPyx-Fundorte #87, Overgear"
+    },
+    {
+     "entry": "README Grenzen",
+     "field": "Varianten-Ladenpreise",
+     "register": "nur für fünf Varianten gelesen",
+     "found": "PowerPyx-Fundortseite nennt Preise für alle 26 Ladenvarianten, Overgear ebenso",
+     "source": "PowerPyx, Overgear"
+    },
+    {
+     "entry": "Kingpin Heathen",
+     "field": "acquisition",
+     "register": "robbery location in Vespucci Island",
+     "found": "Vespucci Mansion, Vice Beach > Rialto Islands",
+     "source": "PowerPyx-Fundorte #88, Overgear"
+    },
+    {
+     "entry": "Little Friend W-10",
+     "field": "acquisition",
+     "register": "Washington Beach",
+     "found": "Washington Beach (PowerPyx) gegen Sunlite Motel, Ocean Beach (Overgear) – Konflikt fehlt im Register",
+     "source": "PowerPyx #57, Overgear"
+    },
+    {
+     "entry": "Raul's 1922",
+     "field": "acquisition",
+     "register": "nach Chapter 5 'Operation Savage Glory'",
+     "found": "PowerPyx nennt die Mission, ich fand keine Kapitelangabe; Overgear: nach 'VCIA Takedown' (Kapitel 4) – Konflikt fehlt",
+     "source": "PowerPyx #20, Overgear"
+    },
+    {
+     "entry": "Mossy Mediator",
+     "field": "acquisition",
+     "register": "Ammu-Nation in Southside",
+     "found": "Barrage Gun Supply; PowerPyx 'Mariana County > Southside' (in sich widersprüchlich), Overgear ordnet den Laden den Leonida Keys zu",
+     "source": "PowerPyx #113, Overgear"
+    },
+    {
+     "entry": "Donnie's Knife",
+     "field": "Beleglage",
+     "register": "–",
+     "found": "fehlt in KeenGamer, GamesFuze (dort Basis-Nahkampf) und NiaDB; schwächster Eintrag, dennoch 5 Herausgeber",
+     "source": "Abgleichskript"
+    },
+    {
+     "entry": "Bestandsabgleich legacy_inventory.source",
+     "field": "source",
+     "register": "public/data.js, public/funde.js, public/community.js",
+     "found": "130 Datensätze stimmen, liegen aber in data.js (18), gebiete.js (104), community.js (8); funde.js hat keinen",
+     "source": "grep in public/"
+    },
+    {
+     "entry": "Cursed Knife",
+     "field": "variants_missing_in_legacy",
+     "register": "ohne Datensatz",
+     "found": "kein Waffen-Datensatz, aber als Easter-Egg-Eintrag vorhanden (nachtrag.js, n-geisterschiff-…-cursed-knif) – beim Anlegen verknüpfen statt doppelt führen",
+     "source": "public/nachtrag.js"
+    },
+    {
+     "entry": "legacy_spelling_deviations",
+     "field": "Einstufung",
+     "register": "8 abweichende Schreibweisen im Bestand",
+     "found": "eindeutige Fehler nur 1992, DQ-9, Vero, Brontasaurus; 'Spangled', 'WCR-1', 'Kalinga' ohne .50 und 'Bae-Lux's' kommen so auch auf gelesenen Seiten vor (Spangled sogar Mehrheit)",
+     "source": "Abgleichskript, GamesFuze, AltChar"
+    }
+   ],
+   "verdict": "pass",
+   "note": "Identität aller 130 Variantennamen bestätigt: 130/130 auf mindestens 2 Herausgebern (Unabhängigkeit nicht belegt), 91 auf 8, schwächster Wert 5. Die 8 im Bestand fehlenden Varianten sind bestätigt (keine Fundstelle als Waffen-Datensatz; alle 8 auf Quellenseiten belegt). Stichprobe Erwerb: 26 Varianten, 22 stimmen, 4 abweichend/unklar (Kingpin Heathen, Little Friend, Raul's 1922, Mossy Mediator). 'pass' gilt für Namen und Anzahl; die Erwerbsangaben stützen sich weiter fast nur auf PowerPyx und sind nur stichprobenhaft gegengeprüft. Auflagen vor Import: src-Felder und Kennzahl 10 → 130 berichtigen, 'Spangled' statt 'Sprangled' als Vorgabe, vier Erwerbsangaben korrigieren bzw. als Konflikt führen. Fuzzy-Zuordnung im Skript (Schwelle 0,84), Zuordnungen einzeln gesichtet. Alle Abrufe Zwischenspeicher-Kopien.",
+   "verdict_qualifier": "mit Auflagen vor Import (siehe note)"
+  },
+  {
+   "part": "collections",
+   "pages_read": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "result": "cached (Kopie 28.12.) – 100/125, 100/108, 33/33, 15/15, 50/66"
+    },
+    {
+     "url": "https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist",
+     "result": "cached (Abrufzeit unbekannt) – 100/125, WAiNK nur Schwelle 100, 33/33, 15/15"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=373486",
+     "result": "cached (Kopie 28.12.) – nur erste 100.000 von 136.469 Zeichen gelesen; 125, beliebige 100, 37/39/19/13/17"
+    },
+    {
+     "url": "https://rankedboost.com/gta/collectibles/cocaine-flamingos/",
+     "result": "cached (Kopie 29.12.) – im Register nur Suchtreffer: 125, beliebige 100, Cheat bei 50"
+    },
+    {
+     "url": "https://powerpyx.com/gta-6-all-waink-scan-locations",
+     "result": "cached (Kopie 28.12.) – 108 = 31/35/23/4/15, 100 nötig"
+    },
+    {
+     "url": "https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags",
+     "result": "ok (kein Zwischenspeicher-Vermerk) – im Register nur Suchtreffer: 108 = 31/35/23/4/15, 100 nötig"
+    },
+    {
+     "url": "https://meowdb.com/gta6/collectibles/waink-locations",
+     "result": "nicht abgerufen (Abrufkontingent); nur Suchtreffer: 31/35/23 = 89"
+    },
+    {
+     "url": "https://www.powerpyx.com/?p=380060",
+     "result": "cached (Kopie 29.12.) – 33, alle nötig, 29/2/1/1"
+    },
+    {
+     "url": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
+     "result": "ok (kein Zwischenspeicher-Vermerk) – NEU: 33, Typen 5/6/4/5/13"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+     "result": "ok (kein Zwischenspeicher-Vermerk) – 15, alle nötig, Deck 1 W-22, Deck 9 SMS-01"
+    },
+    {
+     "url": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
+     "result": "cached (Kopie 28.12.) – im Register nur Suchtreffer: 15, alle nötig, Deck 1 W-22, Deck 9 SMS-01"
+    }
+   ],
+   "expected": 4,
+   "confirmed": 4,
+   "deviations": [
+    {
+     "entry": "Unterwasser-Entdeckungen",
+     "field": "Voraussetzung",
+     "register": "keine Kapitelschranke (PowerPyx); GTABase koppelt an 7 Kenton-Sets",
+     "found": "Gfinity: erste Entdeckung erst nach Kapitel-1-Mission 'Island Dreams' – dritte Lesart, im Register nicht vermerkt",
+     "source": "Gfinity"
+    },
+    {
+     "entry": "Kokain-Flamingos",
+     "field": "sources.pp-flamingo.published_at",
+     "register": "2026-12-01",
+     "found": "Seite meldet 01.12.2026; Suchtreffer derselben Adresse zeigt 18.11.2026",
+     "source": "PowerPyx, Suchtreffer – unklar, betrifft keine Zahl"
+    },
+    {
+     "entry": "Brets Decks",
+     "field": "Schreibweise der Quelle",
+     "register": "W-22 / SMS-01",
+     "found": "PowerPyx-Deckseite schreibt 'Wartham W-22', 'Shrewsberry SMS-01' und einmal 'für Moses' – Flüchtigkeitsfehler der Quelle, Zahlen unberührt",
+     "source": "PowerPyx"
+    }
+   ],
+   "verdict": "pass",
+   "note": "Alle vier Zahlen auf je mindestens zwei Herausgebern bestätigt: Flamingos 125/100 (PowerPyx ×2, GTABase, RankedBoost), WAiNK 108/100 mit 31/35/23/4/15 (PowerPyx ×2, Gfinity; GTABase nur Schwelle), Unterwasser 33/33 (PowerPyx ×2, GTABase, Gfinity), Brets Decks 15/15 (PowerPyx ×2, GTABase, KeenGamer). Nur Aggregate geprüft, keine Einzelobjekte; die App-Zählungen (94 Flamingo-Datensätze usw.) habe ich nicht nachgerechnet. 112er-WAiNK-Zählung nur in Suchtreffern gesehen."
+  }
+ ]
+}
