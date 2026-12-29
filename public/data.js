@@ -70,6 +70,15 @@ LH.QUELLEN = {
   at:  { name: "allthings.how",       url: "https://allthings.how/gta-6-how-fishing-and-hunting-work-catch-and-release-explained/" },
   ppg: { name: "PowerPyx (Gang-Operationen)", url: "https://www.powerpyx.com/?p=372652" },
   pps: { name: "PowerPyx (Pay 'n' Spray)", url: "https://www.powerpyx.com/?p=371138" },
+  ppr: { name: "PowerPyx (Randys Wunschliste)", url: "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/" },
+  ppgeld: { name: "PowerPyx (Geld)", url: "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/" },
+  athr: { name: "allthings.how (Randys Wunschliste)", url: "https://allthings.how/gta-6-randys-wish-list-car-locations/" },
+  athm: { name: "allthings.how (frühes Geld)", url: "https://allthings.how/gta-6-how-to-make-money-early/" },
+  athv: { name: "allthings.how (Autos verkaufen)", url: "https://allthings.how/gta-6-how-to-sell-a-car/" },
+  lsc: { name: "Leonida Streets (Autos verkaufen)", url: "https://leonidastreets.com/gta-6-sell-stolen-cars/" },
+  mfs: { name: "MetaForge (Ladenüberfälle)", url: "https://metaforge.app/gta-6/gta-6-stick-ups-how-to-rob-stores" },
+  gcs: { name: "GTA Culture (Smash 'n' Grabs)", url: "https://gtaculture.com/guides/gta-6-smash-n-grabs" },
+  kgh: { name: "KeenGamer (Cartel Heist)", url: "https://www.keengamer.com/articles/guides/gta-6-cartel-heist-walkthrough-how-to-get-the-perfect-heist-and-save-nicole/" },
   gmm: { name: "GameTrek (Missionen)", url: "https://gmtreks.com/gta6/page/01M7QSGT3QP6VF7KRTAP9HRZ1W" },
   gm100: { name: "GameTrek (100 %)", url: "https://gmtreks.com/gta6/page/01M7QS1TTMPP95NC7RW6F7TMFM" },
   gmsf: { name: "GameTrek (Strangers & Freaks)", url: "https://gmtreks.com/gta6/page/01M7QVGK6BDTA8232FS0MEXMBE" },
@@ -103,7 +112,7 @@ LH.ORTE = [
     t: "Start der Mission „Island Dreams“ (auf der Karte „Work For Kenton“). Danach gibt es Tauchausrüstung, Metalldetektor und Kentons Boot für die Schatztauchgänge.",
     s: ["Tauchplätze = lila Truhen-Symbole auf der Spielkarte", "Schätze direkt bei Kenton verkaufen", "Kenton ist nach Kapitel 1 kurz weg und meldet sich zwischen Kapitel 2 und 3 wieder (als Jason)"] },
   { id: "moses", k: "basis", typ: "Hehler", n: "Moses' Werkstatt (Autoverkauf)", r: "Port Gellhorn", p: [-6430, 3720], g: 0, c: 2, q: "m", src: ["mf", "olg", "vc"],
-    t: "Ab Kapitel 2 (Lucia). Kauft Autos ohne Tracker für ca. 1.000–2.000 $. Etwa 2 Minuten Pause zwischen zwei Verkäufen.",
+    t: "Ab Kapitel 2 (Lucia). Kauft Autos ohne Tracker, meist für ca. 1.000–3.000 $. Etwa 2 Minuten Pause zwischen zwei Verkäufen.",
     s: ["Kein Auto direkt neben der Werkstatt klauen – besser von der Hauptstraße in Port Gellhorn", "Autos mit gelbem Tracker hier nicht abgeben"] },
   { id: "paynspray-laperle", k: "basis", typ: "Pay 'n' Spray", n: "Pay 'n' Spray – La Perle", r: "Vice City, La Perle", p: [-905, 1440], g: 1, c: 3, q: "m", src: ["mf", "gm", "pp"],
     t: "Ab Anfang Kapitel 3 kannst du Autos mit Standard-Tracker an jedem Pay 'n' Spray verkaufen (ca. 4.000 $ pro gutem Auto). Gelbe Tracker melden das Auto nach einer Weile der Polizei – vorher hierher fahren." },
@@ -244,7 +253,7 @@ LH.CODES_EXTRA = [
   { n: "Saber Shipping Yard (Guardia Brothers)", c: "8046", w: "Tresor", q: "e", src: ["cv"] },
   { n: "Belville – Final Chapter", c: "2121", w: "Tresor (Illegal Operation)", q: "e", src: ["cv"] },
   { n: "Nova Auto Junkyard", c: "7777", w: "Tresor", q: "e", src: ["bb"] },
-  { n: "Garage mit '74 Vamos (Randys Wunschliste)", c: "2727", w: "Garagentor – Tipp: auf die Schilder achten", q: "m", src: ["cv"] }
+  { n: "Garage mit '74 Vamos (Moses-Auftrag)", c: "2727", w: "Garagentor an der Rockledge Rd bei Grayson – Tipp: auf die Schilder achten", q: "m", src: ["cv", "mqMgv", "mqKgv"] }
 ];
 LH.CODES_HINWEIS = "Missions-Codes sind fest. Andere Tresorcodes können je nach Spielstand zufällig sein – dann Kassierer, Ladenbesitzer oder Hehler einschüchtern, oder den Tresor sprengen.";
 
@@ -255,12 +264,12 @@ LH.GELD = [
   { kap: 1, n: "Verlorene Drogen für Donnie (8 Pakete + Corsair-Wrack)", w: "ca. 3.400 $ bei Donnie (2.720 $ bei Brian) + 1.200 $ fürs Wrack", e: 3400, einheit: "Runde", risiko: "mittel (Gegner, Alligatoren)", at: "ld-1", src: ["gtb", "rt", "old"] },
   { kap: 1, n: "Drogendeal-Lagerhalle bei Apollo Aggregates", w: "ca. 13.000 $ (Bargeld, Kokain, Karte „Leroy Rook“)", e: 13000, einheit: "Besuch", risiko: "keins (alle schon tot)", at: "red-barn", src: ["vp", "olm", "ozc"] },
   { kap: 1, n: "Explodierende Boote auf See (Zufall)", w: "ca. 1.500–2.000 $", e: 1750, einheit: "Ereignis", risiko: "Haie, Zeitlimit", src: ["olg"] },
-  { kap: 1, n: "Ladenüberfälle", w: "ein paar hundert $ pro Laden", e: 300, einheit: "Laden", risiko: "mittel (Polizei)", src: ["olg", "mf"] },
+  { kap: 2, n: "Ladenüberfälle (ab „Girls' Trip“)", w: "laut Karte 100–3.000 $ je Laden", e: 1000, einheit: "Laden", risiko: "mittel (Polizei)", src: ["athm", "mfs"] },
   { kap: 1, n: "Passanten überfallen", w: "ca. 100–200 $", e: 150, einheit: "Person", risiko: "gering", src: ["olg"] },
-  { kap: 2, n: "Autos an Moses verkaufen", w: "ca. 1.000–2.000 $ pro Auto", e: 1500, einheit: "Auto", risiko: "gering", at: "moses", src: ["mf", "olg"] },
+  { kap: 2, n: "Autos an Moses verkaufen", w: "meist 1.000–3.000 $ pro Auto, einzelne deutlich mehr", e: 2000, einheit: "Auto", risiko: "gering", at: "moses", src: ["lsc", "athv", "mf"] },
   { kap: 3, n: "Getrackte Autos beim Pay 'n' Spray", w: "ca. 4.000 $ pro gutem Auto", e: 4000, einheit: "Auto", risiko: "gering", at: "paynspray-laperle", src: ["mf"] },
-  { kap: 3, n: "Juweliere ausrauben (nach „Yasmani's Jewelry Jobs“)", w: "10.000–25.000 $ pro Laden", e: 17500, einheit: "Laden", risiko: "hoch", src: ["mf"] },
-  { kap: 3, n: "Randys Wunschliste (18 Sportwagen, Key Cloner)", w: "30.000 $+ pro Auto in perfektem Zustand", e: 30000, einheit: "Auto", risiko: "mittel", src: ["mf"] },
+  { kap: 3, n: "Juweliere ausrauben (nach „Yasmani's Jewelry Jobs“)", w: "je nach Laden 1.000–25.000 $, meist ab 9.000 $", e: 17000, einheit: "Laden", risiko: "hoch", src: ["gcs", "athm", "mf"] },
+  { kap: 3, n: "Randys Wunschliste (einmalig, Key Cloner)", w: "je Modell ca. 3.000–21.000 $ plus Zustandsbonus", e: 13000, einheit: "Auto", risiko: "mittel", src: ["ppr", "athr"] },
   { kap: 4, n: "Banktresore (Ende Kapitel 4, „That's Where The Money Is…“)", w: "bis 205.000 $ pro Tresor", e: 150000, einheit: "Tresor", risiko: "sofort 4 Sterne", src: ["mf"] }
 ];
 LH.GELD_REGELN = [
@@ -268,7 +277,7 @@ LH.GELD_REGELN = [
   { titel: "Bank statt Tasche", text: "BuckMe öffnet etwa zur Hälfte von Kapitel 1 (Mission „Buck Me“). Einzahlen an jedem Geldautomaten. Bei Tod oder Festnahme verlierst du Bargeld und Waffen, die dir nicht gehören.", q: "m", src: ["olg", "gm"] },
   { titel: "Vor BuckMe: Dielen-Versteck", text: "Bargeld unter den Dielen in Jasons Schlafzimmer ist bei Tod sicher.", q: "m", src: ["olg", "gm"] },
   { titel: "Briefkasten", text: "Missionsgeld und Hehlerzahlungen von Brian landen in Jasons Briefkasten – bei jedem Losfahren prüfen.", q: "m", src: ["olg", "gm"] },
-  { titel: "Story-Zahlung", text: "Am Ende von Kapitel 3 gibt es automatisch 120.000 $.", q: "e", src: ["mf"] },
+  { titel: "Story-Zahlung", text: "Nach „The Cartel Heist“ (Ende Kapitel 3) kommt Geld automatisch aufs BuckMe-Konto. Viele Guides nennen 120.000 $; je nach Verlauf sind es laut anderen 100.000 bis 150.000 $.", q: "u", src: ["mf", "ppgeld", "kgh", "athm"] },
   { titel: "Großes Ziel", text: "Die Mission „Save for the Future“ braucht 2 Mio. $ für das volle Familiensparen – Banktresore sind dafür am schnellsten.", q: "e", src: ["mf"] },
   { titel: "Geld-Cheat bringt nichts", text: "Der 250.000-$-Cheat geht erst nach der Story, und mit aktivem Cheat kannst du nicht speichern – das Geld bleibt nie erhalten.", q: "m", src: ["rb", "mf"] }
 ];
@@ -584,9 +593,9 @@ LH.ORTE.push(
 
 /* ---------------------------------------------------------- AUTOS & LAGER */
 LH.AUTOS = [
-  { titel: "Moses (ab Kapitel 2)", text: "Autos ohne Tracker, ca. 1.000–2.000 $ pro Auto, etwa 2 Minuten Pause zwischen zwei Verkäufen. Nicht direkt neben der Werkstatt klauen. Über Moses gibt es auch den Slim Jim (öffnet Autotüren leise) und die Scooter-Bros-App.", at: "moses", q: "m", src: ["mf", "olg", "gmsg", "gmsf"] },
+  { titel: "Moses (ab Kapitel 2)", text: "Autos ohne Tracker, meist ca. 1.000–3.000 $ pro Auto (einzelne Modelle deutlich mehr), etwa 2 Minuten Pause zwischen zwei Verkäufen. Nicht direkt neben der Werkstatt klauen. Über Moses gibt es auch den Slim Jim (öffnet Autotüren leise) und die Scooter-Bros-App.", at: "moses", q: "m", src: ["mf", "olg", "gmsg", "gmsf", "lsc", "athv"] },
   { titel: "Pay 'n' Spray (ab Kapitel 3)", text: "Autos mit Standard-Tracker an jedem der 19 Pay 'n' Sprays verkaufen, ca. 4.000 $ pro gutem Auto. Gelbe Tracker melden das Auto nach einer Weile der Polizei – vorher hinfahren.", q: "m", src: ["mf", "pps", "gm"] },
-  { titel: "Randys Wunschliste (Kapitel 3)", text: "Start mit 16 Sportwagen, laut manchen Quellen bis 22. Freigeschaltet über „Clonin' Keys, Makin' GS“ (Key Cloner, Zorrusso für Randy). In perfektem Zustand liefern, ca. 30.000 $+ pro Auto. Reihenfolge egal, mehrere gleichzeitig möglich. Neue Autos erscheinen nach Lieferungen. Weitere Fundorte per SMS an Randy (Handy → Erinnerungen). Trophäe „Supply & Demand“.", q: "m", src: ["mf", "gmr"] },
+  { titel: "Randys Wunschliste (Kapitel 3)", text: "Einmalige Auftragskette, freigeschaltet über „Clonin' Keys, Makin' GS“ (Key Cloner, Zorrusso für Randy). Der Zähler startet bei 16 (15 Autos plus Zorrusso) und wächst mit weiteren Aufträgen; wie weit, ist uneins (18 bis 20 und mehr). Bezahlt wird je Modell: laut PowerPyx ca. 3.000–21.000 $ plus Zustandsbonus (meist 5.000–7.500 $, beim Zorrusso 10.000 $); andere Seiten nennen für einzelne Autos andere Beträge. Reihenfolge egal, mehrere gleichzeitig möglich. Weitere Fundorte per SMS an Randy (Handy → Erinnerungen). Trophäe „Supply & Demand“.", q: "u", src: ["ppr", "athr", "mf", "gmr"] },
   { titel: "Nicht registrieren, was du liefern willst", text: "Ein registriertes eigenes Auto zählt zwar, aber du verlierst es. Für Lieferungen immer frische Autos stehlen.", q: "e", src: ["gmr"] },
   { titel: "Scooter Bros", text: "Autos registrieren (Trophäe „On the Spot“: 10 Fahrzeuge). Premium für 12.500 $ bringt 3 kostenlose Lieferungen pro Tag.", q: "m", src: ["gm", "tn"] },
   { titel: "Fürs 100 %", text: "Fahrzeuge im Wert von 200.000 $ an Hehler verkaufen. 500.000 $ aus Fahrzeugverkäufen schalten den Filter-Cheat „Dark Mirror“ frei.", q: "e", src: ["gm100", "rb"] }
@@ -734,13 +743,13 @@ LH.MISSION_TIPPS = {
     en: ["Start with Casa de Empeño (small, no back door) – it earns you the Snap Gun.", "At Richardson and Donovan open the back door with the Snap Gun, disarm security at the panel and wipe the footage.", "Smashing the front cases pays more but is loud. Sell everything to Yasmani."] },
   "Credit Check": { de: ["Danach sind kleine Bank-Jobs möglich (5.000–45.000 $)."], en: ["Small bank jobs unlock afterwards ($5,000–45,000)."] },
   "Clonin' Keys, Makin' GS": { start: { de: "Hathaway Apartments, Ocean Beach – nach „Crosstown Traffic“", en: "Hathaway Apartments, Ocean Beach – after “Crosstown Traffic”" }, lohn: { de: "21.250 $ + 10.000 $ bei gutem Zustand, Key Cloner", en: "$21,250 + $10,000 in good condition, Key Cloner" },
-    de: ["Key Cloner: zweimal mit der Tür interagieren, rechten Stick in die gezeigte Richtung halten, wenn der Balken pink wird.", "Tempo halten, damit der Tracker-Balken nicht volläuft. Nahe Randys Showroom wird er grau.", "Schaltet Randys Wunschliste frei (30.000 $+ pro Auto)."],
-    en: ["Key Cloner: interact with the door twice, hold the right stick in the shown direction when the bar turns pink.", "Keep your speed up so the tracker bar doesn't fill. It turns grey near Randy's showroom.", "Unlocks Randy's Wish List ($30,000+ per car)."] },
+    de: ["Key Cloner: zweimal mit der Tür interagieren, rechten Stick in die gezeigte Richtung halten, wenn der Balken pink wird.", "Tempo halten, damit der Tracker-Balken nicht volläuft. Nahe Randys Showroom wird er grau.", "Schaltet Randys Wunschliste frei (einmalige Aufträge, Lohn je Modell)."],
+    en: ["Key Cloner: interact with the door twice, hold the right stick in the shown direction when the bar turns pink.", "Keep your speed up so the tracker bar doesn't fill. It turns grey near Randy's showroom.", "Unlocks Randy's Wish List (one-off jobs, pay depends on the model)."] },
   "Race Against Yago": { v: true, de: ["Zeitkritisch und verpassbar – sobald verfügbar erledigen. Zählt für „Strangers & Freaks“."], en: ["Time-sensitive and missable – do it as soon as it appears. Counts for “Strangers & Freaks”."] },
   "Safe Word": { start: { de: "Raul's Gelände, Stockyard – Nicole nach „Company Property“", en: "Raul's compound, Stockyard – Nicole after “Company Property”" }, lohn: { de: "Gil's Kalinga .50 und 1.500 $", en: "Gil's Kalinga .50 and $1,500" },
     de: ["Mit dem Tresor keine Radfahrer und Grabsteine treffen (sonst „Psycho“-Ruf).", "Bei Rodney nicht mitmachen, um Lucia nicht zu verärgern. Tresorknacken beliebig oft üben."],
     en: ["Don't hit cyclists or gravestones with the safe (avoids a “psycho” rating).", "Decline Rodney to avoid upsetting Lucia. Practise safecracking as often as you like."] },
-  "The Cartel Heist": { start: { de: "Stockyard – nach „Hidden Charges“ und allen anderen Kapitel-3-Missionen", en: "Stockyard – after “Hidden Charges” and all other chapter 3 missions" }, lohn: { de: "120.000 $ und Trophäe „Break the Bank“", en: "$120,000 and trophy “Break the Bank”" },
+  "The Cartel Heist": { start: { de: "Stockyard – nach „Hidden Charges“ und allen anderen Kapitel-3-Missionen", en: "Stockyard – after “Hidden Charges” and all other chapter 3 missions" }, lohn: { de: "100.000–150.000 $ (oft 120.000 $ genannt) und Trophäe „Break the Bank“", en: "$100,000–150,000 (often given as $120,000) and trophy “Break the Bank”" },
     de: ["Waffen aus den Händen schießen statt töten = Profi-Bewertung.", "Im Tresor zuerst die Geldbündel – die sind am meisten wert.", "Alle 3 Funkmasten zerstören: knapp 11 Minuten in der Bank. Den Granatwerfer (unendlich Munition) gegen Verfolger nutzen."],
     en: ["Shoot weapons out of enemies' hands instead of killing for a professional rating.", "Grab the bill stacks in the vault first – they are worth the most.", "Destroy all 3 cell towers for just under 11 minutes in the bank. Use the grenade launcher (unlimited ammo) on pursuers."] },
   "This is a Free Call From…": { v: true, de: ["Zeitkritisch und verpassbar (nur Lucia)."], en: ["Time-sensitive and missable (Lucia only)."] },
@@ -908,15 +917,15 @@ LH.GELD_KAPITEL = [
             en: "Chapter 1 cash is lost at the end. Easy and police-free: the drug-deal warehouse at Apollo Aggregates (about $13,000, everyone is already dead), Kenton's wrecks after “Island Dreams”, plus the lost drugs for Donnie (about $3,400). Put at least $5,000 into Family Savings – it carries over and gives discounts. Small extras: Exotic Animals Front (about $2,300), Lucky Dog (about $1,200)." },
     src: ["pp", "olg", "mf", "vp"] },
   { kap: { de: "Kapitel 2", en: "Chapter 2" }, titel: { de: "Autos ohne Tracker an Moses verkaufen", en: "Sell untracked cars to Moses" },
-    betrag: { de: "ca. 1.000–2.000 $ pro Auto, alle ~2 Min.", en: "about $1,000–2,000 per car, every ~2 min" }, at: "moses",
+    betrag: { de: "meist 1.000–3.000 $ pro Auto, alle ~2 Min.", en: "mostly $1,000–3,000 per car, every ~2 min" }, at: "moses",
     text: { de: "Nach der Mission „Moses“. Auto mit WAiNK auf Tracker prüfen, auf der Hauptstraße in Port Gellhorn klauen, abliefern. Für die 15.000 $ in „Prepare for Vice City“ zusätzlich „Afternoon Delight“ (10.000 $) mitnehmen.",
             en: "After the mission “Moses”. Check the car for a tracker with WAiNK, steal it on Port Gellhorn's main road, deliver. For the $15,000 in “Prepare for Vice City” also do “Afternoon Delight” ($10,000)." },
     src: ["pp", "mf"] },
   { kap: { de: "Kapitel 3", en: "Chapter 3" }, titel: { de: "Getrackte Autos beim Pay 'n' Spray, dann Juweliere", en: "Tracked cars at Pay 'n' Spray, then jewelry stores" },
-    betrag: { de: "ca. 4.000 $ pro Auto · 10.000–25.000 $ pro Juwelier", en: "about $4,000 per car · $10,000–25,000 per jeweler" }, at: "paynspray-laperle",
-    text: { de: "Am einfachsten: Autos mit Standard-Tracker an jedem Pay 'n' Spray verkaufen (kein Kampf). Mehr Geld: nach „Yasmani's Jewelry Jobs“ Juweliere mit Snap Gun durch die Hintertür. Randys Wunschliste zahlt 30.000 $+ pro Auto, die Autos tauchen aber zufällig auf. Am Kapitelende kommen 120.000 $ automatisch.",
-            en: "Easiest: sell cars with a standard tracker at any Pay 'n' Spray (no combat). More money: after “Yasmani's Jewelry Jobs” hit jewelers through the back door with the Snap Gun. Randy's Wish List pays $30,000+ per car but the cars spawn randomly. $120,000 arrives automatically at the end of the chapter." },
-    src: ["pp", "mf"] },
+    betrag: { de: "ca. 4.000 $ pro Auto · 1.000–25.000 $ pro Juwelier", en: "about $4,000 per car · $1,000–25,000 per jeweler" }, at: "paynspray-laperle",
+    text: { de: "Am einfachsten: Autos mit Standard-Tracker an jedem Pay 'n' Spray verkaufen (kein Kampf). Mehr Geld: nach „Yasmani's Jewelry Jobs“ Juweliere mit Snap Gun durch die Hintertür. Randys Wunschliste zahlt je Modell ein paar tausend bis gut 20.000 $ plus Zustandsbonus, die Autos tauchen aber zufällig auf. Nach dem „Cartel Heist“ kommen 100.000–150.000 $ automatisch.",
+            en: "Easiest: sell cars with a standard tracker at any Pay 'n' Spray (no combat). More money: after “Yasmani's Jewelry Jobs” hit jewelers through the back door with the Snap Gun. Randy's Wish List pays a few thousand to over $20,000 per model plus a condition bonus, but the cars spawn randomly. After the Cartel Heist, $100,000–150,000 arrives automatically." },
+    src: ["pp", "mf", "ppr", "gcs", "kgh"] },
   { kap: { de: "Kapitel 4", en: "Chapter 4" }, titel: { de: "Banktresore (am Ende des Kapitels)", en: "Bank vaults (end of the chapter)" },
     betrag: { de: "bis 205.000 $ in ca. 5 Minuten", en: "up to $205,000 in about 5 minutes" },
     text: { de: "Optionale Mission „That's Where The Money Is…“. Geldtransporter folgen, Tresor leeren, mit schnellem Motorrad fliehen und Fahrzeug wechseln (sofort 4 Sterne). Achtung: laut PowerPyx praktisch der Point of No Return vor dem Finale – vorher speichern. Bis dahin: Juweliere, Payday Loans, kleine Banken.",

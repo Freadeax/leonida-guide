@@ -139,6 +139,16 @@ export async function checkGuide(page,url) {
   assert.equal(await page.evaluate(()=>$("#sprung").hidden),true);
   await click('[data-a="zu"]');
   await page.evaluate(()=>gehe("start"));await view("start");await wait(".weiter .chip");
+  // Ortsbezug: Start und Ziel getrennt vom Kartenpunkt, kein Pin für Einträge ohne Einzelort
+  await page.evaluate(()=>detail("c-kyle-2-collect-chemicals-for-kyle"));await wait("#blatt.on .wege");
+  assert.equal(await page.locator("#blatt .wege li").count(),2);
+  assert.equal(await page.locator('#blatt .wege [data-place="gang-13"]').count(),1);
+  await click('#blatt .wege [data-place="gang-13"]');
+  assert.match(await page.locator("#blatt").innerText(),/Farm Fix/);
+  await page.evaluate(()=>detail("c-klingelton-wind-chimes"));
+  assert.match(await page.locator("#blatt").innerText(),/Kein fester Ort|No fixed place/);
+  assert.equal(await page.evaluate(()=>LH.ORTE.some(o=>o.lage&&o.p)),false);
+  await click('[data-a="zu"]');
   // Story-Stand: Haken in Kapitel 3 belegt die Hauptaufgaben davor, optionale bleiben offen
   const stand=()=>page.evaluate(()=>({kap:S.einst.kapitel,opt:LH.MISSIONEN.filter(m=>m.opt&&istDone("m:"+m.id)).length,
     offenDavor:LH.MISSIONEN.filter(m=>!m.opt&&m.kap<S.einst.kapitel&&!istDone("m:"+m.id)).length,n:Object.keys(P().done).filter(k=>k.startsWith("m:")).length}));
