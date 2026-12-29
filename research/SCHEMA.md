@@ -18,6 +18,7 @@ JSON-Wurzel:
 | `entries` | Objekt nach Nachtragskategorie (auch leer bei reinen Korrekturen) |
 | `corrections` | Optionale Liste Ortskorrekturen |
 | `positions` | Optionale Liste Positionsänderungen |
+| `list_corrections` | Optionale Liste Textkorrekturen an Listeneinträgen des Nachtrags |
 | `duplicate_reviews` | Optionales Objekt `review_id: begruendeter Prüfvermerk` aus dem Planbericht |
 
 ### Quelle
@@ -72,6 +73,29 @@ vorerst nicht automatisch importiert (siehe Wartungsdoku).
 
 Evidenzergänzung ohne Textänderung: leere `fields` und `en`, aber mindestens
 eine tatsächlich neue Quellenreferenz. Kein ID-/Typ-/Kategorie-Wechsel.
+
+### Korrektur eines vorhandenen Listeneintrags
+
+Nur für Einträge, die `public/nachtrag.js` selbst trägt, und nur in den Listen
+`tipps`, `bugs`, `autos`, `lager` und `verpassbar`. Einträge aus Basisdateien
+(`data.js`, `community.js`), Glitches (Statuszusammenführung nach Namen), `jagd`
+und `patches` bleiben gesperrt.
+
+- `section`: eine der fünf Listen
+- `fields`: zu ersetzende DE-Textfelder (tipps: thema/t, bugs: n/loesung,
+  autos/lager: titel/text, verpassbar: n/t)
+- `en`: dieselben Felder mit EN-Übersetzung
+- `src`: IDs der Batch-Belege; sie werden an die bisherigen Quellen angehängt
+- `reason`: konkrete Korrekturbegründung
+- `expected`: `{"de": {...}, "en": {...}, "src": [...]}` mit **allen** Textfeldern
+  des Eintrags in beiden Sprachen und seinen bisherigen Quellen. Genau ein
+  Nachtragseintrag muss so lauten, sonst bricht der Lauf ab.
+
+Der Eintrag behält Platz, `neu`-Datum und alte Quellen und erhält das Feld
+`korrigiert` mit dem Batchdatum. Die Prüfung nach dem Staging verlangt, dass in
+DE und EN genau dieser eine Eintrag anders lautet und sonst keine Liste länger,
+kürzer oder verändert ist. Für `verpassbar` zeigt die Laufzeit keine Quellen;
+die Belege stehen dann nur in der Batchdatei.
 
 ### Positionen
 

@@ -72,6 +72,32 @@
     "c-pilot-pete-1-the-last-mile-passing-the-t":{wege:[w("start",null,"Hangar am Sundown Private Airfield (dieser Punkt)","Hangar at Sundown Private Airfield (this point)"),w("ziel",null,"Landebahn südlich von Port Gellhorn","Airstrip south of Port Gellhorn")]},
     "c-st-lucia-lighthouse":{wege:[w("zugang",null,"Nur per Boot","By boat only")]},
   };
+  // Grundwaffen (Batch grundwaffen-2026-12-29): Listeneinträge ohne Karte.
+  for(const id of [
+    "waffe-grund-scorpio-nipper-38","waffe-grund-klose-k17","waffe-grund-duke-1922","waffe-grund-girardi-es18",
+    "waffe-grund-klose-k17-mcd","waffe-grund-schlamm-drx","waffe-grund-fairview-kalinga-50","waffe-grund-hawk-and-little-38",
+    "waffe-grund-duke-mustang-357","waffe-grund-wcr1","waffe-grund-scorpio-akulus","waffe-grund-vf5",
+    "waffe-grund-wortham-w-10","waffe-grund-zhang-wu-type-9","waffe-grund-deever-tech-dsg","waffe-grund-vf5c",
+    "waffe-grund-schlamm-dw-9","waffe-grund-vatra","waffe-grund-adb-pd-90","waffe-grund-mason-and-keen-longshot",
+    "waffe-grund-fortune-and-son-moreland-850","waffe-grund-girardi-verro","waffe-grund-girardi-az1200","waffe-grund-fortune-and-son-gorse-425",
+    "waffe-grund-shrewsbury-drifter","waffe-grund-shrewsbury-hobo","waffe-grund-mason-and-keen-shortstraw","waffe-grund-goodwin-comshot-12",
+    "waffe-grund-girardi-super400","waffe-grund-kozlov-kvga-12","waffe-grund-kozlov-kz-59","waffe-grund-hillinger-heathen",
+    "waffe-grund-duke-556","waffe-grund-kozlov-hind","waffe-grund-vf-g1","waffe-grund-adb-fra",
+    "waffe-grund-hillinger-m306","waffe-grund-hawk-and-little-mediator","waffe-grund-wortham-w-14","waffe-grund-fairview-ff-sr",
+    "waffe-grund-fortune-and-son-laird-350","waffe-grund-fairview-ff-50","waffe-grund-goodwin-lmg-6","waffe-grund-adb-m350",
+    "waffe-grund-hillinger-boomer","waffe-grund-h-at","waffe-grund-brass-knuckles","waffe-grund-knife",
+    "waffe-grund-switchblade","waffe-grund-flash-grenade","waffe-grund-frag-grenade","waffe-grund-molotov",
+    "waffe-grund-sticky-bomb","waffe-grund-hillinger-m306-tmr","waffe-grund-shrewsbury-sms-01","waffe-grund-girardi-es9"
+  ])L.ORTSBEZUG[id]=e("mehrere",null,...AMMU);
+  for(const id of [
+    "waffe-grund-baseball-bat","waffe-grund-hammer","waffe-grund-golf-club","waffe-grund-wrench"
+  ])L.ORTSBEZUG[id]=e("offen",null,"Liegt in der Spielwelt; die Quellen nennen keine genaue Stelle.","Found in the game world; the sources give no exact spot.");
+  for(const id of [
+    "waffe-grund-wortham-w-22"
+  ])L.ORTSBEZUG[id]=e("verweis","killtelligence","Über Bret Vogels Jagdaufträge, Abgabe bei Bret.","Through Bret Vogel's hunting jobs, handed in at Bret's.");
+  for(const id of [
+    "waffe-grund-heavy-duty-blade","waffe-grund-pool-cue"
+  ])L.ORTSBEZUG[id]=e("offen",null,"Keine gelesene Quelle beschreibt, wie man die Waffe bekommt.","No source read describes how to get this weapon.");
   for(const o of L.ORTE){
     const b=L.ORTSBEZUG[o.id];
     if(!b)continue;

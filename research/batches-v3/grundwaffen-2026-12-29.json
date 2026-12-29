@@ -1,0 +1,1199 @@
+{
+  "schema_version": 3,
+  "batch_id": "grundwaffen-2026-12-29",
+  "date": "2026-12-29",
+  "base_site_sha256": "1d61210387c15f09eaa290b80375b1a2b861edcf63d822c1915c49d4a3ea76db",
+  "sources": {
+    "lkPpWeap": {
+      "name": "PowerPyx (alle Waffen)",
+      "url": "https://www.powerpyx.com/gta-6-all-weapons/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "published": "2026-11-26",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Einleitung und Listen „Guns (53 Total)“, „Melee (9 Total)“, „Explosives (4 Total)“",
+      "evidence": "Nennt alle 66 Standardwaffen namentlich; Kauf bei Ammu-Nation, größte Auswahl in Läden mit erweitertem Sortiment; für 100 % reichen 50 der 66. Seite am 29.12.2026 direkt abgerufen und alle 66 Namen maschinell gegen das Register abgeglichen (Stand der Seite 15.12.2026). Keine Prüfung im Spiel."
+    },
+    "lkKgWeap": {
+      "name": "KeenGamer (alle Waffen)",
+      "url": "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "published": "2026-11-27",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Tabellen je Waffenklasse",
+      "evidence": "66 Standardwaffen nach Klasse mit Ladenpreis und Freischaltbedingung. Gelesen im Waffenregister vom 29.12.2026 (research/weapon-register-2026-12-29, mit Zweitprüfung) über eine gespeicherte Kopie; in diesem Lauf nicht erneut abrufbar. Keine Prüfung im Spiel; Unabhängigkeit der Seiten nicht belegt."
+    },
+    "lkAlWeap": {
+      "name": "Alcast (Waffenliste)",
+      "url": "https://alcasthq.com/gta-6-weapons-list/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "published": "2026-12-18",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Waffentabelle",
+      "evidence": "Dieselben 66 Namen mit Preisen; Freischaltung „nach zwei bzw. vier gekauften Waffen“. Gelesen im Waffenregister vom 29.12.2026 (research/weapon-register-2026-12-29, mit Zweitprüfung) über eine gespeicherte Kopie; in diesem Lauf nicht erneut abrufbar. Keine Prüfung im Spiel; Unabhängigkeit der Seiten nicht belegt."
+    }
+  },
+  "entries": {
+    "orte": [
+      {
+        "id": "waffe-grund-scorpio-nipper-38",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "m",
+        "n": "Scorpio Nipper .38 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Kauf bei Ammu-Nation (Standard- oder erweitertes Sortiment). Ladenpreis laut KeenGamer 550 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Scorpio Nipper .38 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Buy at Ammu-Nation (standard or expanded stock). Shop price per KeenGamer $550. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-klose-k17",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "m",
+        "n": "Klose K17 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Kauf bei Ammu-Nation. Laut GamesFuze (Suchtreffer) Lucias Startwaffe. Ladenpreis laut KeenGamer 975 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Klose K17 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Buy at Ammu-Nation. Per GamesFuze (snippet) Lucia's starting gun. Shop price per KeenGamer $975. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-duke-1922",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "m",
+        "n": "Duke 1922 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 1.050 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Duke 1922 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Buy at Ammu-Nation. Shop price per KeenGamer $1,050. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-girardi-es9",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "m",
+        "n": "Girardi ES9 (Grundwaffe)",
+        "r": "Startwaffe, später Ammu-Nation",
+        "t": "Grundwaffe, Klasse Pistole. Startwaffe (Alcast; laut GamesFuze-Suchtreffer Jasons Waffe); auch Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 700 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Girardi ES9 (standard weapon)",
+          "r": "Starting weapon, later Ammu-Nation",
+          "t": "Standard weapon, class pistol. Starting weapon (Alcast; per GamesFuze snippet Jason's gun); also sold at Ammu-Nation. Shop price per KeenGamer $700. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap",
+          "lkAlWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-girardi-es18",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "m",
+        "n": "Girardi ES18 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Kauf bei Ammu-Nation mit erweitertem Sortiment. Ladenpreis laut KeenGamer 1.550 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Girardi ES18 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Buy at an Expanded Ammu-Nation. Shop price per KeenGamer $1,550. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-klose-k17-mcd",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "m",
+        "n": "Klose K17 MCD (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Kauf bei Ammu-Nation mit erweitertem Sortiment. Ladenpreis laut KeenGamer 1.700 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Klose K17 MCD (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Buy at an Expanded Ammu-Nation. Shop price per KeenGamer $1,700. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-schlamm-drx",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "m",
+        "n": "Schlamm DRX (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 2.100 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Schlamm DRX (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Buy at Ammu-Nation. Shop price per KeenGamer $2,100. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-fairview-kalinga-50",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "m",
+        "n": "Fairview Kalinga .50 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Kauf bei Ammu-Nation mit erweitertem Sortiment. Ladenpreis laut KeenGamer 3.100 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Fairview Kalinga .50 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Buy at an Expanded Ammu-Nation. Shop price per KeenGamer $3,100. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-hawk-and-little-38",
+        "k": "waffe",
+        "typ": "Revolver",
+        "q": "m",
+        "n": "Hawk & Little .38 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Revolver. Kauf bei Ammu-Nation; laut Alcast erst nach vier gekauften Waffen. Ladenpreis laut KeenGamer 1.075 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Hawk & Little .38 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class revolver. Buy at Ammu-Nation; per Alcast only after four guns bought. Shop price per KeenGamer $1,075. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap",
+          "lkAlWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-duke-mustang-357",
+        "k": "waffe",
+        "typ": "Revolver",
+        "q": "m",
+        "n": "Duke Mustang .357 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Revolver. Kauf bei Ammu-Nation; laut Alcast erst nach zwei gekauften Waffen. Ladenpreis laut KeenGamer 1.800 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Duke Mustang .357 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class revolver. Buy at Ammu-Nation; per Alcast only after two guns bought. Shop price per KeenGamer $1,800. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap",
+          "lkAlWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-wcr1",
+        "k": "waffe",
+        "typ": "Revolver",
+        "q": "m",
+        "n": "Wortham WCR1 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Revolver. Kauf bei Ammu-Nation nach Freischaltung weiteren Sortiments (Alcast: nach vier gekauften Waffen). Ladenpreis laut KeenGamer 600 $. Schreibweise uneins: andere Seiten schreiben „Wortham WCR-1“. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Wortham WCR1 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class revolver. Buy at Ammu-Nation after more stock unlocks (Alcast: after four guns bought). Shop price per KeenGamer $600. Spelling disputed: other sites write “Wortham WCR-1”. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap",
+          "lkAlWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-scorpio-akulus",
+        "k": "waffe",
+        "typ": "Revolver",
+        "q": "m",
+        "n": "Scorpio Akulus (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Revolver. Kauf bei Ammu-Nation (erweitert oder Jagdladen). Ladenpreis laut KeenGamer 3.000 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Scorpio Akulus (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class revolver. Buy at an Expanded or Hunting Ammu-Nation. Shop price per KeenGamer $3,000. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-vf5",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "m",
+        "n": "VOM Feuer VF5 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 2.325 $. Schreibweise uneins: andere Seiten schreiben „Vom Feuer VF5“. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "VOM Feuer VF5 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Buy at Ammu-Nation. Shop price per KeenGamer $2,325. Spelling disputed: other sites write “Vom Feuer VF5”. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-wortham-w-10",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "m",
+        "n": "Wortham W-10 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 825 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Wortham W-10 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Buy at Ammu-Nation. Shop price per KeenGamer $825. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-zhang-wu-type-9",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "m",
+        "n": "Zhang Wu Type 9 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 1.100 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Zhang Wu Type 9 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Buy at Ammu-Nation. Shop price per KeenGamer $1,100. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-deever-tech-dsg",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "m",
+        "n": "Deever Tech DSG (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 1.350 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Deever Tech DSG (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Buy at Ammu-Nation. Shop price per KeenGamer $1,350. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-vf5c",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "m",
+        "n": "VOM Feuer VF5C (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Kauf bei Ammu-Nation mit erweitertem Sortiment. Ladenpreis laut KeenGamer 2.600 $. Schreibweise uneins: andere Seiten schreiben „Vom Feuer VF5C“. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "VOM Feuer VF5C (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Buy at an Expanded Ammu-Nation. Shop price per KeenGamer $2,600. Spelling disputed: other sites write “Vom Feuer VF5C”. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-schlamm-dw-9",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "m",
+        "n": "Schlamm DW-9 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Kauf bei Ammu-Nation (Preis nur bei KeenGamer; Alcast: Preis noch offen). Ladenpreis laut KeenGamer 1.750 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Schlamm DW-9 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Buy at Ammu-Nation (price only in KeenGamer; Alcast: price not found yet). Shop price per KeenGamer $1,750. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap",
+          "lkAlWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-vatra",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "m",
+        "n": "DZI Vatra (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 1.200 $. Schreibweise uneins: andere Seiten schreiben „BZI Vatra“. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "DZI Vatra (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Buy at Ammu-Nation. Shop price per KeenGamer $1,200. Spelling disputed: other sites write “BZI Vatra”. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-adb-pd-90",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "m",
+        "n": "ADB PD-90 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Kauf bei Ammu-Nation mit erweitertem Sortiment. Ladenpreis laut KeenGamer 3.350 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "ADB PD-90 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Buy at an Expanded Ammu-Nation. Shop price per KeenGamer $3,350. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-mason-and-keen-longshot",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "m",
+        "n": "Mason & Keen Longshot (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 1.425 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Mason & Keen Longshot (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Buy at Ammu-Nation. Shop price per KeenGamer $1,425. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-fortune-and-son-moreland-850",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "m",
+        "n": "Fortune & Son Moreland 850 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Kauf bei Ammu-Nation; in Kapitel 1 („Gear Up“) vergünstigt (KeenGamer) bzw. gratis im Jagd-Tutorial bei Chuck's Tackle & Shot (Alcast). Ladenpreis laut KeenGamer 700 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Fortune & Son Moreland 850 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Buy at Ammu-Nation; discounted in Chapter 1 'Gear Up' (KeenGamer) or free in the hunting tutorial at Chuck's Tackle & Shot (Alcast). Shop price per KeenGamer $700. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap",
+          "lkAlWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-girardi-verro",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "m",
+        "n": "Girardi Verro (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Kauf bei Ammu-Nation nach Freischaltung weiteren Sortiments. Ladenpreis laut KeenGamer 2.700 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Girardi Verro (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Buy at Ammu-Nation after more stock unlocks. Shop price per KeenGamer $2,700. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-girardi-az1200",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "m",
+        "n": "Girardi AZ1200 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Kauf bei Ammu-Nation nach Freischaltung weiteren Sortiments. Ladenpreis laut KeenGamer 2.300 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Girardi AZ1200 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Buy at Ammu-Nation after more stock unlocks. Shop price per KeenGamer $2,300. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-fortune-and-son-gorse-425",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "m",
+        "n": "Fortune & Son Gorse 425 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 850 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Fortune & Son Gorse 425 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Buy at Ammu-Nation. Shop price per KeenGamer $850. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-shrewsbury-drifter",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "m",
+        "n": "Shrewsbury Drifter (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 1.150 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Shrewsbury Drifter (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Buy at Ammu-Nation. Shop price per KeenGamer $1,150. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-shrewsbury-hobo",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "m",
+        "n": "Shrewsbury Hobo (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 1.325 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Shrewsbury Hobo (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Buy at Ammu-Nation. Shop price per KeenGamer $1,325. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-mason-and-keen-shortstraw",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "m",
+        "n": "Mason & Keen Shortstraw (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Kauf bei Ammu-Nation nach Freischaltung weiteren Sortiments. Ladenpreis laut KeenGamer 1.625 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Mason & Keen Shortstraw (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Buy at Ammu-Nation after more stock unlocks. Shop price per KeenGamer $1,625. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-goodwin-comshot-12",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "m",
+        "n": "Goodwin Comshot 12 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Kauf bei Ammu-Nation mit erweitertem Sortiment. Ladenpreis laut KeenGamer 3.825 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Goodwin Comshot 12 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Buy at an Expanded Ammu-Nation. Shop price per KeenGamer $3,825. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-girardi-super400",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "m",
+        "n": "Girardi Super400 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 2.825 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Girardi Super400 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Buy at Ammu-Nation. Shop price per KeenGamer $2,825. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-kozlov-kvga-12",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "m",
+        "n": "Kozlov KVGA-12 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Kauf bei Ammu-Nation mit erweitertem Sortiment. Ladenpreis laut KeenGamer 3.650 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Kozlov KVGA-12 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Buy at an Expanded Ammu-Nation. Shop price per KeenGamer $3,650. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-kozlov-kz-59",
+        "k": "waffe",
+        "typ": "Sturmgewehr",
+        "q": "m",
+        "n": "Kozlov KZ-59 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sturmgewehr. Kauf bei Ammu-Nation nach Freischaltung weiteren Sortiments (Alcast: nach zwei gekauften Waffen). Ladenpreis laut KeenGamer 1.250 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Kozlov KZ-59 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class assault rifle. Buy at Ammu-Nation after more stock unlocks (Alcast: after two guns bought). Shop price per KeenGamer $1,250. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap",
+          "lkAlWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-hillinger-heathen",
+        "k": "waffe",
+        "typ": "Sturmgewehr",
+        "q": "m",
+        "n": "Hillinger Heathen (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sturmgewehr. Kauf bei Ammu-Nation mit erweitertem Sortiment. Ladenpreis laut KeenGamer 2.450 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Hillinger Heathen (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class assault rifle. Buy at an Expanded Ammu-Nation. Shop price per KeenGamer $2,450. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-duke-556",
+        "k": "waffe",
+        "typ": "Sturmgewehr",
+        "q": "m",
+        "n": "Duke 556 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sturmgewehr. Kauf bei Ammu-Nation, auch bei Chuck's Tackle & Shot. Ladenpreis laut KeenGamer 1.450 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Duke 556 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class assault rifle. Buy at Ammu-Nation, including Chuck's Tackle & Shot. Shop price per KeenGamer $1,450. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-kozlov-hind",
+        "k": "waffe",
+        "typ": "Sturmgewehr",
+        "q": "m",
+        "n": "Kozlov Hind (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sturmgewehr. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 1.700 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Kozlov Hind (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class assault rifle. Buy at Ammu-Nation. Shop price per KeenGamer $1,700. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-vf-g1",
+        "k": "waffe",
+        "typ": "Sturmgewehr",
+        "q": "m",
+        "n": "VOM Feuer VF-G1 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sturmgewehr. Kauf bei Ammu-Nation mit erweitertem Sortiment. Ladenpreis laut KeenGamer 3.700 $. Schreibweise uneins: andere Seiten schreiben „Vom Feuer VF-G1“. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "VOM Feuer VF-G1 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class assault rifle. Buy at an Expanded Ammu-Nation. Shop price per KeenGamer $3,700. Spelling disputed: other sites write “Vom Feuer VF-G1”. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-adb-fra",
+        "k": "waffe",
+        "typ": "Sturmgewehr",
+        "q": "m",
+        "n": "ADB FRA (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sturmgewehr. Kauf bei Ammu-Nation nach Freischaltung weiteren Sortiments (Alcast: nach zwei gekauften Waffen). Ladenpreis laut KeenGamer 2.900 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "ADB FRA (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class assault rifle. Buy at Ammu-Nation after more stock unlocks (Alcast: after two guns bought). Shop price per KeenGamer $2,900. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap",
+          "lkAlWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-wortham-w-22",
+        "k": "waffe",
+        "typ": "Jagdgewehr",
+        "q": "m",
+        "n": "Wortham W-22 (Grundwaffe)",
+        "r": "Bret Vogels Jagdaufträge (als Jason)",
+        "t": "Grundwaffe, Klasse taktisches Gewehr. Über Bret Vogels Jagdaufträge als Jason (PowerPyx: Belohnung für Deck 1); laut KeenGamer auch in einigen Jagdläden. Kein Preis belegt. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Wortham W-22 (standard weapon)",
+          "r": "Bret Vogel's hunting jobs (as Jason)",
+          "t": "Standard weapon, class tactical rifle. Via Bret Vogel's hunting jobs as Jason (PowerPyx: Deck 1 reward); per KeenGamer also in some hunting stores. No price evidenced. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-hillinger-m306",
+        "k": "waffe",
+        "typ": "Jagdgewehr",
+        "q": "m",
+        "n": "Hillinger M306 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse taktisches Gewehr. Kauf bei Ammu-Nation (erweitert oder Jagdladen) nach Freischaltung (Alcast: nach vier gekauften Waffen). Ladenpreis laut KeenGamer 2.375 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Hillinger M306 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class tactical rifle. Buy at an Expanded or Hunting Ammu-Nation after unlock (Alcast: after four guns bought). Shop price per KeenGamer $2,375. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap",
+          "lkAlWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-hawk-and-little-mediator",
+        "k": "waffe",
+        "typ": "Jagdgewehr",
+        "q": "m",
+        "n": "Hawk & Little Mediator (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse taktisches Gewehr. Kauf bei Ammu-Nation; in Kapitel 1 („Gear Up“) vergünstigt. Ladenpreis laut KeenGamer 900 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Hawk & Little Mediator (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class tactical rifle. Buy at Ammu-Nation; discounted in Chapter 1 'Gear Up'. Shop price per KeenGamer $900. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-wortham-w-14",
+        "k": "waffe",
+        "typ": "Jagdgewehr",
+        "q": "m",
+        "n": "Wortham W-14 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse taktisches Gewehr. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 1.400 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Wortham W-14 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class tactical rifle. Buy at Ammu-Nation. Shop price per KeenGamer $1,400. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-hillinger-m306-tmr",
+        "k": "waffe",
+        "typ": "Jagdgewehr",
+        "q": "m",
+        "n": "Hillinger M306 TMR (Grundwaffe)",
+        "r": "Ammu-Nation nach Freischaltung, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse taktisches Gewehr. Kaufbar erst nach Goldmedaillen in den Schießstand-Herausforderungen. Ladenpreis laut KeenGamer 2.550 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Hillinger M306 TMR (standard weapon)",
+          "r": "Ammu-Nation after unlocking, no single location",
+          "t": "Standard weapon, class tactical rifle. Purchasable only after gold medals in the shooting range challenges. Shop price per KeenGamer $2,550. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-fairview-ff-sr",
+        "k": "waffe",
+        "typ": "Scharfschützengewehr",
+        "q": "m",
+        "n": "Fairview FF-SR (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Scharfschützengewehr. Kauf bei Ammu-Nation mit erweitertem Sortiment. Ladenpreis laut KeenGamer 2.950 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Fairview FF-SR (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class sniper rifle. Buy at an Expanded Ammu-Nation. Shop price per KeenGamer $2,950. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-shrewsbury-sms-01",
+        "k": "waffe",
+        "typ": "Scharfschützengewehr",
+        "q": "m",
+        "n": "Shrewsbury SMS-01 (Grundwaffe)",
+        "r": "Ammu-Nation nach Freischaltung, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Scharfschützengewehr. Kaufbar nach Bret Vogels neuntem Jagdauftrag (KeenGamer; PowerPyx nennt die Waffe als Belohnung für Deck 9). Ladenpreis laut KeenGamer 2.150 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Shrewsbury SMS-01 (standard weapon)",
+          "r": "Ammu-Nation after unlocking, no single location",
+          "t": "Standard weapon, class sniper rifle. Purchasable after Bret Vogel's ninth hunting job (KeenGamer; PowerPyx lists it as the Deck 9 reward). Shop price per KeenGamer $2,150. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-fortune-and-son-laird-350",
+        "k": "waffe",
+        "typ": "Scharfschützengewehr",
+        "q": "m",
+        "n": "Fortune & Son Laird 350 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Scharfschützengewehr. Kauf bei Ammu-Nation, auch in Jagdläden. Ladenpreis laut KeenGamer 950 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Fortune & Son Laird 350 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class sniper rifle. Buy at Ammu-Nation, including hunting stores. Shop price per KeenGamer $950. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-fairview-ff-50",
+        "k": "waffe",
+        "typ": "Scharfschützengewehr",
+        "q": "m",
+        "n": "Fairview FF-50 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Scharfschützengewehr. Kauf bei Ammu-Nation mit erweitertem Sortiment. Ladenpreis laut KeenGamer 3.975 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Fairview FF-50 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class sniper rifle. Buy at an Expanded Ammu-Nation. Shop price per KeenGamer $3,975. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-goodwin-lmg-6",
+        "k": "waffe",
+        "typ": "Schwere Waffe",
+        "q": "m",
+        "n": "Goodwin LMG 6 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinengewehr. Kauf bei Ammu-Nation mit erweitertem Sortiment (Preis nur bei KeenGamer; Alcast: noch offen). Ladenpreis laut KeenGamer 15.250 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Goodwin LMG 6 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class machine gun. Buy at an Expanded Ammu-Nation (price only in KeenGamer; Alcast: not found yet). Shop price per KeenGamer $15,250. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap",
+          "lkAlWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-adb-m350",
+        "k": "waffe",
+        "typ": "Schwere Waffe",
+        "q": "m",
+        "n": "ADB M350 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinengewehr. Kauf bei Ammu-Nation mit erweitertem Sortiment. Ladenpreis laut KeenGamer 10.000 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "ADB M350 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class machine gun. Buy at an Expanded Ammu-Nation. Shop price per KeenGamer $10,000. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-hillinger-boomer",
+        "k": "waffe",
+        "typ": "Schwere Waffe",
+        "q": "m",
+        "n": "Hillinger Boomer (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Werfer. Kauf bei Ammu-Nation mit erweitertem Sortiment. Ladenpreis laut KeenGamer 12.000 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Hillinger Boomer (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class launcher. Buy at an Expanded Ammu-Nation. Shop price per KeenGamer $12,000. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-h-at",
+        "k": "waffe",
+        "typ": "Schwere Waffe",
+        "q": "m",
+        "n": "Haunser H-AT (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Werfer. Kauf bei Ammu-Nation mit erweitertem Sortiment; laut KeenGamer liegt ein Exemplar in der Waffenkammer in Balsero. Ladenpreis laut KeenGamer 16.000 $. Schreibweise uneins: andere Seiten schreiben „Hauners H-AT“. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Haunser H-AT (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class launcher. Buy at an Expanded Ammu-Nation; per KeenGamer one copy sits in the Balsero armory. Shop price per KeenGamer $16,000. Spelling disputed: other sites write “Hauners H-AT”. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-baseball-bat",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "m",
+        "n": "Baseball Bat (Grundwaffe)",
+        "r": "Fund in der Spielwelt, Stelle nicht einzeln belegt",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Fund in der Spielwelt (KeenGamer: Key Lento); PowerPyx nennt allgemein Ammu-Nation. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Baseball Bat (standard weapon)",
+          "r": "Found in the world, exact spot not documented",
+          "t": "Standard weapon, class melee weapon. World pickup (KeenGamer: Key Lento); PowerPyx names Ammu-Nation in general. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-brass-knuckles",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "m",
+        "n": "Brass Knuckles (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 95 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Brass Knuckles (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class melee weapon. Buy at Ammu-Nation. Shop price per KeenGamer $95. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-hammer",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "m",
+        "n": "Hammer (Grundwaffe)",
+        "r": "Fund in der Spielwelt, Stelle nicht einzeln belegt",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Fund in der Spielwelt (Werkzeuglager). Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Hammer (standard weapon)",
+          "r": "Found in the world, exact spot not documented",
+          "t": "Standard weapon, class melee weapon. World pickup (tool storage areas). One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-golf-club",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "m",
+        "n": "Golf Club (Grundwaffe)",
+        "r": "Fund in der Spielwelt, Stelle nicht einzeln belegt",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Fund in der Spielwelt (KeenGamer: Key Lento). Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Golf Club (standard weapon)",
+          "r": "Found in the world, exact spot not documented",
+          "t": "Standard weapon, class melee weapon. World pickup (KeenGamer: Key Lento). One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-knife",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "m",
+        "n": "Knife (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Kauf bei Ammu-Nation (Preis je Messertyp) oder Fund. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Knife (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class melee weapon. Buy at Ammu-Nation (price varies by knife type) or find. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-heavy-duty-blade",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "m",
+        "n": "Heavy-Duty Blade (Grundwaffe)",
+        "r": "Erwerb nicht belegt",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Erwerb in keiner gelesenen Quelle konkret beschrieben. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Heavy-Duty Blade (standard weapon)",
+          "r": "How to get it is not documented",
+          "t": "Standard weapon, class melee weapon. No read source describes how to get it. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-wrench",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "m",
+        "n": "Wrench (Grundwaffe)",
+        "r": "Fund in der Spielwelt, Stelle nicht einzeln belegt",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Fund in der Spielwelt (KeenGamer: Key Lento). Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Wrench (standard weapon)",
+          "r": "Found in the world, exact spot not documented",
+          "t": "Standard weapon, class melee weapon. World pickup (KeenGamer: Key Lento). One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-pool-cue",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "m",
+        "n": "Pool Cue (Grundwaffe)",
+        "r": "Erwerb nicht belegt",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Erwerb in keiner gelesenen Quelle konkret beschrieben. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Pool Cue (standard weapon)",
+          "r": "How to get it is not documented",
+          "t": "Standard weapon, class melee weapon. No read source describes how to get it. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-switchblade",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "m",
+        "n": "Switchblade (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 290 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Switchblade (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class melee weapon. Buy at Ammu-Nation. Shop price per KeenGamer $290. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-flash-grenade",
+        "k": "waffe",
+        "typ": "Sonstige Waffe",
+        "q": "m",
+        "n": "Flash Grenade (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sprengmittel. Kauf bei Ammu-Nation (Sprengstoff-Sortiment); kein Preis belegt. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Flash Grenade (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class explosive. Buy at Ammu-Nation (explosives stock); no price evidenced. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-frag-grenade",
+        "k": "waffe",
+        "typ": "Sonstige Waffe",
+        "q": "m",
+        "n": "Frag Grenade (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sprengmittel. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 140 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Frag Grenade (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class explosive. Buy at Ammu-Nation. Shop price per KeenGamer $140. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-molotov",
+        "k": "waffe",
+        "typ": "Sonstige Waffe",
+        "q": "m",
+        "n": "Molotov (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sprengmittel. Kauf bei Ammu-Nation (Sprengstoff-Sortiment); kein Preis belegt. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Molotov (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class explosive. Buy at Ammu-Nation (explosives stock); no price evidenced. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-sticky-bomb",
+        "k": "waffe",
+        "typ": "Sonstige Waffe",
+        "q": "m",
+        "n": "Sticky Bomb (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sprengmittel. Kauf bei Ammu-Nation. Ladenpreis laut KeenGamer 185 $. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Sticky Bomb (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class explosive. Buy at Ammu-Nation. Shop price per KeenGamer $185. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap",
+          "lkKgWeap"
+        ]
+      }
+    ]
+  },
+  "duplicate_reviews": {
+    "orte:4f0c98b4db256d126fb0": "Zwei verschiedene Standardwaffen mit ähnlichem Namen: PowerPyx führt „Klose K17 MCD“ und „Klose K17“ als getrennte Einträge der 66er-Liste.",
+    "orte:3c115dfe48448691b73a": "Zwei verschiedene Standardwaffen mit ähnlichem Namen: PowerPyx führt „VOM Feuer VF5C“ und „VOM Feuer VF5“ als getrennte Einträge der 66er-Liste.",
+    "orte:53af12436a97b1455f55": "Zwei verschiedene Standardwaffen mit ähnlichem Namen: PowerPyx führt „Hillinger M306 TMR“ und „Hillinger M306“ als getrennte Einträge der 66er-Liste.",
+    "orte:f28fa9ef035b57ab3ab5": "Zwei verschiedene Standardwaffen mit ähnlichem Namen: PowerPyx führt „Fairview FF-50“ und „Fairview FF-SR“ als getrennte Einträge der 66er-Liste.",
+    "orte:43ab8b93e70edeea1f72": "Zwei verschiedene Standardwaffen mit ähnlichem Namen: PowerPyx führt „Frag Grenade“ und „Flash Grenade“ als getrennte Einträge der 66er-Liste."
+  }
+}

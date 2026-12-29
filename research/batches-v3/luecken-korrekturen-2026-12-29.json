@@ -1,0 +1,369 @@
+{
+  "schema_version": 3,
+  "batch_id": "luecken-korrekturen-2026-12-29",
+  "date": "2026-12-29",
+  "base_site_sha256": "080a2a9a6d44da08a547ce103dbdebecb620ceb3be8ad378e7231a2f29b5c93f",
+  "sources": {
+    "lkPpVar": {
+      "name": "PowerPyx (Waffenvarianten)",
+      "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Liste, Eintrag #18 „DWNPLY'S K17“",
+      "evidence": "Als verpassbar markiert: in der Hauptmission „Headliners“ (Kapitel 4) am Ende im Club bleiben; die Pistole liegt im Hinterzimmer, in dem der Kampf gegen DWNPLY stattfand. Stand der Seite 26.12.2026. Seite am 29.12.2026 direkt abgerufen und gelesen. Keine Prüfung im Spiel; Unabhängigkeit der Ratgeber untereinander nicht belegt.",
+      "published": "2026-12-15"
+    },
+    "lkMfWeap": {
+      "name": "MetaForge (einzigartige Waffen)",
+      "url": "https://metaforge.app/gta-6/gta-6-unique-weapons-locations",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Übersicht Nr. 10 und Abschnitt „10. DWNPLY's K17“",
+      "evidence": "Nennt als Fundort das Hinterzimmer des Club VYB während der Mission zur Launch-Party der Real Dimez. Stand der Seite 29.12.2026. Seite am 29.12.2026 direkt abgerufen und gelesen. Keine Prüfung im Spiel; Unabhängigkeit der Ratgeber untereinander nicht belegt.",
+      "published": "2026-11-21"
+    },
+    "lkGbNf": {
+      "name": "GTABase (No-Flusher-Tags, Karte)",
+      "url": "https://www.gtabase.com/gta-6/map/?feature=waink-noflusher",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Liste „All 15 WAiNK: No Flusher Tag Locations“, Nr. 1 bis 15",
+      "evidence": "Führt 15 Tags mit Lagebeschreibung; am Shore Dr liegen drei: Nr. 4 The Banana Hole (Ecke Huevo St), Nr. 7 Positano Towers, Nr. 10 Hathaway Apartments (Ecke Seaview Blvd). „The Buckingham“ kommt nicht vor. Stand der Seite 29.12.2026. Seite am 29.12.2026 direkt abgerufen und gelesen. Keine Prüfung im Spiel; Unabhängigkeit der Ratgeber untereinander nicht belegt."
+    },
+    "lkAthNf": {
+      "name": "allthings.how (No Flushers)",
+      "url": "https://allthings.how/gta-6-no-flushers/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Abschnitt „Where are the No Flusher tags“, Nr. 6 bis 8",
+      "evidence": "Beschreibt zehn Tags, am Shore Dr: The Banana Hole (Ecke Huevo St), Ecke Seaview Blvd und das Südende des Shore Dr zwischen gelbem Hydranten und weißen Pflanzkübeln. „The Buckingham“ kommt nicht vor. Stand der Seite 28.12.2026. Seite am 29.12.2026 direkt abgerufen und gelesen. Keine Prüfung im Spiel; Unabhängigkeit der Ratgeber untereinander nicht belegt.",
+      "published": "2026-12-15"
+    },
+    "lkMfNf": {
+      "name": "MetaForge (No-Flusher-Tags)",
+      "url": "https://metaforge.app/gta-6/gta-6-no-flusher-tags-andrew-node-thrax",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Liste der 15 Tags, Nr. 2, 3 und 10",
+      "evidence": "Führt 15 Tags; „The Buckingham“ kommt nicht vor. Stand der Seite 28.12.2026. Seite am 29.12.2026 direkt abgerufen und gelesen. Keine Prüfung im Spiel; Unabhängigkeit der Ratgeber untereinander nicht belegt.",
+      "published": "2026-12-02"
+    },
+    "psb": {
+      "name": "Push Square (Brets Decks)",
+      "url": "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Abschnitte zu Deck 4 und Deck 6",
+      "evidence": "Nennt die im Spiel markierten Gebiete: Deck 4 Central West, East Kelly County, Kelly River; Deck 6 East Pelican Valley, South Pelican Valley, Abismo Key; dazu Lebensraum und Tageszeit je Tier. Stand der Seite 08.12.2026. Seite am 29.12.2026 direkt abgerufen und gelesen. Keine Prüfung im Spiel; Unabhängigkeit der Ratgeber untereinander nicht belegt.",
+      "published": "2026-11-18"
+    },
+    "lkGrBret": {
+      "name": "Game Rant (Brets Decks)",
+      "url": "https://gamerant.com/gta-6-bret-target-decks-animals-locations/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Abschnitte „Target Deck #4“ und „Target Deck #6“",
+      "evidence": "Nennt für den Goldfuchs (Deck 4) das hohe Gras von Frogswater und für das Krokodil (Deck 6) die Gewässer der Grassrivers; weicht damit von Push Square ab. Seite am 29.12.2026 direkt abgerufen und gelesen. Keine Prüfung im Spiel; Unabhängigkeit der Ratgeber untereinander nicht belegt.",
+      "published": "2026-11-30"
+    },
+    "ppr": {
+      "name": "PowerPyx (Randys Wunschliste)",
+      "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Einleitung und Einträge #1 bis #16 (Zeile „Reward“)",
+      "evidence": "Lohn je Auto einzeln angegeben, von 3.150 $ (Bravado Banshee) bis 20.200 $ (Piccia Furia, Gallivanter Baller ST-D), plus Bonus bei gutem Zustand; Schäden mindern den Betrag. #1 Zorrusso ist Teil der Hauptmission. Stand der Seite 06.12.2026. Seite am 29.12.2026 direkt abgerufen und gelesen. Keine Prüfung im Spiel; Unabhängigkeit der Ratgeber untereinander nicht belegt.",
+      "published": "2026-11-25"
+    },
+    "lkPpBad": {
+      "name": "PowerPyx (Bad Driver!)",
+      "url": "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Kopfangaben und Kasten „MISSABLE WARNING“",
+      "evidence": "Optionale Mission, verpassbar nach „Power Play“; ausdrücklich nicht für den Abschluss nötig. Lohn 20.000 $ (töten) oder optionale Mission „Collect Felipe's Gift“ (verschonen). Seite am 29.12.2026 direkt abgerufen und gelesen. Keine Prüfung im Spiel; Unabhängigkeit der Ratgeber untereinander nicht belegt.",
+      "published": "2026-11-19"
+    },
+    "lkGbBad": {
+      "name": "GTABase (Bad Driver!)",
+      "url": "https://www.gtabase.com/gta-6/strangers/bad-driver",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Abschnitte „GTA 6 Info“, „How To Get“ und „Rewards“",
+      "evidence": "Führt die Mission als optional (Side Mission), verpassbar ab Start von „Power Play“; keine Angabe, dass sie für 100 % nötig wäre. Verschonen bringt den Declasse Impaler '80. Seite am 29.12.2026 direkt abgerufen und gelesen. Keine Prüfung im Spiel; Unabhängigkeit der Ratgeber untereinander nicht belegt."
+    },
+    "pp100": {
+      "name": "PowerPyx · 100% Completion Checklist",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Abschnitt „100 Optional Tasks Completed“",
+      "evidence": "Optionale Missionen zählen zu den 100 optionalen Aufgaben; einzelne verpassbare schaden nicht, weil es weit mehr als 100 gibt. Stand der Seite 30.11.2026. Seite am 29.12.2026 direkt abgerufen und gelesen. Keine Prüfung im Spiel; Unabhängigkeit der Ratgeber untereinander nicht belegt.",
+      "published": "2026-11-18"
+    }
+  },
+  "entries": {},
+  "corrections": [
+    {
+      "id": "waffe-dwnply-s-k17",
+      "fields": {
+        "r": "Club VYB: Hinterzimmer, in dem der Kampf gegen DWNPLY stattfindet (Kapitel 4, Hauptmission „Headliners“)",
+        "t": "Verpassbar. Am Ende von „Headliners“ fragt das Spiel, ob du im Club bleibst oder gehst: bleiben und die Pistole im Hinterzimmer aufheben. PowerPyx und MetaForge nennen beide den Club VYB. Nicht im Spiel geprüft."
+      },
+      "en": {
+        "r": "Club VYB: the back room where the fight with DWNPLY takes place (chapter 4, main mission “Headliners”)",
+        "t": "Missable. At the end of “Headliners” the game asks whether you stay in the club or leave: stay and pick up the pistol in the back room. PowerPyx and MetaForge both name Club VYB. Not verified in game."
+      },
+      "src": [
+        "lkPpVar",
+        "lkMfWeap"
+      ],
+      "reason": "Der Bestand führte den Fundort als „noch nicht veröffentlicht“. Zwei gelesene Ratgeber nennen inzwischen übereinstimmend Mission und Raum und führen die Waffe als verpassbar.",
+      "expected": {
+        "de": {
+          "r": null,
+          "t": "Fundort noch nicht veröffentlicht."
+        },
+        "en": {
+          "r": null,
+          "t": "Location not yet published."
+        },
+        "src": [
+          "det",
+          "openAtlas"
+        ]
+      }
+    },
+    {
+      "id": "w-nf1",
+      "fields": {
+        "t": "Vermutlich kein eigener Tag. GTABase führt 15 Tags, davon drei am Shore Dr (The Banana Hole, Positano Towers, Hathaway Apartments); „gegenüber The Buckingham“ nennt keine der drei gelesenen Listen. Dieser ältere Eintrag meint wahrscheinlich Positano Towers oder Hathaway Apartments und zählt in der Sammlung nicht mit. Scannen mit der WAiNK-App (Steuerkreuz hoch → R1/RB)."
+      },
+      "en": {
+        "t": "Probably not a tag of its own. GTABase lists 15 tags, three of them on Shore Dr (The Banana Hole, Positano Towers, Hathaway Apartments); none of the three lists read says “across from The Buckingham”. This older entry most likely means Positano Towers or Hathaway Apartments and does not count in the collection. Scan with the WAiNK app (D-pad up → R1/RB)."
+      },
+      "src": [
+        "lkGbNf",
+        "lkAthNf",
+        "lkMfNf"
+      ],
+      "reason": "16 Einträge bei 15 Tags: Die Sammelgruppe zählt diesen Eintrag schon nicht mit, der Text sagte das aber nicht. Die gelesenen Listen kennen keinen Tag an „The Buckingham“.",
+      "expected": {
+        "de": {
+          "t": "Mit der WAiNK-App scannen (Steuerkreuz hoch → R1/RB). 100 von 108 Scans für 100 % und Trophäe „You WAiNKer!“."
+        },
+        "en": {
+          "t": "Scan with the WAiNK app (D-pad up → R1/RB). 100 of 108 scans for 100% and trophy “You WAiNKer!”."
+        },
+        "src": [
+          "psw",
+          "pp100"
+        ]
+      }
+    },
+    {
+      "id": "n-no-flusher-tag-positano-towers",
+      "fields": {
+        "t": "Kreide-Markierung am Boden, mit der WAiNK-App scannen. Einer der 15 Tags in Vice Beach (GTABase Nr. 7). Der ältere Eintrag „No Flusher Tag 1“ (gegenüber The Buckingham) meint vermutlich diesen Tag oder den an den Hathaway Apartments und zählt nicht extra."
+      },
+      "en": {
+        "t": "Chalk marking on the ground, scan it with the WAiNK app. One of the 15 tags in Vice Beach (GTABase no. 7). The older entry “No Flusher Tag 1” (across from The Buckingham) probably means this tag or the one at the Hathaway Apartments and does not count separately."
+      },
+      "src": [
+        "lkGbNf"
+      ],
+      "reason": "Hinweistext auf die Dublette berichtigt: Nicht dieser Tag ist doppelt, sondern der ältere Eintrag „No Flusher Tag 1“.",
+      "expected": {
+        "de": {
+          "t": "Kreide-Markierung am Boden, mit der WAiNK-App scannen. Insgesamt 15 Tags in Vice Beach. Eine der beiden neu ergänzten Stellen (Positano Towers / Hathaway Apartments) ist vermutlich identisch mit „No Flusher Tag 1“ (gegenüber The Buckingham, Shore Dr)."
+        },
+        "en": {
+          "t": "Chalk marking on the ground, scan with the WAiNK app. 15 tags in total in Vice Beach. One of the two newly added spots (Positano Towers / Hathaway Apartments) is probably the same as \"No Flusher Tag 1\" (opposite The Buckingham, Shore Dr)."
+        },
+        "src": [
+          "n488530",
+          "n62f20b"
+        ]
+      }
+    },
+    {
+      "id": "n-no-flusher-tag-hathaway-apartments",
+      "fields": {
+        "t": "Kreide-Markierung am Boden, mit der WAiNK-App scannen. Einer der 15 Tags in Vice Beach (GTABase Nr. 10). Der ältere Eintrag „No Flusher Tag 1“ (gegenüber The Buckingham) meint vermutlich diesen Tag oder den an den Positano Towers und zählt nicht extra."
+      },
+      "en": {
+        "t": "Chalk marking on the ground, scan it with the WAiNK app. One of the 15 tags in Vice Beach (GTABase no. 10). The older entry “No Flusher Tag 1” (across from The Buckingham) probably means this tag or the one at the Positano Towers and does not count separately."
+      },
+      "src": [
+        "lkGbNf",
+        "lkAthNf"
+      ],
+      "reason": "Hinweistext auf die Dublette berichtigt: Nicht dieser Tag ist doppelt, sondern der ältere Eintrag „No Flusher Tag 1“.",
+      "expected": {
+        "de": {
+          "t": "Kreide-Markierung am Boden, mit der WAiNK-App scannen. Insgesamt 15 Tags in Vice Beach. Eine der beiden neu ergänzten Stellen (Positano Towers / Hathaway Apartments) ist vermutlich identisch mit „No Flusher Tag 1“ (gegenüber The Buckingham, Shore Dr)."
+        },
+        "en": {
+          "t": "Chalk marking on the ground, scan with the WAiNK app. 15 tags in total in Vice Beach. One of the two newly added spots (Positano Towers / Hathaway Apartments) is probably the same as \"No Flusher Tag 1\" (opposite The Buckingham, Shore Dr)."
+        },
+        "src": [
+          "n488530",
+          "n62f20b"
+        ]
+      }
+    },
+    {
+      "id": "n-brets-deck-4-rattlesnake-venom-and-an-armadillo",
+      "fields": {
+        "r": "Im Spiel markierte Jagdgebiete laut Push Square: Central West, East Kelly County und Kelly River. Game Rant nennt für den Goldfuchs das hohe Gras von Frogswater.",
+        "t": "Goldfuchs (selten, tagsüber, scheu), Diamant-Klapperschlange, Neunbinden-Gürteltier; alle drei in Wald und Grasland. Lohn ca. 3.100 $ plus Jagdkleidung (Windjacke, Kappe, Stiefel u. a.). Die Ratgeber nennen verschiedene Gebiete; maßgeblich sind die lila Markierungen im Spiel."
+      },
+      "en": {
+        "r": "Hunting areas marked in game per Push Square: Central West, East Kelly County and Kelly River. Game Rant names the tall grass of Frogswater for the golden fox.",
+        "t": "Golden fox (rare, daytime, timid), eastern diamondback rattlesnake, nine-banded armadillo; all three in forest and grassland. Pays about $3,100 plus hunting clothes (windbreaker, cap, boots and more). Guides name different areas; the purple markers in game decide."
+      },
+      "src": [
+        "psb",
+        "lkGrBret"
+      ],
+      "reason": "Deck 4 hatte keinen konkreten Ort. Push Square nennt die im Spiel markierten Gebiete, Game Rant ein abweichendes Gebiet für den Goldfuchs; beides steht jetzt im Text.",
+      "expected": {
+        "de": {
+          "r": "Brets Jagdgebiete (Karte > Aktivitäten > Target Deck): Schlange und Gürteltier in Baumbereichen, Goldfuchs auf Freiflächen",
+          "t": "Goldfuchs, Diamant-Klapperschlange, Neunbinden-Gürteltier. Lohn ca. 3.100 $ plus Jagdkleidung (Windjacke, Kappe, Stiefel u. a.)."
+        },
+        "en": {
+          "r": "Bret's hunting areas (Map > Activities > Target Deck): snake and armadillo in wooded parts, golden fox in fields",
+          "t": "Golden fox, eastern diamondback rattlesnake, nine-banded armadillo. About $3,100 plus hunting outfit pieces."
+        },
+        "src": [
+          "n82caad",
+          "openAtlas"
+        ]
+      }
+    },
+    {
+      "id": "n-brets-deck-6-crocodile-meat-and-cottonmouth-glan",
+      "fields": {
+        "r": "Im Spiel markierte Jagdgebiete laut Push Square: East Pelican Valley, South Pelican Valley und Abismo Key. Game Rant nennt für das Krokodil die Gewässer der Grassrivers.",
+        "t": "Amerikanisches Krokodil, Leonida-Wassermokassin, Sumpfkaninchen; an der Küste und im Sumpf, tagsüber. Lohn ca. 1.100 $. Die Ratgeber nennen verschiedene Gebiete; maßgeblich sind die lila Markierungen im Spiel."
+      },
+      "en": {
+        "r": "Hunting areas marked in game per Push Square: East Pelican Valley, South Pelican Valley and Abismo Key. Game Rant names the waters of the Grassrivers for the crocodile.",
+        "t": "American crocodile, Leonida cottonmouth, marsh rabbit; on the coast and in swamp land, daytime. Pays about $1,100. Guides name different areas; the purple markers in game decide."
+      },
+      "src": [
+        "psb",
+        "lkGrBret"
+      ],
+      "reason": "Deck 6 hatte keinen konkreten Ort. Push Square nennt die im Spiel markierten Gebiete, Game Rant ein abweichendes Gebiet für das Krokodil; beides steht jetzt im Text.",
+      "expected": {
+        "de": {
+          "r": "Brets Jagdgebiete: Krokodil und Schlange am Wasser, Sumpfkaninchen im Gestrüpp und zwischen Bäumen",
+          "t": "Amerikanisches Krokodil, Leonida-Wassermokassin, Sumpfkaninchen. Lohn ca. 1.100 $."
+        },
+        "en": {
+          "r": "Bret's hunting areas: crocodile and snake near water, marsh rabbit in brush and trees",
+          "t": "American crocodile, Leonida cottonmouth, marsh rabbit. About $1,100."
+        },
+        "src": [
+          "n82caad",
+          "openAtlas"
+        ]
+      }
+    }
+  ],
+  "list_corrections": [
+    {
+      "section": "autos",
+      "fields": {
+        "text": "Randy zahlt je Modell, nicht pauschal: PowerPyx nennt für die 15 Autos nach dem Zorrusso zwischen 3.150 $ (Bravado Banshee) und 20.200 $ (Piccia Furia, Gallivanter Baller ST-D), dazu einen Bonus für guten Zustand; Schäden mindern den Betrag. Die früher genannten 30.000–35.000 $ pro Auto und die Summe von 540.000–630.000 $ stimmen so nicht. Die Liste ist nicht wiederholbar. Weitere Fundorte per SMS an Randy über die Erinnerungen-App."
+      },
+      "en": {
+        "text": "Randy pays per model, not a flat rate: PowerPyx gives between $3,150 (Bravado Banshee) and $20,200 (Piccia Furia, Gallivanter Baller ST-D) for the 15 cars after the Zorrusso, plus a bonus for good condition; damage lowers the amount. The earlier figures of $30,000–35,000 per car and a total of $540,000–630,000 do not hold. The list is not repeatable. Text Randy via the Reminders app for more spawn spots."
+      },
+      "src": [
+        "ppr"
+      ],
+      "reason": "Alte Pauschale: Der Eintrag nannte 30.000–35.000 $ je Auto und eine daraus gerechnete Summe. Die Wirtschaftsklärung vom 29.12. (research/economy-resolution-2026-12-29) hat den Lohn je Modell festgestellt; die PowerPyx-Liste wurde für diesen Batch erneut gelesen.",
+      "expected": {
+        "de": {
+          "titel": "Randy: Wunschliste nicht wiederholbar",
+          "text": "Randy zahlt 30.000–35.000 $ pro Wunschlisten-Auto in perfektem Zustand (PowerPyx: 30.000 $+, GTABase: 35.000 $+). Die Liste umfasst je nach Quelle 16–18 Autos und ist nicht wiederholbar – insgesamt grob 540.000–630.000 $. Weitere Fundorte per SMS an Randy über die Erinnerungen-App."
+        },
+        "en": {
+          "titel": "Randy: wish list not repeatable",
+          "text": "Randy pays $30,000–35,000 per wish-list car in perfect condition (PowerPyx: $30,000+, GTABase: $35,000+). The list has 16–18 cars depending on source and is not repeatable – roughly $540,000–630,000 total. Text Randy via the Reminders app for more spawn spots."
+        },
+        "src": [
+          "n333050",
+          "n23e016",
+          "n0fa46f"
+        ]
+      }
+    },
+    {
+      "section": "verpassbar",
+      "fields": {
+        "t": "Die Felipe-Mission „Bad Driver!“ (ab „Party Hard“) verschwindet, sobald „Power Play“ startet. PowerPyx und GTABase führen sie als optionale Mission; laut PowerPyx ist sie für den Abschluss nicht nötig. Sie zählt wie jede optionale Mission zu den 100 optionalen Aufgaben, von denen es weit mehr als 100 gibt. Wer die Belohnung will (20.000 $ oder Felipes Auto), erledigt sie vorher."
+      },
+      "en": {
+        "t": "Felipe's mission “Bad Driver!” (after “Party Hard”) disappears once “Power Play” starts. PowerPyx and GTABase list it as an optional mission; per PowerPyx it is not required for completion. Like any optional mission it counts toward the 100 optional tasks, of which there are far more than 100. If you want the reward ($20,000 or Felipe's car), do it beforehand."
+      },
+      "src": [
+        "lkPpBad",
+        "lkGbBad",
+        "pp100"
+      ],
+      "reason": "Der Eintrag gab aus zweiter Hand wieder, GTABase führe die Mission als nötig für 100 %. Die GTABase-Seite selbst nennt sie optional und macht keine solche Angabe; PowerPyx schließt es ausdrücklich aus.",
+      "expected": {
+        "de": {
+          "n": "Kap. 4: Frist für „Bad Driver!“",
+          "t": "Die Felipe-Mission „Bad Driver!“ (ab „Party Hard“) verschwindet, sobald „Power Play“ startet. Laut GamerTagMythras führt GTABase sie als nötig für 100 %, PowerPyx nicht – sicherheitshalber vorher erledigen."
+        },
+        "en": {
+          "n": "Ch. 4: Deadline for \"Bad Driver!\"",
+          "t": "Felipe's mission \"Bad Driver!\" (after \"Party Hard\") disappears once \"Power Play\" starts. Per GamerTagMythras, GTABase lists it as needed for 100% while PowerPyx doesn't – do it beforehand to be safe."
+        },
+        "src": [
+          "n40400a",
+          "nac0a18",
+          "ndcbc28"
+        ]
+      }
+    }
+  ]
+}
