@@ -1,6 +1,6 @@
 # Quellen- und Patchprüfung · 29.12.2026
 
-**Aufgabe:** `source-audit` (P1, Rolle research) · **Basis:** main `8705411` · **Ausführung:** Claude (eine Sitzung, Websuche und Seitenabruf; Helfer wurden zweimal extern beendet, die Recherche lief danach sequenziell) · **Status:** zur Abnahme (`review`).
+**Aufgabe:** `source-audit` (P1, Rolle research) · **Basis:** main `8705411` · **Ausführung:** Claude (eine Sitzung, Websuche und Seitenabruf; Helfer wurden zweimal extern beendet, die Recherche lief danach sequenziell) · **Status:** abgeschlossen (`done`) mit PR #24.
 
 Einzige Änderung an `public/`: ein Glitch-Status in `dezember.js` (siehe Abschnitt 3). Kein neuer Kartenpunkt. Keine Ingame-Prüfung. „Gelesen“ heißt: Seite am 29.12. abgerufen und ausgewertet. „Suchtreffer“ heißt: nur Titel und Ausschnitt aus der Websuche gesehen.
 
@@ -80,13 +80,12 @@ Keine offizielle Ankündigung gefunden (nur Suchtreffer von Redaktionen, Stand 1
 | `npm run test:unit` | bestanden auf `22c4678`: 39 Node + 29 Python = 68/68 |
 | `npm run inventory`, `inventory:v3`, `coverage` | bestanden: 1.723 Orte, 1.682 Positionen, 752 Quellen, 131 Kachelpakete, 23 Glitches (5 behoben) |
 | `npm run check` mit Chromium | bestanden auf `22c4678` (mit der Änderung an `dezember.js`): Chrome for Testing 159.0.8154.112 per `CHROMIUM_PATH`, 0 Fehler / 0 Warnungen, PC/iPad/iPhone je DE+EN, 19 Ansichten, Offline, Barrierefreiheit, 173 Dateien / 87,4 MiB. Folgecommit ändert nur diese Markdown-Datei |
-| `npm run check:webkit` | **nicht ausgeführt**: WebKit-Download in dieser Umgebung gesperrt (cdn.playwright.dev nicht erreichbar) |
+| `npm run check:webkit` | bestanden auf `93d51f3`: WebKit 26.5, 0 Fehler / 0 Warnungen, PC/iPad/iPhone je DE+EN, 19 Ansichten. Am finalen PR-Head erneut ausgeführt, siehe PR |
 | `npm run verify-deploy` | **nicht ausgeführt**: freadeax.github.io aus der Shell gesperrt. Ersatzbeleg: `build.json` im Zweig `gh-pages` (`cba1ea5`) nennt Commit `8705411` = main |
 | Ingame | nicht ausgeführt |
 
 ## 7. Nächste kleinste Schritte
 
-1. WebKit-Abnahme nachholen. In der Claude-Cloud-Umgebung ist `cdn.playwright.dev` gesperrt; entweder die Domain in den Netzwerkeinstellungen erlauben oder die Abnahme lokal ausführen. Danach PR mergen, Zweig löschen, `npm run publish`.
-2. `source-audit` nach dem Merge auf `done` setzen; dann ist `card-register` freigegeben.
-3. Karten-Pilot als Vorlage für die übrigen 17 Sets verwenden; Alt-ID-Mapping als v0.3-Batch planen. Für echte Unabhängigkeit fehlt weiterhin ein Videobeleg oder eine Ingame-Prüfung.
-4. Sportskeeda (3) und IGN-Wiki (1) einmal von Hand im Browser prüfen.
+1. `card-register` beginnen: Pilot Los Santos Panic als Vorlage für die übrigen 17 Sets, Alt-ID-Mapping als v0.3-Batch planen. Für echte Unabhängigkeit fehlt ein Videobeleg oder eine Ingame-Prüfung.
+2. Sportskeeda (3) und IGN-Wiki (1) einmal von Hand im Browser prüfen.
+3. Rockstar-Newswire und PC-Ankündigung direkt prüfen.

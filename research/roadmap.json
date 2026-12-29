@@ -345,7 +345,7 @@
       "priority": "P1",
       "role": "research",
       "title": "Quellen und Patchstand überprüfen",
-      "status": "review",
+      "status": "done",
       "dependencies": [
         "release-acceptance"
       ],
@@ -380,10 +380,22 @@
           "result": "pass",
           "date": "2026-12-29",
           "proof": "npm run inventory, inventory:v3, coverage: 1723 Orte, 1682 Positionen, 752 Quellen, 131 Kachelpakete / 11774 Zuordnungen; public/ in diesem PR unverändert."
+        },
+        {
+          "gate": "research-evidence",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "PR #24: Rockstar-Support gelesen (letzte Änderung 08.12.), Claim-Matrix, 96/96 Adressen geprüft und zugeordnet (70 ok, keine Guide-Quelle verschwunden). Chromium 159.0.8154.112 und WebKit 26.5 je 0 Fehler/0 Warnungen am PR-Stand; Bericht research/source-audit-2026-12-29/README.md."
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "PR #24: npm run inventory, inventory:v3, coverage – 1723 Orte, 1682 Positionen, 752 Quellen, 131 Kachelpakete / 11774 Zuordnungen."
         }
       ],
       "preparable": true,
-      "note": "Zur Abnahme: PR #24 (Entwurf, WebKit not-run). Nach Merge auf done setzen. Bericht: research/source-audit-2026-12-29/README.md."
+      "note": "Abgeschlossen mit PR #24 (29.12.2026). Offen ohne Blockerwirkung: Sportskeeda (3) und IGN-Wiki (1) von Hand prüfen; inoffizielle Glitchberichte nur Suchtreffer; keine Ingame-Prüfung. Nächster Task card-register."
     },
     {
       "id": "card-register",

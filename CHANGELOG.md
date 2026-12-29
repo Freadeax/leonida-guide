@@ -2,7 +2,7 @@
 
 ## 2026-12-29
 - Glitch „Xbox Series X: 30-fps-Grenze per Quick Resume“ steht jetzt auf „behoben“ (Rockstar, 30.11.: falsche Bildrate nach dem Fortsetzen korrigiert), DE/EN, Quelle Rockstar Support.
-- Quellen- und Patchprüfung (`source-audit`, zur Abnahme): Rockstar-Stand 08.12.2026 bestätigt, Glitch-/Fehlerstatus mit Belegen, alle 96 Adressen ohne HTTP 200 erneut geprüft (70 erreichbar, keine Quelle verschwunden), Kandidat für das Kartenregister „Los Santos Panic“ (24 Identitäten, keine Positionen). Neues Lesewerkzeug `tools/source_recheck.mjs` mit Tests. Keine Änderung an App, Spielinhalten oder Kartenpunkten.
+- Quellen- und Patchprüfung (`source-audit`, abgeschlossen): Rockstar-Stand 08.12.2026 bestätigt, Glitch-/Fehlerstatus mit Belegen, alle 96 Adressen ohne HTTP 200 erneut geprüft (70 erreichbar, keine Quelle verschwunden), Kandidat für das Kartenregister „Los Santos Panic“ (24 Identitäten, keine Positionen). Neues Lesewerkzeug `tools/source_recheck.mjs` mit Tests. Keine Änderung an App, Spielinhalten oder Kartenpunkten.
 
 ## 2026-12-28
 - Projektgedächtnis und plattformneutrale KI-Übergabe: AGENTS.md, vollständiger Ausgangs-Dateiindex, Produkt-/Modul-/Recherche-/Rollenregister, Recovery- und Abnahmeabläufe; Release-Status anhand PR #22 und Live-Build nachgeführt. Keine Änderungen an Spielinhalten, öffentlicher App oder Runtime.

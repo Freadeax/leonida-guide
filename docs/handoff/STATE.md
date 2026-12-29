@@ -34,14 +34,14 @@ Quellen: PR #22, [Kompass](../COMPASS.md), [Developer Kit](../DEVELOPER_KIT.md),
 - P3: überprüfbares Ingame-Protokoll; Online-Daten und Runtime-Adapter weiterhin explizit blockiert, solange separate zulässige Plattformbelege fehlen. Keine RP-Serververwaltung.
 - Ingame-Prüfung durch Spieler bleibt eigenständige Abnahme, getrennt von technischen Tests.
 
-## Nachtrag 29.12.2026 · Lauf `source-audit` (zur Abnahme, PR #24)
+## Nachtrag 29.12.2026 · Lauf `source-audit` (abgeschlossen mit PR #24)
 
 - main `8705411` (PR #23, nur Dokumentation) ist veröffentlicht: `gh-pages` `cba1ea5`, `build.json` nennt `8705411`. Keine offenen PRs oder Issues bei Aufnahme.
 - Patchstand offiziell bestätigt: letzte Rockstar-Änderung 08.12.2026, kein neueres Update. Die App war beim Patchstand bereits aktuell.
 - Ergebnisse, Quellen, offene Punkte: [research/source-audit-2026-12-29](../../research/source-audit-2026-12-29/README.md). Alle 96 Adressen geprüft: 70 erreichbar, keine Guide-Quelle verschwunden; 22 fehlende Ortsseiten bei gta6.fbritoferreira.com haben in der App einen Ersatzlink. Karten-Pilot Los Santos Panic als Kandidat (24 Identitäten, je mindestens zwei gelesene Seiten, keine Positionen).
 - Neues Lesewerkzeug `tools/source_recheck.mjs` mit vier Unit-Tests.
-- Umgebung dieses Laufs: Chromium vorhanden (`/opt/pw-browsers/chromium-1243`, per `CHROMIUM_PATH`), WebKit nicht installierbar, Live-Seite aus der Shell nicht erreichbar. Deshalb bleibt der PR dieses Laufs ein Entwurf.
-- `source-audit` steht auf `review`. Nach WebKit-Abnahme und Merge von PR #24 auf `done` setzen; danach `card-register`.
+- Umgebung dieses Laufs: Chromium vorhanden (`/opt/pw-browsers/chromium-1243`, per `CHROMIUM_PATH`), WebKit 26.5 nach Freigabe von `cdn.playwright.dev` per `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers npx playwright install webkit` installiert; beide Browser am PR-Stand bestanden. Die Live-Seite ist aus der Shell nicht erreichbar; Veröffentlichung über `build.json` im Zweig `gh-pages` prüfen.
+- `source-audit` ist `done`. Nächste Aufgabe: `card-register` (Pilot Los Santos Panic liegt als Kandidat vor). Main- und Pages-SHA nach dem Merge neu von GitHub lesen.
 
 ## Wiederaufnahme
 Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen. Den hier genannten Release niemals als automatisch gleich dem neuesten Main interpretieren. Die Roadmap ist die aktive Aufgabenliste, der Statusbericht dokumentiert den geprüften Ausgangspunkt.
