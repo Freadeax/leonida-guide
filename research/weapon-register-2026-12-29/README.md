@@ -2,7 +2,7 @@
 
 **Aufgabe:** `weapon-register` (P1, Rolle research) · **Status:** Kandidaten, `review-required` · nichts importiert, keine Positionen, keine Änderung an `public/`.
 
-„Gelesen“ heißt: Seite am 29.12. über das Abrufwerkzeug ausgewertet (das Werkzeug lieferte gespeicherte Kopien vom 28.12.). „Suchtreffer“ heißt: nur Titel und Ausschnitt. Keine Ingame-Prüfung. Schreibweisen stammen aus der Werkzeug-Auswertung der Seiten, nicht aus dem Spielmenü.
+„Gelesen“ heißt: Seite am 29.12. über das Abrufwerkzeug ausgewertet (das Werkzeug lieferte gespeicherte Kopien vom 28.12., die Zweitprüfung Kopien vom 27. bis 29.12.). „Suchtreffer“ heißt: nur Titel und Ausschnitt. Keine Ingame-Prüfung. Schreibweisen stammen aus der Werkzeug-Auswertung der Seiten, nicht aus dem Spielmenü.
 
 ## Dateien
 
@@ -48,10 +48,10 @@ Abweichende Schreibweisen im Bestand: neunmal „1992“ statt „1922“, „Da
 
 | Sammlung | Soll | Schwelle | gelesene Seiten | Bestand in der App | Abweichung |
 |---|---:|---:|---|---|---|
-| Kokain-Flamingos | 125 | 100 | PowerPyx-Liste, PowerPyx-Einzelguide, GTABase | 125 Routenzeilen, 21 davon mit Ort verknüpft; 94 Ortsdatensätze | Soll stimmt; 31 Ortsdatensätze fehlen rechnerisch, Dubletten ungeprüft |
-| WAiNK-Orte | 108 (31/35/23/4/15) | 100 | PowerPyx-Liste, PowerPyx-Einzelguide, NiaDB, GTABase (nur Schwelle) | 108 IDs in fünf Gruppen, alle auflösbar; Typen 30/33/22/4/16 | Soll stimmt; Typfeld bei mindestens vier Datensätzen uneinheitlich |
-| Unterwasser-Entdeckungen | 33 (29/2/1/1) | 33 | PowerPyx-Liste, PowerPyx-Einzelguide, GTABase | 33 IDs, alle auflösbar (27 neue + ältere Wrack-Einträge) | keine in den Zahlen |
-| Brets Decks | 15 | 15 | PowerPyx-Liste, PowerPyx-Einzelguide, GTABase | 15 IDs, 15 Datensätze | keine |
+| Kokain-Flamingos | 125 | 100 | PowerPyx-Liste, PowerPyx-Einzelguide, GTABase, RankedBoost | 125 Routenzeilen, 21 davon mit Ort verknüpft; 94 Ortsdatensätze | Soll stimmt; 31 Ortsdatensätze fehlen rechnerisch, Dubletten ungeprüft |
+| WAiNK-Orte | 108 (31/35/23/4/15) | 100 | PowerPyx-Liste, PowerPyx-Einzelguide, NiaDB, GTABase (nur Schwelle), Gfinity | 108 IDs in fünf Gruppen, alle auflösbar; Typen 30/33/22/4/16 | Soll stimmt; Typfeld bei mindestens vier Datensätzen uneinheitlich |
+| Unterwasser-Entdeckungen | 33 (29/2/1/1) | 33 | PowerPyx-Liste, PowerPyx-Einzelguide, GTABase, Gfinity | 33 IDs, alle auflösbar (27 neue + ältere Wrack-Einträge) | keine in den Zahlen |
+| Brets Decks | 15 | 15 | PowerPyx-Liste, PowerPyx-Einzelguide, GTABase, KeenGamer | 15 IDs, 15 Datensätze | keine |
 
 100-%-Liste gesamt: 34 Zahlenzeilen der App gegen PowerPyx verglichen, **34 stimmen**. GTABase bestätigt jede Zeile, zu der es Zahlen nennt.
 
@@ -59,7 +59,7 @@ Abweichende Schreibweisen im Bestand: neunmal „1992“ statt „1922“, „Da
 
 1. **130 oder 127 Varianten:** 127 im Standardspiel plus 3 der Ultimate Edition (Overgear, gelesen). Die 127er-Zählungen sind nur Suchtreffer.
 2. **Verpassbar uneinheitlich:** CPD Moreland 850 (Overgear ja, PowerPyx ausdrücklich nein) und Marabunta Grande Hobo (PowerPyx ja, Overgear nicht gelistet).
-3. **Herstellernamen:** „DZI Vatra“, „Haunser H-AT“ und „VOM Feuer“ stehen nur bei PowerPyx; vier Seiten schreiben „BZI“, „Hauners“ und „Vom Feuer“. IDs vorläufig nach PowerPyx, am Spielmenü zu klären. „WCR1“ gegen „WCR-1“ ist uneins (3 zu 5).
+3. **Herstellernamen:** „DZI Vatra“, „Haunser H-AT“ und „VOM Feuer“ stehen unter den verglichenen Seiten nur bei PowerPyx; vier Seiten schreiben „BZI“, „Hauners“ und „Vom Feuer“. IDs vorläufig nach PowerPyx, am Spielmenü zu klären. „WCR1“ gegen „WCR-1“ ist uneins (3 zu 5).
 4. **PowerPyx in sich:** „Stonger“/„Younin$“ in der Namensliste, „Stoner“/„Youngin$“ im Fundort-Guide. „Sprangled“ und „NITE“ schreibt nur PowerPyx; das Register folgt der Mehrheit („Spangled“, „Nite Raptor“).
 5. **Freischaltung im Laden:** „weiteres Sortiment freigeschaltet“ (KeenGamer) gegen „nach 2 bzw. 4 gekauften Waffen“ (Alcast).
 6. **SMS-01 und W-22:** Belohnung aus Brets Decks (PowerPyx) gegen Ladenkauf danach (KeenGamer). Klasse der W-22 uneinheitlich.
