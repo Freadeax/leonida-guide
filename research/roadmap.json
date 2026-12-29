@@ -629,10 +629,16 @@
           "result": "fail",
           "date": "2026-12-29",
           "proof": "Unabhängige Zweitprüfung von Head 4466552: Kern der 5 Korrekturen gestützt; 3 Nachbesserungen (KeenGamer falsch zugeordnet und Gegenbeleg; Randy-Verneinung ohne Beleg und CODES_EXTRA widersprüchlich; Tola-Bay-Widerspruch entfernt)."
+        },
+        {
+          "gate": "research-evidence",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Nachprüfung Head db37648: drei Befunde behoben (research/zweitpruefung-map-quality-2026-12-29/NACHPRUEFUNG.md); Korrekturen und ausgewählte Verweise geprüft, offen/mehrere/ohne-ort nicht; keine Ingame-Prüfung."
         }
       ],
       "preparable": true,
-      "note": "Stand 29.12.2026: Lage aller 41 Einträge ohne Position eingeordnet (5 ohne festen Ort, 9 mehrere Orte, 10 Verweis, 17 offen), Start/Ziel/Zugang als eigenes Feld in public/ortsbezug.js, fünf Ortsangaben korrigiert. Kein neuer Pin. Zweitprüfung: drei Punkte nachgebessert, Nachprüfung offen. Offen: 17 offene Lagen, 138 Einträge ohne Autozugang. research/ortsbezug-2026-12-29/."
+      "note": "Stand 29.12.2026: Lage aller 41 Einträge ohne Position eingeordnet (5 ohne festen Ort, 9 mehrere Orte, 10 Verweis, 17 offen), Start/Ziel/Zugang als eigenes Feld in public/ortsbezug.js, fünf Ortsangaben korrigiert. Kein neuer Pin. Zweitprüfung bestanden (Nachprüfung am Head db37648); nicht geprüft: Einordnungen offen, mehrere, ohne-ort. Offen: 17 offene Lagen, 138 Einträge ohne Autozugang. research/ortsbezug-2026-12-29/."
     },
     {
       "id": "economy-catalog",

@@ -35,6 +35,6 @@ Kyle 3, Tyrone 2 (Diner und Motel ohne Straßennamen), drei Featherstone-Flaming
 ## Grenzen
 
 - Seiten über einen zusammenfassenden Abrufdienst gelesen, teils gespeicherte Kopien vom 28. und 29.12. Unabhängigkeit der Seiten nicht belegt.
-- [Zweitprüfung](../zweitpruefung-map-quality-2026-12-29/README.md) am Head `4466552`: „fail“ mit drei Punkten, danach hier nachgebessert. Sie umfasst nicht die Einordnungen `offen`, `mehrere` und `ohne-ort`.
+- [Zweitprüfung](../zweitpruefung-map-quality-2026-12-29/README.md) am Head `4466552`: „fail“ mit drei Punkten, danach hier nachgebessert; Nachprüfung am Head `db37648`: „pass“. Sie umfasst nicht die Einordnungen `offen`, `mehrere` und `ohne-ort`.
 - Start, Ziel und Zugang sind für neun Einträge erfasst, nicht für alle Missionen.
 - 138 positionierte Einträge ohne Autozugang im Modell bleiben unverändert; ein Straßenanschluss wurde nirgends erfunden.
