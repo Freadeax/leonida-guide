@@ -27,7 +27,7 @@ npm run test:unit      # Node + Python
 npm run check          # Chromium und Datenprüfungen
 npm run check:webkit   # dieselben Geräteprofile in WebKit
 npm run publish        # main prüfen, bauen und nach gh-pages veröffentlichen
-npm run verify-deploy  # Live-Build-ID mit main vergleichen
+npm run verify-deploy  # Build-ID von Pages und Vercel mit main vergleichen
 ```
 Node ≥ 22. Keine Abhängigkeiten zur Laufzeit; Playwright als gepinnte Entwicklungsabhängigkeit. `npm ci` und `npx playwright install --with-deps chromium webkit`, anschließend `npm run preflight`. Siehe [Testumgebung und Wiederherstellung](docs/RELEASE_ENVIRONMENT.md).
 
@@ -38,6 +38,9 @@ Node ≥ 22. Keine Abhängigkeiten zur Laufzeit; Playwright als gepinnte Entwick
 - `npm run publish` (nur von `main`): prüft den exakten aktuellen `origin/main`, Unit-Tests, WebKit und Chromium, baut `dist/` und schiebt es nach `gh-pages`. Nach ca. 1 Minute ist die neue Fassung online. Ist ein Check rot, wird nichts veröffentlicht.
 - `gh-pages` nie von Hand bearbeiten. Neue Fassungen erkennt der Browser über die Inhalts-Hashes (`?v=…`), die der Build setzt.
 - `public/_headers` gilt nur bei Cloudflare Pages (früheres Projekt `leonida-helfer`, nicht mehr Hauptweg); GitHub Pages ignoriert die Datei.
+
+### Vercel (parallel, seit 29.12.2026)
+- https://leonida-guide-eight.vercel.app zeigt denselben Stand von `main`, automatisch nach jedem Merge. Andere Zweige bekommen Vorschau-Links. Pages bleibt die Hauptseite. Siehe [docs/VERCEL.md](docs/VERCEL.md).
 
 ## Dateien
 | Pfad | Inhalt |
