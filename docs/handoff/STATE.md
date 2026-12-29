@@ -162,3 +162,10 @@ Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen
 - Basis `origin/main` `a5f6ad7`. Erster Teil von Schritt (1) aus Nachtrag 4: Empfehlungen der Zweitprüfung in `basketball-register` übernommen. Karten, Stunts und Waffen stehen noch aus.
 - Sieben Einstufungen herabgesetzt (sechs `match.click`, eine `match.pp`), pindrop.gg als gelesene Seite ergänzt, Kennzahlen neu: 80 auf ≥2 Seiten, 40 auf ≥3 Seiten eindeutig, 44 PowerPyx-Nummern fest, 56 offen. Alle 100 IDs unverändert.
 - `tests/basketball_register.test.mjs` rechnet die Kennzahlen aus den Einträgen nach. Keine neue Recherche, keine Änderung an `public/`, kein Import, keine Position, keine Ingame-Prüfung. Gate `inventory` bleibt `not-run`, Status `review`.
+
+## Nachtrag 29.12.2026 (8) · Karte: Zurück und Arbeitsleiste
+
+- Letzter offener Punkt aus Nachtrag 5: Die Kopfleiste bleibt in der Karte absichtlich ausgeblendet (volle Höhe für die Karte). Neu in `public/schnell.js` und `public/vice.css`: Zurück-Knopf neben der Kartensuche (nur wenn man aus einer anderen Ansicht kommt) und Arbeitsleiste der Karte mit „Springen“, „Nächstes offen“ (Taste N) und „Ganze Karte“. `public/karte2.js` gibt dafür `KARTE.sichtbar` frei.
+- Ab 1100 px beschriftet neben den Zoomknöpfen, darunter drei runde Knöpfe über den Zoomknöpfen. Keine Animation, keine Daten- oder Routenänderung, Version bleibt 14.3.0.
+- Tests: `scripts/guide-check.mjs` prüft Zurück und alle drei Knöpfe in den sechs Profilen. Nicht geprüft: echtes iPad/Handy.
+- Einzelheiten: `docs/OBERFLAECHE.md`, Abschnitt „Schneller bewegen und arbeiten“.
