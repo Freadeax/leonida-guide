@@ -365,6 +365,7 @@
     seiteBauen();
     KARTE.map.invalidateSize();
     KARTE.tools = kartenwerkzeuge(KARTE.map,sichtbarOrt,reset);
+    KARTE.sichtbar = sichtbarOrt;
     if(E.stadt && !new URLSearchParams(location.search).has("xy")) stadtZeigen();
     gebieteAktualisieren();gtadbAktualisieren();
     $("#k-suche").placeholder=T("Suche · X, Y","Search · X, Y");

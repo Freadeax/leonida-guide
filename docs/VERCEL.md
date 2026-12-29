@@ -28,6 +28,9 @@ Zurückrollen: bei Vercel eine frühere Produktionsfassung wieder aktivieren (da
 ## Spielstände
 Haken, Profile und Touren liegen im Browser und hängen an der Adresse. Pages und Vercel haben deshalb getrennte Spielstände. Übertragen: auf der einen Seite exportieren, auf der anderen importieren.
 
+## Start ohne Netz
+Beide Adressen speichern die App getrennt im Browser (`docs/OFFLINE.md`). Mit Netz liefert jede Adresse sofort ihren neuen Stand; der Speicher dient nur dem Start ohne Netz.
+
 ## Abnahmeliste vor einer Entscheidung über Pages
 - [ ] Mehrere Veröffentlichungen nacheinander mit gleicher Build-ID auf beiden Seiten
 - [ ] Karte, Suche, Routen und Offline-Betrieb auf echtem iPad, Handy und PC über Vercel geprüft

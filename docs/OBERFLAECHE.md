@@ -30,6 +30,17 @@ Die Navigation hat vier feste Ziele (Start, Karte, Suche, Meine Tour) und drei S
 | Weitermachen | Startseite | Zuletzt besuchte Bereiche und zuletzt geöffnete Orte. |
 | Tasten 1–7 | PC | Ziele der Leiste von oben nach unten. |
 
+In der Karte bleibt die Kopfleiste absichtlich ausgeblendet, damit die Karte die volle Höhe behält. Stattdessen gibt es dort zwei kleine Bauteile aus `schnell.js`:
+
+| Hilfe | Wo | Was sie tut |
+| --- | --- | --- |
+| Zurück | Pfeil links neben der Kartensuche | Erscheint nur, wenn man aus einer anderen Ansicht in die Karte gekommen ist, und geht dorthin zurück. |
+| Springen | Arbeitsleiste der Karte | Öffnet das Sprungfenster (wie Strg/⌘+K). |
+| Nächstes offen | Arbeitsleiste der Karte, Taste N | Öffnet den nächstgelegenen eingeblendeten, noch nicht gefundenen Ort ab der Kartenmitte; jeder weitere Druck nimmt den nächsten. Filter der Legende und Spoilerschutz gelten. |
+| Ganze Karte | Arbeitsleiste der Karte | Schließt das Ortsfenster und zeigt ganz Leonida. |
+
+Ab 1100 px Breite steht die Arbeitsleiste der Karte beschriftet unten rechts neben den Zoomknöpfen. Darunter (iPad hochkant, Handy) sind es drei runde Knöpfe über den Zoomknöpfen, die keine zusätzliche Zeile belegen. Solange das Koordinatenfeld offen ist und bei sehr niedriger Fensterhöhe (unter 510 px) ist sie ausgeblendet.
+
 `schnell.js` umhüllt `zeige`, `guideBar`, `detail` und `RENDER.start` und muss deshalb nach `compass.js` und vor dem Startaufruf geladen werden. Der Verlauf steht in `localStorage` unter `leonida-verlauf` (höchstens acht Bereiche und acht Orte) und gehört nicht zum Spielstand oder Export.
 
 Gestaltung: `public/vice.css` lädt als letztes Stylesheet und legt Farben (`--bg`, `--pink`, `--tuerkis`, `--glow`), die Überschriftenschrift (`--display`, nur Systemschriften) und alle Bauteile fest. Bewegung gibt es nur in der Navigation. Ältere Regeln in `index.html`, `guide.css` und `karte.css` regeln weiter die Anordnung; Farb- und Formänderungen gehören nach `vice.css`.
