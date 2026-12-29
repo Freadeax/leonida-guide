@@ -1,6 +1,6 @@
 # Leonida – Orchestrator
 
-GitHub bleibt die verbindliche Daten- und Codequelle. Der Orchestrator plant und prüft Arbeitsaufträge; er ist kein Hintergrundserver und ruft selbst keine KI-API auf. ChatGPT (oder ein Mensch mit einem lokalen Checkout) führt Aufgaben aus und sammelt die Ergebnisse. Der tägliche ChatGPT-Lauf kann bis zu fünf Helfer einsetzen; keine GitHub Actions, Cloudflare oder zusätzlichen Konten.
+GitHub bleibt die verbindliche Daten- und Codequelle. Der Orchestrator plant und prüft Arbeitsaufträge; er ist kein Hintergrundserver und ruft selbst keine KI-API auf. ChatGPT (oder ein Mensch mit einem lokalen Checkout) führt Aufgaben aus und sammelt die Ergebnisse. Der tägliche ChatGPT-Lauf kann bis zu fünf Helfer einsetzen; keine GitHub Actions, Cloudflare oder zusätzlichen Konten. Vercel ist als zweiter Auslieferungsweg erlaubt ([VERCEL.md](VERCEL.md)).
 
 ## Rollen und Reihenfolge
 

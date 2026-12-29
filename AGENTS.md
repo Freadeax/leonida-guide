@@ -12,7 +12,7 @@ Dieser Einstieg ist für ChatGPT/Codex, Claude Code und andere GitHub-fähige We
 ## Nicht verhandelbare Produktgrenzen
 - Story-Guide zuerst: stabile IDs, Quellen, zweisprachiger Bestand, verständliche Karten-/Routenunsicherheit und lokale Profile erhalten.
 - Developer Kit ist eine Referenzdatenbasis für unabhängige eigene Tools/Module, keine RP-Verwaltung. Online erst nach eigenständigem Beleg, Runtime erst nach dokumentierter zulässiger Schnittstelle. Unbekannte Engine-IDs/Positionen bleiben null.
-- Keine unautorisierten Spielassets, kopierten fremden Kartenregister, direkten Game-Zugriffe oder erfundenen Daten. Keine zusätzlichen Konten, Cloud-Dienste oder GitHub Actions. GitHub bleibt Projektgedächtnis und einzige verbindliche Code-/Datenquelle.
+- Keine unautorisierten Spielassets, kopierten fremden Kartenregister, direkten Game-Zugriffe oder erfundenen Daten. Keine zusätzlichen Konten, Cloud-Dienste oder GitHub Actions; einzige Ausnahme ist Vercel als zweiter Auslieferungsweg neben GitHub Pages (Philipp, 29.12.2026, siehe [docs/VERCEL.md](docs/VERCEL.md)). GitHub bleibt Projektgedächtnis und einzige verbindliche Code-/Datenquelle.
 - Recherche und Kandidaten außerhalb von public/ halten, Wartung v0.3 benutzen; niemals generierte Dateien von Hand editieren. Keine bestehenden Tile-Pakete überschreiben.
 
 ## Abschluss / Wiederaufnahme

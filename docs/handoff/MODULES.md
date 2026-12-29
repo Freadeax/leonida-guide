@@ -16,7 +16,7 @@ Der [maschinenlesbare Index](module-index.json) enthält alle am Ausgangscommit 
 | Wirtschaft | business.js, compass.js, data.js | Geld-, Fahrzeug-, Lagerplanung, Szenarien; Eingaben und Modellannahmen unterscheiden |
 | Problemmeldungen | reports.js, nachtrag.js, dezember.js | Bugs, Glitches, Patchfilter, Plattform- und Versionshinweise |
 | Kontextgrenzen | domain-core.js | lesende Modus-/Entwicklerstatus-Registry; keine Online-/RP-Verwaltung |
-| Hosting | _headers | historischer Cloudflare-Hinweis, von GitHub Pages ignoriert; kein zusätzlicher Hostingdienst |
+| Hosting | _headers, ../vercel.json | GitHub Pages (Hauptseite, ignoriert `_headers`) und parallel Vercel mit Headern aus `vercel.json`; siehe [Vercel](../VERCEL.md) |
 
 Siehe [Oberfläche](../OBERFLAECHE.md), [Karte](../KARTE.md), [Atlas](../ATLAS.md), [Kompass](../COMPASS.md), [Routing](../ROUTING.md).
 
@@ -70,6 +70,6 @@ Export nicht in public ablegen. Siehe [Developer Kit](../DEVELOPER_KIT.md) und [
 | tests/*.test.mjs und tests/test_*.py | npm run test:unit: Vertrags-, Orchestrator-, Coverage-, Wartungs-, Staging-, Domain-, Release-Guard-Tests |
 | scripts/build.mjs | npm run build: public → dist, Inhalts-Hashes und Build-ID |
 | scripts/release-guard.mjs / publish.mjs | npm run publish: sauberer aktueller origin/main, Pflichtprüfungen, Pages-Fast-forward |
-| scripts/verify-deploy.mjs | npm run verify-deploy: tatsächlich öffentliche Build-ID mit lokalem Commit vergleichen |
+| scripts/verify-deploy.mjs | npm run verify-deploy: öffentliche Build-ID von Pages und Vercel mit origin/main vergleichen |
 
 Keine GitHub Actions aktivieren. Node-/Python-/Git-/Browser-Recovery siehe [Release-Umgebung](../RELEASE_ENVIRONMENT.md). Browserlauf nicht durch Preflight oder Syntaxcheck ersetzen.

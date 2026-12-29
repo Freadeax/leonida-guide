@@ -88,6 +88,12 @@ Basis `origin/main` `c42960f`. Arbeitsweise: Aufgaben, Prüfnachweise und Review
 
 Nächste Schritte in dieser Reihenfolge: (1) Empfehlungen der Prüfer in die vier Register übernehmen, je Register ein kleiner Zweig; (2) Alt-ID-Zuordnung und Schreibfehler im Bestand als v0.3-Batches, damit Gate `inventory` laufen kann; (3) Grundwaffen als Listeneinträge ohne Karte; (4) Widersprüche Wirtschaft im Bestand klären; (5) Schreibweisen und Farbnamen im Spiel prüfen.
 
+## Nachtrag 29.12.2026 (7) · Vercel parallel zu GitHub Pages
+
+- Auftrag Philipp: Vercel direkt starten, beide Wege vollständig bedienen, bis Vercel sauber läuft; erst danach über eine Abschaltung von Pages nachdenken.
+- Vercel-Projekt `leonida-guide` ist mit dem Repo verbunden; https://leonida-guide-eight.vercel.app lieferte main `a5f6ad7` aus (`build.json` gelesen). Pages unverändert.
+- Einstellungen in `vercel.json`, Ablauf und Abnahmeliste in [VERCEL.md](../VERCEL.md). Keine Änderung an App, Daten oder Karte.
+
 ## Wiederaufnahme
 Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen. Den hier genannten Release niemals als automatisch gleich dem neuesten Main interpretieren. Die Roadmap ist die aktive Aufgabenliste, der Statusbericht dokumentiert den geprüften Ausgangspunkt.
 
