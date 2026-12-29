@@ -626,13 +626,13 @@
         },
         {
           "gate": "research-evidence",
-          "result": "not-run",
+          "result": "fail",
           "date": "2026-12-29",
-          "proof": "Quellen gelesen (research/ortsbezug-2026-12-29/), aber keine unabhängige Zweitprüfung."
+          "proof": "Unabhängige Zweitprüfung von Head 4466552: Kern der 5 Korrekturen gestützt; 3 Nachbesserungen (KeenGamer falsch zugeordnet und Gegenbeleg; Randy-Verneinung ohne Beleg und CODES_EXTRA widersprüchlich; Tola-Bay-Widerspruch entfernt)."
         }
       ],
       "preparable": true,
-      "note": "Stand 29.12.2026: Lage aller 41 Einträge ohne Position eingeordnet (5 ohne festen Ort, 9 mehrere Orte, 10 Verweis, 17 offen), Start/Ziel/Zugang als eigenes Feld in public/ortsbezug.js, fünf Ortsangaben korrigiert. Kein neuer Pin. Offen: Zweitprüfung der Belege, 17 offene Lagen, 138 Einträge ohne Autozugang. research/ortsbezug-2026-12-29/."
+      "note": "Stand 29.12.2026: Lage aller 41 Einträge ohne Position eingeordnet (5 ohne festen Ort, 9 mehrere Orte, 10 Verweis, 17 offen), Start/Ziel/Zugang als eigenes Feld in public/ortsbezug.js, fünf Ortsangaben korrigiert. Kein neuer Pin. Zweitprüfung: drei Punkte nachgebessert, Nachprüfung offen. Offen: 17 offene Lagen, 138 Einträge ohne Autozugang. research/ortsbezug-2026-12-29/."
     },
     {
       "id": "economy-catalog",

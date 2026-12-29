@@ -28,18 +28,6 @@
       "evidence": "Farm in Frogswater nordöstlich des Starlet Motel; Abholung des Vans am Farm Fix Meth Lab nördlich von Belville. Gespeicherte Kopie vom 29.12.",
       "published": "2026-12-17"
     },
-    "mqKgf": {
-      "name": "KeenGamer – Farm Fix Meth Lab",
-      "url": "https://www.keengamer.com/articles/guides/gta-6-how-to-complete-farm-fix-meth-lab-illegal-operation/",
-      "grade": "B",
-      "accessed": "2026-12-29",
-      "kind": "editorial",
-      "platform": "unknown",
-      "version": "unknown",
-      "locator": "Abschnitt zur Lage",
-      "evidence": "Farm Fix Meth Lab in Leonard County, nördlich von Belville und östlich von Ambrosia; die McKittrick-Farm-Aufträge werden als etwas anderes genannt. Gespeicherte Kopie vom 29.12.",
-      "published": "2026-12-08"
-    },
     "mqMgv": {
       "name": "Magic Game World – Moses' Vamos",
       "url": "https://www.magicgameworld.com/gta-6-moses-declasse-vamos-garage-code-and-location/",
@@ -100,9 +88,9 @@
       },
       "src": [
         "mqTgw",
-        "mqKgf"
+        "mqGgg"
       ],
-      "reason": "Der Bestand setzte das Farm Fix Meth Lab mit der McKittrick Farm gleich. Zwei gelesene Seiten führen beide als getrennte Orte in verschiedenen Countys.",
+      "reason": "Der Bestand setzte das Farm Fix Meth Lab mit der McKittrick Farm gleich. The Games Wiki und GAMES.GG führen beide als getrennte Orte in verschiedenen Countys. Gegenbeleg: Die KeenGamer-Übersicht der Final-Chapter-Überfälle verortet das Labor auf der McKittrick Farm.",
       "expected": {
         "de": {
           "r": "McKittrick Farm, Mitte Leonard County, nördlich der Nordausfahrt von Belville"
@@ -177,18 +165,18 @@
       "fields": {
         "n": "Garage mit '74 Vamos (Moses-Auftrag)",
         "r": "Freistehende Garage an der Rockledge Rd bei Grayson, Südwest-Lummox County",
-        "t": "Code 2727 öffnet die Garage mit dem Declasse Vamos. Der Wagen ist für Moses in Port Gellhorn, nicht für Randys Wunschliste."
+        "t": "Code 2727 öffnet die Garage mit dem Declasse Vamos. Laut zwei Guides ist der Wagen für Moses in Port Gellhorn; ShowGamer ordnet ihn Randys Wunschliste zu."
       },
       "en": {
         "n": "'74 Vamos garage (Moses request)",
         "r": "Standalone garage on Rockledge Rd near Grayson, south-west Lummox County",
-        "t": "Code 2727 opens the garage holding the Declasse Vamos. The car is for Moses in Port Gellhorn, not for Randy's Wish List."
+        "t": "Code 2727 opens the garage holding the Declasse Vamos. Two guides say the car is for Moses in Port Gellhorn; ShowGamer lists it under Randy's Wish List."
       },
       "src": [
         "mqMgv",
         "mqKgv"
       ],
-      "reason": "Zwei gelesene Seiten ordnen Code und Garage dem Moses-Auftrag zu und nennen den Ort; die bisherige Zuordnung zu Randy stützen sie nicht.",
+      "reason": "Zwei gelesene Seiten ordnen Code und Garage dem Moses-Auftrag zu und nennen den Ort; zu Randy sagen sie nichts. Der Widerspruch zu ShowGamer (c685aaf) bleibt im Text vermerkt.",
       "expected": {
         "de": {
           "n": "Garage mit '74 Vamos (Randys Wunschliste)",
@@ -209,10 +197,10 @@
     {
       "id": "n-prasident-russo-3-iaa-black-site-luke-mit-baum-t",
       "fields": {
-        "r": "Kiefernwald bei Big Pine, Nord-Mariana County: südlich der Schnellstraße, südwestlich des Ammu-Nation an der Ausfahrt, westlich der Beschriftung „Big Pine“ und nordöstlich eines kleinen Teichs. Luke im Boden, Tastenfeld an einem Baum"
+        "r": "Kiefernwald bei Big Pine, Nord-Mariana County: südlich der Schnellstraße, südwestlich des Ammu-Nation an der Ausfahrt, westlich der Beschriftung „Big Pine“ und nordöstlich eines kleinen Teichs. Luke im Boden, Tastenfeld an einem Baum (Game Rant nennt die Gegend Tola Bay)"
       },
       "en": {
-        "r": "Pine woods near Big Pine, North Mariana County: south of the highway, south-west of the Ammu-Nation by the exit, west of the “Big Pine” label and north-east of a small pond. Hatch in the ground, keypad on a tree"
+        "r": "Pine woods near Big Pine, North Mariana County: south of the highway, south-west of the Ammu-Nation by the exit, west of the “Big Pine” label and north-east of a small pond. Hatch in the ground, keypad on a tree (Game Rant names the Tola Bay area)"
       },
       "src": [
         "mqAth",

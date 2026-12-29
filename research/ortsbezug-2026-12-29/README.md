@@ -15,15 +15,15 @@ Einträge der Prioritätsstufen 1 bis 3 im Audit: 61 → 37. Die Daten stehen in
 
 ## Korrekturen (Batch `research/batches-v3/map-quality-2026-12-29.json`)
 
-- **Farm Fix Meth Lab ist nicht die McKittrick Farm.** Der Bestand setzte beide gleich. The Games Wiki und KeenGamer trennen sie: Labor in Leonard County nördlich von Belville, Farm in Kelly County beim Starlet Motel.
+- **Farm Fix Meth Lab ist nicht die McKittrick Farm.** Der Bestand setzte beide gleich. The Games Wiki und GAMES.GG trennen sie: Labor in Leonard County nördlich von Belville, Farm in Kelly County beim Starlet Motel. Gegenbeleg: Die [KeenGamer-Übersicht](https://www.keengamer.com/articles/guides/gta-6-all-final-chapter-robbery-locations-safe-codes-and-loot/) verortet das Labor auf der McKittrick Farm.
 - **Kyle 2** beginnt am Farm Fix Meth Lab (The Games Wiki, GAMES.GG) und endet in Kyles Scheune.
 - **Kyle 3**: Farm etwa eine Meile östlich (The Games Wiki) bzw. nordöstlich (GAMES.GG) des Starlet Motel.
-- **Garage mit Code 2727** gehört zum Moses-Auftrag bei Grayson, nicht zu Randys Wunschliste (Magic Game World, KeenGamer). Die ID behält das alte Wort.
-- **IAA Black Site**: Luke genauer beschrieben (AllThings.How, Windows Central).
+- **Garage mit Code 2727** gehört laut Magic Game World und KeenGamer zum Moses-Auftrag bei Grayson; zu Randy sagen beide nichts. ShowGamer und TechWiser ordnen den Wagen Randys Wunschliste zu, der Widerspruch steht im Eintrag. Die Codeliste (`CODES_EXTRA`) ist angeglichen. Die ID behält das alte Wort.
+- **IAA Black Site**: Luke genauer beschrieben (AllThings.How, Windows Central). Game Rant nennt die Gegend Tola Bay, der Hinweis bleibt im Text.
 
 ## Verweise und ihre Begründung
 
-- Richard Barebone 1/2 → #105/#106 und Hyde Island 1/2 → #114/#115: Game Checklists beschreibt Schiffsrumpf bzw. Höhle; die nummerierten Einträge beschreiben dasselbe. Zuordnung aus der Beschreibung, nicht am Bild geprüft.
+- Richard Barebone 1/2 → #105/#106 und Hyde Island 1/2 → #114/#115: Game Checklists beschreibt Schiffsrumpf bzw. Höhle; die nummerierten Einträge beschreiben dasselbe. Zuordnung aus der Beschreibung, nicht am Bild geprüft. Hyde Island bleibt nur wahrscheinlich: PowerPyx nennt die Saint Attaway Islands.
 - Meerwunder 1–3 → Wrack als Anker. Welche der Nummern #118–#125 gemeint sind, ist offen.
 - IAA Black Site → „Brainwasher 1992“: laut Windows Central derselbe Bunker. Der Punkt ist nur eine Gebietsnäherung.
 - Pilot Pete 2 → Karte #34 auf demselben Flugplatz (PowerPyx: Wild Hog Airfield); nicht der Hangar.
@@ -34,6 +34,7 @@ Kyle 3, Tyrone 2 (Diner und Motel ohne Straßennamen), drei Featherstone-Flaming
 
 ## Grenzen
 
-- Seiten über einen zusammenfassenden Abrufdienst gelesen, teils gespeicherte Kopien vom 28. und 29.12. Unabhängigkeit der Seiten nicht belegt, keine Zweitprüfung.
+- Seiten über einen zusammenfassenden Abrufdienst gelesen, teils gespeicherte Kopien vom 28. und 29.12. Unabhängigkeit der Seiten nicht belegt.
+- [Zweitprüfung](../zweitpruefung-map-quality-2026-12-29/README.md) am Head `4466552`: „fail“ mit drei Punkten, danach hier nachgebessert. Sie umfasst nicht die Einordnungen `offen`, `mehrere` und `ohne-ort`.
 - Start, Ziel und Zugang sind für neun Einträge erfasst, nicht für alle Missionen.
 - 138 positionierte Einträge ohne Autozugang im Modell bleiben unverändert; ein Straßenanschluss wurde nirgends erfunden.

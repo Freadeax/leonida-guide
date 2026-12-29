@@ -32,7 +32,7 @@
     "c-tyrone-1-take-out-kitty-litter":e("mehrere",null,"Mehrere Labore in verschiedenen Vierteln, im Spiel als lila Suchgebiete markiert.","Several labs in different districts, marked in game as purple search areas."),
     "bret-decks":e("verweis","killtelligence","Abgabe bei Bret.","Hand in to Bret."),
     "n-kokain-flamingo-richard-barebone-state-park-1-2":e("verweis","pp-fl-105","Entspricht nach der Beschreibung (Schiffswrack am Ufer) den Flamingos #105 und #106. Dort abhaken.","By description (ship hull on the shore) these are flamingos #105 and #106. Tick them there."),
-    "n-kokain-flamingo-sudwest-hyde-island-1-2":e("verweis","pp-fl-114","Entspricht nach der Beschreibung (Höhle südwestlich von Hyde Island) den Flamingos #114 und #115. Dort abhaken.","By description (cave south-west of Hyde Island) these are flamingos #114 and #115. Tick them there."),
+    "n-kokain-flamingo-sudwest-hyde-island-1-2":e("verweis","pp-fl-114","Wahrscheinlich die Flamingos #114 und #115 (Höhle südwestlich von Hyde Island). Dort abhaken.","Probably flamingos #114 and #115 (cave south-west of Hyde Island). Tick them there."),
     "v9-266790f6":e("verweis","n-wreck-of-the-meerwunder",...WRECK),
     "v9-5534232d":e("verweis","n-wreck-of-the-meerwunder",...WRECK),
     "v9-5a6a8979":e("verweis","n-wreck-of-the-meerwunder",...WRECK),

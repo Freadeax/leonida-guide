@@ -244,7 +244,7 @@ LH.CODES_EXTRA = [
   { n: "Saber Shipping Yard (Guardia Brothers)", c: "8046", w: "Tresor", q: "e", src: ["cv"] },
   { n: "Belville – Final Chapter", c: "2121", w: "Tresor (Illegal Operation)", q: "e", src: ["cv"] },
   { n: "Nova Auto Junkyard", c: "7777", w: "Tresor", q: "e", src: ["bb"] },
-  { n: "Garage mit '74 Vamos (Randys Wunschliste)", c: "2727", w: "Garagentor – Tipp: auf die Schilder achten", q: "m", src: ["cv"] }
+  { n: "Garage mit '74 Vamos (Moses-Auftrag)", c: "2727", w: "Garagentor an der Rockledge Rd bei Grayson – Tipp: auf die Schilder achten", q: "m", src: ["cv", "mqMgv", "mqKgv"] }
 ];
 LH.CODES_HINWEIS = "Missions-Codes sind fest. Andere Tresorcodes können je nach Spielstand zufällig sein – dann Kassierer, Ladenbesitzer oder Hehler einschüchtern, oder den Tresor sprengen.";
 
