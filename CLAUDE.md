@@ -17,13 +17,15 @@ Projektsprache ist Deutsch. Statische Web-App (Karte + Ratgeber zu GTA VI / Leon
 - Größenbudget: je Datei ≤ 25 MiB (Cloudflare-Grenze, Warnung ab 5 MiB), ≤ 20.000 Dateien, gesamt ≤ 150 MiB, Programm + Daten ohne Leaflet und Kacheln ≤ 5 MiB (bis 29.11.2026: 1,5 MiB; angehoben auf Wunsch von Philipp, GitHub Pages liefert gzip aus → ca. 1–1,5 MB Übertragung).
 - Browserprüfungen brauchen Playwright (`npm ci && npx playwright install chromium`). Fehlendes Playwright bricht die Abnahme ab. Vor dem Merge auch `npm run check:webkit` ausführen. Für beide Browser: `npx playwright install --with-deps chromium webkit`; `npm run preflight` prüft den tatsächlichen Start, ersetzt aber keine Pflichtabnahme. Siehe `docs/RELEASE_ENVIRONMENT.md`.
 
-## 3. Bereitstellung: GitHub Pages (ohne GitHub Actions)
+## 3. Bereitstellung: GitHub Pages und Vercel parallel (ohne GitHub Actions)
+- Seit 29.12.2026 auf Wunsch von Philipp zweigleisig: Pages bleibt Hauptseite, Vercel läuft vollständig mit. Pages nicht abschalten oder umleiten, bis Philipp das entscheidet. Einzelheiten und Abnahmeliste: `docs/VERCEL.md`.
+- Vercel: https://leonida-guide-eight.vercel.app – baut jeden Stand von `main` automatisch, jeder andere Zweig (außer `gh-pages`) bekommt einen Vorschau-Link. Einstellungen stehen in `vercel.json`. Deshalb gilt: nur vollständig geprüfte Stände nach `main`.
 - Live: https://freadeax.github.io/leonida-guide/ (Seite liegt unter einem Unterpfad → nur relative Pfade verwenden).
 - Keine GitHub Actions. Pages liefert den Zweig `gh-pages` aus (Settings → Pages → Source „Deploy from a branch“ → `gh-pages` / root).
 - `gh-pages` enthält nur die gebaute Seite (`dist/` + `.nojekyll`) und wird nie von Hand bearbeitet.
 - Veröffentlichen: nach dem Merge auf `main` → `npm run publish` (prüft sauberen Stand, läuft `npm run check`, schiebt `dist/` nach `gh-pages` (nur aktueller sauberer `origin/main`; kein Branch-Override, keine verwaiste Ersatz-Deployment-Branch bei Fetch-Fehler)). Bei rotem Check wird nichts veröffentlicht.
-- Danach: `npm run verify-deploy` – Build-ID live muss dem Commit auf `main` entsprechen.
-- Kachelpakete nie überschreiben, geänderte Kacheln nur unter neuem Pfad (z. B. `tiles/v2/`). `public/_headers` wirkt nur bei Cloudflare Pages (früheres Projekt `leonida-helfer`, nicht mehr Hauptweg).
+- Danach: `npm run verify-deploy` – prüft Pages und Vercel; die Build-ID beider Seiten muss dem Commit auf `main` entsprechen.
+- Kachelpakete nie überschreiben, geänderte Kacheln nur unter neuem Pfad (z. B. `tiles/v2/`). `public/_headers` wirkt nur bei Cloudflare Pages (früheres Projekt `leonida-helfer`, nicht mehr Hauptweg); auf Vercel gelten die Header aus `vercel.json`.
 
 ## 4. Git
 - Roadmap und Rollen: `docs/ORCHESTRATOR.md`, `research/roadmap.json`. Vor Merge zusätzlich `npm run test:unit`; bei fehlenden Pflichtprüfungen Draft erhalten.

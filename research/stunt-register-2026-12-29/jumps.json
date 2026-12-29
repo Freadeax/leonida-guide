@@ -51,7 +51,7 @@
    "kind": "editorial-guide-with-own-map",
    "read": "page",
    "independent_of": [],
-   "evidence": "130 Namen, eigene Nummerierung 1–130 von Nord nach Süd in 7 Gebietsgruppen (nicht Counties); County-Summen 13/16/17/29/55 genannt. Kaum Ortsdetails. Nennt Belohnung für alle 130 (Berserker Sanchez) – nur diese eine Quelle."
+   "evidence": "130 Namen, eigene Nummerierung 1–130 von Nord nach Süd in 7 Gebietsgruppen (nicht Counties); County-Summen 13/16/17/29/55 genannt. Kaum Ortsdetails. Nennt Belohnung für alle 130 (Berserker Sanchez), ebenso allthings.how."
   },
   "tgw": {
    "name": "TheGamesWiki: Stunt Jumps",
@@ -65,6 +65,33 @@
    "independent_of": [],
    "evidence": "Tabelle mit 130 Zeilen (in zwei Abrufen gelesen): Name, Gebiet, Ortsnotiz, Zusatzaufgabe. Seite ist laut eigener Angabe KI-gestützt entworfen und redaktionell geprüft, ohne Quellenangaben. Eigene County-Tabelle (53/16/13/19/29) widerspricht der eigenen Zeilenliste (55/17/13/16/29). The Hog House ohne Ort."
   },
+  "gtm": {
+   "name": "Gamertag Mythras: Stunt Jump Locations",
+   "url": "https://gamertagmythras.com/blog/gta-6/gta-6-stunt-jump-locations",
+   "accessed_at": "2026-12-29",
+   "fetch_copy_retrieved": "2026-12-28",
+   "platform": "unknown",
+   "version": "930.087.001 erwähnt",
+   "kind": "editorial-guide",
+   "read": "page",
+   "read_by": "zweitpruefung-2026-12-29",
+   "independent_of": [
+    "pp"
+   ],
+   "evidence": "In der Zweitprüfung gelesen: 130 Namen je County (17/55/13/29/16), schreibt „Thundergolf“. Laut eigener Angabe aus PowerPyx, Mobalytics und Metaforge zusammengestellt, also nicht unabhängig; deshalb nicht in listed_in gezählt. Belegt aus den Update-Notizen nur, dass es eine Belohnung für alle 130 gibt."
+  },
+  "ath": {
+   "name": "AllThings.How: Stunt Jump Locations",
+   "url": "https://allthings.how/gta-6-stunt-jump-locations/",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "read_by": "zweitpruefung-2026-12-29",
+   "independent_of": [],
+   "evidence": "In der Zweitprüfung gelesen: 130 Nummern nur mit Gebiet, fast ohne Namen; andere Gebietsnamen als TheGamesWiki, daher nicht auf die 130 abbildbar. Nennt 202/40/25, 250 und 50, aber weder 397 noch 300. Nennt die Berserker Sanchez als Belohnung."
+  },
   "nrm-video": {
    "name": "NRMgamingHD: 130 Stunt Jumps (Video)",
    "url": "https://www.youtube.com/watch?v=oqw_OkUlTvE",
@@ -76,7 +103,7 @@
    "evidence": "Heute nicht abgerufen; nur als Backlog-Hinweis (Howe Dairy / doppeltes South Ambrosia Water Treatment) berücksichtigt."
   },
   "others-snippet": {
-   "name": "Suchtreffer ohne Seitenabruf: allthings.how, metaforge.app, finalboss.io (Liste und Karte), dexerto (67 gefunden), libertycity.net (134 Marker), vicecitydb, egamers, showgamer",
+   "name": "Suchtreffer ohne Seitenabruf: metaforge.app, finalboss.io (Liste und Karte), dexerto (67 gefunden), libertycity.net (134 Marker), vicecitydb, egamers, showgamer",
    "url": "https://finalboss.io/gta-6-stunt-jump-locations",
    "accessed_at": "2026-12-29",
    "kind": "mixed",
@@ -121,6 +148,13 @@
    "kelly": 29,
    "lummox": 16
   },
+  "gtm": {
+   "mariana": 17,
+   "vice-dale": 55,
+   "leonard": 13,
+   "kelly": 29,
+   "lummox": 16
+  },
   "tgw_own_summary_table": {
    "mariana": 16,
    "vice-dale": 53,
@@ -144,7 +178,9 @@
     "pp",
     "click",
     "nlm",
-    "tgw"
+    "tgw",
+    "gtm",
+    "ath"
    ],
    "item_register_read": false
   },
@@ -154,7 +190,9 @@
     "pp",
     "click",
     "nlm",
-    "tgw"
+    "tgw",
+    "gtm",
+    "ath"
    ],
    "item_register_read": false
   },
@@ -164,7 +202,9 @@
     "pp",
     "click",
     "nlm",
-    "tgw"
+    "tgw",
+    "gtm",
+    "ath"
    ],
    "item_register_read": false,
    "known_guides_not_read_today": [
@@ -174,7 +214,7 @@
    ]
   },
   "sum_check": "130+202+40+25=397",
-  "caveat": "Alle vier Seiten nennen dieselbe Aufteilung; ob sie die Zahl unabhängig aus dem Spielmenü haben oder voneinander, ist nicht belegt. Keine offizielle Rockstar-Angabe gelesen."
+  "caveat": "Alle sechs Seiten nennen dieselbe Aufteilung; ob sie die Zahl unabhängig aus dem Spielmenü haben oder voneinander, ist nicht belegt. Keine offizielle Rockstar-Angabe gelesen."
  },
  "legacy_unmapped": [
   {
@@ -571,7 +611,10 @@
    "id": "story.stuntjump.mariana-key-lento-bridge-west",
    "name": "Key Lento Bridge West",
    "county": "mariana",
-   "area": null,
+   "area": {
+    "en": "between Abismo Key and Key Lento",
+    "src": "tgw"
+   },
    "start": [
     {
      "src": "tgw",
@@ -633,7 +676,10 @@
    "id": "story.stuntjump.mariana-key-lento-bridge-east",
    "name": "Key Lento Bridge East",
    "county": "mariana",
-   "area": null,
+   "area": {
+    "en": "between Abismo Key and Key Lento",
+    "src": "tgw"
+   },
    "start": [
     {
      "src": "tgw",
@@ -4720,7 +4766,7 @@
    "identity_pages_read": 4,
    "detail_pages_read": 1,
    "legacy_ids": [],
-   "note": "Schreibweise: „Thundergulf“ (PowerPyx, The Click) gegen „Thundergolf“ (Neon Lights Media, TheGamesWiki). Ingame-Schreibweise prüfen.",
+   "note": "Schreibweise nicht gesichert: „Thundergulf“ (PowerPyx, The Click) gegen „Thundergolf“ (Neon Lights Media, TheGamesWiki, Gamertag Mythras; Letztere nennt dafür auch Mobalytics und Metaforge). Name und ID bleiben bis zur Prüfung im Spiel vorläufig.",
    "position": null,
    "position_status": "unverified",
    "states": {
@@ -4783,7 +4829,10 @@
    "id": "story.stuntjump.leonard-richard-barebone-overpass-south",
    "name": "Richard Barebone Overpass South",
    "county": "leonard",
-   "area": null,
+   "area": {
+    "en": "Richard Barebone State Park",
+    "src": "tgw"
+   },
    "start": [
     {
      "src": "tgw",
@@ -4840,7 +4889,10 @@
    "id": "story.stuntjump.leonard-richard-barebone-overpass-north",
    "name": "Richard Barebone Overpass North",
    "county": "leonard",
-   "area": null,
+   "area": {
+    "en": "Richard Barebone State Park",
+    "src": "tgw"
+   },
    "start": [
     {
      "src": "tgw",
@@ -5668,10 +5720,7 @@
    "id": "story.stuntjump.kelly-starlet-motel-construction",
    "name": "Starlet Motel Construction",
    "county": "kelly",
-   "area": {
-    "en": "Port Gellhorn",
-    "src": "tgw"
-   },
+   "area": null,
    "start": [
     {
      "src": "tgw",
@@ -5709,7 +5758,7 @@
      "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
     }
    ],
-   "note": null,
+   "note": "Gebiet ungeklärt: „Port Gellhorn“ (erste Lesung TheGamesWiki), nur „Starlet Motel“ (Zweitlesung derselben Seite), „Frogswater“ (allthings.how).",
    "position": null,
    "position_status": "unverified",
    "states": {
@@ -5995,7 +6044,10 @@
    "id": "story.stuntjump.kelly-saputka-river",
    "name": "Saputka River",
    "county": "kelly",
-   "area": null,
+   "area": {
+    "en": "Frogswater",
+    "src": "tgw"
+   },
    "start": [
     {
      "src": "tgw",
@@ -7385,5 +7437,10 @@
    },
    "ingame_verified": false
   }
- ]
+ ],
+ "second_review": {
+  "date": "2026-12-29",
+  "report": "research/zweitpruefung-2026-12-29/koerbe-stunts/README.md",
+  "applied": "Zwei gelesene Quellen ergänzt, fünf Gebiete nachgetragen, Gebiet des Starlet-Sprungs als ungeklärt geführt, Notiz zu Thundergulf und zur Belohnung berichtigt."
+ }
 }
