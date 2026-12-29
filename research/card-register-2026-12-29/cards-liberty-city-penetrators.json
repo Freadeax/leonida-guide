@@ -28,7 +28,7 @@
   },
   "click-lcp": {
    "name": "The Click GG: Liberty City Penetrators Card Locations – 24-Card Checklist",
-   "url": "https://www.theclick.gg/?p=126451",
+   "url": "https://www.theclick.gg/gta-6-liberty-city-penetrators-card-locations/",
    "published_at": "2026-11-28",
    "modified_at": "2026-12-08",
    "accessed_at": "2026-12-29",
@@ -37,7 +37,8 @@
    "kind": "editorial-guide",
    "read": "page",
    "independent_of": [],
-   "evidence": "24 rows with player, colour, district and spot; no album numbers; one alternative (D'Angelou Miles); method not stated."
+   "evidence": "24 rows with player, colour, district and spot; no album numbers; one alternative (D'Angelou Miles); method not stated.",
+   "url_first_read": "https://www.theclick.gg/?p=126451"
   },
   "noob-lcp": {
    "name": "NoobFeed: All Liberty City Penetrators Collectible Card Locations",
@@ -1228,5 +1229,10 @@
   "Push Square nur als Suchtreffer (1 Karte dokumentiert).",
   "Keine Vandal-Seite zu diesem Set gesucht/gefunden.",
   "Albumnummern stammen allein von PowerPyx (Bestand stützt 7, 8, 10, 13, 21)."
- ]
+ ],
+ "second_review": {
+  "date": "2026-12-29",
+  "report": "research/zweitpruefung-2026-12-29/karten/",
+  "applied": "The Click auf die kanonische Adresse umgestellt (?p=-Adresse bei Prüfer A nicht abrufbar)."
+ }
 }

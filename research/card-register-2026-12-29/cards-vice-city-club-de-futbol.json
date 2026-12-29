@@ -73,9 +73,10 @@
    "platform": "unknown",
    "version": "unknown",
    "kind": "editorial-guide",
-   "read": "snippet",
+   "read": "page",
    "independent_of": [],
-   "evidence": "Search snippet only: \"Oskar Wolff (turquesa)\" with image number 05, \"Oskar Wolff (rosa)\" 06, Ayokunumi Kasimu 03."
+   "evidence": "Read in the second review: 22 of 30 slots filled, 8 „Próximamente“; with album numbers, among them 04 plateado, 05 turquesa (Belville), 06 rosa.",
+   "read_by": "zweitpruefung-2026-12-29"
   },
   "ps-vcf": {
    "name": "Push Square: card locations (WIP)",
@@ -232,10 +233,11 @@
    "variant_as_named": {
     "pp-vcf": "Silver",
     "noob-vcf": "Silver",
-    "click-vcf": "Silver"
+    "click-vcf": "Silver",
+    "vandal-vcf": "plateado"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 3,
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
    "grade": "B",
    "legacy_ids": [],
    "occurrences": [
@@ -265,10 +267,11 @@
    "variant_as_named": {
     "pp-vcf": "White",
     "noob-vcf": "Teal",
-    "click-vcf": "Teal"
+    "click-vcf": "Teal",
+    "vandal-vcf": "turquesa"
    },
-   "read_pages_naming_identity": 2,
-   "read_pages_not_evidently_dependent": 2,
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
    "grade": "B",
    "legacy_ids": [],
    "occurrences": [
@@ -298,10 +301,11 @@
    "variant_as_named": {
     "pp-vcf": "Pink",
     "noob-vcf": "Dusty Pink",
-    "click-vcf": "Dusty Pink"
+    "click-vcf": "Dusty Pink",
+    "vandal-vcf": "rosa"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 3,
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 4,
    "grade": "B",
    "legacy_ids": [],
    "occurrences": [
@@ -1135,7 +1139,7 @@
  "conflicts": [
   {
    "topic": "Farbe Albumkarte 5 (Oskar Wolff)",
-   "details": "PowerPyx: „White“. NoobFeed und The Click führen keinen weißen Oskar Wolff, sondern „Teal“ am selben Ort (Belville, Vorgarten mit Fußballtor); der Vandal-Suchtreffer zeigt „turquesa“ mit Bildnummer 05. Das Muster der Nachbarspieler (Silber/Teal/Pink) spricht ebenfalls für Teal. Register: „teal“; PowerPyx-Angabe als wahrscheinlicher Fehler vermerkt.",
+   "details": "PowerPyx: „White“. NoobFeed und The Click führen keinen weißen Oskar Wolff, sondern „Teal“ am selben Ort (Belville, Vorgarten mit Fußballtor); Vandal (in der Zweitprüfung gelesen) nennt Nummer 05 „turquesa“ in Belville. Drei gelesene Seiten stehen gegen PowerPyx. Das Muster der Nachbarspieler (Silber/Teal/Pink) spricht ebenfalls für Teal. Register: „teal“; PowerPyx-Angabe als wahrscheinlicher Fehler vermerkt.",
    "sources": [
     "pp-vcf",
     "noob-vcf",
@@ -1186,6 +1190,14 @@
     "noob-vcf",
     "click-vcf"
    ]
+  },
+  {
+   "topic": "Oskar Wolff Silber (Platz 4): Gebiet",
+   "details": "PowerPyx: Oldby Island. Vandal: Washington Beach.",
+   "sources": [
+    "pp-vcf",
+    "vandal-vcf"
+   ]
   }
  ],
  "metrics": {
@@ -1206,7 +1218,12 @@
  },
  "not_run": [
   "The Click: direkter Download zeigte eine Warteseite; gelesen über das Abrufwerkzeug aus einer gespeicherten Kopie vom 26.12.2026 – kein wörtlicher Tabellenabgleich, Stand möglicherweise drei Tage alt.",
-  "Vandal, Push Square, Dexerto nur als Suchtreffer.",
+  "Push Square, Dexerto nur als Suchtreffer. Vandal: Einzelabgleich nur für die Plätze 4–6 übernommen.",
   "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
- ]
+ ],
+ "second_review": {
+  "date": "2026-12-29",
+  "report": "research/zweitpruefung-2026-12-29/karten/",
+  "applied": "Vandal als gelesen geführt, Platz 5 Teal dreifach belegt, Gebietsabweichung bei Platz 4 vermerkt."
+ }
 }

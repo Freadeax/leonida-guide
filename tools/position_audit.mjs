@@ -9,7 +9,7 @@
 // Der Text zu jedem Grundcode steht einmal unter regel.gruende.
 //   Start     = Referenzstart des Zugangsmodells (Jasons Haus); kein Missionsstart.
 // Ob ein Eintrag fachlich einen Missions-Start, ein Ziel oder einen Zugang meint,
-// steht im Bestand nicht als Feld. Das Audit rät das nicht (rolle_im_bestand: null).
+// steht in public/ortsbezug.js (wege, lage). Ohne Eintrag dort rät das Audit nicht (rolle_im_bestand: null).
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {resolve} from 'node:path';
@@ -51,7 +51,10 @@ export function relevanz(o, gruppenIds) {
 //   3  ohne Position ODER Quellen uneins, übriges
 //   4  positioniert, aber kein Autozugang / kein belegter Rundweg / Zugang nicht berechnet
 //   5  nur ungefähre Lage und/oder nur Einzelbeleg
-export function prioritaet(gruende, relevanzStufe) {
+// Ohne eigene Position, aber mit geklärter Lage (kein Einzelort oder kartierter Verweis): Stufe 5.
+export const GEKLAERT = Object.freeze(['ohne-ort', 'mehrere', 'verweis']);
+export function prioritaet(gruende, relevanzStufe, lage = null) {
+  if (gruende.includes('ohne-position') && !gruende.includes('quellen-uneins') && GEKLAERT.includes(lage)) return 5;
   if (gruende.includes('ohne-position') || gruende.includes('quellen-uneins')) return relevanzStufe;
   if (gruende.some(g => ['kein-autozugang', 'autozugang-ohne-rundweg', 'zugang-nicht-berechnet'].includes(g))) return 4;
   return 5;
@@ -89,12 +92,13 @@ export function audit(places, refGroups = {groups: {}, flamingos: []}, meta = {}
       quellenlage: o.q ?? null,
       quellen_anzahl: Array.isArray(o.src) ? o.src.length : 0,
       gruende,
-      prioritaet: prioritaet(gruende, rel.stufe),
+      prioritaet: prioritaet(gruende, rel.stufe, o.lage),
       relevanz: rel.stufe,
       relevanz_grund: rel.grund,
       dringlichkeit: gruende.reduce((n, g) => n + GRUENDE[g].gewicht, 0),
       position: {
         vorhanden: !!o.p,
+        lage: o.lage ?? null,
         lage_art: o.p ? LAGE[o.g] ?? null : null,
         ortsangabe_im_bestand: o.r ?? null,
         verweis_auf: o.at ?? null,
@@ -105,7 +109,7 @@ export function audit(places, refGroups = {groups: {}, flamingos: []}, meta = {}
         abstand_modell_auto: typeof o.access[3] === 'number' ? o.access[3] : null,
         strasse_auto: o.access[4] || null,
       } : null,
-      rolle_im_bestand: null,
+      rolle_im_bestand: o.wege?.length ? o.wege.map(w => w.rolle) : null,
     });
   }
   eintraege.sort((a, b) => a.prioritaet - b.prioritaet || a.relevanz - b.relevanz || b.dringlichkeit - a.dringlichkeit || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
@@ -123,7 +127,7 @@ export function audit(places, refGroups = {groups: {}, flamingos: []}, meta = {}
     bestand: {sha256_orte: meta.sha256 ?? null, eintraege: places.length, mit_position: places.filter(o => o.p).length},
     regel: {
       relevanz: {1: '100-%-relevant (Sammelgruppe, Kategorie samm oder Typ ' + HUNDERT_TYPEN.join('/') + ')', 2: 'Waffen (Kategorie waffe)', 3: 'übriges'},
-      prioritaet: {1: 'ohne Position oder Quellen uneins · 100-%-relevant', 2: 'ohne Position oder Quellen uneins · Waffe', 3: 'ohne Position oder Quellen uneins · übriges', 4: 'positioniert, Autozugang fehlt oder Rundweg nicht belegt', 5: 'nur ungefähre Lage und/oder Einzelbeleg'},
+      prioritaet: {1: 'ohne Position oder Quellen uneins · 100-%-relevant', 2: 'ohne Position oder Quellen uneins · Waffe', 3: 'ohne Position oder Quellen uneins · übriges', 4: 'positioniert, Autozugang fehlt oder Rundweg nicht belegt', 5: 'nur ungefähre Lage und/oder Einzelbeleg, oder ohne Position mit geklärter Lage'},
       sortierung: 'prioritaet, relevanz, dringlichkeit (Summe der Grundgewichte, absteigend), id',
       gruende: Object.fromEntries(Object.entries(GRUENDE).map(([k, v]) => [k, v])),
     },
@@ -133,6 +137,7 @@ export function audit(places, refGroups = {groups: {}, flamingos: []}, meta = {}
       ohne_position: ohne.length,
       ohne_position_mit_verweis: ohne.filter(e => e.position.verweis_auf).length,
       ohne_position_nach_relevanz: Object.fromEntries([1, 2, 3].map(r => [r, ohne.filter(e => e.relevanz === r).length])),
+      ohne_position_nach_lage: Object.fromEntries(['ohne-ort', 'mehrere', 'verweis', 'offen', 'ungeklaert'].map(l => [l, ohne.filter(e => (e.position.lage ?? 'ungeklaert') === l).length])),
       pro_grund: proGrund,
       pro_prioritaet: proPrio,
       q_e_mit_mehreren_quellen: zaehle(e => e.quellenlage === 'e' && e.quellen_anzahl > 1),
