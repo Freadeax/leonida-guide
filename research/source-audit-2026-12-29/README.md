@@ -77,9 +77,9 @@ Keine offizielle Ankündigung gefunden (nur Suchtreffer von Redaktionen, Stand 1
 | Prüfung | Ergebnis |
 |---|---|
 | `npm run orchestrate -- check` | bestanden, 17 Aufgaben gültig |
-| `npm run test:unit` | bestanden auf `bbafd2e`: 39 Node + 29 Python = 68/68 |
-| `npm run inventory`, `inventory:v3`, `coverage` | bestanden: 1.723 Orte, 1.682 Positionen, 752 Quellen, 131 Kachelpakete |
-| `npm run check` mit Chromium | bestanden auf `bbafd2e`: Chrome for Testing 159.0.8154.112 per `CHROMIUM_PATH`, 0 Fehler / 0 Warnungen, PC/iPad/iPhone je DE+EN, 19 Ansichten, Offline, Barrierefreiheit, 173 Dateien / 87,4 MiB |
+| `npm run test:unit` | bestanden auf `22c4678`: 39 Node + 29 Python = 68/68 |
+| `npm run inventory`, `inventory:v3`, `coverage` | bestanden: 1.723 Orte, 1.682 Positionen, 752 Quellen, 131 Kachelpakete, 23 Glitches (5 behoben) |
+| `npm run check` mit Chromium | bestanden auf `22c4678` (mit der Änderung an `dezember.js`): Chrome for Testing 159.0.8154.112 per `CHROMIUM_PATH`, 0 Fehler / 0 Warnungen, PC/iPad/iPhone je DE+EN, 19 Ansichten, Offline, Barrierefreiheit, 173 Dateien / 87,4 MiB. Folgecommit ändert nur diese Markdown-Datei |
 | `npm run check:webkit` | **nicht ausgeführt**: WebKit-Download in dieser Umgebung gesperrt (cdn.playwright.dev nicht erreichbar) |
 | `npm run verify-deploy` | **nicht ausgeführt**: freadeax.github.io aus der Shell gesperrt. Ersatzbeleg: `build.json` im Zweig `gh-pages` (`cba1ea5`) nennt Commit `8705411` = main |
 | Ingame | nicht ausgeführt |
