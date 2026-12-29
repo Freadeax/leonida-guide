@@ -107,7 +107,7 @@ function crossesWater(land,p,q,d){
   }
   return false;
 }
-function snap(g,p,opt){
+function snap(g,p,opt,accept=()=>true){
   if(!p||!p.every(Number.isFinite))return null;
   let best=null,score=Infinity;
   for(let x=cell(p[0]-180);x<=cell(p[0]+180);x++)
@@ -119,14 +119,14 @@ function snap(g,p,opt){
         const point=[a[0]+t*dx,a[1]+t*dy,a[2]+t*(b[2]-a[2])];
         const gap=Math.hypot(point[0]-p[0],point[1]-p[1]);
         const rank=gap+(edge.kind===7?12:edge.kind<=1&&gap>8?22:0);
-        if(rank>=score||gap>180||crossesWater(g.land,p,point,gap))continue;
+        if(rank>=score||gap>180||!accept(edge,t)||crossesWater(g.land,p,point,gap))continue;
         best={edge,point,gap,t};score=rank;
       }
     }
   return best;
 }
 // Split each affected segment once, even when several stops share the same one-way road.
-function prepare(base,points,opt){
+function prepare(base,points,opt,overrides=new Map()){
   const nodes=base.nodes.slice(),adj=base.adj.slice(),splits=new Map();
   if(opt.mode==="walk"){
     for(const e of base.edges){
@@ -136,7 +136,7 @@ function prepare(base,points,opt){
       adj[a].push({to:b,edge:e,m:e.m});
     }
   }
-  const stops=points.map(p=>snap(base,p,opt));
+  const stops=points.map((p,i)=>overrides.has(i)?overrides.get(i):snap(base,p,opt));
   for(const s of stops){
     if(!s)continue;
     if(!splits.has(s.edge))splits.set(s.edge,[]);
@@ -297,7 +297,28 @@ function collect(graph,ids,opt){
 }
 function plan(base,points,opt={}){
   if(["boat","air"].includes(opt.mode))return terrainPlan(base,points,opt.mode==="boat");
-  const graph=prepare(base,points,opt);
+  let graph=prepare(base,points,opt);
+  // Opt-in (alternativeAccess:true), two-point walk/cycle requests only: if the nearest road
+  // point at the destination is disconnected, use a farther connected one on the existing
+  // network. Never synthesizes edges; the gap to the place stays an unverified access path.
+  let alternateEnd=false;
+  if(opt.alternativeAccess===true&&["walk","cycle"].includes(opt.mode)&&points.length===2&&!opt.collect&&!opt.optimize){
+    const [a,b]=graph.stops;
+    if(a&&b&&!solve(graph,a.id,b.id,opt)){
+      const costs=solve(graph,a.id,null,opt);
+      const alt=snap(base,points[1],opt,(edge,t)=>{
+        if(t<=1e-8)return Number.isFinite(costs[edge.a]);
+        if(t>=1-1e-8)return Number.isFinite(costs[edge.b]);
+        return ((opt.mode==="walk"||edge.flags&1)&&Number.isFinite(costs[edge.a]))||((opt.mode==="walk"||edge.flags&2)&&Number.isFinite(costs[edge.b]));
+      });
+      if(alt){
+        const candidate=prepare(base,points,opt,new Map([[1,alt]]));
+        const [from,to]=candidate.stops;
+        // Recheck the actual split graph; only return an alternate if it routes.
+        if(from&&to&&solve(candidate,from.id,to.id,opt)){graph=candidate;alternateEnd=true;}
+      }
+    }
+  }
   const ids=graph.stops.map(s=>s?.id);
   const batch=opt.collect?collect(graph,ids,opt):null;
   if(batch?.error)return batch;
@@ -310,7 +331,7 @@ function plan(base,points,opt={}){
     const path=solve(graph,a.id,b.id,opt);
     legs.push(path?describe(graph,a.id,path,opt):{error:"disconnected"});
   }
-  return {...batch,order,legs,stops:order.map(i=>{const s=graph.stops[i];return s?{point:s.point.slice(0,2),gap:s.gap}:null;})};
+  return {...batch,order,legs,stops:order.map(i=>{const s=graph.stops[i];return s?{point:s.point.slice(0,2),gap:s.gap,...(alternateEnd&&i===1?{alternativeAccess:true}:{})}:null;})};
 }
 if(typeof self!=="undefined"){
   let graph;

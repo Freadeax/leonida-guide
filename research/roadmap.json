@@ -441,7 +441,7 @@
         }
       ],
       "preparable": true,
-      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden; Farb-Slugs vereinheitlicht (Grundfarbe ohne Tonzusatz: red, blue, orange; früher deep-red, navy-blue, light-blue, bright-orange; Regel und Test in tools/register_summary.mjs). Weiter offen bis done: Gate inventory (Alt-ID-Zuordnung als v0.3-Batch, kein Import erfolgt), Empfehlungen der Prüfer ins Register übernehmen (ActuGaming/The Click/Vandal als gelesene Quellen, Ratface-Grad, Namensvarianten Manatees), Pounders Farbe-Albumplatz, Manatees Platz 9, keine Positionen, keine Ingame-Prüfung. Dateien: research/card-register-2026-12-29/, research/source-audit-2026-12-29/cards-los-santos-panic.json, research/zweitpruefung-2026-12-29/karten/."
+      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden; Farb-Slugs vereinheitlicht (Grundfarbe ohne Tonzusatz: red, blue, orange; früher deep-red, navy-blue, light-blue, bright-orange; Regel und Test in tools/register_summary.mjs). Weiter offen bis done: Gate inventory (Alt-ID-Zuordnung als v0.3-Batch, kein Import erfolgt), Pounders Farbe-Albumplatz, Manatees Platz 9, keine Positionen, keine Ingame-Prüfung. Empfehlungen der Prüfer sind übernommen (gelesene Quellen ergänzt, Ratface Grad B, Namensvarianten Manatees). Dateien: research/card-register-2026-12-29/, research/source-audit-2026-12-29/cards-los-santos-panic.json, research/zweitpruefung-2026-12-29/karten/."
     },
     {
       "id": "basketball-register",
@@ -533,7 +533,7 @@
         }
       ],
       "preparable": true,
-      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden. Vor einem Import zu klären: Thundergulf gegen Thundergolf (drei Listen schreiben -golf), Gebiet Starlet Motel Construction (Port Gellhorn nicht gedeckt, allthings.how nennt Frogswater), leere area bei fünf Sprüngen (Saputka River, Key Lento Bridge West und East, Richard Barebone Overpass North und South), Hinweis Berserker Sanchez hat eine zweite Seite. Ortsdetails von 106 Sprüngen weiter nur von einer schwachen Seite. Gate inventory offen."
+      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden. Empfehlungen übernommen (fünf Gebiete ergänzt, zwei Seiten als gelesen, Berserker Sanchez). Vor einem Import zu klären: Thundergulf gegen Thundergolf (drei Listen schreiben -golf), Gebiet Starlet Motel Construction (im Register jetzt ungeklärt). Ortsdetails von 106 Sprüngen weiter nur von einer schwachen Seite. Gate inventory offen."
     },
     {
       "id": "weapon-register",
@@ -579,14 +579,14 @@
         }
       ],
       "preparable": true,
-      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden, Varianten mit Auflagen vor Import: Kennzahl 'nur 10 Varianten auf zwei Seiten' ist falsch (130), src-Felder ergänzen; Spangled statt Sprangled und Nite Raptor als Vorgabe; BZI/DZI, Hauners/Haunser, Vom/VOM Feuer, WCR1/WCR-1 am Spielmenü klären, erst dann IDs einfrieren; vier Erwerbsangaben berichtigen oder als Konflikt führen (Kingpin Heathen, Little Friend W-10, Raul's 1922, Mossy Mediator); Preisnotiz Vice City Heathen streichen; Bestandsquelle ist data.js 18, gebiete.js 104, community.js 8, nicht funde.js; Cursed Knife existiert als Easter-Egg-Eintrag in nachtrag.js. Gate inventory offen."
+      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden, Varianten mit Auflagen vor Import: BZI/DZI, Hauners/Haunser, Vom/VOM Feuer, WCR1/WCR-1 am Spielmenü klären, erst dann IDs einfrieren; Erwerb von Little Friend W-10, Raul's 1922 und Mossy Mediator als Konflikt geführt. Übrige Empfehlungen übernommen (130 Varianten auf mindestens zwei Herausgebern, src-Felder, Spangled und Nite Raptor, Kingpin Heathen, Preisnotizen). Bestandsquelle ist data.js 18, gebiete.js 104, community.js 8, nicht funde.js; Cursed Knife existiert als Easter-Egg-Eintrag in nachtrag.js. Gate inventory offen."
     },
     {
       "id": "map-quality",
       "priority": "P1",
       "role": "map-routing",
       "title": "Georeferenzierung und sichere Straßenanschlüsse",
-      "status": "todo",
+      "status": "review",
       "dependencies": [
         "weapon-register"
       ],
@@ -605,10 +605,40 @@
           "result": "pass",
           "date": "2026-12-29",
           "proof": "npm run test:unit auf dem Zweig claude/p1-p3-register-2026-12-29: 59 Node + 29 Python, 0 Fehler; node tools/register_summary.mjs: 23 Dateien ohne Fehler."
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "npm run test:unit auf claude/project-thread-5dngga: 73 Node + 29 Python, 0 Fehler (5 neue Tests in tests/ortsbezug.test.mjs)."
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "npm run inventory und Wartungskern v0.3 (Batch map-quality-2026-12-29, fünf Korrekturen): 1723 Orte, 1682 Positionen, access.js unverändert."
+        },
+        {
+          "gate": "tile-integrity",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Kein Diff unter public/tiles; 131 Pakete, 11774 Zuordnungen."
+        },
+        {
+          "gate": "research-evidence",
+          "result": "fail",
+          "date": "2026-12-29",
+          "proof": "Unabhängige Zweitprüfung von Head 4466552: Kern der 5 Korrekturen gestützt; 3 Nachbesserungen (KeenGamer falsch zugeordnet und Gegenbeleg; Randy-Verneinung ohne Beleg und CODES_EXTRA widersprüchlich; Tola-Bay-Widerspruch entfernt)."
+        },
+        {
+          "gate": "research-evidence",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Nachprüfung Head db37648: drei Befunde behoben (research/zweitpruefung-map-quality-2026-12-29/NACHPRUEFUNG.md); Korrekturen und ausgewählte Verweise geprüft, offen/mehrere/ohne-ort nicht; keine Ingame-Prüfung."
         }
       ],
       "preparable": true,
-      "note": "Vorbereitung 29.12.2026: tools/position_audit.mjs (npm run audit:positions) mit Tests; 41 ohne Position bestätigt (14 davon 100-%-relevant, etwa ein Dutzend ohne sinnvollen Einzelort), 20 mit uneinigen Quellen, 138 ohne Autozugang im Modell. Kein Feld für Start/Ziel/Zugang im Bestand. Keine Position gesetzt. research/map-quality-2026-12-29/."
+      "note": "Stand 29.12.2026: Lage aller 41 Einträge ohne Position eingeordnet (5 ohne festen Ort, 9 mehrere Orte, 10 Verweis, 17 offen), Start/Ziel/Zugang als eigenes Feld in public/ortsbezug.js, fünf Ortsangaben korrigiert. Kein neuer Pin. Zweitprüfung bestanden (Nachprüfung am Head db37648); nicht geprüft: Einordnungen offen, mehrere, ohne-ort. Offen: 17 offene Lagen, 138 Einträge ohne Autozugang. research/ortsbezug-2026-12-29/."
     },
     {
       "id": "economy-catalog",
@@ -628,7 +658,7 @@
       ],
       "evidence": [],
       "preparable": true,
-      "note": "Vorbereitung 29.12.2026: 31 Einzelclaims (8 auf zwei gelesenen Seiten), Randy-Kette und freie Verkäufe getrennt modelliert, 9 Widersprüche zwischen Bestand und Quellen gelistet; kein Guide nennt einen Patchstand. Nichts importiert. research/economy-catalog-2026-12-29/."
+      "note": "Vorbereitung 29.12.2026: 31 Einzelclaims (8 auf zwei gelesenen Seiten), Randy-Kette und freie Verkäufe getrennt modelliert, 9 Widersprüche zwischen Bestand und Quellen gelistet; kein Guide nennt einen Patchstand. Nichts importiert. research/economy-catalog-2026-12-29/. Stand später am 29.12.: die 9 Widersprüche sind entschieden, soweit ohne Wartungskern möglich, mit unabhängiger Gegenprüfung; App-Texte korrigiert (research/economy-resolution-2026-12-29/). Offen: Art-Feld im Katalog, Listeneinträge in nachtrag.js, Glitch-Status Rote Scheune, Ingame."
     },
     {
       "id": "developer-catalog",
@@ -670,7 +700,7 @@
       "priority": "P2",
       "role": "map-routing",
       "title": "Routen, Offline-Nutzung und flexible Oberfläche",
-      "status": "todo",
+      "status": "in_progress",
       "dependencies": [
         "economy-catalog"
       ],
@@ -683,9 +713,34 @@
       "criteria": [
         "Abbiegen, Einbahn, Reichweite, unzugängliche Orte und Routenprofile; Mobil- und EN/DE-Abnahme."
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Stand des Pull Requests claude/project-thread-m4wq1f, 29.12.2026: npm run test:unit, darunter tests/routing.test.mjs (11 Fälle)."
+        },
+        {
+          "gate": "chromium",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Stand des Pull Requests claude/project-thread-m4wq1f, 29.12.2026: npm run check mit scripts/route-check.mjs auf PC, iPad, iPhone in DE und EN."
+        },
+        {
+          "gate": "tile-integrity",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "Stand des Pull Requests claude/project-thread-m4wq1f, 29.12.2026: npm run check, 131 Pakete, 11.774 Zuordnungen; Kacheln unverändert."
+        },
+        {
+          "gate": "webkit",
+          "result": "not-run",
+          "date": "2026-12-29",
+          "proof": "WebKit-Download in der Cloud-Umgebung gesperrt (cdn.playwright.dev, HTTP 403)."
+        }
+      ],
       "preparable": true,
-      "note": "Vorbereitung 29.12.2026: Kandidat in research/routing/ gegen den aktuellen Bestand erneut geprüft (sechs Kommandos, Exit 0, Zahlen identisch zum 27.12.), Lückenliste und Integrationsplan in sieben Schritten in research/routing-ui-2026-12-29/. NICHT live integriert, kein Browserlauf dazu."
+      "note": "Schritte 1–4 und 6 aus research/routing-ui-2026-12-29/ umgesetzt: Router-Kandidat in public/road-worker.js, Schalter „Andere Zufahrt am Ziel suchen“ (Fuß/Rad, zwei Stopps, Standard aus), Modellgrenzen und Erreichbarkeit im Ortsblatt. Offen: WebKit-Lauf, Schritt 5 (echtes iPad/iPhone), Schritt 7 (Gewässerwahl Boot). Vor „done“ muss economy-catalog abgeschlossen sein. Abbiegeverbote, Geh- und Radwege fehlen in den Daten."
     },
     {
       "id": "ingame-verification",

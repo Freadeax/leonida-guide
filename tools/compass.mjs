@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 const ctx={};ctx.window=ctx;vm.createContext(ctx);
-for(const f of 'data gebiete funde community orte positionen data-en nachtrag lage sammelziele dezember atlas-data field-notes compass-data'.split(' '))vm.runInContext(fs.readFileSync('public/'+f+'.js','utf8'),ctx);
+for(const f of 'data gebiete funde community orte positionen data-en nachtrag lage sammelziele dezember atlas-data field-notes compass-data ortsbezug'.split(' '))vm.runInContext(fs.readFileSync('public/'+f+'.js','utf8'),ctx);
 const m={exports:{}};vm.runInNewContext(fs.readFileSync('public/road-worker.js','utf8'),{module:m,atob});
 const {network,prepare,solve}=m.exports;
 const g=network(JSON.parse(fs.readFileSync('public/roads-20261217.json')));

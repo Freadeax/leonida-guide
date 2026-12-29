@@ -964,6 +964,13 @@
     "noob-vcn",
     "click-vcn"
    ]
+  },
+  {
+   "topic": "Christoph Schulz (Platz 6): Stelle",
+   "details": "The Click nennt den Eris-Laden in der Sahara Arena und einen Schrank im hinteren Personalraum. Vermutlich dieselbe Stelle; nicht als zweites Vorkommen übernommen.",
+   "sources": [
+    "click-vcn"
+   ]
   }
  ],
  "metrics": {
@@ -985,5 +992,10 @@
  "not_run": [
   "Beebom, GIGA, BeatCop, GAMES.GG, Dexerto nur als Suchtreffer.",
   "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
- ]
+ ],
+ "second_review": {
+  "date": "2026-12-29",
+  "report": "research/zweitpruefung-2026-12-29/karten/",
+  "applied": "Ortsangabe von The Click zu Platz 6 vermerkt."
+ }
 }

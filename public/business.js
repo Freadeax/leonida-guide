@@ -23,19 +23,22 @@ const Business=(()=>{
     const b=clean(P().business),cars=mode==="cars";
     const field=(k,de,en)=>`<label>${T(de,en)}<input type="number" min="0" max="${k==="damage"?100:k==="minutes"?1440:999999999}" step="1" class="feld" inputmode="numeric" data-biz="${k}" value="${b[k]}"></label>`;
     const select=(k,de,en,values)=>`<label>${T(de,en)}<select class="feld" data-biz="${k}">${values.map(([id,n])=>`<option value="${esc(id)}" ${String(b[k])===String(id)?"selected":""}>${esc(n)}</option>`).join("")}</select></label>`;
+    const step=(de,en,body)=>`<fieldset class="biz-step"><legend>${T(de,en)}</legend>${body}</fieldset>`;
     return `<section class="road-card business" id="biz-${mode}" data-noi18n>
       <div class="road-head"><b>${cars?T("Verkauf kalkulieren","Plan a sale"):T("Sparziel und Rücklage","Savings and reserve")}</b>
       <a href="#${cars?"geld":"autos"}">${cars?T("Zum Budget","Budget"):T("Zum Verkauf","Vehicle sale")} ↗</a></div>
-      <div class="collection-grid">${field("cash","Guthaben $","Cash $")}${field("goal","Kaufziel $","Purchase $")}${field("reserve","Rücklage $","Reserve $")}</div>
-      ${cars?`<div class="collection-grid">${select("channel","Abnehmer","Buyer",["Randy","Moses","Pay ’n’ Spray"].map(n=>[n,n]))}
+      ${step("Dein Ziel","Your target",`<div class="collection-grid biz-drei">${field("cash","Guthaben $","Cash $")}${field("goal","Kaufziel $","Purchase $")}${field("reserve","Rücklage $","Reserve $")}</div>`)}
+      ${cars?`${step("Fahrzeug und Abnehmer","Vehicle and buyer",`<div class="collection-grid">${select("channel","Abnehmer","Buyer",["Randy","Moses","Pay ’n’ Spray"].map(n=>[n,n]))}
       ${select("car","Wunschlisten-Kandidat","Wishlist candidate",LH.REQUEST_CARS.map(([id,n])=>[id,n]))}</div>
-      <div class="biz-place"></div>
-      <div class="collection-grid">${field("price","Grundangebot $","Base offer $")}${field("damage","Abzug in %","Deduction %")}${field("bonus","Bonus $","Bonus $")}${field("cost","Beschaffung $","Acquisition $")}${field("repair","Reparatur $","Repair $")}${field("minutes","Aufwand in Min.","Time in minutes")}</div>`:
-      `<div class="collection-grid">${select("method","Methode","Method",LH.GELD.map((m,i)=>[i,m.n]).filter(([i])=>!S.einst.strict||canReveal(LH.GELD[i])))}${field("outlay","Kosten je Durchgang $","Cost per run $")}${field("minutes","Minuten je Durchgang","Minutes per run")}</div>`}
+      <div class="biz-place"></div>`)}
+      ${step("Angebot","Offer",`<div class="collection-grid biz-drei">${field("price","Basis $","Base $")}${field("damage","Abzug in %","Deduction %")}${field("bonus","Bonus $","Bonus $")}</div>`)}
+      ${step("Aufwand","Costs and time",`<div class="collection-grid biz-drei">${field("cost","Beschaffung $","Acquisition $")}${field("repair","Reparatur $","Repair $")}${field("minutes","Aufwand in Min.","Time in minutes")}</div>`)}`:
+      step("Einnahme je Durchgang","Income per run",`<div class="collection-grid">${select("method","Methode","Method",LH.GELD.map((m,i)=>[i,m.n]).filter(([i])=>!S.einst.strict||canReveal(LH.GELD[i])))}${field("outlay","Kosten je Durchgang $","Cost per run $")}${field("minutes","Minuten je Durchgang","Minutes per run")}</div>`)}
+      <div class="biz-results" aria-live="polite"></div>
       <details class="model"><summary>${T("Szenarien vergleichen","Compare scenarios")}</summary>
       <div class="collection-grid">${field("runs","Durchgänge","Runs")}${field("wait","Pause dazwischen (min)","Break between runs (min)")}${field("fixed","Einmalige Kosten $","One-time costs $")}</div>
       <div class="scenarios"></div></details>
-      <div class="biz-results" aria-live="polite"></div><small class="biz-status"></small></section>`;
+      <small class="biz-status"></small></section>`;
   }
   function mount(mode){
     const root=$("#biz-"+mode),b=clean(P().business),cars=mode==="cars";

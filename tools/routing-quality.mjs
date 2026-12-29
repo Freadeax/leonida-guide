@@ -13,7 +13,7 @@ const {network,plan,solve,prepare,debug}=mod.exports;
 const {allowed,snap,crossesWater,waterPath,waterStop,waterPoint,speed}=debug;
 const g=network(JSON.parse(read('public/roads-20261217.json')));
 const ctx={};ctx.window=ctx;vm.createContext(ctx);
-for(const f of 'data gebiete funde community orte positionen data-en nachtrag lage sammelziele dezember atlas-data field-notes compass-data access'.split(' '))vm.runInContext(read('public/'+f+'.js'),ctx);
+for(const f of 'data gebiete funde community orte positionen data-en nachtrag lage sammelziele dezember atlas-data field-notes compass-data ortsbezug access'.split(' '))vm.runInContext(read('public/'+f+'.js'),ctx);
 const os=ctx.LH.ORTE.filter(o=>o.p),start=os.findIndex(o=>o.id==='jason-haus');
 const count=(items,fn)=>items.reduce((s,v)=>s+Number(Boolean(fn(v))),0);
 const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);

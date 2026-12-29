@@ -114,9 +114,10 @@
    "platform": "unknown",
    "version": "unknown",
    "kind": "editorial-guide",
-   "read": "snippet",
+   "read": "page",
    "independent_of": [],
-   "evidence": "Snippet: 108 locations, 100 needed."
+   "evidence": "Read in the second review: 108 = 31/35/23/4/15, 100 needed.",
+   "read_by": "zweitpruefung-2026-12-29"
   },
   "meta-waink": {
    "name": "MetaForge: WAiNK Locations",
@@ -218,9 +219,10 @@
    "platform": "unknown",
    "version": "unknown",
    "kind": "editorial-guide",
-   "read": "snippet",
+   "read": "page",
    "independent_of": [],
-   "evidence": "Snippet: all 15 required for 100%."
+   "evidence": "Read in the second review (stored copy 2026-12-28): 15 decks, all required for 100%; deck 1 W-22, deck 9 SMS-01.",
+   "read_by": "zweitpruefung-2026-12-29"
   },
   "gmt-flamingo": {
    "name": "GameTrek: Cocaine Flamingos",
@@ -244,9 +246,24 @@
    "platform": "unknown",
    "version": "unknown",
    "kind": "editorial-guide",
-   "read": "snippet",
+   "read": "page",
    "independent_of": [],
-   "evidence": "Snippet: 125, any 100; cheat at 50."
+   "evidence": "Read in the second review (stored copy 2026-12-29): 125, any 100; cheat at 50.",
+   "read_by": "zweitpruefung-2026-12-29"
+  },
+  "gfin-underwater": {
+   "name": "Gfinity: All 33 Underwater Discoveries",
+   "url": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "read_by": "zweitpruefung-2026-12-29",
+   "independent_of": [],
+   "evidence": "Read in the second review: 33, types 5/6/4/5/13; first discovery only after the Chapter 1 mission 'Island Dreams'."
   }
  },
  "collections": [
@@ -276,11 +293,11 @@
    "src_read": [
     "pp-100",
     "gtabase-100",
-    "pp-flamingo"
+    "pp-flamingo",
+    "rb-flamingo"
    ],
    "src_snippet": [
-    "gmt-flamingo",
-    "rb-flamingo"
+    "gmt-flamingo"
    ],
    "app": {
     "checklist_row": [
@@ -323,10 +340,10 @@
     "pp-100",
     "pp-waink",
     "meow-waink",
-    "gtabase-100"
+    "gtabase-100",
+    "gfin-waink"
    ],
    "src_snippet": [
-    "gfin-waink",
     "nlm-waink",
     "pindrop-waink",
     "meta-waink",
@@ -388,7 +405,8 @@
    "src_read": [
     "pp-100",
     "gtabase-100",
-    "pp-underwater"
+    "pp-underwater",
+    "gfin-underwater"
    ],
    "src_snippet": [
     "ps-underwater",
@@ -410,8 +428,8 @@
     }
    },
    "conflict": {
-    "de": "GTABase schreibt, für die Unterwasser-Entdeckungen seien alle 7 Kenton-Sets nötig, während für die Kenton-Zeile selbst 5 von 7 reichen. PowerPyx nennt keine solche Kopplung. Ungeklärt.",
-    "en": "GTABase says all 7 Kenton sets are needed for the Underwater Discoveries while 5 of 7 suffice for the Kenton row itself. PowerPyx states no such coupling. Unresolved."
+    "de": "GTABase schreibt, für die Unterwasser-Entdeckungen seien alle 7 Kenton-Sets nötig, während für die Kenton-Zeile selbst 5 von 7 reichen. PowerPyx nennt keine solche Kopplung. Gfinity nennt als dritte Lesart die Mission „Island Dreams“ (Kapitel 1) als Startbedingung. Ungeklärt.",
+    "en": "GTABase says all 7 Kenton sets are needed for the Underwater Discoveries while 5 of 7 suffice for the Kenton row itself. PowerPyx states no such coupling. Gfinity gives a third reading: the Chapter 1 mission 'Island Dreams' as the start condition. Unresolved."
    },
    "deviation": {
     "de": "Sollzahl und Schwelle stimmen. Die Sammeltour führt 33 IDs, alle lösen auf; sie verteilen sich auf 27 Datensätze vom Typ Unterwasser-Entdeckung und ältere Wrack-Datensätze der Kategorie Geld. Namensabgleich mit den 33 PowerPyx-Namen nicht einzeln durchgeführt.",
@@ -434,11 +452,11 @@
    "src_read": [
     "pp-100",
     "gtabase-100",
-    "pp-brets"
+    "pp-brets",
+    "kg-brets"
    ],
    "src_snippet": [
-    "nf-brets",
-    "kg-brets"
+    "nf-brets"
    ],
    "app": {
     "checklist_row": [
