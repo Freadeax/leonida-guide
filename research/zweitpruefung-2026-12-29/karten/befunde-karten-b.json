@@ -1,0 +1,735 @@
+{
+ "schema": 1,
+ "reviewer": "Zweitprüfer Karten B (Claude-Subagent)",
+ "date": "2026-12-29",
+ "method_note": "Seiten per WebFetch gelesen (Antworten eines Auswertungsmodells, kein Rohtext; „cached“ = Antwort aus gespeicherter Kopie). Vergleich per Skript vergleich.py.",
+ "sets": [
+  {
+   "set": "Los Santos Pounders",
+   "file": "research/card-register-2026-12-29/cards-los-santos-pounders.json",
+   "pages_read": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/",
+     "result": "cached",
+     "key": "pp",
+     "in_register": true,
+     "note": "gespeicherte Kopie 2026-12-28 15:04 UTC; keine Farben auf der Seite"
+    },
+    {
+     "url": "https://www.noobfeed.com/articles/gta-6-los-santos-pounders-collectible-card",
+     "result": "ok",
+     "key": "noob",
+     "in_register": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.theclick.gg/?p=134579",
+     "result": "ok",
+     "key": "click",
+     "in_register": true,
+     "note": "kein Hinweis auf gespeicherte Kopie in der Abrufantwort"
+    },
+    {
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-collectible-cards-map",
+     "result": "cached",
+     "key": "mobalytics",
+     "in_register": false,
+     "note": "NICHT im Register; nur 19 von 24 in der Abrufantwort; „Red“ statt „Deep Red“"
+    }
+   ],
+   "identities_expected": 24,
+   "identities_confirmed": 24,
+   "album_slots_confirmed": 24,
+   "areas_matching_powerpyx": 24,
+   "deviations": [
+    {
+     "card": "Platz 7–24 (18 Variantenkarten)",
+     "field": "variant↔album_no",
+     "register": "Farbe je Albumplatz gesetzt (z. B. 7 silver, 8 deep-red, 9 yellow)",
+     "found": "keine gelesene Seite nennt Platz UND Farbe zusammen: PowerPyx nur Platz+Ort, NoobFeed nur Farbe+Ort, The Click nur Platzbereich je Spieler + Farbe+Ort; Zuordnung über den Ort nachvollzogen und stimmig",
+     "source": "PowerPyx, NoobFeed, The Click",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 22 Randolph Topolski Bronze",
+     "field": "region",
+     "register": "Vice-Dale County · Hamlet",
+     "found": "Bluegrass (NoobFeed, The Click); Hamlet (PowerPyx)",
+     "source": "NoobFeed, The Click",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 21 Laki Maivia Gold",
+     "field": "region",
+     "register": "Vice-Dale County · Rialto Islands",
+     "found": "Casanova Island (NoobFeed, The Click)",
+     "source": "NoobFeed, The Click",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 8 Sione Apa",
+     "field": "variant_as_named",
+     "register": "deep-red",
+     "found": "The Click: „Red“; NoobFeed: „Deep Red“; Mobalytics: „Red“",
+     "source": "The Click, Mobalytics",
+     "noted_in_register": true
+    }
+   ],
+   "verdict": "pass",
+   "note": "24/24 Namen und Albumplätze laut PowerPyx; Farben 18/18 durch NoobFeed und The Click. Farbe↔Platz bleibt abgeleitet (keine Quelle mit beidem gefunden)."
+  },
+  {
+   "set": "Nine1Nine Dancers",
+   "file": "research/card-register-2026-12-29/cards-nine1nine-dancers.json",
+   "pages_read": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/",
+     "result": "ok",
+     "key": "pp",
+     "in_register": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.noobfeed.com/articles/gta-6-nine1nine-collectible-card",
+     "result": "ok",
+     "key": "noob",
+     "in_register": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.theclick.gg/?p=134598",
+     "result": "ok",
+     "key": "click",
+     "in_register": true,
+     "note": "Abrufantwort in sich widersprüchlich: Tabellenzeile nennt für Jesenia Gold Platz 36, Zusammenfassung nennt 36 für Julia Gold (Register: Jesenia Gold 21, Julia Gold 36). Als Abruf-Artefakt gewertet, nicht als Seitenaussage belegt."
+    },
+    {
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-collectible-cards-map",
+     "result": "cached",
+     "key": "mobalytics",
+     "in_register": false,
+     "note": "NICHT im Register; 35 Zeilen, davon 1 Braelynn ohne Farbe (vermutlich Pink); „Red“ statt „Deep Red“"
+    }
+   ],
+   "identities_expected": 36,
+   "identities_confirmed": 36,
+   "album_slots_confirmed": 36,
+   "areas_matching_powerpyx": 36,
+   "deviations": [
+    {
+     "card": "Platz 3,6,9,12,15,18",
+     "field": "variant_as_named",
+     "register": "red",
+     "found": "PowerPyx/Mobalytics „Red“, NoobFeed/The Click „Deep Red“",
+     "source": "alle vier",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 1–3 Aimie",
+     "field": "name",
+     "register": "Aimie",
+     "found": "NoobFeed schreibt „Amie“",
+     "source": "NoobFeed",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 17 Georgia Purple",
+     "field": "name",
+     "register": "Georgia",
+     "found": "PowerPyx schreibt „Georgina“",
+     "source": "PowerPyx",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 21 Jesenia Gold / 36 Julia Gold",
+     "field": "album_no",
+     "register": "21 / 36",
+     "found": "Abrufantwort zu The Click widerspricht sich (einmal 36 bei Jesenia Gold, einmal 36 bei Julia Gold) – nicht prüfbar, kein Registerfehler belegt",
+     "source": "The Click (Abruf-Artefakt)",
+     "noted_in_register": false
+    }
+   ],
+   "verdict": "pass",
+   "note": "36/36 durch PowerPyx (mit Platz und Farbe), NoobFeed, The Click; Mobalytics 34/36."
+  },
+  {
+   "set": "Right Wing: America's Hero",
+   "file": "research/card-register-2026-12-29/cards-right-wing-americas-hero.json",
+   "pages_read": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations/",
+     "result": "cached",
+     "key": "pp",
+     "in_register": true,
+     "note": "gespeicherte Kopie 2026-12-29 00:41 UTC"
+    },
+    {
+     "url": "https://www.noobfeed.com/articles/gta-6-right-wing-americas-hero-collectible-card",
+     "result": "ok",
+     "key": "noob",
+     "in_register": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.theclick.gg/?p=134612",
+     "result": "ok",
+     "key": "click",
+     "in_register": true,
+     "note": "Alternativtitel Platz 35 „Red White & Boom“ genannt; Right Wing Rot: Bayside (Haupt) + Grassrivers (Alternative); Flamer Weiß: Watson Bay statt Pelican River; Flamer & Right Wing Rot: North Capri statt Tortoise Lake"
+    },
+    {
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-collectible-cards-map",
+     "result": "cached",
+     "key": "mobalytics",
+     "in_register": false,
+     "note": "NICHT im Register; 36 Zeilen; Immigrantasma einmal ohne Farbe (Ambrosia) – wie PowerPyx Platz 24"
+    }
+   ],
+   "identities_expected": 36,
+   "identities_confirmed": 36,
+   "album_slots_confirmed": 36,
+   "areas_matching_powerpyx": 36,
+   "deviations": [
+    {
+     "card": "Platz 24 Immigrantasma Blue",
+     "field": "variant_as_named",
+     "register": "blue",
+     "found": "PowerPyx ohne Farbe; Mobalytics ebenfalls ohne Farbe; NoobFeed und The Click „Blue“",
+     "source": "PowerPyx, Mobalytics",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 2 Flamer White",
+     "field": "region",
+     "register": "Mariana County · Pelican River",
+     "found": "The Click: Watson Bay (Paradise RV Park)",
+     "source": "The Click",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 31 Flamer & Right Wing Red",
+     "field": "region",
+     "register": "Mariana County · Tortoise Lake",
+     "found": "The Click: North Capri (verlassenes Bürogebäude)",
+     "source": "The Click",
+     "noted_in_register": false
+    },
+    {
+     "card": "Platz 22 Immigrantasma Red",
+     "field": "occurrences",
+     "register": "ein Fundort",
+     "found": "The Click erwähnt abweichende Berichte (andere Seite desselben Toilettenblocks), ohne zweite Stelle zu nennen",
+     "source": "The Click",
+     "noted_in_register": false
+    },
+    {
+     "card": "Platz 35",
+     "field": "name",
+     "register": "Great Uncle Sam & President Blunt (White)",
+     "found": "The Click: Albumtitel evtl. „Red White & Boom“",
+     "source": "The Click",
+     "noted_in_register": true
+    }
+   ],
+   "verdict": "pass",
+   "note": "36/36 durch PowerPyx (Platz 24 ohne Farbe), NoobFeed, The Click; Mobalytics 35/36 mit Farbe."
+  },
+  {
+   "set": "The Legends of Ratface",
+   "file": "research/card-register-2026-12-29/cards-legends-of-ratface.json",
+   "pages_read": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/",
+     "result": "cached",
+     "key": "pp",
+     "in_register": true,
+     "note": "gespeicherte Kopie 2026-12-27 23:37 UTC"
+    },
+    {
+     "url": "https://www.noobfeed.com/articles/gta-6-the-legends-of-ratface-collectible-card",
+     "result": "ok",
+     "key": "noob",
+     "in_register": true,
+     "note": "Achtung: Abrufantwort ordnet Listeneintrag 1 (Key Lento, Souvenirladen/Bank) „Wokester Blue“ zu – passt zu Register Platz 27."
+    },
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-legends-of-ratface-card-locations/",
+     "result": "cached",
+     "key": "gg",
+     "in_register": true,
+     "note": "gespeicherte Kopie 2026-12-25 05:23 UTC; Platznummern für alle 36 genannt, identisch mit Register; keine Quellenangabe"
+    },
+    {
+     "url": "https://www.gamingdeputy.com/france/gta-6-cartes-legends-of-ratface-emplacements-2/",
+     "result": "ok",
+     "key": "gamingdeputy",
+     "in_register": false,
+     "note": "NICHT im Register geführt. FR, 16.12.2026, Albumnummern 1-36 identisch mit Register; Farben violet/marron/bleu = Purple/Maroon/Blue; Ortsbeschreibungen und Gebietsetiketten weichen von PowerPyx ab (z. B. Platz 9 „Vice Dock“ statt Downtown, Platz 21 „Northern Capri“, Straßennamen). Bilder bei techwiser.com gehostet -> vermutlich Übersetzung/Übernahme einer TechWiser-Seite; eigene Erhebung nicht belegt."
+    },
+    {
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-collectible-cards-map",
+     "result": "cached",
+     "key": "mobalytics",
+     "in_register": false,
+     "note": "NICHT im Register; Kartenübersicht, 36 Identitäten gezählt (Handzählung der Abrufantwort)"
+    },
+    {
+     "url": "https://www.theclick.gg/?p=134606",
+     "result": "ok",
+     "key": "click",
+     "in_register": "als not-run geführt",
+     "note": "Im Register als nicht lesbar geführt; im zweiten Versuch (nach 12:30 MEZ) lesbar. 36 Identitäten, eigene Ortsbeschreibungen mit Straßennamen, 4 Platznummern (28, 34, 36, 19) passend zum Register. Keine Angabe zur Erhebung."
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/collectible-cards/the-legends-of-ratface/",
+     "result": "cached",
+     "key": "dexerto",
+     "in_register": true,
+     "note": "gespeicherte Kopie 2026-12-19, Antwort abgeschnitten, keine Kartenliste lesbar; Suchtreffer: Illuminaughty Purple = Karte 10/36"
+    }
+   ],
+   "identities_expected": 36,
+   "identities_confirmed": 36,
+   "album_slots_confirmed": 36,
+   "areas_matching_powerpyx": 36,
+   "deviations": [
+    {
+     "card": "alle 36",
+     "field": "grade",
+     "register": "C (eine Quellenkette), The Click not-run",
+     "found": "The Click war jetzt lesbar: 36 Identitäten mit eigenen Ortsbeschreibungen (Straßennamen), 4 Platznummern (19, 28, 34, 36) passend; zusätzlich gamingdeputy.com (FR, Albumnummern 1–36, Bilder von techwiser.com) und Mobalytics – beide nicht im Register",
+     "source": "The Click, gamingdeputy.com, Mobalytics",
+     "noted_in_register": false
+    },
+    {
+     "card": "Platz 9 iFred Blue",
+     "field": "region",
+     "register": "Vice-Dale County · Downtown",
+     "found": "gamingdeputy: „Vice Dock“; The Click: Downtown (Wartungsdach an den Docks)",
+     "source": "gamingdeputy.com",
+     "noted_in_register": false
+    },
+    {
+     "card": "Platz 1 Ratface Purple",
+     "field": "region",
+     "register": "Lummox County · Lake Tallaloko",
+     "found": "The Click: „East Lummox“ (Tidewater Drive)",
+     "source": "The Click",
+     "noted_in_register": false
+    }
+   ],
+   "verdict": "pass",
+   "note": "36/36 bestätigt. Einstufung „eine Quellenkette“ ist überholt: The Click ist lesbar und beschreibt eigenständig; nach der Regel des Registers wäre Grad B vertretbar. Kein Fehler in den Identitäten."
+  },
+  {
+   "set": "Vice City Club de Fútbol",
+   "file": "research/card-register-2026-12-29/cards-vice-city-club-de-futbol.json",
+   "pages_read": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/",
+     "result": "cached",
+     "key": "pp",
+     "in_register": true,
+     "note": "gespeicherte Kopie 2026-12-28 01:54 UTC; Platz 5 wörtlich „White“"
+    },
+    {
+     "url": "https://www.noobfeed.com/articles/gta-6-vice-city-club-de-futbol-collectible-cards",
+     "result": "ok",
+     "key": "noob",
+     "in_register": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-vice-city-club-de-futbol-card-locations/",
+     "result": "cached",
+     "key": "click",
+     "in_register": true,
+     "note": "gespeicherte Kopie 2026-12-26 00:05 UTC; Oskar Wolff: Dusty Pink/Silver/Teal (Teal in Belville), ohne Platznummer; Kasimu an zwei Orten"
+    },
+    {
+     "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/vice-city-club-de-futbol",
+     "result": "ok",
+     "key": "vandal",
+     "in_register": "nur als Suchtreffer",
+     "note": "Im Register nur als Suchtreffer; hier als Seite gelesen. 22 von 30 Plätzen belegt, 8 „Próximamente“. Mit Albumnummer: 04 plateado, 05 turquesa (Belville), 06 rosa."
+    },
+    {
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-collectible-cards-map",
+     "result": "cached",
+     "key": "mobalytics",
+     "in_register": false,
+     "note": "26 von 30 in der Abrufantwort; Oskar Wolff nur Silver und Pink gelistet (kein White, kein Teal)"
+    }
+   ],
+   "identities_expected": 30,
+   "identities_confirmed": 30,
+   "album_slots_confirmed": 30,
+   "areas_matching_powerpyx": 30,
+   "deviations": [
+    {
+     "card": "Platz 5 Oskar Wolff",
+     "field": "variant",
+     "register": "teal",
+     "found": "PowerPyx „White“; NoobFeed „Teal“, The Click „Teal“, Vandal „turquesa“ mit Nummer 05 (als Seite gelesen) – Register-Entscheidung Teal bestätigt (3:1)",
+     "source": "PowerPyx vs. NoobFeed/The Click/Vandal",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 18 Ian Harris Pink",
+     "field": "region",
+     "register": "Vice-Dale County · Vice Beach",
+     "found": "Ocean Beach (NoobFeed, The Click, Vandal)",
+     "source": "NoobFeed, The Click, Vandal",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 4 Oskar Wolff Silver",
+     "field": "region",
+     "register": "Vice-Dale County · Oldby Island",
+     "found": "Vandal: Washington Beach",
+     "source": "Vandal",
+     "noted_in_register": false
+    },
+    {
+     "card": "Platz 13 Renata Vasquez Silver",
+     "field": "region",
+     "register": "Vice-Dale County · Bluegrass",
+     "found": "NoobFeed: Lummox County; Vandal: „Vice-Dale Sur“",
+     "source": "NoobFeed, Vandal",
+     "noted_in_register": true
+    }
+   ],
+   "verdict": "pass",
+   "note": "30/30; Platz 5 Teal bestätigt durch drei Seiten gegen PowerPyx."
+  },
+  {
+   "set": "Vice City Flamingos",
+   "file": "research/card-register-2026-12-29/cards-vice-city-flamingos.json",
+   "pages_read": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+     "result": "cached",
+     "key": "pp",
+     "in_register": true,
+     "note": "gespeicherte Kopie 2026-12-28 15:04 UTC"
+    },
+    {
+     "url": "https://www.noobfeed.com/articles/gta-6-all-vice-city-flamingos-collectible-card-locations",
+     "result": "ok",
+     "key": "noob",
+     "in_register": true,
+     "note": ""
+    },
+    {
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-collectible-cards-map",
+     "result": "cached",
+     "key": "mobalytics",
+     "in_register": false,
+     "note": "NICHT im Register; 24 von 24; Farbe „Blue“ (nicht „Light Blue“)"
+    },
+    {
+     "url": "https://www.theclick.gg/?p=134536",
+     "result": "ok",
+     "key": "click",
+     "in_register": true,
+     "note": "Charlie Spears mit zwei Fundorten (Little Cuba; Key Lento gelbe Box)"
+    },
+    {
+     "url": "https://games.gg/grand-theft-auto-vi/guides/all-vice-city-flamingos-card-locations-gta-6/",
+     "result": "not-run",
+     "key": "gg",
+     "in_register": true,
+     "note": "nicht abgerufen (vier andere Seiten gelesen)"
+    }
+   ],
+   "identities_expected": 24,
+   "identities_confirmed": 24,
+   "album_slots_confirmed": 24,
+   "areas_matching_powerpyx": 24,
+   "deviations": [
+    {
+     "card": "Platz 9,12,15",
+     "field": "variant_as_named",
+     "register": "blue",
+     "found": "PowerPyx/Mobalytics „Blue“, NoobFeed/The Click „Light Blue“",
+     "source": "alle vier",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 14 Harold Toye Pink",
+     "field": "region",
+     "register": "Leonard County · Vinewood Beach",
+     "found": "Waning Sands (NoobFeed, The Click)",
+     "source": "NoobFeed, The Click",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 22 Ulysses Whitlock Bronze",
+     "field": "region",
+     "register": "Mariana County · Capri",
+     "found": "NoobFeed: „Capri, Kelly County“",
+     "source": "NoobFeed",
+     "noted_in_register": false
+    }
+   ],
+   "verdict": "pass",
+   "note": "24/24 durch PowerPyx, NoobFeed, The Click (mit Checklisten-Reihenfolge 1–24), Mobalytics. GAMES.GG nicht abgerufen."
+  },
+  {
+   "set": "Vice City Manatees",
+   "file": "research/card-register-2026-12-29/cards-vice-city-manatees.json",
+   "pages_read": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/",
+     "result": "cached",
+     "key": "pp",
+     "in_register": true,
+     "note": "gespeicherte Kopie 2026-12-28 10:15 UTC; Platz 6 und Platz 9 ohne Farbe"
+    },
+    {
+     "url": "https://www.noobfeed.com/articles/gta-6-vice-city-manatees-collectible-card",
+     "result": "ok",
+     "key": "noob",
+     "in_register": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-vice-city-manatees-card-locations/",
+     "result": "ok",
+     "key": "click",
+     "in_register": true,
+     "note": "Tusi Taufua: Dusty Pink (Tequesta), Green, Silver; Bereich 7-9, Platz+Farbe nicht zusammen. Gezielte Nachfrage: Tabelle schreibt „Tusi Taufua“, „George Macklerath“, „Maleek Rivers“ (Alias „Makeek River“). Ein Suchtreffer zu ?p=134538 zeigte „Junior Taufua … also called Tusi Taufua“ – vermutlich anderer Seitenstand; nicht aufgelöst."
+    },
+    {
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-collectible-cards-map",
+     "result": "cached",
+     "key": "mobalytics",
+     "in_register": false,
+     "note": "NICHT im Register; 24 von 24; Tusi Taufua: Pink (Vice City), Green, Silver; schreibt „Georgie Macklerath“"
+    },
+    {
+     "url": "https://www.magicgameworld.com/gta-6-vice-city-manatees-card-locations-ocean-beach-safes/",
+     "result": "cached",
+     "key": "magicgameworld",
+     "in_register": false,
+     "note": "NICHT im Register; gespeicherte Kopie 2026-12-28 12:27 UTC. Albumnummern 1-24; Plätze 1-9 ohne Farbe (auch Platz 9), ab 10 mit Farbe; schreibt „Georgie Macklerath“. Abrufantwort nennt für Platz 15 „Georgie Macklerath pink“ statt Anthony Ross – als Abruf-Artefakt gewertet, nicht belegt."
+    }
+   ],
+   "identities_expected": 24,
+   "identities_confirmed": 23,
+   "album_slots_confirmed": 24,
+   "areas_matching_powerpyx": 24,
+   "deviations": [
+    {
+     "card": "Platz 9 Tusi Taufua",
+     "field": "variant",
+     "register": "unresolved (Grad C)",
+     "found": "The Click „Dusty Pink“, Mobalytics „Pink“ (zweite Seite, nicht im Register); PowerPyx und magicgameworld ohne Farbe, NoobFeed „Standard“. Keine Seite nennt Platz 9 UND Pink zusammen; Pink ist jetzt von zwei Seiten genannt",
+     "source": "The Click, Mobalytics",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 16–18",
+     "field": "name",
+     "register": "George Macklerath",
+     "found": "„Georgie Macklerath“ bei Mobalytics und magicgameworld (gelesen) sowie Dexerto (nur Suchtreffer); „George“ bei PowerPyx, NoobFeed, The Click",
+     "source": "Mobalytics, magicgameworld",
+     "noted_in_register": false
+    },
+    {
+     "card": "Platz 7–9",
+     "field": "name",
+     "register": "Tusi Taufua",
+     "found": "Suchtreffer zu The Click (?p=134538) und lorenzone.fr nennen „Junior Taufua“ („also called Tusi Taufua“); die abgerufene The-Click-Seite schreibt „Tusi Taufua“ – nicht aufgelöst",
+     "source": "Suchtreffer (nicht als Seite gelesen)",
+     "noted_in_register": false
+    }
+   ],
+   "verdict": "pass",
+   "note": "23/24 voll bestätigt; Platz 9: Name, Platz, Ort bestätigt, Variante weiter offen (wie im Register), Pink jetzt von zwei Seiten genannt. Schreibweise George/Georgie nicht im Register vermerkt."
+  },
+  {
+   "set": "Vice City Narcos",
+   "file": "research/card-register-2026-12-29/cards-vice-city-narcos.json",
+   "pages_read": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-vice-city-narcos-collectible-card-set-locations/",
+     "result": "cached",
+     "key": "pp",
+     "in_register": true,
+     "note": "gespeicherte Kopie 2026-12-29 05:26 UTC; Schreibweisen Branco, Eequiel, Leroy Rock (23/24); Platz 12 „Leonard County > Port Gellhorn“"
+    },
+    {
+     "url": "https://www.noobfeed.com/articles/gta-6-vice-city-narcos-collectible-card",
+     "result": "ok",
+     "key": "noob",
+     "in_register": true,
+     "note": ""
+    },
+    {
+     "url": "https://www.theclick.gg/?p=134537",
+     "result": "ok",
+     "key": "click",
+     "in_register": true,
+     "note": "Bryson Powers: Starlet Motel oder Ersatz an der Rettungsschwimmerhütte; Christoph Schulz: Eris-Laden in der Sahara Arena plus Schrank im hinteren Personalraum (Abrufantwort wertet das als zwei Stellen)"
+    },
+    {
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-collectible-cards-map",
+     "result": "cached",
+     "key": "mobalytics",
+     "in_register": false,
+     "note": "NICHT im Register; 24 von 24"
+    }
+   ],
+   "identities_expected": 24,
+   "identities_confirmed": 24,
+   "album_slots_confirmed": 24,
+   "areas_matching_powerpyx": 24,
+   "deviations": [
+    {
+     "card": "Platz 3, 16–18, 23–24",
+     "field": "name",
+     "register": "Branko Roncevic / Dylan Ezequiel Mack Jr. / Leroy Rook",
+     "found": "PowerPyx: „Branco Roncevic“, „Dylan Eequiel Mack Jr.“, „Leroy Rock“ (23/24); NoobFeed, The Click, Mobalytics wie Register",
+     "source": "PowerPyx",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 5 Antoine Bello",
+     "field": "region",
+     "register": "Vice-Dale County · Tequesta",
+     "found": "Salton (NoobFeed, The Click)",
+     "source": "NoobFeed, The Click",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 6 Christoph Schulz",
+     "field": "occurrences",
+     "register": "ein Fundort",
+     "found": "The Click nennt Eris-Laden in der Sahara Arena plus Schrank im hinteren Personalraum (vermutlich dieselbe Stelle, in der Abrufantwort als zwei gezählt)",
+     "source": "The Click",
+     "noted_in_register": false
+    },
+    {
+     "card": "Platz 12 Beck R. Heffer Orange",
+     "field": "region",
+     "register": "Kelly County · Port Gellhorn",
+     "found": "PowerPyx schreibt „Leonard County > Port Gellhorn“",
+     "source": "PowerPyx",
+     "noted_in_register": true
+    }
+   ],
+   "verdict": "pass",
+   "note": "24/24 durch NoobFeed, The Click, Mobalytics; PowerPyx mit drei Tippfehlern wie im Register beschrieben."
+  },
+  {
+   "set": "Los Santos Panic (Pilot)",
+   "file": "research/source-audit-2026-12-29/cards-los-santos-panic.json",
+   "pages_read": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/",
+     "result": "cached",
+     "key": "pp",
+     "in_register": true,
+     "note": "gespeicherte Kopie 2026-12-28 23:21 UTC; keine Farben"
+    },
+    {
+     "url": "https://www.noobfeed.com/articles/gta-6-los-santos-panic-collectible-card",
+     "result": "ok",
+     "key": "noob",
+     "in_register": true,
+     "note": "Carl Camp unter „Vice City“ mit anderer Stelle (gelbe Box auf einem Dach) als PowerPyx (Ambrosia, Tribüne) – im Register als Konflikt vermerkt"
+    },
+    {
+     "url": "https://www.theclick.gg/?p=126441",
+     "result": "ok",
+     "key": "click",
+     "in_register": true,
+     "note": "Abrufantwort nennt für Terrance Ericks den Bereich 22-24 (derselbe wie Quinton Allen) – als Abruf-Artefakt gewertet"
+    },
+    {
+     "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/los-santos-panic",
+     "result": "ok",
+     "key": "vandal",
+     "in_register": true,
+     "note": "18 von 24 belegt; Plätze 5, 6, 10, 15, 17, 19 „Próximamente“; Schreibweisen „Damario“, „Quinto“ in Überschriften"
+    },
+    {
+     "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-collectible-cards-map",
+     "result": "cached",
+     "key": "mobalytics",
+     "in_register": false,
+     "note": "NICHT im Register; nur 18 von 24 in der Abrufantwort"
+    }
+   ],
+   "identities_expected": 24,
+   "identities_confirmed": 24,
+   "album_slots_confirmed": 24,
+   "areas_matching_powerpyx": 24,
+   "deviations": [
+    {
+     "card": "Platz 7–24 (18 Variantenkarten)",
+     "field": "variant↔album_no",
+     "register": "Farbe je Albumplatz gesetzt",
+     "found": "PowerPyx ohne Farben; Vandal nennt Platz UND Farbe zusammen für 14 der 18 Variantenkarten (7, 8, 9, 11, 12, 13, 14, 16, 18, 20, 21, 22, 23, 24) – alle passend; 10, 15, 17, 19 nur über Ort abgeleitet",
+     "source": "Vandal",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 1 Carl Camp",
+     "field": "region",
+     "register": "Kelly County · Ambrosia",
+     "found": "NoobFeed: „Vice City“, gelbe Box auf einem Dach (andere Stelle)",
+     "source": "NoobFeed",
+     "noted_in_register": true
+    },
+    {
+     "card": "Platz 11, 22",
+     "field": "region",
+     "register": "Lummox County · East Lummox County",
+     "found": "Vandal: Tallaloko; NoobFeed/The Click: Lake Tallaloko (11)",
+     "source": "Vandal, NoobFeed, The Click",
+     "noted_in_register": true
+    }
+   ],
+   "verdict": "pass",
+   "note": "24/24; Farben durch NoobFeed und The Click, Platz+Farbe für 14 Karten durch Vandal."
+  }
+ ],
+ "overview": {
+  "verdict": "pass",
+  "pages_read": [
+   {
+    "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/",
+    "result": "cached",
+    "note": "gespeicherte Kopie 2026-12-28 17:23 UTC"
+   },
+   {
+    "url": "https://conquestcapped.com/guides/gta-6/card-locations/",
+    "result": "cached",
+    "note": "gespeicherte Kopie 2026-12-28 22:10 UTC; 18 Sets, gleiche Zahlen und gleiche Reihenfolge wie PowerPyx (Abhängigkeit möglich); 480; 15 Sets; 372; Don't Touch My Deck = 3 Sets; nennt Set 11 „B.A.M. Backyard Wrestling“"
+   },
+   {
+    "url": "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules",
+    "result": "cached",
+    "note": "gespeicherte Kopie 2026-12-28 22:25 UTC; nennt 18 Sets/480/15/372, listet aber nur 17 Set-Überschriften (Los Santos Pounders fehlt, Summe der gelisteten 456 = 480-24); keine Trophäe mit Set-Anzahl genannt"
+   },
+   {
+    "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-collectible-cards-map",
+    "result": "cached",
+    "note": "nennt 18 Sets, keine Gesamtzahl"
+   }
+  ],
+  "note": "18 Sets, Zahlen je Set und Summe 480 identisch mit PowerPyx-Übersicht (gespeicherte Kopie 28.12.) und conquestcapped.com (gleiche Reihenfolge, Abhängigkeit möglich). 15 Sets für 100 % und Trophäe „A Long Road“, mindestens 372, 3 Sets für „Don't Touch My Deck“ bestätigt. Rechnung 12+18+10×24+30+2×36=372 und 12+18+24=54 nachgerechnet. gfinityesports nennt 18/480/15/372, listet aber nur 17 Sets (Pounders fehlt). Keine offizielle Quelle; welche 15 Sets „die richtigen“ sind, legt keine Seite fest (frei wählbar)."
+ },
+ "not_verifiable": [
+  "Ingame-Anzeige (Farbnamen, Kartentitel, Albumplätze) – keine Seite belegt eigene Erhebung",
+  "Pounders: Farbe↔Albumplatz je Karte (keine Quelle mit beidem)",
+  "Manatees Platz 9: Variante",
+  "Panic Plätze 10, 15, 17, 19: Farbe↔Platz nur über Ort",
+  "The Click Nine1Nine: Platznummer Jesenia Gold/Julia Gold (widersprüchliche Abrufantwort)",
+  "Manatees: „Junior Taufua“ vs. „Tusi Taufua“ und „George“ vs. „Georgie“ Macklerath",
+  "Dexerto-Wiki (Antwort abgeschnitten), Push Square (laut Suchtreffer unvollständig, nicht abgerufen), GAMES.GG Flamingos (nicht abgerufen)",
+  "Wörtlicher Tabellenabgleich: nicht möglich, da WebFetch nur Auswertungen liefert"
+ ]
+}
