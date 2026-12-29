@@ -119,6 +119,26 @@ export async function checkGuide(page,url) {
   await click("#biz-cars [data-unlock]");await view("missionen");
   await wait('[data-buyer="Randy"]');
   await click('[data-buyer="Randy"]');await view("autos");
+  // Schnellzugriff v14.1: Leseposition, Zurück, Arbeitsleiste und Sprungfenster.
+  await page.evaluate(()=>gehe("fundorte"));await view("fundorte");
+  await page.evaluate(()=>{$("#v-fundorte").scrollTop=700;});
+  await wait('#dock [data-dock="offen"]:not([hidden])');
+  await click('#dock [data-dock="inhalt"]');await wait("#inhalt:not([hidden]) [data-head]");
+  await click('#inhalt [data-head="1"]');
+  // Verglichen wird die sichtbare Stelle, nicht der Pixelwert: nachgeladene Bilder verschieben die Höhe um wenige Pixel.
+  const headTop=()=>page.evaluate(()=>{const v=$("#v-fundorte");return Math.round($$(".gruppe-kopf",v)[1].getBoundingClientRect().top-v.getBoundingClientRect().top);});
+  assert.ok(await page.evaluate(()=>$("#v-fundorte").scrollTop)>0);
+  assert.ok(Math.abs(await headTop())<60);
+  await page.evaluate(()=>gehe("missionen"));await view("missionen");
+  await click("#guide-bar .back");await view("fundorte");
+  assert.ok(Math.abs(await headTop())<60);
+  await click("#guide-bar .lookup");await wait("#sprung:not([hidden])");
+  await page.fill("#sprung-feld","jason");
+  await wait("#sprung-liste [data-row]");
+  await page.keyboard.press("Enter");await wait("#blatt.on");
+  assert.equal(await page.evaluate(()=>$("#sprung").hidden),true);
+  await click('[data-a="zu"]');
+  await page.evaluate(()=>gehe("start"));await view("start");await wait(".weiter .chip");
   // Story-Stand: Haken in Kapitel 3 belegt die Hauptaufgaben davor, optionale bleiben offen
   const stand=()=>page.evaluate(()=>({kap:S.einst.kapitel,opt:LH.MISSIONEN.filter(m=>m.opt&&istDone("m:"+m.id)).length,
     offenDavor:LH.MISSIONEN.filter(m=>!m.opt&&m.kap<S.einst.kapitel&&!istDone("m:"+m.id)).length,n:Object.keys(P().done).filter(k=>k.startsWith("m:")).length}));
@@ -138,5 +158,5 @@ export async function checkGuide(page,url) {
   assert.equal(await page.locator("#s-missionen .m-teil").count(),0);
   await page.reload();await view("missionen");
   assert.deepEqual(await page.evaluate(()=>[S.einst.kapitel,P().kap,S.einst.mReihe]),[2,2,true]);
-  await page.evaluate(()=>{localStorage.removeItem("leonida-helper-v3");});
+  await page.evaluate(()=>{localStorage.removeItem("leonida-helper-v3");localStorage.removeItem("leonida-verlauf");});
 }
