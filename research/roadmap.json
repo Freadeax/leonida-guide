@@ -402,7 +402,7 @@
       "priority": "P1",
       "role": "research",
       "title": "480 Kartenvarianten und Standorte getrennt erfassen",
-      "status": "todo",
+      "status": "review",
       "dependencies": [
         "source-audit"
       ],
@@ -414,16 +414,35 @@
       "criteria": [
         "18 Sets, Quellen je Variante, Alt-ID-Mapping, Mehrfachorte, 15-Set-Fortschritt und DE/EN; keine erfundenen Pins."
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "gate": "research-evidence",
+          "result": "not-run",
+          "date": "2026-12-29",
+          "proof": "Kandidat liegt vor (review-required). Eine unabhängige Zweitprüfung und Abnahme der Belege steht aus; Selbstauskunft des Rechercheurs zählt nicht als bestanden."
+        },
+        {
+          "gate": "inventory",
+          "result": "not-run",
+          "date": "2026-12-29",
+          "proof": "Kein Import in public/; Alt-ID-Zuordnung nur als Kandidat, kein v0.3-Batch gestagt."
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "npm run test:unit auf dem Zweig claude/p1-p3-register-2026-12-29: 59 Node + 29 Python, 0 Fehler; node tools/register_summary.mjs: 23 Dateien ohne Fehler."
+        }
+      ],
       "preparable": true,
-      "note": "Vorbereitung 29.12.2026: Identitätsregister-Kandidat Los Santos Panic (24/24, alle mit mindestens zwei gelesenen Seiten, Unabhängigkeit nicht belegt; 6 Alt-IDs zugeordnet; keine Positionen) in research/source-audit-2026-12-29/cards-los-santos-panic.json. Nicht importiert; wartet auf Abnahme von source-audit."
+      "note": "29.12.2026: Identitätsregister für alle 18 Sets als Kandidat: 480/480 Karten (24 Pilot + 222 + 234), jede auf mindestens zwei gelesenen Seiten genannt, 105 Alt-IDs widerspruchsfrei zugeordnet, 19 Mehrfachfundorte, 15-Set-Rechnung 372 bestätigt. Offen: Unabhängigkeit der Quellen nicht belegt (Ratface 36x Grad C, eine Quellenkette), Farbe-Albumplatz bei Corkers und Pounders abgeleitet, Farb-Slugs zwischen den Dateien uneinheitlich (red/deep-red, blue/navy-blue, orange/bright-orange), keine Positionen, kein Import. Dateien: research/card-register-2026-12-29/ und research/source-audit-2026-12-29/cards-los-santos-panic.json."
     },
     {
       "id": "basketball-register",
       "priority": "P1",
       "role": "research",
       "title": "100 Basketballkörbe und 90er-Fortschritt",
-      "status": "todo",
+      "status": "review",
       "dependencies": [
         "card-register"
       ],
@@ -435,15 +454,35 @@
       "criteria": [
         "Eindeutige Standorte und fremde Nummerierung getrennt, Score statt Besuch."
       ],
-      "evidence": [],
-      "preparable": true
+      "evidence": [
+        {
+          "gate": "research-evidence",
+          "result": "not-run",
+          "date": "2026-12-29",
+          "proof": "Kandidat liegt vor (review-required). Eine unabhängige Zweitprüfung und Abnahme der Belege steht aus; Selbstauskunft des Rechercheurs zählt nicht als bestanden."
+        },
+        {
+          "gate": "inventory",
+          "result": "not-run",
+          "date": "2026-12-29",
+          "proof": "Kein Import in public/; Alt-ID-Zuordnung nur als Kandidat, kein v0.3-Batch gestagt."
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "npm run test:unit auf dem Zweig claude/p1-p3-register-2026-12-29: 59 Node + 29 Python, 0 Fehler; node tools/register_summary.mjs: 23 Dateien ohne Fehler."
+        }
+      ],
+      "preparable": true,
+      "note": "29.12.2026: Kandidat mit 100/100 Körben (County 18/49/14/14/5 in vier Listen gleich), 82 von mindestens zwei gelesenen Seiten eindeutig, fremde Nummern getrennt, Regel Treffer statt Besuch, 7 Alt-IDs. Offen: 55 PowerPyx-Nummern nicht zuordenbar, 31 Körbe in 11 Mehrkorb-Anlagen nicht einzeln beschrieben, 19 Konfliktvermerke, keine Positionen. research/basketball-register-2026-12-29/. Abhängigkeit card-register noch nicht done."
     },
     {
       "id": "stunt-register",
       "priority": "P1",
       "role": "research",
       "title": "130 Sprünge und übrige Stunts als Einzelregister",
-      "status": "todo",
+      "status": "review",
       "dependencies": [
         "basketball-register"
       ],
@@ -455,15 +494,35 @@
       "criteria": [
         "Start, Richtung, Landung, Zutritt und erfolgreich gewerteter Stunt getrennt; gemeinsames 397/300-Ziel."
       ],
-      "evidence": [],
-      "preparable": true
+      "evidence": [
+        {
+          "gate": "research-evidence",
+          "result": "not-run",
+          "date": "2026-12-29",
+          "proof": "Kandidat liegt vor (review-required). Eine unabhängige Zweitprüfung und Abnahme der Belege steht aus; Selbstauskunft des Rechercheurs zählt nicht als bestanden."
+        },
+        {
+          "gate": "inventory",
+          "result": "not-run",
+          "date": "2026-12-29",
+          "proof": "Kein Import in public/; Alt-ID-Zuordnung nur als Kandidat, kein v0.3-Batch gestagt."
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "npm run test:unit auf dem Zweig claude/p1-p3-register-2026-12-29: 59 Node + 29 Python, 0 Fehler; node tools/register_summary.mjs: 23 Dateien ohne Fehler."
+        }
+      ],
+      "preparable": true,
+      "note": "29.12.2026: Kandidat mit 130/130 Sprungnamen (vier gelesene Listen deckungsgleich), Start für 108, Richtung 53, Landung 27, alle drei nur für 9. Ortsdetails bei 106 Sprüngen nur von einer schwachen Seite (TheGamesWiki, KI-gestützt, in sich widersprüchlich) – Suchhinweis, kein Befund. 202/40/25 und 397/300/250 bestätigt. research/stunt-register-2026-12-29/."
     },
     {
       "id": "weapon-register",
       "priority": "P1",
       "role": "research",
       "title": "Grundwaffen, Varianten und übrige Sammlungen",
-      "status": "todo",
+      "status": "review",
       "dependencies": [
         "stunt-register"
       ],
@@ -475,8 +534,28 @@
       "criteria": [
         "Grundwaffen separat, Varianten, Erwerb und Verpassbares; Flamingos/WAiNK/Unterwasser/Brets Decks gegenprüfen."
       ],
-      "evidence": [],
-      "preparable": true
+      "evidence": [
+        {
+          "gate": "research-evidence",
+          "result": "not-run",
+          "date": "2026-12-29",
+          "proof": "Kandidat liegt vor (review-required). Eine unabhängige Zweitprüfung und Abnahme der Belege steht aus; Selbstauskunft des Rechercheurs zählt nicht als bestanden."
+        },
+        {
+          "gate": "inventory",
+          "result": "not-run",
+          "date": "2026-12-29",
+          "proof": "Kein Import in public/; Alt-ID-Zuordnung nur als Kandidat, kein v0.3-Batch gestagt."
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "npm run test:unit auf dem Zweig claude/p1-p3-register-2026-12-29: 59 Node + 29 Python, 0 Fehler; node tools/register_summary.mjs: 23 Dateien ohne Fehler."
+        }
+      ],
+      "preparable": true,
+      "note": "29.12.2026: Kandidat mit 66/66 Grundwaffen (auf drei gelesenen Seiten) und 130/130 Varianten (nur 10 auf zwei Seiten). Bestand: 129 von 130 Waffen-Orten zugeordnet, deckt 122 Varianten und nur 3 Grundwaffen ab; 8 Varianten fehlen, Schreibfehler im Bestand gelistet. Sammlungen Flamingos 125/100, WAiNK 108/100, Unterwasser 33, Brets Decks 15 gegengeprüft. Schreibweisen vor ID-Festlegung im Spielmenü prüfen. research/weapon-register-2026-12-29/."
     },
     {
       "id": "map-quality",
@@ -496,8 +575,16 @@
       "criteria": [
         "41 fehlende und unsichere Positionen priorisieren; nur belegte Pins; Start/Ziel/Zugang von Position unterscheiden."
       ],
-      "evidence": [],
-      "preparable": true
+      "evidence": [
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "npm run test:unit auf dem Zweig claude/p1-p3-register-2026-12-29: 59 Node + 29 Python, 0 Fehler; node tools/register_summary.mjs: 23 Dateien ohne Fehler."
+        }
+      ],
+      "preparable": true,
+      "note": "Vorbereitung 29.12.2026: tools/position_audit.mjs (npm run audit:positions) mit Tests; 41 ohne Position bestätigt (14 davon 100-%-relevant, etwa ein Dutzend ohne sinnvollen Einzelort), 20 mit uneinigen Quellen, 138 ohne Autozugang im Modell. Kein Feld für Start/Ziel/Zugang im Bestand. Keine Position gesetzt. research/map-quality-2026-12-29/."
     },
     {
       "id": "economy-catalog",
@@ -516,7 +603,8 @@
         "Randy-Mission und freie Verkäufe trennen, Kosten/Ertrag/Verfügbarkeit pro Version/Plattform; keine Online-Übernahme."
       ],
       "evidence": [],
-      "preparable": true
+      "preparable": true,
+      "note": "Vorbereitung 29.12.2026: 31 Einzelclaims (8 auf zwei gelesenen Seiten), Randy-Kette und freie Verkäufe getrennt modelliert, 9 Widersprüche zwischen Bestand und Quellen gelistet; kein Guide nennt einen Patchstand. Nichts importiert. research/economy-catalog-2026-12-29/."
     },
     {
       "id": "developer-catalog",
@@ -542,10 +630,16 @@
           "result": "pass",
           "date": "2026-12-28",
           "proof": "5 Catalog-Unit-Tests, vollständiges echtes Bundle und Consumer geprüft."
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "npm run test:unit auf dem Zweig claude/p1-p3-register-2026-12-29: 59 Node + 29 Python, 0 Fehler; node tools/register_summary.mjs: 23 Dateien ohne Fehler."
         }
       ],
       "preparable": true,
-      "note": "Unabhängige technische Vorbereitung: separate schema-validierte Catalog-Schnittstelle, explizite Zuordnungen aus Altbestand, selektiver Export und Consumer. 3 Beispielentitäten/4 Links; 1719 Guide-Vorkommen ohne Zuordnung belassen. Keine neue Faktenprüfung; P1- und P2-Abhängigkeiten bleiben offen."
+      "note": "Vorbereitung 28./29.12.2026: Catalog v1 (3 Entitäten/4 Links) plus Überführungsplan für die neuen Register und Lesewerkzeug tools/register_summary.mjs (npm run registers). Catalog v1 verlangt ein Guide-Vorkommen je Entität und reicht für die Register nicht; v2 ist eine offene Architekturentscheidung. research/developer-catalog-2026-12-29/."
     },
     {
       "id": "routing-ui",
@@ -567,7 +661,7 @@
       ],
       "evidence": [],
       "preparable": true,
-      "note": "Vorbereitender Graph-Audit und Kandidat für alternative Straßenzugänge in research/routing/; NICHT live integriert. Reihenfolge P1 vor P2."
+      "note": "Vorbereitung 29.12.2026: Kandidat in research/routing/ gegen den aktuellen Bestand erneut geprüft (sechs Kommandos, Exit 0, Zahlen identisch zum 27.12.), Lückenliste und Integrationsplan in sieben Schritten in research/routing-ui-2026-12-29/. NICHT live integriert, kein Browserlauf dazu."
     },
     {
       "id": "ingame-verification",
@@ -586,7 +680,15 @@
       "criteria": [
         "Eigene Spielprüfung dokumentieren; unbestätigt bleibt unbestätigt."
       ],
-      "evidence": []
+      "evidence": [
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-29",
+          "proof": "npm run test:unit auf dem Zweig claude/p1-p3-register-2026-12-29: 59 Node + 29 Python, 0 Fehler; node tools/register_summary.mjs: 23 Dateien ohne Fehler."
+        }
+      ],
+      "note": "Vorbereitung 29.12.2026: Protokoll steht (devkit/ingame-report.schema.json, tools/ingame_report.mjs, docs/INGAME_PROTOKOLL.md, Tests). Es liegt keine echte Spielprüfung vor; research/ingame/ enthält nur ein gekennzeichnetes Beispiel."
     },
     {
       "id": "online-data-compatibility",

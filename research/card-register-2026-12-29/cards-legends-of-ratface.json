@@ -1,0 +1,1354 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-the-legends-of-ratface",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "grade_rule": "B = at least two read pages that are not evidently dependent on each other name the same identity (name and variant); C = identity named by read pages that form one evident source chain, or variant unresolved; D = no read page. Independence is not proven for any grade.",
+ "notice": "Identity register candidate; no positions; no publication or map import. Variant \"single\" is an editorial placeholder for cards with one album slot. Locators are own short descriptions of facts stated by the cited source.",
+ "set": {
+  "id": "story.cardset.legends-of-ratface",
+  "name": "The Legends of Ratface",
+  "target_expected": 36,
+  "target_source": "pp-rat"
+ },
+ "unlock_notes": [
+  {
+   "de": "PowerPyx-Übersicht (allgemein, nicht kartenbezogen): Verschlossene Türen und Garagen setzen Kapitel 3 „Yasmani's Jewelry Jobs“ voraus; gelbe Container öffnen sich nach Kapitel 3 „Meet the Heders“.",
+   "en": "PowerPyx overview (general, not per card): locked doors and garages require Chapter 3 'Yasmani's Jewelry Jobs'; yellow shipping containers open after Chapter 3 'Meet the Heders'.",
+   "source_url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
+  }
+ ],
+ "sources": {
+  "pp-rat": {
+   "name": "PowerPyx: The Legends of Ratface Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/",
+   "published_at": "2026-11-18",
+   "modified_at": "2026-11-29",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "36 entries with album number, title, colour (Purple/Maroon/Blue) and area under county headings; no placeholders."
+  },
+  "noob-rat": {
+   "name": "NoobFeed: All The Legends of Ratface Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-the-legends-of-ratface-collectible-card",
+   "published_at": "2026-12-01",
+   "modified_at": "2026-12-02",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [
+    "pp-rat"
+   ],
+   "evidence": "36 entries with title, colour and area; same route order and county grouping as PowerPyx (1–36 identical sequence), no album numbers."
+  },
+  "gg-rat": {
+   "name": "GAMES.GG: Legends of Ratface Cards – All 36 Locations",
+   "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-legends-of-ratface-card-locations/",
+   "published_at": "2026-12-12",
+   "modified_at": "2026-12-12",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [
+    "pp-rat"
+   ],
+   "evidence": "36 table rows with title, colour, slot number and area, grouped by county; slot numbers and area names match PowerPyx throughout and the wording follows it closely; adds \"Marbelle Hotel\" (slot 28) and \"python exhibit\" (slot 3)."
+  },
+  "ps-rat": {
+   "name": "Push Square: card locations (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-the-legends-of-ratface-card-locations",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: work in progress, 6 cards documented (#6 Diddler, #27 Wokester, #30 Death of Swallow)."
+  },
+  "dex-rat": {
+   "name": "Dexerto wiki: card pages",
+   "url": "https://www.dexerto.com/wikis/gta-6/collectible-cards/the-legends-of-ratface/",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "wiki",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: Captain Kreuks card 13 purple."
+  },
+  "click-rat": {
+   "name": "The Click GG: The Legends of Ratface Card Locations – All 36 Cards",
+   "url": "https://www.theclick.gg/?p=134606",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "not-run",
+   "independent_of": [],
+   "evidence": "Not read: download showed a waiting page, the fetch tool returned a client error. Only a search snippet seen (Captain Kreuks Blue/Maroon/Purple rows)."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.legends-of-ratface.ratface.purple",
+   "album_no": 1,
+   "name": "Ratface",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-rat": "Purple",
+    "noob-rat": "Purple",
+    "gg-rat": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Lake Tallaloko",
+     "locator_de": "Auf einem Kratzbaum hinter einem Haus mit vielen Katzen",
+     "locator_en": "On a cat tree behind a house with many cats",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.ratface.maroon",
+   "album_no": 2,
+   "name": "Ratface",
+   "variant": "maroon",
+   "variant_as_named": {
+    "pp-rat": "Maroon",
+    "noob-rat": "Maroon",
+    "gg-rat": "Maroon"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Auf einer aufwendigen Hundehütte im Garten eines Hauses im Nordwesten",
+     "locator_en": "On an ornate dog house in the backyard of a house in the north-west",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.ratface.blue",
+   "album_no": 3,
+   "name": "Ratface",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rat": "Blue",
+    "noob-rat": "Blue",
+    "gg-rat": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Gullet Marsh",
+     "locator_de": "Vor einem Gehege im Marshland Animal Park, westlich von Hamlet",
+     "locator_en": "In front of an exhibit at Marshland Animal Park, west of Hamlet",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.diddler.purple",
+   "album_no": 4,
+   "name": "Diddler",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-rat": "Purple",
+    "noob-rat": "Purple",
+    "gg-rat": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Crosstown",
+     "locator_de": "Laufgang einer Werbetafel hinter Cell Phone Zone",
+     "locator_en": "Gantry of a billboard behind Cell Phone Zone",
+     "requirement_de": "Über eine Leiter erreichbar.",
+     "requirement_en": "Reached by a ladder.",
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.diddler.maroon",
+   "album_no": 5,
+   "name": "Diddler",
+   "variant": "maroon",
+   "variant_as_named": {
+    "pp-rat": "Maroon",
+    "noob-rat": "Maroon",
+    "gg-rat": "Maroon"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Nehrling River",
+     "locator_de": "Brüstung des Wachturms im Maisfeld nördlich des Flusses",
+     "locator_en": "Wall of the watchtower in the cornfield north of the river",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.diddler.blue",
+   "album_no": 6,
+   "name": "Diddler",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rat": "Blue",
+    "noob-rat": "Blue",
+    "gg-rat": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Gloriana Key",
+     "locator_de": "Offenes Rolltor eines Lagers unter der maroden Tribüne am Wasser",
+     "locator_en": "Open storage shutter under the decrepit bleachers by the water",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.ifred.purple",
+   "album_no": 7,
+   "name": "iFred",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-rat": "Purple",
+    "noob-rat": "Purple",
+    "gg-rat": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Balsero",
+     "locator_de": "Regal am Fußende eines Betts in einem Wohnwagen",
+     "locator_en": "Shelf at the foot of a bed inside a trailer home",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.ifred.maroon",
+   "album_no": 8,
+   "name": "iFred",
+   "variant": "maroon",
+   "variant_as_named": {
+    "pp-rat": "Maroon",
+    "noob-rat": "Maroon",
+    "gg-rat": "Maroon"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Fenster einer Spielburg hinter einem Haus im Norden",
+     "locator_en": "Window of a play castle behind a house in the north",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.ifred.blue",
+   "album_no": 9,
+   "name": "iFred",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rat": "Blue",
+    "noob-rat": "Blue",
+    "gg-rat": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Downtown",
+     "locator_de": "Dach eines kleinen Gebäudes am Riesenrad von Vice Dock",
+     "locator_en": "Roof of a small building near the Ferris wheel at Vice Dock",
+     "requirement_de": "Das Dach erreicht man über eine Leiter an der Rückseite.",
+     "requirement_en": "Roof is reached by a ladder at the back.",
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.illuminaughty.purple",
+   "album_no": 10,
+   "name": "Illuminaughty",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-rat": "Purple",
+    "noob-rat": "Purple",
+    "gg-rat": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [
+    "c-karte-10-illuminaughty-lila-purple-the-l"
+   ],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Pinnwand in der Garage eines Hauses im Nordwesten",
+     "locator_en": "Bulletin board in the garage of a house in the north-west",
+     "requirement_de": "Die Garage muss laut Quelle aufgebrochen werden.",
+     "requirement_en": "Garage has to be broken open per the source.",
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.illuminaughty.maroon",
+   "album_no": 11,
+   "name": "Illuminaughty",
+   "variant": "maroon",
+   "variant_as_named": {
+    "pp-rat": "Maroon",
+    "noob-rat": "Maroon",
+    "gg-rat": "Maroon"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Stockyard",
+     "locator_de": "Dach des Gebäudes neben Dr Froogal, an einer Wand",
+     "locator_en": "Rooftop of the building next to Dr Froogal, against a wall",
+     "requirement_de": "Das Dach erreicht man über eine Leiter in der Gasse.",
+     "requirement_en": "Roof is reached by an alley ladder.",
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.illuminaughty.blue",
+   "album_no": 12,
+   "name": "Illuminaughty",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rat": "Blue",
+    "noob-rat": "Blue",
+    "gg-rat": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Kühlschranktür in einer Wohnung des linken zweistöckigen Blocks nördlich von Hamlet",
+     "locator_en": "Fridge door in an apartment of the leftmost two-storey block north of Hamlet",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.captain-kreuks.purple",
+   "album_no": 13,
+   "name": "Captain Kreuks",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-rat": "Purple",
+    "noob-rat": "Purple",
+    "gg-rat": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Stufe an der Hintertür eines Hauses mit Tischtennisplatte",
+     "locator_en": "Back door step of a house with a table-tennis table",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.captain-kreuks.maroon",
+   "album_no": 14,
+   "name": "Captain Kreuks",
+   "variant": "maroon",
+   "variant_as_named": {
+    "pp-rat": "Maroon",
+    "noob-rat": "Maroon",
+    "gg-rat": "Maroon"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Corsair Key",
+     "locator_de": "Seifenspender im Damen-WC einer Toilette an der Straße",
+     "locator_en": "Soap dispenser in the women's room of a roadside restroom",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.captain-kreuks.blue",
+   "album_no": 15,
+   "name": "Captain Kreuks",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rat": "Blue",
+    "noob-rat": "Blue",
+    "gg-rat": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [
+    "c-karte-15-captain-kreuks-blau-blue-the-le"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Niedrige Mauer auf der obersten Ebene eines verfallenen mehrstöckigen Gebäudes",
+     "locator_en": "Low wall on the top level of a derelict multi-storey building",
+     "requirement_de": "Über die Treppe ganz nach oben oder per Hubschrauber.",
+     "requirement_en": "Stairs to the top, or a helicopter.",
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.swallow.purple",
+   "album_no": 16,
+   "name": "Swallow",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-rat": "Purple",
+    "noob-rat": "Purple",
+    "gg-rat": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Beim Fernseher in einem Wohnwagen im Westen",
+     "locator_en": "Near the television in a trailer home in the west",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.swallow.maroon",
+   "album_no": 17,
+   "name": "Swallow",
+   "variant": "maroon",
+   "variant_as_named": {
+    "pp-rat": "Maroon",
+    "noob-rat": "Maroon",
+    "gg-rat": "Maroon"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Salton",
+     "locator_de": "Auf dem Feuermelder am Aufzug, Obergeschoss der Metrostation",
+     "locator_en": "On the fire alarm by the elevator, upstairs at the metro station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.swallow.blue",
+   "album_no": 18,
+   "name": "Swallow",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rat": "Blue",
+    "noob-rat": "Blue",
+    "gg-rat": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Salton",
+     "locator_de": "Grillbereich der Juliet-Terrace-Apartments im Süden",
+     "locator_en": "Barbecue area of the Juliet Terrace apartments in the south",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.the-ratster.purple",
+   "album_no": 19,
+   "name": "The Ratster",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-rat": "Purple",
+    "noob-rat": "Purple",
+    "gg-rat": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [
+    "k-ratster"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Buckskin Swamp",
+     "locator_de": "Geländer oben auf dem Aussichtsturm mitten im Sumpf",
+     "locator_en": "Fence on top of the viewing tower in the middle of the swamp",
+     "requirement_de": "Laut Quelle ist ein Sumpfboot nötig.",
+     "requirement_en": "An airboat is needed per the source.",
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.the-ratster.maroon",
+   "album_no": 20,
+   "name": "The Ratster",
+   "variant": "maroon",
+   "variant_as_named": {
+    "pp-rat": "Maroon",
+    "noob-rat": "Maroon",
+    "gg-rat": "Maroon"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Lake Tallaloko",
+     "locator_de": "Oben auf dem Boden eines Entwässerungsbauwerks östlich des Sees",
+     "locator_en": "Upstairs on the ground at a drainage structure east of the lake",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.the-ratster.blue",
+   "album_no": 21,
+   "name": "The Ratster",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rat": "Blue",
+    "noob-rat": "Blue",
+    "gg-rat": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Auf der Mikrowelle im Pausenraum des LTD Food Mart",
+     "locator_en": "On the microwave in the staff break room of LTD Food Mart",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.todd-lang.purple",
+   "album_no": 22,
+   "name": "Todd Lang",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-rat": "Purple",
+    "noob-rat": "Purple",
+    "gg-rat": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Richard Barebone State Park",
+     "locator_de": "Oben auf dem Aussichtsturm am Südende des Strands, neben einer Bank",
+     "locator_en": "Top of the lookout tower at the southern end of the beach, next to a bench",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.todd-lang.maroon",
+   "album_no": 23,
+   "name": "Todd Lang",
+   "variant": "maroon",
+   "variant_as_named": {
+    "pp-rat": "Maroon",
+    "noob-rat": "Maroon",
+    "gg-rat": "Maroon"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Boden neben einem Sofa im Poolraum eines Hauses",
+     "locator_en": "Floor next to a couch in the outdoor pool room of a house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.todd-lang.blue",
+   "album_no": 24,
+   "name": "Todd Lang",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rat": "Blue",
+    "noob-rat": "Blue",
+    "gg-rat": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Nische hinten links im Personalbereich des Xero Gas Food Mart",
+     "locator_en": "Nook in the back-left corner of the staff area of Xero Gas Food Mart",
+     "requirement_de": "Die Personaltür muss aufgebrochen werden.",
+     "requirement_en": "Staff-only door has to be broken through.",
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.wokester.purple",
+   "album_no": 25,
+   "name": "Wokester",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-rat": "Purple",
+    "noob-rat": "Purple",
+    "gg-rat": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Auf Paletten unter einem Lagerregal im Hinterraum von Ruth & Tamar's Market",
+     "locator_en": "On pallets under a storage shelf in the back room of Ruth & Tamar's Market",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 25",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.wokester.maroon",
+   "album_no": 26,
+   "name": "Wokester",
+   "variant": "maroon",
+   "variant_as_named": {
+    "pp-rat": "Maroon",
+    "noob-rat": "Maroon",
+    "gg-rat": "Maroon"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Offener Aktenschrank im Personalbereich von Randy's Big Gas Mart",
+     "locator_en": "Open file cabinet in the staff area of Randy's Big Gas Mart",
+     "requirement_de": "Der Personalbereich muss aufgebrochen werden.",
+     "requirement_en": "Staff-only area has to be broken into.",
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 26",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.wokester.blue",
+   "album_no": 27,
+   "name": "Wokester",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rat": "Blue",
+    "noob-rat": "Blue",
+    "gg-rat": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [
+    "v9-13cac0f2"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Weiße Bank an der Seite des Souvenirladens The Wonder Whale",
+     "locator_en": "White bench at the side of The Wonder Whale souvenir store",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 27",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.death-of-swallow.purple",
+   "album_no": 28,
+   "name": "Death of Swallow",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-rat": "Purple",
+    "noob-rat": "Purple",
+    "gg-rat": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Crosstown",
+     "locator_de": "Kommode im dritten Stock eines dreistöckigen Gebäudes nördlich der Autobahn",
+     "locator_en": "Chest of drawers on the third floor of a three-storey building north of the freeway",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 28",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.death-of-swallow.maroon",
+   "album_no": 29,
+   "name": "Death of Swallow",
+   "variant": "maroon",
+   "variant_as_named": {
+    "pp-rat": "Maroon",
+    "noob-rat": "Maroon",
+    "gg-rat": "Maroon"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Southside",
+     "locator_de": "Schrank gegenüber der Hintertür in einem alarmgesicherten grünen Haus",
+     "locator_en": "Cabinet facing the back door inside an alarmed green house",
+     "requirement_de": "Das Haus ist alarmgesichert.",
+     "requirement_en": "The house is alarmed.",
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 29",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.death-of-swallow.blue",
+   "album_no": 30,
+   "name": "Death of Swallow",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rat": "Blue",
+    "noob-rat": "Blue",
+    "gg-rat": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Boden vor einem umgestürzten Regal in einem Strandhaus an der Ostküste",
+     "locator_en": "Floor by a toppled shelf in a beach house on the east coast",
+     "requirement_de": "Das Haus ist alarmgesichert.",
+     "requirement_en": "The house is alarmed.",
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 30",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.disastrous-duo.purple",
+   "album_no": 31,
+   "name": "Disastrous Duo",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-rat": "Purple",
+    "noob-rat": "Purple",
+    "gg-rat": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Nehrling River",
+     "locator_de": "Balkon hinter Hütte 2 auf dem Campingplatz nördlich des Flusses",
+     "locator_en": "Balcony behind Cabin 2 at the campsite north of the river",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 31",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.disastrous-duo.maroon",
+   "album_no": 32,
+   "name": "Disastrous Duo",
+   "variant": "maroon",
+   "variant_as_named": {
+    "pp-rat": "Maroon",
+    "noob-rat": "Maroon",
+    "gg-rat": "Maroon"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Capri Sound",
+     "locator_de": "Neben einem Sofa am Strand nördlich von Capri",
+     "locator_en": "Next to a couch on the beach north of Capri",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 32",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.disastrous-duo.blue",
+   "album_no": 33,
+   "name": "Disastrous Duo",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rat": "Blue",
+    "noob-rat": "Blue",
+    "gg-rat": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Auf der Mondlandefähre auf dem Spaceship House",
+     "locator_en": "On the lunar lander on top of the Spaceship House",
+     "requirement_de": "Man muss hinaufklettern.",
+     "requirement_en": "Requires climbing up.",
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 33",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.silver-age-betrayal.purple",
+   "album_no": 34,
+   "name": "Silver Age Betrayal",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-rat": "Purple",
+    "noob-rat": "Purple",
+    "gg-rat": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [
+    "v9-cf761859"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Auf einer Gefriertruhe in der Garage eines Hauses im Osten",
+     "locator_en": "On a chest freezer in the garage of a house to the east",
+     "requirement_de": "Die Garage muss laut Quelle aufgebrochen werden.",
+     "requirement_en": "Garage has to be broken open per the source.",
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 34",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.silver-age-betrayal.maroon",
+   "album_no": 35,
+   "name": "Silver Age Betrayal",
+   "variant": "maroon",
+   "variant_as_named": {
+    "pp-rat": "Maroon",
+    "noob-rat": "Maroon",
+    "gg-rat": "Maroon"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Bobcat Bight",
+     "locator_de": "Auf der Toilette im Damen-WC öffentlicher Toiletten am nördlichen Strand",
+     "locator_en": "On the toilet in the women's room of public toilets by the northern beach",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 35",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.legends-of-ratface.silver-age-betrayal.blue",
+   "album_no": 36,
+   "name": "Silver Age Betrayal",
+   "variant": "blue",
+   "variant_as_named": {
+    "pp-rat": "Blue",
+    "noob-rat": "Blue",
+    "gg-rat": "Blue"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 1,
+   "grade": "C",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Auf der Mikrowelle im hinteren Pausenraum eines LTD Food Mart",
+     "locator_en": "On the microwave in the rear staff break room of an LTD Food Mart",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-rat",
+       "locator": "Albumkarte 36",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [],
+ "conflicts": [
+  {
+   "topic": "Captain Kreuks Blau (Platz 15): Gebäudebeschreibung",
+   "details": "PowerPyx (aktueller Stand) und GAMES.GG: oberste Ebene eines verfallenen Parkhauses in La Perle. Ältere PowerPyx-Fassung (Suchtreffer), The-Click-Suchtreffer und Altbestand: Rohbau mit Obdachlosen nördlich von TWA Ponya Tattoo, oberstes Stockwerk. Vermutlich dasselbe Gebäude; Register beschreibt es neutral als verfallenes mehrstöckiges Gebäude.",
+   "sources": [
+    "pp-rat",
+    "gg-rat",
+    "click-rat"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "NoobFeed folgt der PowerPyx-Route in identischer Reihenfolge; GAMES.GG übernimmt Platznummern, Gebietsnamen und weitgehend die Ortsbeschreibung. Beide sind erkennbar von PowerPyx abhängig. Für dieses Set gibt es damit zwar je Karte drei gelesene Seiten, aber faktisch eine Quellenkette. The Click konnte nicht gelesen werden. Keine der gelesenen Seiten weist eine eigene Erhebung nach. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität (Name und Variante). Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-rat",
+    "noob-rat",
+    "gg-rat"
+   ]
+  },
+  {
+   "topic": "Schreibweise",
+   "details": "PowerPyx schreibt „Juliet Terrance Apartments“ (GAMES.GG ebenso), NoobFeed „Juliet Terrace“. Register: „Juliet Terrace“ im Ortstext, ungeprüft.",
+   "sources": [
+    "pp-rat",
+    "noob-rat",
+    "gg-rat"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 36,
+  "identity_listed": 36,
+  "with_two_read_pages": 36,
+  "with_two_read_pages_not_evidently_dependent": 0,
+  "grade_B": 0,
+  "grade_C": 36,
+  "grade_D": 0,
+  "with_occurrence": 36,
+  "multi_location_items": 0,
+  "legacy_mapped": 5,
+  "legacy_ids_mapped": 5,
+  "legacy_unmapped": 0,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "The Click (?p=134606): Warteseite beim Download, Abrufwerkzeug meldete Fehler – nicht gelesen, nicht umgangen.",
+  "Push Square und Dexerto nur als Suchtreffer.",
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
+ ]
+}

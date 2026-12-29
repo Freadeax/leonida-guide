@@ -1,0 +1,1271 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-los-santos-corkers",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/deep-red/navy-blue (slots 7–15) and three in bronze/silver/gold (slots 16–24). IMPORTANT: PowerPyx names no colour for this set. Colours come from The Click and NoobFeed; the link between album number (PowerPyx) and colour was made by matching the area per player and is an inference, supported by two existing entries (#16 bronze, #19 bronze) and one search snippet. Primary occurrence text follows PowerPyx.",
+ "set": {
+  "id": "story.cardset.los-santos-corkers",
+  "name": "Los Santos Corkers",
+  "target_expected": 24,
+  "target_source": "pp-lsc"
+ },
+ "sources": {
+  "pp-lsc": {
+   "name": "PowerPyx: Los Santos Corkers Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/",
+   "published_at": "2026-12-01",
+   "modified_at": "2026-12-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with album number, player, county and area; NO colour named for any card; no placeholders; card 2 placed in Ambrosia, motel not mentioned.",
+   "retrieval_note": "Fetch service returned a stored copy dated 2026-12-28; no newer live fetch in this run."
+  },
+  "click-lsc": {
+   "name": "The Click GG: Los Santos Corkers Card Locations – 24-Card Checklist",
+   "url": "https://www.theclick.gg/?p=134543",
+   "published_at": "2026-11-28",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 rows with player, colour and area; no album numbers; Chapter 2 warning and replacement copy for Victor Maravilla; method not stated."
+  },
+  "noob-lsc": {
+   "name": "NoobFeed: All Los Santos Corkers Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-los-santos-corkers-collectible-card-locations",
+   "published_at": "2026-11-24",
+   "modified_at": "2026-11-25",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with player, colour and area; Chapter 2 warning for Victor Maravilla; no alternatives; no statement on data collection."
+  },
+  "ps-lsc": {
+   "name": "Push Square: Los Santos Corkers Collectible Card Locations",
+   "url": "https://www.pushsquare.com/guides/gta-6-los-santos-corkers-collectible-card-locations",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: 24 cards, 2 documented; #2 Victor Maravilla on the fridge in the Starlet Motel kitchen, Port Gellhorn."
+  },
+  "actu-lsc": {
+   "name": "ActuGaming: Cartes Los Santos Corkers",
+   "url": "https://www.actugaming.net/emplacement-cartes-los-santos-corkers-gta-6-833987/",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: '#5 Xavier Gomez', '#7 Terrence Jackson (Argent)', '#9 Terrence Jackson (Bleu)' – consistent with the inferred slot/colour link."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.los-santos-corkers.aoi-watanabe.single",
+   "album_no": 1,
+   "album_no_source": "pp-lsc",
+   "name": "Aoi Watanabe",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "not specified",
+    "noob-lsc": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-1-aoi-watanabe-los-santos-corkers"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Peacock Bay",
+     "locator_de": "Höchstes Gebäude, Gartenstühle mit Blick aufs Einkaufszentrum",
+     "locator_en": "Highest building, lawn chairs with a view of the mall",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Peacock Bay",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Peacock Bay, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-corkers.victor-maravilla.single",
+   "album_no": 2,
+   "album_no_source": "pp-lsc",
+   "name": "Victor Maravilla",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "not specified",
+    "noob-lsc": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "v9-d5ec2d5c"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Bank vor den Toiletten (laut anderen Seiten an einem Baseballfeld)",
+     "locator_en": "Bench outside restrooms (baseball field per other pages)",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Starlet Motel, Port Gellhorn (replacement: western Ambrosia)",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Gellhorn, Kelly County (motel kitchen)",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Kelly County · Port Gellhorn (Starlet Motel)",
+     "locator_de": "Motelküche, am Kühlschrank",
+     "locator_en": "Motel kitchen, on the fridge",
+     "requirement_de": "Nur in Kapitel 2; die Küche ist nach der Mission „Checking Out“ nicht mehr zugänglich",
+     "requirement_en": "Only during Chapter 2; the kitchen is inaccessible after the mission Checking Out",
+     "occurrence_kind": "missable-first-copy",
+     "source_refs": [
+      {
+       "source": "click-lsc",
+       "locator": "The Click und NoobFeed führen das Motel als (ersten) Fundort; Push-Square-Suchtreffer ebenso",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "The Click und NoobFeed führen das Motel als (ersten) Fundort; Push-Square-Suchtreffer ebenso",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "note_de": "Alt-ID beschreibt das Motel-Exemplar. Der Bestand (nachtrag.js, ohne ID) vermerkt das Zweitexemplar in Ambrosia als unsicher; PowerPyx und The Click stützen es jetzt."
+  },
+  {
+   "id": "story.card.los-santos-corkers.si-woo-choo.single",
+   "album_no": 3,
+   "album_no_source": "pp-lsc",
+   "name": "Si-Woo Choo",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "not specified",
+    "noob-lsc": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice Beach · Washington Beach",
+     "locator_de": "Geschlossener Erfrischungsstand",
+     "locator_en": "Closed refreshment stand",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Washington Beach",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Washington Beach, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-corkers.miguel-ayala.single",
+   "album_no": 4,
+   "album_no_source": "pp-lsc",
+   "name": "Miguel Ayala",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "not specified",
+    "noob-lsc": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Moreau",
+     "locator_de": "Betonmauer hinter einer Rangerstation",
+     "locator_en": "Concrete wall behind a ranger station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Moreau",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Moreau",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-corkers.xavier-gomez.single",
+   "album_no": 5,
+   "album_no_source": "pp-lsc",
+   "name": "Xavier Gomez",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "not specified",
+    "noob-lsc": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "v9-d3e62dbc"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Am Kühlschrank im Büro einer Waschanlage",
+     "locator_en": "On the fridge in the office of a car wash",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Hamlet",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Hamlet, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-corkers.jesus-de-fuente.single",
+   "album_no": 6,
+   "album_no_source": "pp-lsc",
+   "name": "Jesus De Fuente",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "not specified",
+    "noob-lsc": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Geländer im zweiten Stock",
+     "locator_en": "Second-floor banister",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Hamlet",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Hamlet, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-corkers.terrence-jackson.silver",
+   "album_no": 7,
+   "album_no_source": "pp-lsc",
+   "name": "Terrence Jackson",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Silver",
+    "noob-lsc": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · East Lummox County",
+     "locator_de": "In einem Container auf einem Grundstück voller Gartenzwerge",
+     "locator_en": "Inside a container on a property full of garden gnomes",
+     "requirement_de": "Karte liegt in einem Container (allgemeiner PowerPyx-Hinweis: gelbe Container erst nach Kapitel 3, „Meet the Heders“ – für diese Karte nicht ausdrücklich genannt)",
+     "requirement_en": "Card is inside a container (general PowerPyx note: yellow containers open only after Chapter 3, Meet the Heders – not stated for this card)",
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: East Lummox",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: East Lummox County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.terrence-jackson.deep-red",
+   "album_no": 8,
+   "album_no_source": "pp-lsc",
+   "name": "Terrence Jackson",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Deep Red",
+    "noob-lsc": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Am Boden neben einer Liege am Pool",
+     "locator_en": "Floor beside a poolside lounger",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Belville",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Belville, Leonard County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.terrence-jackson.navy-blue",
+   "album_no": 9,
+   "album_no_source": "pp-lsc",
+   "name": "Terrence Jackson",
+   "variant": "navy-blue",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Navy Blue",
+    "noob-lsc": "Navy Blue"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Grassrivers",
+     "locator_de": "Am Boden bei einer Bank an einem Ticketschalter",
+     "locator_en": "Floor by a bench at a ticket window",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: North Mariana / Grassrivers",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Grassrivers, Mariana County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.jonah-clemmons.silver",
+   "album_no": 10,
+   "album_no_source": "pp-lsc",
+   "name": "Jonah Clemmons",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Silver",
+    "noob-lsc": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [
+    "v9-e8d8b968"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Ablage im Schlafzimmer eines Hauses, hinter dem Flur",
+     "locator_en": "Bedroom stand in a house, past the hallway",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Watson Bay",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Watson Bay, Mariana County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.jonah-clemmons.deep-red",
+   "album_no": 11,
+   "album_no_source": "pp-lsc",
+   "name": "Jonah Clemmons",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Deep Red",
+    "noob-lsc": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Salton",
+     "locator_de": "Schachtisch unter einem Vordach",
+     "locator_en": "Chess table under an overhang",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Salton",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Salton, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.jonah-clemmons.navy-blue",
+   "album_no": 12,
+   "album_no_source": "pp-lsc",
+   "name": "Jonah Clemmons",
+   "variant": "navy-blue",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Navy Blue",
+    "noob-lsc": "Navy Blue"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Southside",
+     "locator_de": "Neben einem Stuhl auf den Dächern",
+     "locator_en": "Beside a chair on rooftops",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Southside",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Southside, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.samuel-buono.silver",
+   "album_no": 13,
+   "album_no_source": "pp-lsc",
+   "name": "Samuel Buono",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Silver",
+    "noob-lsc": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Grassrivers",
+     "locator_de": "Verteilerkasten oben auf einem Funkturm",
+     "locator_en": "Junction box on top of a radio tower",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Grassrivers",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Grassrivers, Mariana County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.samuel-buono.deep-red",
+   "album_no": 14,
+   "album_no_source": "pp-lsc",
+   "name": "Samuel Buono",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Deep Red",
+    "noob-lsc": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Bank an einer Tramstation",
+     "locator_en": "Bench at a tram station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Tequesta",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Tequesta, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.samuel-buono.navy-blue",
+   "album_no": 15,
+   "album_no_source": "pp-lsc",
+   "name": "Samuel Buono",
+   "variant": "navy-blue",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Navy Blue",
+    "noob-lsc": "Navy Blue"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Bank auf einer Veranda im Obergeschoss",
+     "locator_en": "Bench on an upstairs front porch",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Watson Bay",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Watson Bay, Mariana County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.franklin-turner.bronze",
+   "album_no": 16,
+   "album_no_source": "pp-lsc",
+   "name": "Franklin Turner",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Bronze",
+    "noob-lsc": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [
+    "c-karte-16-franklin-turner-bronze-los-sant"
+   ],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Werkbank in einer Garage, bei einem Baseballschläger",
+     "locator_en": "Bench in a garage, by a baseball bat",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Belville",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Belville, Leonard County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area",
+   "note_de": "Alt-ID nennt Albumplatz 16 und Bronze – stützt die abgeleitete Zuordnung Platz↔Farbe."
+  },
+  {
+   "id": "story.card.los-santos-corkers.franklin-turner.silver",
+   "album_no": 17,
+   "album_no_source": "pp-lsc",
+   "name": "Franklin Turner",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Silver",
+    "noob-lsc": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Hintere Theke in einer Garage",
+     "locator_en": "Back counter in a garage",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Waning Sands",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Waning Sands (page: Vice City, sic)",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.franklin-turner.gold",
+   "album_no": 18,
+   "album_no_source": "pp-lsc",
+   "name": "Franklin Turner",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Gold",
+    "noob-lsc": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Tisch im zweiten Stock, nahe der Treppe zum dritten",
+     "locator_en": "Table on the second floor, near the steps to the third",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Capri",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Capri, Mariana County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.carlos-larios.bronze",
+   "album_no": 19,
+   "album_no_source": "pp-lsc",
+   "name": "Carlos Larios",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Bronze",
+    "noob-lsc": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [
+    "c-karte-19-carlos-larios-bronze-los-santos"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice Beach · Ocean Beach",
+     "locator_de": "Unter einem Vordach, bei einer Kühlbox",
+     "locator_en": "Under an overhang, by a cooler",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Ocean Beach",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Ocean Beach, Vice Beach",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area",
+   "note_de": "Alt-ID nennt Albumplatz 19 und Bronze – stützt die abgeleitete Zuordnung Platz↔Farbe."
+  },
+  {
+   "id": "story.card.los-santos-corkers.carlos-larios.silver",
+   "album_no": 20,
+   "album_no_source": "pp-lsc",
+   "name": "Carlos Larios",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Silver",
+    "noob-lsc": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Balsero",
+     "locator_de": "Pinnwand in einem Postgebäude",
+     "locator_en": "Cork board in a mail-service building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Balsero",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Balsero, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.carlos-larios.gold",
+   "album_no": 21,
+   "album_no_source": "pp-lsc",
+   "name": "Carlos Larios",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Gold",
+    "noob-lsc": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Rockridge",
+     "locator_de": "Am Boden auf einem Dach, bei Stühlen",
+     "locator_en": "Rooftop floor, by chairs",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Rockridge",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Rockridge, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.anthony-herndon.bronze",
+   "album_no": 22,
+   "album_no_source": "pp-lsc",
+   "name": "Anthony Herndon",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Bronze",
+    "noob-lsc": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Frogswater",
+     "locator_de": "Werkbank in einer freistehenden Garage",
+     "locator_en": "Bench in a detached garage",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Frogswater",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Western Frogswater",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.anthony-herndon.silver",
+   "album_no": 23,
+   "album_no_source": "pp-lsc",
+   "name": "Anthony Herndon",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Silver",
+    "noob-lsc": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · VCIA",
+     "locator_de": "Schreibtisch im Raum hinter dem Fundbüro des Flughafens",
+     "locator_en": "Desk in the room behind the airport's lost-and-found",
+     "requirement_de": "Betreten des Raums ruft die Polizei",
+     "requirement_en": "Entering the room alerts the police",
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: VCIA",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Vice City International Airport",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  },
+  {
+   "id": "story.card.los-santos-corkers.anthony-herndon.gold",
+   "album_no": 24,
+   "album_no_source": "pp-lsc",
+   "name": "Anthony Herndon",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lsc": "none stated (slot and area only)",
+    "click-lsc": "Gold",
+    "noob-lsc": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 2,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "In einem Tresor in einer Lagergarage",
+     "locator_en": "Inside a safe in a storage garage",
+     "requirement_de": "Tresor muss geöffnet werden",
+     "requirement_en": "Safe has to be opened",
+     "source_refs": [
+      {
+       "source": "pp-lsc",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lsc",
+       "locator": "Gebiet laut Seite: Tequesta",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lsc",
+       "locator": "Gebiet laut Seite: Tequesta, Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "album_no_link": "inferred: PowerPyx gives slot+area without colour; colour taken from pages that give colour+area"
+  }
+ ],
+ "legacy_unmapped": [
+  {
+   "legacy_id": "starlet",
+   "legacy_name": "Starlet Motel",
+   "reason": "Basis-Eintrag mit Unterpunkten (Victor Maravilla, Vicki); keine Karten-ID. Victor Maravilla hat die eigene Alt-ID v9-d5ec2d5c.",
+   "candidate_item": "story.card.los-santos-corkers.victor-maravilla.single"
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Zuordnung Albumplatz ↔ Farbe ist abgeleitet",
+   "details": "PowerPyx nennt Albumplatz und Gebiet, aber keine Farbe. The Click und NoobFeed nennen Farbe und Gebiet, aber keinen Albumplatz. Die Verknüpfung erfolgte je Spieler über das Gebiet (z. B. Terrence Jackson: East Lummox = Platz 7 = Silber). Sie ergibt das Muster Silber/Dunkelrot/Marineblau (7–15) und Bronze/Silber/Gold (16–24), wie bei Liberty City Swingers und Wrath. Gestützt durch zwei Bestandseinträge (#16, #19 Bronze) und einen ActuGaming-Suchtreffer (#7 Silber, #9 Blau). Vor Übernahme an einer Quelle mit Platz und Farbe prüfen.",
+   "sources": [
+    "pp-lsc",
+    "click-lsc",
+    "noob-lsc",
+    "actu-lsc"
+   ]
+  },
+  {
+   "topic": "Victor Maravilla: Fundort",
+   "details": "PowerPyx: Ambrosia. The Click: Starlet Motel, Ersatz im Westen von Ambrosia. NoobFeed und Push-Square-Suchtreffer: Motelküche. Beide Orte als Vorkommen geführt.",
+   "sources": [
+    "pp-lsc",
+    "click-lsc",
+    "noob-lsc",
+    "ps-lsc"
+   ]
+  },
+  {
+   "topic": "Kleinere Abweichungen",
+   "details": "NoobFeed setzt Waning Sands zu „Vice City“ und führt Victor Maravilla unter „Gellhorn“. Terrence Jackson (Marineblau): The Click „North Mariana / Grassrivers“.",
+   "sources": [
+    "noob-lsc",
+    "click-lsc"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "PowerPyx, The Click und NoobFeed nennen dieselben Identitäten. Keine Seite weist eine eigene Erhebung nach; The Click und NoobFeed verwenden dieselben Farbbezeichnungen und fast durchgehend dieselben Gebietsangaben (beide alphabetisch bzw. nach derselben Vorlage sortiert) und sind vermutlich nicht unabhängig voneinander. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität. Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-lsc",
+    "click-lsc",
+    "noob-lsc"
+   ]
+  }
+ ],
+ "unlock_conditions": [
+  {
+   "card": "Victor Maravilla",
+   "kind": "missable-copy",
+   "de": "Exemplar in der Küche des Starlet Motel nur in Kapitel 2 (bis „Checking Out“). The Click nennt ein Ersatzexemplar an einem Baseballfeld im Westen von Ambrosia; PowerPyx führt nur den Fundort in Ambrosia; NoobFeed nennt nur das Motel und bezeichnet die Karte als möglicherweise verpassbar.",
+   "en": "The copy in the Starlet Motel kitchen exists only in Chapter 2 (until Checking Out). The Click names a replacement copy at a baseball field in western Ambrosia; PowerPyx lists only the Ambrosia spot; NoobFeed names only the motel and calls the card potentially missable.",
+   "sources": [
+    "click-lsc",
+    "noob-lsc",
+    "pp-lsc"
+   ]
+  },
+  {
+   "card": "Anthony Herndon (Silver)",
+   "kind": "wanted-level",
+   "de": "Betreten des Raums am Flughafen löst laut PowerPyx einen Polizeieinsatz aus.",
+   "en": "Per PowerPyx entering the airport room triggers the police.",
+   "sources": [
+    "pp-lsc"
+   ]
+  },
+  {
+   "card": "Anthony Herndon (Gold)",
+   "kind": "safe",
+   "de": "Karte liegt laut PowerPyx in einem Tresor.",
+   "en": "Per PowerPyx the card is inside a safe.",
+   "sources": [
+    "pp-lsc"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 24,
+  "identity_listed": 24,
+  "grade_B": 24,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 24,
+  "with_multiple_occurrences": 1,
+  "legacy_mapped": 6,
+  "legacy_ids_total": 6,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt.",
+  "Seiteninhalte wurden über den Abrufdienst als strukturierte Auszüge gelesen, nicht als Rohtext; Einzelwörter (Schreibweisen) können vom Seitentext abweichen.",
+  "YouTube/Reddit nicht ausgewertet.",
+  "Dexerto-Wiki, gta.wiki, finalboss.io, mapmaster.io, actugaming.net, magicgameworld.com nur als Suchtreffer gesehen, nicht gelesen.",
+  "Push Square und ActuGaming nur als Suchtreffer.",
+  "Keine Vandal-Seite zu diesem Set gesucht/gefunden.",
+  "Keine gelesene Seite nennt Albumplatz UND Farbe zugleich."
+ ]
+}

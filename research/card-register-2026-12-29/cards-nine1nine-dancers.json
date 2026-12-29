@@ -1,0 +1,1397 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-nine1nine-dancers",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "grade_rule": "B = at least two read pages that are not evidently dependent on each other name the same identity (name and variant); C = identity named by read pages that form one evident source chain, or variant unresolved; D = no read page. Independence is not proven for any grade.",
+ "notice": "Identity register candidate; no positions; no publication or map import. Variant \"single\" is an editorial placeholder for cards with one album slot. Locators are own short descriptions of facts stated by the cited source.",
+ "set": {
+  "id": "story.cardset.nine1nine-dancers",
+  "name": "Nine1Nine Dancers",
+  "target_expected": 36,
+  "target_source": "pp-n19"
+ },
+ "unlock_notes": [
+  {
+   "de": "PowerPyx-Übersicht (allgemein, nicht kartenbezogen): Verschlossene Türen und Garagen setzen Kapitel 3 „Yasmani's Jewelry Jobs“ voraus; gelbe Container öffnen sich nach Kapitel 3 „Meet the Heders“.",
+   "en": "PowerPyx overview (general, not per card): locked doors and garages require Chapter 3 'Yasmani's Jewelry Jobs'; yellow shipping containers open after Chapter 3 'Meet the Heders'.",
+   "source_url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
+  }
+ ],
+ "sources": {
+  "pp-n19": {
+   "name": "PowerPyx: Nine1Nine Dancers Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/",
+   "published_at": "2026-12-03",
+   "modified_at": "2026-12-03",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "36 entries with album number, dancer, colour and area under county headings; one name written \"Georgina\" (album 17)."
+  },
+  "noob-n19": {
+   "name": "NoobFeed: All Nine1Nine Dancers Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-nine1nine-collectible-card",
+   "published_at": "2026-12-01",
+   "modified_at": "2026-12-02",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "36 entries with dancer, colour and area, alphabetical; no album numbers; writes \"Amie\" and \"Deep Red\"; method not stated."
+  },
+  "click-n19": {
+   "name": "The Click GG: Nine1Nine Dancers Card Locations – All 36 Cards",
+   "url": "https://www.theclick.gg/?p=134598",
+   "published_at": "2026-11-25",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Nine1Nine Dancers Card Locations – All 36 Cards; 36 rows with dancer and colour; names slots 17, 19, 22, 25, 34, 36 in the text; method not stated."
+  },
+  "ps-n19": {
+   "name": "Push Square: card locations (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-nine1nine-dancers-card-locations",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: work in progress, 5 cards documented (incl. Jesenia at the sandbar)."
+  },
+  "dex-n19": {
+   "name": "Dexerto wiki: card pages",
+   "url": "https://www.dexerto.com/wikis/gta-6/collectible-cards/nine1nine-dancers/",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "wiki",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippets only: Jesenia card 19 bronze; Lavinia card 10 pink; tiers Deep Red/Pink/Purple and Gold/Bronze/Silver."
+  },
+  "vandal-n19": {
+   "name": "Vandal: Bailarinas del NINE1NINE",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/bailarinas-del-nine1nine",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: page under construction; Braelynn (rojo) 06 and Lavinia (rojo) 12 visible."
+  },
+  "actu-n19": {
+   "name": "ActuGaming: Cartes Danseuses du Nine1Nine",
+   "url": "https://www.actugaming.net/?p=833994",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: #20 Jesenia (Argent)."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.nine1nine-dancers.aimie.pink",
+   "album_no": 1,
+   "name": "Aimie",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-n19": "Pink",
+    "noob-n19": "Pink (name as written: Amie)",
+    "click-n19": "Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Auf der Toilette im Herren-WC von The Rusty Anchor",
+     "locator_en": "On the toilet in the men's room of The Rusty Anchor",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.aimie.purple",
+   "album_no": 2,
+   "name": "Aimie",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-n19": "Purple",
+    "noob-n19": "Purple (name as written: Amie)",
+    "click-n19": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Balkon hinter einem bunt bemalten Haus, über eine niedrige Mauer erreichbar",
+     "locator_en": "Balcony behind a colourfully painted house, reached by climbing a low wall",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.aimie.red",
+   "album_no": 3,
+   "name": "Aimie",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-n19": "Red",
+    "noob-n19": "Deep Red (name as written: Amie)",
+    "click-n19": "Deep Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Buckskin Swamp",
+     "locator_de": "Kleiner Steg mitten im Sumpf, bei Zelten",
+     "locator_en": "Small dock in the middle of the swamp, near tents",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.braelynn.pink",
+   "album_no": 4,
+   "name": "Braelynn",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-n19": "Pink",
+    "noob-n19": "Pink",
+    "click-n19": "Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Gellhorn Raceway",
+     "locator_de": "Hinter einer Xero-Gas-Werbetafel an der Rennstrecke",
+     "locator_en": "Behind a Xero Gas billboard beside the track",
+     "requirement_de": "Die Quelle empfiehlt einen Hubschrauber.",
+     "requirement_en": "The source recommends a helicopter.",
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.braelynn.purple",
+   "album_no": 5,
+   "name": "Braelynn",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-n19": "Purple",
+    "noob-n19": "Purple",
+    "click-n19": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Millport",
+     "locator_de": "Obergeschoss eines verfallenen Gebäudes, bei einer Matratze",
+     "locator_en": "Upstairs in a derelict building, by a mattress",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.braelynn.red",
+   "album_no": 6,
+   "name": "Braelynn",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-n19": "Red",
+    "noob-n19": "Deep Red",
+    "click-n19": "Deep Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "k-braelynn"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · North Kelly County",
+     "locator_de": "Im Hoffman Observatory, Zugang über ein Autodach und den Laufsteg",
+     "locator_en": "Inside Hoffman Observatory, reached via a car roof and the catwalk",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.chrissie.pink",
+   "album_no": 7,
+   "name": "Chrissie",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-n19": "Pink",
+    "noob-n19": "Pink",
+    "click-n19": "Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-7-chrissie-nine1nine-dancers"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Auf einem Sessel in einem Wohnwagen nördlich von Dunks",
+     "locator_en": "On a chair inside a trailer home north of Dunk's",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.chrissie.purple",
+   "album_no": 8,
+   "name": "Chrissie",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-n19": "Purple",
+    "noob-n19": "Purple",
+    "click-n19": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Manifest Canyon",
+     "locator_de": "In einem Höhlensystem, neben einem Seil",
+     "locator_en": "Inside a cave system, next to rope",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.chrissie.red",
+   "album_no": 9,
+   "name": "Chrissie",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-n19": "Red",
+    "noob-n19": "Deep Red",
+    "click-n19": "Deep Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · MacAlister Gold Mine",
+     "locator_de": "In der Mine auf einem Strandtuch an einem kleinen Wasserbecken",
+     "locator_en": "Inside the mine on a beach towel by a small pool of water",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.lavinia.pink",
+   "album_no": 10,
+   "name": "Lavinia",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-n19": "Pink",
+    "noob-n19": "Pink",
+    "click-n19": "Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Millport",
+     "locator_de": "Versteckte Schwarzbrennerei an einem verlassenen Lebensmittelladen",
+     "locator_en": "Hidden moonshine lab attached to an abandoned grocery store",
+     "requirement_de": "Zugang über die Leiter an der Rückseite und durch das Dach.",
+     "requirement_en": "Entry via the rear ladder and a drop through the roof.",
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.lavinia.purple",
+   "album_no": 11,
+   "name": "Lavinia",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-n19": "Purple",
+    "noob-n19": "Purple",
+    "click-n19": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Moreau",
+     "locator_de": "Regal im roten Waggon eines entgleisten Zuges",
+     "locator_en": "Shelf inside the red carriage of a derailed train",
+     "requirement_de": "Bretter vor der Öffnung müssen weggeschossen oder weggestoßen werden.",
+     "requirement_en": "Planks blocking the hole must be shot or knocked away.",
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.lavinia.red",
+   "album_no": 12,
+   "name": "Lavinia",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-n19": "Red",
+    "noob-n19": "Deep Red",
+    "click-n19": "Deep Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-e6126f83"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Draper Island",
+     "locator_de": "Schreibtisch in der Instandhaltung der Draper Refinery",
+     "locator_en": "Desk in Engineering Maintenance at Draper Refinery",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.lenora.pink",
+   "album_no": 13,
+   "name": "Lenora",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-n19": "Pink",
+    "noob-n19": "Pink",
+    "click-n19": "Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Rockridge",
+     "locator_de": "Tisch in einer Wohnung im obersten Stock eines dreistöckigen Hauses",
+     "locator_en": "Table in a top-floor apartment of a three-storey block",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.lenora.purple",
+   "album_no": 14,
+   "name": "Lenora",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-n19": "Purple",
+    "noob-n19": "Purple",
+    "click-n19": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Treppe neben der Parkhauseinfahrt von Food & Pharmacy",
+     "locator_en": "Up the stairs beside the parking entrance of Food & Pharmacy",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.lenora.red",
+   "album_no": 15,
+   "name": "Lenora",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-n19": "Red",
+    "noob-n19": "Deep Red",
+    "click-n19": "Deep Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta Retreat",
+     "locator_de": "Gelbes Sofa vor den Saint Malo I Condominiums",
+     "locator_en": "Yellow couch in front of Saint Malo I Condominiums",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.georgia.pink",
+   "album_no": 16,
+   "name": "Georgia",
+   "variant": "pink",
+   "variant_as_named": {
+    "pp-n19": "Pink",
+    "noob-n19": "Pink",
+    "click-n19": "Pink"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Matratze in einem verfallenen Haus gegenüber von Zenon's Pawn Shop",
+     "locator_en": "Mattress in a derelict house across from Zenon's Pawn Shop",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.georgia.purple",
+   "album_no": 17,
+   "name": "Georgia",
+   "variant": "purple",
+   "variant_as_named": {
+    "pp-n19": "Purple (name as written: Georgina)",
+    "noob-n19": "Purple",
+    "click-n19": "Purple"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Regal im hinteren Bereich des Baubetriebs Steven",
+     "locator_en": "Shelf at the rear of the Steven construction business",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.georgia.red",
+   "album_no": 18,
+   "name": "Georgia",
+   "variant": "red",
+   "variant_as_named": {
+    "pp-n19": "Red",
+    "noob-n19": "Deep Red",
+    "click-n19": "Deep Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Millport",
+     "locator_de": "Veranda eines Wohnwagens",
+     "locator_en": "Deck of a trailer home",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.jesenia.bronze",
+   "album_no": 19,
+   "name": "Jesenia",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-n19": "Bronze",
+    "noob-n19": "Bronze",
+    "click-n19": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Balsero",
+     "locator_de": "Auf einem großen Wassertank, bei einem Plastikstuhl",
+     "locator_en": "On top of a large water tank, by a plastic chair",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.jesenia.silver",
+   "album_no": 20,
+   "name": "Jesenia",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-n19": "Silver",
+    "noob-n19": "Silver",
+    "click-n19": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-20-jesenia-nine1nine-dancers"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Permit Keys",
+     "locator_de": "Tisch an einem Treffpunkt auf einer Sandbank nördlich der Inseln",
+     "locator_en": "Table at a sandbar gathering north of the islands",
+     "requirement_de": "Nur über das Wasser erreichbar (Boot oder Jetski laut Quellen).",
+     "requirement_en": "Reachable by water only (boat or jet ski per the sources).",
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.jesenia.gold",
+   "album_no": 21,
+   "name": "Jesenia",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-n19": "Gold",
+    "noob-n19": "Gold",
+    "click-n19": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-d32d7e2e"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vespucci Island",
+     "locator_de": "Spielzimmer im Obergeschoss eines gehobenen Hauses",
+     "locator_en": "Upstairs gaming room of an upscale house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.clarissa.bronze",
+   "album_no": 22,
+   "name": "Clarissa",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-n19": "Bronze",
+    "noob-n19": "Bronze",
+    "click-n19": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Little Cuba",
+     "locator_de": "Dach eines Wohnblocks, bei Liegestühlen",
+     "locator_en": "Rooftop of an apartment block, by lounge chairs",
+     "requirement_de": "Das Dach erreicht man mit dem Aufzug.",
+     "requirement_en": "Roof is reached by the elevator.",
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.clarissa.silver",
+   "album_no": 23,
+   "name": "Clarissa",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-n19": "Silver",
+    "noob-n19": "Silver",
+    "click-n19": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-d772a9bb"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Regal in der Garage eines gehobenen Hauses",
+     "locator_en": "Shelf in the garage of an upscale house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.clarissa.gold",
+   "album_no": 24,
+   "name": "Clarissa",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-n19": "Gold",
+    "noob-n19": "Gold",
+    "click-n19": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Big Pine",
+     "locator_de": "Oben auf dem hohen Turm von Leonida Industrial Services, bei einem roten Stuhl",
+     "locator_en": "Top of the tall tower at Leonida Industrial Services, near a red chair",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.meghan.bronze",
+   "album_no": 25,
+   "name": "Meghan",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-n19": "Bronze",
+    "noob-n19": "Bronze",
+    "click-n19": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Crosstown",
+     "locator_de": "Regal im alarmgesicherten Lagerraum im Obergeschoss von Vice City Pawn",
+     "locator_en": "Shelf in the alarmed storage room upstairs at Vice City Pawn",
+     "requirement_de": "Der Lagerraum ist alarmgesichert.",
+     "requirement_en": "The storage room is alarmed.",
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 25",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.meghan.silver",
+   "album_no": 26,
+   "name": "Meghan",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-n19": "Silver",
+    "noob-n19": "Silver",
+    "click-n19": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Vinewood Beach",
+     "locator_de": "Südspitze des Strands am Kai, bei einer Matratze",
+     "locator_en": "Southern tip of the beach by the wharf, near a mattress",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 26",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.meghan.gold",
+   "album_no": 27,
+   "name": "Meghan",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-n19": "Gold",
+    "noob-n19": "Gold",
+    "click-n19": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · South Kelly County",
+     "locator_de": "Auf der dreieckigen King-Gator-Werbetafel mitten auf dem Highway",
+     "locator_en": "On the triangular King Gator billboard in the middle of the highway",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 27",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.serena.bronze",
+   "album_no": 28,
+   "name": "Serena",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-n19": "Bronze",
+    "noob-n19": "Bronze",
+    "click-n19": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Kalaga Reservoir",
+     "locator_de": "Neben einer roten Scheune, vor einem blauen Sofa",
+     "locator_en": "Beside a red barn, in front of a blue couch",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 28",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.serena.silver",
+   "album_no": 29,
+   "name": "Serena",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-n19": "Silver",
+    "noob-n19": "Silver",
+    "click-n19": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Grayson",
+     "locator_de": "Sessel neben einem Kühlschrank an einem Strand westlich von Huck's Pump N Go",
+     "locator_en": "Chair next to a fridge on a beach west of Huck's Pump N Go",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 29",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.serena.gold",
+   "album_no": 30,
+   "name": "Serena",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-n19": "Gold",
+    "noob-n19": "Gold",
+    "click-n19": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-30-serena-gold-nine1nine-dancers"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Peacock Estates",
+     "locator_de": "Regal in der Garage eines umzäunten Anwesens",
+     "locator_en": "Shelf in the garage of a gated mansion",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 30",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.louise.bronze",
+   "album_no": 31,
+   "name": "Louise",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-n19": "Bronze",
+    "noob-n19": "Bronze",
+    "click-n19": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Salton",
+     "locator_de": "Dach eines verfallenen Gebäudes, über Treppe und Leiter",
+     "locator_en": "Roof of a derelict building, via stairs and a ladder",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 31",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.louise.silver",
+   "album_no": 32,
+   "name": "Louise",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-n19": "Silver",
+    "noob-n19": "Silver",
+    "click-n19": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Lake Leonida",
+     "locator_de": "Auf der Toilette im Herren-WC einer öffentlichen Toilette",
+     "locator_en": "On the toilet in the men's room of a public restroom",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 32",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.louise.gold",
+   "album_no": 33,
+   "name": "Louise",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-n19": "Gold",
+    "noob-n19": "Gold",
+    "click-n19": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Balsero",
+     "locator_de": "Dach des Merlin's Palace Casino, neben einem Scharfschützengewehr",
+     "locator_en": "Roof of Merlin's Palace Casino, next to a sniper rifle",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 33",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.julia.bronze",
+   "album_no": 34,
+   "name": "Julia",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-n19": "Bronze",
+    "noob-n19": "Bronze",
+    "click-n19": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-34-julia-bronze-nine1nine-dancers"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Wild Hog Point",
+     "locator_de": "Technikraum neben dem Tower des Wild Hog Airfield",
+     "locator_en": "Power room beside the control tower at Wild Hog Airfield",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 34",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.julia.silver",
+   "album_no": 35,
+   "name": "Julia",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-n19": "Silver",
+    "noob-n19": "Silver",
+    "click-n19": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Peacock Bay",
+     "locator_de": "Oberer Balkon der Bounty Plaza Mall, über die Personal-Wendeltreppe",
+     "locator_en": "Upper balcony of Bounty Plaza Mall, via the staff spiral staircase",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 35",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.nine1nine-dancers.julia.gold",
+   "album_no": 36,
+   "name": "Julia",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-n19": "Gold",
+    "noob-n19": "Gold",
+    "click-n19": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Terrasse einer Wohnung der Ocean Beach Apartments, bei Zeitschriften",
+     "locator_en": "Apartment patio at Ocean Beach Apartments, next to magazines",
+     "requirement_de": "Zugang über eine Leiter in der Gasse, dann auf die Terrasse hinunter.",
+     "requirement_en": "Reached by an alley ladder, then a drop onto the patio.",
+     "source_refs": [
+      {
+       "source": "pp-n19",
+       "locator": "Albumkarte 36",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [
+  {
+   "legacy_id": "kl-rusty",
+   "file": "public/data.js",
+   "candidate_item": "story.card.nine1nine-dancers.aimie.pink",
+   "reason_de": "Ortseintrag der Bar; die Karte „Aimie“ ist nur ein Unterpunkt (Toilettenkabine). Inhaltlich passend zu Platz 1, aber keine 1:1-ID."
+  },
+  {
+   "legacy_id": "kl-karten-rusty",
+   "file": "public/data.js",
+   "candidate_item": "story.card.nine1nine-dancers.aimie.pink",
+   "reason_de": "Sammeleintrag mit Verweis „Aimie – siehe The Rusty Anchor“; keine 1:1-ID."
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Farbname Rot / Dunkelrot",
+   "details": "PowerPyx schreibt „Red“, NoobFeed und The Click „Deep Red“ (Dexerto-Suchtreffer ebenfalls „Deep Red“). Register: „red“ nach der Quelle mit Albumnummern; Anzeige im Spiel nicht belegt.",
+   "sources": [
+    "pp-n19",
+    "noob-n19",
+    "click-n19"
+   ]
+  },
+  {
+   "topic": "Schreibweisen",
+   "details": "PowerPyx schreibt Albumkarte 17 „Georgina (Purple)“, 16 und 18 „Georgia“; NoobFeed und The Click durchgehend „Georgia“ – als Tippfehler gewertet. NoobFeed schreibt „Amie“ statt „Aimie“. Altbestand: „Jesina“ (v9-d32d7e2e).",
+   "sources": [
+    "pp-n19",
+    "noob-n19",
+    "click-n19"
+   ]
+  },
+  {
+   "topic": "Abweichende Gebietsnamen",
+   "details": "Clarissa Gold: PowerPyx „Big Pine“, NoobFeed „Breakwater Quarry, North Mariana County“, The Click „westlich von Breakwater Quarry“. Louise Silber: PowerPyx „Lake Leonida“, NoobFeed „Belville“. Meghan Silber: PowerPyx „Vinewood Beach“, NoobFeed/The Click „Waning Sands“. Serena Bronze: PowerPyx „Kalaga Reservoir“, NoobFeed „Mount Kalaga National Park“. Aimie Rot: PowerPyx Steg bei Zelten, NoobFeed/The Click überdachte Picknickbank. Chrissie Lila: PowerPyx Höhlensystem, The Click Eisenbahntunnel-Lager. Vermutlich gleiche Stellen, nicht vereinheitlicht.",
+   "sources": [
+    "pp-n19",
+    "noob-n19",
+    "click-n19"
+   ]
+  },
+  {
+   "topic": "Alt-ID Jesenia Gold",
+   "details": "Altbestand v9-d32d7e2e nennt den „Südwestrand“ von Vespucci Island, NoobFeed/The Click den Nordwesten. Identität (Jesenia Gold, Villa, Obergeschoss) stimmt; Himmelsrichtung offen. Zugeordnet, Position weiter ungeprüft.",
+   "sources": [
+    "noob-n19",
+    "click-n19"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "Keine der gelesenen Seiten weist eine eigene Erhebung nach. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität (Name und Variante). Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-n19",
+    "noob-n19",
+    "click-n19"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 36,
+  "identity_listed": 36,
+  "with_two_read_pages": 36,
+  "with_two_read_pages_not_evidently_dependent": 36,
+  "grade_B": 36,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 36,
+  "multi_location_items": 0,
+  "legacy_mapped": 8,
+  "legacy_ids_mapped": 8,
+  "legacy_unmapped": 2,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "Push Square, Dexerto, Vandal, ActuGaming nur als Suchtreffer.",
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
+ ]
+}

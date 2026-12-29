@@ -1,0 +1,1204 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-liberty-city-wrath",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/deep-red/navy-blue (slots 7–15) and three in bronze/silver/gold (slots 16–24). Slugs \"deep-red\" and \"navy-blue\" follow The Click/NoobFeed; PowerPyx writes \"Red\"/\"Deep Red\" and \"Blue\" – in-game labels not verified. Primary occurrence text follows PowerPyx.",
+ "set": {
+  "id": "story.cardset.liberty-city-wrath",
+  "name": "Liberty City Wrath",
+  "target_expected": 24,
+  "target_source": "pp-lcw"
+ },
+ "sources": {
+  "pp-lcw": {
+   "name": "PowerPyx: Liberty City Wrath Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/",
+   "published_at": "2026-12-05",
+   "modified_at": "2026-12-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with album number, player, colour for 18 of them, county and area; no placeholders; one safe, one break-in, one story-related access note.",
+   "retrieval_note": "Fetch service returned a stored copy dated 2026-12-28; no newer live fetch in this run."
+  },
+  "click-lcw": {
+   "name": "The Click GG: Liberty City Wrath Card Locations – 24-Card Checklist",
+   "url": "https://www.theclick.gg/?p=134542",
+   "published_at": "2026-11-28",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 rows with player, colour and area; no album numbers; no alternatives; method not stated."
+  },
+  "noob-lcw": {
+   "name": "NoobFeed: All Liberty City Wrath Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-liberty-city-wrath-collectible-cards",
+   "published_at": "2026-11-29",
+   "modified_at": "2026-11-30",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries in the same alphabetical order and with the same colour names as The Click; area/county per card; no alternatives; no statement on data collection."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.liberty-city-wrath.atonga-alaalatoa.single",
+   "album_no": 1,
+   "album_no_source": "pp-lcw",
+   "name": "Atonga Alaalatoa",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcw": "none stated",
+    "click-lcw": "not specified",
+    "noob-lcw": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Oben auf einer Zuschauertribüne",
+     "locator_en": "Top of a spectator stand",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Belville",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Belville, Leonard County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.alvin-orlowski.single",
+   "album_no": 2,
+   "album_no_source": "pp-lcw",
+   "name": "Alvin Orlowski",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcw": "none stated",
+    "click-lcw": "not specified",
+    "noob-lcw": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-2-alvin-orlowski-liberty-city-wrat"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Oberste Wohnung östlich eines Bekleidungsgeschäfts",
+     "locator_en": "Top-floor apartment east of a clothing store",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: La Perle",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: La Perle, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.dartanyon-pearson.single",
+   "album_no": 3,
+   "album_no_source": "pp-lcw",
+   "name": "Dartanyon Pearson",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcw": "none stated",
+    "click-lcw": "not specified",
+    "noob-lcw": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Wohnzimmer eines Hauses, beim Fernseher",
+     "locator_en": "Living room of a house, by the TV",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Key Lento",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Key Lento, Mariana County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.armando-ibarra-jr.single",
+   "album_no": 4,
+   "album_no_source": "pp-lcw",
+   "name": "Armando Ibarra Jr.",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcw": "none stated",
+    "click-lcw": "not specified",
+    "noob-lcw": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Gloriana Key",
+     "locator_de": "Schreibtisch in einem Rettungsschwimmerturm",
+     "locator_en": "Desk in a lifeguard tower",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Gloriana Key",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Gloriana Key, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.bruce-goosen.single",
+   "album_no": 5,
+   "album_no_source": "pp-lcw",
+   "name": "Bruce Goosen",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcw": "none stated",
+    "click-lcw": "not specified",
+    "noob-lcw": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Port Vice City",
+     "locator_de": "Umkleideraum",
+     "locator_en": "Changing room",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Port Vice City",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Port Vice City, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.tayson-briggs.single",
+   "album_no": 6,
+   "album_no_source": "pp-lcw",
+   "name": "Tayson Briggs",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcw": "none stated",
+    "click-lcw": "not specified",
+    "noob-lcw": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Salton",
+     "locator_de": "Auf einer Terrasse",
+     "locator_en": "On a terrace",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Salton",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Salton, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.christian-yee.silver",
+   "album_no": 7,
+   "album_no_source": "pp-lcw",
+   "name": "Christian Yee",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcw": "Silver",
+    "click-lcw": "Silver",
+    "noob-lcw": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Oben auf einer Zuschauertribüne",
+     "locator_en": "Top of a spectator stand",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Capri",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Capri, Mariana County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.christian-yee.deep-red",
+   "album_no": 8,
+   "album_no_source": "pp-lcw",
+   "name": "Christian Yee",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-lcw": "Red",
+    "click-lcw": "Deep Red",
+    "noob-lcw": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Pinnwand im hinteren Bereich eines Lebensmittelladens",
+     "locator_en": "Bulletin board in the back of a grocery store",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Hamlet",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Hamlet, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.christian-yee.navy-blue",
+   "album_no": 9,
+   "album_no_source": "pp-lcw",
+   "name": "Christian Yee",
+   "variant": "navy-blue",
+   "variant_as_named": {
+    "pp-lcw": "Blue",
+    "click-lcw": "Navy Blue",
+    "noob-lcw": "Navy Blue"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Unter der zweiten Treppe in einer Gasse",
+     "locator_en": "Under the second staircase in an alley",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Ocean Beach",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Ocean Beach, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.anthony-poke-ii.silver",
+   "album_no": 10,
+   "album_no_source": "pp-lcw",
+   "name": "Anthony Poke II",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcw": "Silver",
+    "click-lcw": "Silver",
+    "noob-lcw": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Washington Beach",
+     "locator_de": "In einer Rettungsschwimmerhütte",
+     "locator_en": "Inside a lifeguard hut",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Washington Beach",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Washington Beach, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.anthony-poke-ii.deep-red",
+   "album_no": 11,
+   "album_no_source": "pp-lcw",
+   "name": "Anthony Poke II",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-lcw": "Red",
+    "click-lcw": "Deep Red",
+    "noob-lcw": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-11-anthony-poke-ii-rot-red-liberty"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Washington Beach (Oldby Island)",
+     "locator_de": "Pinnwand im oberen Flur eines Fitnessstudios",
+     "locator_en": "Board in the upper hallway of a gym",
+     "requirement_de": "Über das Dach von Lucias Zimmer (durch Story-Fortschritt frei) oder durch eine Tür hinter den Laufbändern",
+     "requirement_en": "Via the rooftop from Lucia's room (unlocked by story progress) or through a door behind the treadmills",
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Oldby Island",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Washington Beach, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "note_de": "Alt-ID führt die Farbe als „Rot“ (wie PowerPyx)."
+  },
+  {
+   "id": "story.card.liberty-city-wrath.anthony-poke-ii.navy-blue",
+   "album_no": 12,
+   "album_no_source": "pp-lcw",
+   "name": "Anthony Poke II",
+   "variant": "navy-blue",
+   "variant_as_named": {
+    "pp-lcw": "Blue",
+    "click-lcw": "Navy Blue",
+    "noob-lcw": "Navy Blue"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · Peacock Bay",
+     "locator_de": "Treppe neben einer Einfahrt",
+     "locator_en": "Stairs beside a driveway",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Peacock Bay",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Peacock Bay, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.james-bowery.silver",
+   "album_no": 13,
+   "album_no_source": "pp-lcw",
+   "name": "James Bowery",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcw": "Silver",
+    "click-lcw": "Silver",
+    "noob-lcw": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Mehrere Treppen hinauf, neben einer Glastür",
+     "locator_en": "Up several stairs, beside a glass door",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Ocean Beach",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Ocean Beach, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.james-bowery.deep-red",
+   "album_no": 14,
+   "album_no_source": "pp-lcw",
+   "name": "James Bowery",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-lcw": "Deep Red",
+    "click-lcw": "Deep Red",
+    "noob-lcw": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · Southside",
+     "locator_de": "Am Boden neben einer Bank",
+     "locator_en": "On the ground beside a bench",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Southside",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Southside, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.james-bowery.navy-blue",
+   "album_no": 15,
+   "album_no_source": "pp-lcw",
+   "name": "James Bowery",
+   "variant": "navy-blue",
+   "variant_as_named": {
+    "pp-lcw": "Blue",
+    "click-lcw": "Navy Blue",
+    "noob-lcw": "Navy Blue"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Whirlpool in einem Garten",
+     "locator_en": "Hot tub in a garden",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Waning Sands",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Waning Sands, Leonard County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.bryan-barnett.bronze",
+   "album_no": 16,
+   "album_no_source": "pp-lcw",
+   "name": "B'ryan Barnett",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lcw": "Bronze",
+    "click-lcw": "Bronze",
+    "noob-lcw": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Crosstown",
+     "locator_de": "Dach, neben einem Stuhl",
+     "locator_en": "Rooftop, beside a chair",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Crosstown",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Crosstown, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.bryan-barnett.silver",
+   "album_no": 17,
+   "album_no_source": "pp-lcw",
+   "name": "B'ryan Barnett",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcw": "Silver",
+    "click-lcw": "Silver",
+    "noob-lcw": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Bobcat Bight",
+     "locator_de": "Auf einem Imbisswagen",
+     "locator_en": "On a food truck",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Bobcat Key",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Bobcat Key, Mariana County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.bryan-barnett.gold",
+   "album_no": 18,
+   "album_no_source": "pp-lcw",
+   "name": "B'ryan Barnett",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lcw": "Gold",
+    "click-lcw": "Gold",
+    "noob-lcw": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Rockridge",
+     "locator_de": "Oben auf dem Schild eines Sportgeschäfts",
+     "locator_en": "On top of a sports-store sign",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Rockridge",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Rockridge, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.robbie-stine.bronze",
+   "album_no": 19,
+   "album_no_source": "pp-lcw",
+   "name": "Robbie Stine",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lcw": "Bronze",
+    "click-lcw": "Bronze",
+    "noob-lcw": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · Catalan Key",
+     "locator_de": "Auf einem Tisch in einer Garage",
+     "locator_en": "On a table inside a garage",
+     "requirement_de": "Garage aufbrechen",
+     "requirement_en": "Break into the garage",
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Catalan Key",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Catalan Key, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.robbie-stine.silver",
+   "album_no": 20,
+   "album_no_source": "pp-lcw",
+   "name": "Robbie Stine",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcw": "Silver",
+    "click-lcw": "Silver",
+    "noob-lcw": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-20-robbie-stine-silber-silver-libe"
+   ],
+   "occurrences": [
+    {
+     "region": "Lummox County · Mount Kalaga National Park",
+     "locator_de": "Büro oben an einer Leiter im Gebäude mit dem Schornstein, südlich einer Tankstelle",
+     "locator_en": "Office up a ladder in the building with the smokestack, south of a gas station",
+     "requirement_de": "Leiter",
+     "requirement_en": "Ladder",
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Mount Kalaga",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Mount Kalaga National Park, Lummox County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.robbie-stine.gold",
+   "album_no": 21,
+   "album_no_source": "pp-lcw",
+   "name": "Robbie Stine",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lcw": "Gold",
+    "click-lcw": "Gold",
+    "noob-lcw": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Crosstown",
+     "locator_de": "Tresor in einem Schlafzimmer am Ende eines Flurs",
+     "locator_en": "Safe in a bedroom at the end of a corridor",
+     "requirement_de": "Tresor: Code auf einem Zettel in der Wohnung (laut The Click/NoobFeed je Spielstand verschieden) oder Sprengstoff",
+     "requirement_en": "Safe: code on a note inside the dwelling (differs per playthrough per The Click/NoobFeed) or explosives",
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Crosstown / La Perle",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: La Perle, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.thien-trinh.bronze",
+   "album_no": 22,
+   "album_no_source": "pp-lcw",
+   "name": "Thien Trinh",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lcw": "Bronze",
+    "click-lcw": "Bronze",
+    "noob-lcw": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Grayson",
+     "locator_de": "Auf einem Grab, neben einem Football",
+     "locator_en": "On a grave, beside a football",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Grayson",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Grayson, Lummox County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.thien-trinh.silver",
+   "album_no": 23,
+   "album_no_source": "pp-lcw",
+   "name": "Thien Trinh",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcw": "Silver",
+    "click-lcw": "Silver",
+    "noob-lcw": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Gellhorn",
+     "locator_de": "Auf einer Terrasse/Veranda",
+     "locator_en": "On a terrace/porch",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Port Gellhorn (farmhouse porch)",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Gellhorn, Kelly County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-wrath.thien-trinh.gold",
+   "album_no": 24,
+   "album_no_source": "pp-lcw",
+   "name": "Thien Trinh",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lcw": "Gold",
+    "click-lcw": "Gold",
+    "noob-lcw": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Oben auf einem Turm auf dem Dach eines Restaurants",
+     "locator_en": "On top of a tower on the roof of a restaurant",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcw",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcw",
+       "locator": "Gebiet laut Seite: Watson Bay",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcw",
+       "locator": "Gebiet laut Seite: Watson Bay (page: Vice-Dale County, sic)",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [
+  {
+   "legacy_id": "kl-mitte",
+   "legacy_name": "Mitte von Key Lento: Karte, Flamingo",
+   "reason": "Sammelort mit mehreren Objekten (u. a. Dartanyon Pearson: Einbruch in ein Haus, am Kamin); keine 1:1-Karten-ID. Inhaltlich passend zu Albumplatz 3.",
+   "candidate_item": "story.card.liberty-city-wrath.dartanyon-pearson.single"
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Farbnamen",
+   "details": "PowerPyx schreibt bei Christian Yee und Anthony Poke II „Red“/„Blue“, bei James Bowery „Deep Red“/„Blue“. The Click und NoobFeed schreiben durchgehend „Deep Red“/„Navy Blue“. Register-Slugs folgen The Click/NoobFeed; Anzeige im Spiel nicht geprüft.",
+   "sources": [
+    "pp-lcw",
+    "click-lcw",
+    "noob-lcw"
+   ]
+  },
+  {
+   "topic": "Robbie Stine (Gold): Gebiet und Gebäude",
+   "details": "PowerPyx: Crosstown. NoobFeed: La Perle, Zettel in einem Camper. The Click: „Crosstown / La Perle“. Vermutlich derselbe Ort an der Gebietsgrenze.",
+   "sources": [
+    "pp-lcw",
+    "click-lcw",
+    "noob-lcw"
+   ]
+  },
+  {
+   "topic": "Thien Trinh (Silber): Gebiet",
+   "details": "PowerPyx/NoobFeed: Gellhorn. The Click: Port Gellhorn (Veranda eines Farmhauses).",
+   "sources": [
+    "pp-lcw",
+    "click-lcw",
+    "noob-lcw"
+   ]
+  },
+  {
+   "topic": "Kleinere Abweichungen",
+   "details": "B'ryan Barnett (Silber): PowerPyx „Bobcat Bight“, übrige „Bobcat Key“. Thien Trinh (Gold): NoobFeed setzt Watson Bay ins Vice-Dale County (übrige: Mariana). Dartanyon Pearson: PowerPyx „beim Fernseher“, Bestand und ein Suchtreffer (Magic Game World) „am Kamin“.",
+   "sources": [
+    "pp-lcw",
+    "click-lcw",
+    "noob-lcw"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "PowerPyx, The Click und NoobFeed nennen dieselben Identitäten. Keine Seite weist eine eigene Erhebung nach; The Click und NoobFeed verwenden dieselben Farbbezeichnungen und fast durchgehend dieselben Gebietsangaben (beide alphabetisch bzw. nach derselben Vorlage sortiert) und sind vermutlich nicht unabhängig voneinander. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität. Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-lcw",
+    "click-lcw",
+    "noob-lcw"
+   ]
+  }
+ ],
+ "unlock_conditions": [
+  {
+   "card": "Anthony Poke II (Deep Red)",
+   "kind": "story-access",
+   "de": "Laut PowerPyx über das Dach von Lucias (durch die Story freigeschaltetem) Zimmer oder durch eine Tür hinter den Laufbändern im Fitnessstudio erreichbar. Kapitel nicht genannt.",
+   "en": "Per PowerPyx reachable via the rooftop from Lucia's (story-unlocked) room or through a door behind the gym treadmills. Chapter not stated.",
+   "sources": [
+    "pp-lcw"
+   ]
+  },
+  {
+   "card": "Robbie Stine (Gold)",
+   "kind": "safe",
+   "de": "Karte in einem Tresor; Code steht vor Ort auf einem Zettel und ist laut The Click/NoobFeed je Spielstand verschieden; Sprengstoff als Alternative (PowerPyx). Code nicht übernommen.",
+   "en": "Card is in a safe; the code is on a note on site and differs per playthrough (The Click/NoobFeed); explosives as an alternative (PowerPyx). Code not copied.",
+   "sources": [
+    "pp-lcw",
+    "click-lcw",
+    "noob-lcw"
+   ]
+  },
+  {
+   "card": "Robbie Stine (Bronze)",
+   "kind": "break-in",
+   "de": "Garage muss aufgebrochen werden (PowerPyx).",
+   "en": "The garage has to be broken into (PowerPyx).",
+   "sources": [
+    "pp-lcw"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 24,
+  "identity_listed": 24,
+  "grade_B": 24,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 24,
+  "with_multiple_occurrences": 0,
+  "legacy_mapped": 3,
+  "legacy_ids_total": 3,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt.",
+  "Seiteninhalte wurden über den Abrufdienst als strukturierte Auszüge gelesen, nicht als Rohtext; Einzelwörter (Schreibweisen) können vom Seitentext abweichen.",
+  "YouTube/Reddit nicht ausgewertet.",
+  "Dexerto-Wiki, gta.wiki, finalboss.io, mapmaster.io, actugaming.net, magicgameworld.com nur als Suchtreffer gesehen, nicht gelesen.",
+  "Keine Push-Square- oder Vandal-Seite zu diesem Set gelesen.",
+  "Albumnummern stammen allein von PowerPyx (Bestand stützt 2, 11, 20)."
+ ]
+}

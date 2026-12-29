@@ -1,0 +1,7389 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-stunt-jump-register",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Namensregister-Kandidat für 130 Stuntsprünge; keine Positionen, kein Import. Identität = Ingame-Name + County. Start, Richtung/Überquerung, Landung, Zutritt und Zusatzaufgabe sind getrennte Felder und nur gefüllt, wo eine gelesene Seite sie nennt (sonst null). Fremde Nummern stehen nur in source_ordinals. Die Ortsdetails stammen überwiegend aus einer einzigen, KI-gestützt entworfenen Wiki-Seite (tgw) und sind Suchhinweise, kein bestätigter Befund.",
+ "id_scheme": "story.stuntjump.<county>-<slug des Ingame-Namens>",
+ "state_model": {
+  "discovered": "im Spiel auf der Karte sichtbar",
+  "completed": "Sprung gewertet (zählt für 300/250/50)",
+  "challenge_completed": "Zusatzaufgabe erfüllt (eigener Zustand, zählt nicht für 100 %)"
+ },
+ "sources": {
+  "pp": {
+   "name": "PowerPyx: All Stunt Jump Locations",
+   "url": "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/",
+   "published_at": "2026-11-23",
+   "modified_at": "2026-11-23",
+   "accessed_at": "2026-12-29",
+   "fetch_copy_retrieved": "2026-12-28",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "130 nummerierte Namen in Countyblöcken 17/55/13/29/16, nur Name und Bild; kein Start, keine Richtung, keine Landung, kein Zutritt. 397 Stunts = 130+202+40+25; 300 für 100 %, 250 für Cunning Stunts; Sprung zählt ohne Zusatzaufgabe. Nennt die 50er-Cheat-Schwelle nicht."
+  },
+  "click": {
+   "name": "The Click GG: Stunt Jump Locations",
+   "url": "https://www.theclick.gg/gta-6-stunt-jump-locations/",
+   "published_at": "2026-11-25",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "fetch_copy_retrieved": "2026-12-25",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "130 Namen je County (17/55/13/29/16), alphabetisch, ohne Nummern; Startangaben zu 22 Sprüngen (Mariana 15, Vice-Dale 3, Kelly 2, Lummox 2). Seite sagt selbst: vollständige Namensliste, keine durchgetestete Route. 50 Sprünge für Unlimited Nitrous."
+  },
+  "nlm": {
+   "name": "Neon Lights Media: GTA 6 Stunt Jumps",
+   "url": "https://www.neonlightsmedia.com/blog/gta-6-stunt-jumps",
+   "published_at": "2026-12-16",
+   "accessed_at": "2026-12-29",
+   "fetch_copy_retrieved": "2026-12-28",
+   "platform": "unknown",
+   "version": "930.087.001 erwähnt",
+   "kind": "editorial-guide-with-own-map",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "130 Namen, eigene Nummerierung 1–130 von Nord nach Süd in 7 Gebietsgruppen (nicht Counties); County-Summen 13/16/17/29/55 genannt. Kaum Ortsdetails. Nennt Belohnung für alle 130 (Berserker Sanchez) – nur diese eine Quelle."
+  },
+  "tgw": {
+   "name": "TheGamesWiki: Stunt Jumps",
+   "url": "https://thegameswiki.com/gta6/wiki/stunt-jumps",
+   "modified_at": "2026-12-05",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "community-wiki",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Tabelle mit 130 Zeilen (in zwei Abrufen gelesen): Name, Gebiet, Ortsnotiz, Zusatzaufgabe. Seite ist laut eigener Angabe KI-gestützt entworfen und redaktionell geprüft, ohne Quellenangaben. Eigene County-Tabelle (53/16/13/19/29) widerspricht der eigenen Zeilenliste (55/17/13/16/29). The Hog House ohne Ort."
+  },
+  "nrm-video": {
+   "name": "NRMgamingHD: 130 Stunt Jumps (Video)",
+   "url": "https://www.youtube.com/watch?v=oqw_OkUlTvE",
+   "published_at": "2026-12-09",
+   "accessed_at": null,
+   "kind": "video",
+   "read": "not-run",
+   "independent_of": [],
+   "evidence": "Heute nicht abgerufen; nur als Backlog-Hinweis (Howe Dairy / doppeltes South Ambrosia Water Treatment) berücksichtigt."
+  },
+  "others-snippet": {
+   "name": "Suchtreffer ohne Seitenabruf: allthings.how, metaforge.app, finalboss.io (Liste und Karte), dexerto (67 gefunden), libertycity.net (134 Marker), vicecitydb, egamers, showgamer",
+   "url": "https://finalboss.io/gta-6-stunt-jump-locations",
+   "accessed_at": "2026-12-29",
+   "kind": "mixed",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Nur Titel/Ausschnitt. LibertyCity nennt 134 Marker inkl. unbenannter Platzhalter – nicht als Sollzahl verwendbar."
+  }
+ },
+ "county_subtotals": {
+  "target": {
+   "mariana": 17,
+   "vice-dale": 55,
+   "leonard": 13,
+   "kelly": 29,
+   "lummox": 16
+  },
+  "pp": {
+   "mariana": 17,
+   "vice-dale": 55,
+   "leonard": 13,
+   "kelly": 29,
+   "lummox": 16
+  },
+  "click": {
+   "mariana": 17,
+   "vice-dale": 55,
+   "leonard": 13,
+   "kelly": 29,
+   "lummox": 16
+  },
+  "nlm_stated": {
+   "mariana": 17,
+   "vice-dale": 55,
+   "leonard": 13,
+   "kelly": 29,
+   "lummox": 16
+  },
+  "tgw_rows": {
+   "mariana": 17,
+   "vice-dale": 55,
+   "leonard": 13,
+   "kelly": 29,
+   "lummox": 16
+  },
+  "tgw_own_summary_table": {
+   "mariana": 16,
+   "vice-dale": 53,
+   "leonard": 13,
+   "kelly": 29,
+   "lummox": 19,
+   "note": "Summe 130, aber Verteilung widerspricht den eigenen Zeilen"
+  },
+  "deviations": [
+   "Namensmenge: alle vier gelesenen Listen enthalten dieselben 130 Namen (maschinell als Permutation geprüft), bis auf zwei Schreibvarianten (Thundergulf/Thundergolf, Peacock Estate/Estates).",
+   "TheGamesWiki: interne County-Tabelle 53/16/13/19/29 gegen eigene Zeilen 55/17/13/16/29.",
+   "LibertyCity-Karte (nur Suchtreffer): 134 Marker statt 130.",
+   "Laufende Nummern sind in allen drei nummerierten Listen verschieden (z. B. Mile Zero Air Station South: pp 1, nlm 124, tgw 29)."
+  ]
+ },
+ "other_stunt_types": {
+  "note": "Nur Zahlen und Quellenlage geprüft, kein Einzelregister.",
+  "under_the_bridge": {
+   "expected": 202,
+   "read_pages_stating_number": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "item_register_read": false
+  },
+  "knife_flight": {
+   "expected": 40,
+   "read_pages_stating_number": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "item_register_read": false
+  },
+  "base_jump": {
+   "expected": 25,
+   "read_pages_stating_number": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "item_register_read": false,
+   "known_guides_not_read_today": [
+    "https://www.powerpyx.com/gta-6-all-base-jump-locations/",
+    "https://www.playcentral.de/gta-6-base-jumps-fundorte-fallschirm/",
+    "https://www.gamer.org/gta-6-all-25-base-jump-locations-challenges/"
+   ]
+  },
+  "sum_check": "130+202+40+25=397",
+  "caveat": "Alle vier Seiten nennen dieselbe Aufteilung; ob sie die Zahl unabhängig aus dem Spielmenü haben oder voneinander, ist nicht belegt. Keine offizielle Rockstar-Angabe gelesen."
+ },
+ "legacy_unmapped": [
+  {
+   "id": "v9-e008ea21",
+   "name": "Stuntsprung: Flussquerung östl. Cottonmouth Lake",
+   "reason": "kein Ingame-Name; keine gelesene Quelle nennt Cottonmouth Lake bei einem Sprung"
+  }
+ ],
+ "stats": {
+  "target_expected": {
+   "mariana": 17,
+   "vice-dale": 55,
+   "leonard": 13,
+   "kelly": 29,
+   "lummox": 16,
+   "total": 130
+  },
+  "progress_requirement": {
+   "stunts_total": 397,
+   "for_100_percent": 300,
+   "for_trophy_cunning_stunts": 250,
+   "jumps_for_unlimited_nitrous_cheat": 50,
+   "jumps_mandatory": "keine eigene 130er-Pflicht; rechnerisch mindestens 33 Sprünge, wenn alle 267 anderen Stunts erledigt sind"
+  },
+  "identified_names": {
+   "mariana": 17,
+   "vice-dale": 55,
+   "leonard": 13,
+   "kelly": 29,
+   "lummox": 16,
+   "total": 130
+  },
+  "identity_in_4_read_lists": {
+   "mariana": 17,
+   "vice-dale": 55,
+   "leonard": 13,
+   "kelly": 29,
+   "lummox": 16,
+   "total": 130
+  },
+  "start_described_by_1plus": {
+   "mariana": 17,
+   "vice-dale": 43,
+   "leonard": 13,
+   "kelly": 22,
+   "lummox": 13,
+   "total": 108
+  },
+  "start_described_by_2_pages": {
+   "mariana": 15,
+   "vice-dale": 3,
+   "leonard": 0,
+   "kelly": 2,
+   "lummox": 1,
+   "total": 21
+  },
+  "direction_or_crossing_given": {
+   "mariana": 7,
+   "vice-dale": 20,
+   "leonard": 4,
+   "kelly": 13,
+   "lummox": 9,
+   "total": 53
+  },
+  "landing_given": {
+   "mariana": 3,
+   "vice-dale": 15,
+   "leonard": 1,
+   "kelly": 6,
+   "lummox": 2,
+   "total": 27
+  },
+  "start_direction_landing_all_given": {
+   "mariana": 3,
+   "vice-dale": 3,
+   "leonard": 1,
+   "kelly": 1,
+   "lummox": 1,
+   "total": 9
+  },
+  "access_given": {
+   "mariana": 2,
+   "vice-dale": 0,
+   "leonard": 0,
+   "kelly": 0,
+   "lummox": 0,
+   "total": 2
+  },
+  "vehicle_recommendation_given": 0,
+  "no_location_detail_at_all": [
+   "7777 Ocean Beach Parking",
+   "The Hog House"
+  ],
+  "legacy": {
+   "typed_records_in_public": 12,
+   "mapped_eindeutig": 6,
+   "mapped_unsicher": 4,
+   "unmapped": [
+    "v9-e008ea21 (Flussquerung östl. Cottonmouth Lake – kein Name, keine Zuordnung möglich)"
+   ],
+   "group_note": "stunts (24 Namen, alle im Register vorhanden)",
+   "jumps_with_legacy_eindeutig": 6
+  },
+  "ingame_verified": 0,
+  "mapping_ready": 0
+ },
+ "entries": [
+  {
+   "id": "story.stuntjump.mariana-mile-zero-air-station-south",
+   "name": "Mile Zero Air Station South",
+   "county": "mariana",
+   "area": {
+    "en": "Mile Zero Air Station",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "an der südlichen Zaunstraße",
+     "en": "beside the southern perimeter road"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Stacheldrahtzaun",
+     "en": "barbed fence"
+    }
+   ],
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "Hubschrauberlandeplatz",
+     "en": "helipad"
+    }
+   ],
+   "access": {
+    "de": "Militärgelände: Zaun nicht durchbrechbar, Landung im Sperrgebiet",
+    "en": "Military base: fence cannot be broken, landing is inside the restricted area",
+    "src": [
+     "tgw"
+    ]
+   },
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "4 Sterne, in Mammoth Patriot",
+    "en": "4 stars, in a Mammoth Patriot",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 1,
+    "nlm": 124,
+    "tgw": 29
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "v9-806b36e8",
+     "match": "unsicher",
+     "note": "siehe Mile Zero Air Station Southeast – zweiter Kandidat"
+    }
+   ],
+   "note": "Zaun der Basis laut TheGamesWiki nicht durchbrechbar; Sprung führt ins Sperrgebiet.",
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-mile-zero-air-station-southeast",
+   "name": "Mile Zero Air Station Southeast",
+   "county": "mariana",
+   "area": {
+    "en": "Mile Zero Air Station",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "an der südöstlichen Zaunstraße",
+     "en": "beside the south-eastern perimeter road"
+    },
+    {
+     "src": "click",
+     "de": "Erdhügel nahe der südlichen Zufahrtsstraße",
+     "en": "dirt mound near the southern access road"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Stacheldrahtzaun",
+     "en": "barbed fence"
+    },
+    {
+     "src": "click",
+     "kind": "richtung/heading",
+     "de": "über den Außenzaun",
+     "en": "over the perimeter fence"
+    }
+   ],
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "Flugfeld",
+     "en": "airfield"
+    }
+   ],
+   "access": {
+    "de": "Militärgelände: Zaun nicht durchbrechbar, Landung im Sperrgebiet löst Fahndung aus",
+    "en": "Military base: fence cannot be broken, landing is inside the restricted area and triggers a wanted level",
+    "src": [
+     "tgw",
+     "click"
+    ]
+   },
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "mit The Chamber 106.6 im Radio",
+    "en": "with The Chamber 106.6 on the radio",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 2,
+    "nlm": 125,
+    "tgw": 30
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [
+    {
+     "id": "v9-806b36e8",
+     "match": "unsicher",
+     "note": "Alt-Eintrag „Mile Zero Air Station (Zaun)“ mit eigener Notiz „wahrscheinlich Southeast“; South und Southeast überspringen beide den Zaun"
+    },
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": "The Click: Landung im Gelände löst Fahndung aus. Zaun laut TheGamesWiki nicht durchbrechbar.",
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-saltrock-bridge-west",
+   "name": "Saltrock Bridge West",
+   "county": "mariana",
+   "area": {
+    "en": "between Abismo Key and Mile Zero Air Station",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "westlicher Teil der verlassenen Saltrock-Brücke",
+     "en": "western part of the abandoned Saltrock bridge"
+    },
+    {
+     "src": "click",
+     "de": "westlicher gebrochener Abschnitt zwischen Abismo Key und Mile Zero",
+     "en": "western broken span between Abismo Key and Mile Zero"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "verketten mit Saltrock Bridge East",
+    "en": "chain with Saltrock Bridge East",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 3,
+    "nlm": 126,
+    "tgw": 21
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-saltrock-bridge-east",
+   "name": "Saltrock Bridge East",
+   "county": "mariana",
+   "area": {
+    "en": "between Abismo Key and Mile Zero Air Station",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "östlicher Teil der verlassenen Saltrock-Brücke",
+     "en": "eastern part of the abandoned Saltrock bridge"
+    },
+    {
+     "src": "click",
+     "de": "östliche Bruchstelle über dem Wasser auf der schmalen Querung",
+     "en": "eastern break above the water on the narrow crossing"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "verketten mit Saltrock Bridge West",
+    "en": "chain with Saltrock Bridge West",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 4,
+    "nlm": 127,
+    "tgw": 16
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-key-lento-bridge-west",
+   "name": "Key Lento Bridge West",
+   "county": "mariana",
+   "area": null,
+   "start": [
+    {
+     "src": "tgw",
+     "de": "verlassene Brücke",
+     "en": "abandoned bridge"
+    },
+    {
+     "src": "click",
+     "de": "Lücke an der Südwestseite der schmalen, beschädigten Brücke",
+     "en": "gap on the south-west side of the narrow damaged bridge"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "verketten mit Key Lento Bridge East",
+    "en": "chain with Key Lento Bridge East",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 5,
+    "nlm": 128,
+    "tgw": 24
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [
+    {
+     "id": "kl-stunt",
+     "match": "unsicher",
+     "note": "Alt-Eintrag ohne Namen „Untere Brücke zwischen Abismo Key und Key Lento“; Bestandsnotiz deutet auf Key Lento Bridge West+East. Ein Alt-Eintrag für zwei Sprünge: keine Gutschrift auf einen einzelnen"
+    },
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-key-lento-bridge-east",
+   "name": "Key Lento Bridge East",
+   "county": "mariana",
+   "area": null,
+   "start": [
+    {
+     "src": "tgw",
+     "de": "verlassene Brücke",
+     "en": "abandoned bridge"
+    },
+    {
+     "src": "click",
+     "de": "östliche Markierung auf derselben Brücke",
+     "en": "eastern marker on the same span"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "verketten mit Key Lento Bridge West",
+    "en": "chain with Key Lento Bridge West",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 6,
+    "nlm": 129,
+    "tgw": 25
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [
+    {
+     "id": "kl-stunt",
+     "match": "unsicher",
+     "note": "siehe Key Lento Bridge West"
+    },
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-schlott-construction-key-lento",
+   "name": "Schlott Construction Key Lento",
+   "county": "mariana",
+   "area": {
+    "en": "Key Lento",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Wohnblock-Baustelle",
+     "en": "apartment block site"
+    },
+    {
+     "src": "click",
+     "de": "Container-Rampe an den unfertigen Wohnungen in der Mitte von Key Lento",
+     "en": "dumpster ramp at the unfinished flats in central Key Lento"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Gemeindezentrum",
+     "en": "community centre"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Rückwärtssalto",
+    "en": "backflip",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 7,
+    "nlm": 130,
+    "tgw": 61
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-ocean-sound-road",
+   "name": "Ocean Sound Road",
+   "county": "mariana",
+   "area": {
+    "en": "south Corsair Key",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Baustelle an der Küste",
+     "en": "coastal construction site"
+    },
+    {
+     "src": "click",
+     "de": "Container-Rampe auf der Baustelle im Süden von Corsair Key",
+     "en": "dumpster ramp at the site in southern Corsair Key"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 70 mph mit einem Motorrad",
+    "en": "over 70 mph on a motorcycle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 8,
+    "nlm": 122,
+    "tgw": 62
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-southpoint-airfield",
+   "name": "Southpoint Airfield",
+   "county": "mariana",
+   "area": null,
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Erdhügel",
+     "en": "dirt mound"
+    },
+    {
+     "src": "click",
+     "de": "Erdhügel am Südende des Rollfelds",
+     "en": "dirt mound at the southern end of the runway area"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Wasser",
+     "en": "water"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 65 mph, eigenes Fahrzeug",
+    "en": "over 65 mph, personal vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 9,
+    "nlm": 121,
+    "tgw": 80
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-longneck-trail",
+   "name": "Longneck Trail",
+   "county": "mariana",
+   "area": {
+    "en": "Grassrivers",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "zerbrochene Brücke",
+     "en": "broken bridge"
+    },
+    {
+     "src": "click",
+     "de": "Wasserquerung zwischen den zwei Weggabeln des Trails",
+     "en": "water crossing between the trail's two road forks"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "mit einem Quad",
+    "en": "on a quad bike",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 10,
+    "nlm": 123,
+    "tgw": 22
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-us-route-82-construction",
+   "name": "US Route 82 Construction",
+   "county": "mariana",
+   "area": {
+    "en": "north Mariana County, Grassrivers border",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Baustelle an der US-82",
+     "en": "construction site at US-82"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Brücke",
+     "en": "bridge"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "überspringen: bridge",
+    "en": "clear the bridge",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 11,
+    "nlm": 76,
+    "tgw": 52
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "v9-6e79339a",
+     "match": "eindeutig",
+     "note": "Name identisch"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-goliath-global-quarry-railroad",
+   "name": "Goliath Global Quarry Railroad",
+   "county": "mariana",
+   "area": {
+    "en": "south Breakwater",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Hügel an den Gleisen",
+     "en": "hill by the tracks"
+    },
+    {
+     "src": "click",
+     "de": "Erhebung neben den Gleisen am Südende",
+     "en": "rise beside the tracks at the southern end"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "gestohlener Bravado Bison",
+    "en": "stolen Bravado Bison",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 12,
+    "nlm": 75,
+    "tgw": 51
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-goliath-global-quarry-storage",
+   "name": "Goliath Global Quarry Storage",
+   "county": "mariana",
+   "area": {
+    "en": "Breakwater quarry",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Felshaufen im Steinbruch",
+     "en": "rock pile in the quarry"
+    },
+    {
+     "src": "click",
+     "de": "großer Felshaufen in der Geländemitte",
+     "en": "large rock pile at the centre of the site"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Rückwärtssalto mit Partner",
+    "en": "backflip with partner",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 13,
+    "nlm": 74,
+    "tgw": 36
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [
+    {
+     "id": "v9-9ee86997",
+     "match": "eindeutig",
+     "note": "Name identisch"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-goliath-global-quarry-heap",
+   "name": "Goliath Global Quarry Heap",
+   "county": "mariana",
+   "area": {
+    "en": "central Breakwater",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Metallplatten am Klippenweg",
+     "en": "metal sheets on the cliff road"
+    },
+    {
+     "src": "click",
+     "de": "Metallrampen am zentralen Klippenweg",
+     "en": "metal ramp sheets on the central cliff track"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 80 ft",
+    "en": "over 80 ft",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 14,
+    "nlm": 73,
+    "tgw": 75
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-goliath-global-quarry-lakeside",
+   "name": "Goliath Global Quarry Lakeside",
+   "county": "mariana",
+   "area": {
+    "en": "west Breakwater",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Sandhaufen",
+     "en": "sand pile"
+    },
+    {
+     "src": "click",
+     "de": "Sandhaufen an der westlichen Ziegelmauer",
+     "en": "sand pile against the west brick wall"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "gestohlener Bravado Bison",
+    "en": "stolen Bravado Bison",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 15,
+    "nlm": 71,
+    "tgw": 67
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-goliath-global-quarry-conveyor",
+   "name": "Goliath Global Quarry Conveyor",
+   "county": "mariana",
+   "area": {
+    "en": "Breakwater",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "am Lagerhaus",
+     "en": "at the warehouse"
+    },
+    {
+     "src": "click",
+     "de": "Hügel am Hauptlager",
+     "en": "mound by the main warehouse"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Förderband",
+     "en": "conveyor"
+    },
+    {
+     "src": "click",
+     "kind": "richtung/heading",
+     "de": "Richtung Förderband und Dach",
+     "en": "toward conveyor and roof"
+    }
+   ],
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "Goliath-Dach",
+     "en": "Goliath roof"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "landen auf Goliath roof",
+    "en": "land on the Goliath roof",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 16,
+    "nlm": 70,
+    "tgw": 74
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.mariana-nehrling-river",
+   "name": "Nehrling River",
+   "county": "mariana",
+   "area": {
+    "en": "north Mariana County",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "am Steinbruch",
+     "en": "at the quarry"
+    },
+    {
+     "src": "click",
+     "de": "Flussbiegung, Landstreifen zwischen Straße und Wasser",
+     "en": "river bend, strip of land between road and water"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Fluss",
+     "en": "river"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 150 ft",
+    "en": "over 150 ft",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 17,
+    "nlm": 67,
+    "tgw": 31
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-peregrine-bay-coastal",
+   "name": "Peregrine Bay Coastal",
+   "county": "vice-dale",
+   "area": {
+    "en": "south of T.H. Power Station",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Bauwagen",
+     "en": "construction trailer"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "überspringen: HVY Bulldozer",
+    "en": "clear an HVY Bulldozer",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 18,
+    "nlm": 120,
+    "tgw": 64
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-hamlet-backyard",
+   "name": "Hamlet Backyard",
+   "county": "vice-dale",
+   "area": {
+    "en": "Hamlet",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Hinterhof an der Vine St, Richtung LPL-Umspannwerk",
+     "en": "backyard on Vine St, facing the LPL substation"
+    }
+   ],
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "LPL-Parkplatz",
+     "en": "LPL parking lot"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "landen auf LPL parking lot",
+    "en": "land in the LPL parking lot",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 19,
+    "nlm": 119,
+    "tgw": 119
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-anderson-murphy-construction",
+   "name": "Anderson Murphy Construction",
+   "county": "vice-dale",
+   "area": {
+    "en": "south Vice-Dale / Hamlet border",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Fluss",
+     "en": "river"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "überspringen: boat",
+    "en": "clear a boat",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 20,
+    "nlm": 117,
+    "tgw": 63
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "v9-cef8a61c",
+     "match": "eindeutig",
+     "note": "Name identisch"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-apollo-aggregates-quarry",
+   "name": "Apollo Aggregates Quarry",
+   "county": "vice-dale",
+   "area": {
+    "en": "South Vice-Dale County",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Calderone Ave",
+     "en": "Calderone Ave"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Rückwärtssalto",
+    "en": "backflip",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 21,
+    "nlm": 118,
+    "tgw": 7
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "v9-8ad92a64",
+     "match": "unsicher",
+     "note": "Alt-Eintrag „Apollo Aggregates (Steinbruch)“, über die Calderone Ave; Alt-Notiz vermutet „South“. TheGamesWiki ordnet Calderone Ave dem Sprung „Quarry“ zu, „South“ der NW 15th St in Balsero – Widerspruch zur Alt-Notiz"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-gator-plaza-parking",
+   "name": "Gator Plaza Parking",
+   "county": "vice-dale",
+   "area": {
+    "en": "Southside",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "an der SW 10th Ave",
+     "en": "on SW 10th Ave"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "gestohlener Dominator GT",
+    "en": "stolen Dominator GT",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 22,
+    "nlm": 115,
+    "tgw": 108
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-peacock-estate",
+   "name": "Peacock Estate",
+   "county": "vice-dale",
+   "area": {
+    "en": "Peacock Estates",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "am Wasser",
+     "en": "at the water's edge"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "überspringen: boat",
+    "en": "clear a boat",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 23,
+    "nlm": 116,
+    "tgw": 84
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": "Schreibweise: „Peacock Estate“ (PowerPyx, The Click, TheGamesWiki) gegen „Peacock Estates“ (Neon Lights Media).",
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-skorpen-brothers-recycling",
+   "name": "Skorpen Brothers Recycling",
+   "county": "vice-dale",
+   "area": {
+    "en": "near SW 3rd",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Fluss",
+     "en": "river"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "überspringen: boat",
+    "en": "clear a boat",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 24,
+    "nlm": 99,
+    "tgw": 69
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-cargo-road-construction",
+   "name": "Cargo Road Construction",
+   "county": "vice-dale",
+   "area": {
+    "en": "south-east of VCIA",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Betriebshof",
+     "en": "yard"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "kleiner Fluss",
+     "en": "small river"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Cabrio mit offenem Verdeck",
+    "en": "convertible with roof down",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 25,
+    "nlm": 97,
+    "tgw": 17
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-go-postal",
+   "name": "Go Postal",
+   "county": "vice-dale",
+   "area": {
+    "en": "south-west VCIA",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "karierte Rampe am Rollfeld",
+     "en": "checkered ramp by the runway"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 100 mph",
+    "en": "over 100 mph",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 26,
+    "nlm": 72,
+    "tgw": 68
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-west-vice-dale-county-broken-bridge",
+   "name": "West Vice-Dale County Broken Bridge",
+   "county": "vice-dale",
+   "area": {
+    "en": "Vice-Dale/Kelly county line",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "zerbrochene Brücke",
+     "en": "broken bridge"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "gestohlenes Fahrzeug",
+    "en": "stolen vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 27,
+    "nlm": 65,
+    "tgw": 10
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": "TheGamesWiki verortet ihn an der Grenze Vice-Dale/Kelly; PowerPyx und The Click führen ihn unter Vice-Dale.",
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-schlott-construction-west-vice-dale-county",
+   "name": "Schlott Construction West Vice-Dale County",
+   "county": "vice-dale",
+   "area": {
+    "en": "Buckskin Swamp",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Erdhügel",
+     "en": "mound"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Fluss",
+     "en": "river"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 250 ft",
+    "en": "over 250 ft",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 28,
+    "nlm": 64,
+    "tgw": 13
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-interstate-404",
+   "name": "Interstate 404",
+   "county": "vice-dale",
+   "area": {
+    "en": "West Vice-Dale County",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Kieshügel nahe VCIA",
+     "en": "gravel hill near VCIA"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "I-404",
+     "en": "I-404"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Rückwärtssalto",
+    "en": "backflip",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 29,
+    "nlm": 66,
+    "tgw": 9
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-west-vice-dale-county-landfill",
+   "name": "West Vice-Dale County Landfill",
+   "county": "vice-dale",
+   "area": {
+    "en": "near VCIA",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Zaun",
+     "en": "fence"
+    }
+   ],
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "Cargo Rd",
+     "en": "Cargo Rd"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "überspringen: Cargo Road",
+    "en": "clear Cargo Road",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 30,
+    "nlm": 68,
+    "tgw": 81
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-vcia-north-central-gate",
+   "name": "VCIA North Central Gate",
+   "county": "vice-dale",
+   "area": {
+    "en": "VCIA",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "karierte Rampe am nördlichen Rollfeld",
+     "en": "checkered ramp at the north runway"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "4 Sterne",
+    "en": "4 stars",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 31,
+    "nlm": 69,
+    "tgw": 96
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-vcia-gator-parking",
+   "name": "VCIA Gator Parking",
+   "county": "vice-dale",
+   "area": {
+    "en": "central VCIA",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Dach des Gator-Parkhauses",
+     "en": "Gator garage roof"
+    },
+    {
+     "src": "click",
+     "de": "Dach des Gator-Parkhauses",
+     "en": "Gator car park roof"
+    }
+   ],
+   "direction": [
+    {
+     "src": "click",
+     "kind": "richtung/heading",
+     "de": "Richtung Manatee-Parkhaus",
+     "en": "toward the Manatee car park"
+    }
+   ],
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "Manatee-Parkhaus",
+     "en": "Manatee garage"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 40 mph in gelbes Taxi",
+    "en": "over 40 mph in a yellow taxi",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 32,
+    "nlm": 88,
+    "tgw": 28
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [
+    {
+     "id": "v9-9fb3ccb8",
+     "match": "eindeutig",
+     "note": "Name identisch"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-vcia-concourse",
+   "name": "VCIA Concourse",
+   "county": "vice-dale",
+   "area": {
+    "en": "VCIA upper level",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Erdhügel hinter Leitkegeln am VCIA Circular",
+     "en": "dirt hill behind cones on VCIA Circular"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "gelbes Taxi",
+    "en": "yellow taxi",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 33,
+    "nlm": 89,
+    "tgw": 127
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-banner-hotel-and-spa-parking",
+   "name": "Banner Hotel & Spa Parking",
+   "county": "vice-dale",
+   "area": {
+    "en": "east of VCIA",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "am Bayside Dr",
+     "en": "on Bayside Dr"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "eigenes Fahrzeug",
+    "en": "personal vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 34,
+    "nlm": 90,
+    "tgw": 104
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-dth-depot-parking",
+   "name": "DTH Depot Parking",
+   "county": "vice-dale",
+   "area": {
+    "en": "south-east of VCIA",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Parkhausdach",
+     "en": "garage rooftop"
+    }
+   ],
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "Dach der Sahara-Anlage",
+     "en": "Sahara roof"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "4 Sterne, landen auf lower roof",
+    "en": "4 stars, land on the lower roof",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 35,
+    "nlm": 94,
+    "tgw": 23
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-vcia-storage-facility",
+   "name": "VCIA Storage Facility",
+   "county": "vice-dale",
+   "area": {
+    "en": "VCIA",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Rand einer Baustelle",
+     "en": "edge of a construction site"
+    },
+    {
+     "src": "click",
+     "de": "angrenzende Baustelle",
+     "en": "adjacent construction site"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "El Joven Blvd",
+     "en": "El Joven Blvd"
+    },
+    {
+     "src": "click",
+     "kind": "richtung/heading",
+     "de": "über den El Joven Boulevard",
+     "en": "over El Joven Boulevard"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "mit einem Van",
+    "en": "use a van",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 36,
+    "nlm": 95,
+    "tgw": 6
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-vice-city-parking-department-salton",
+   "name": "Vice City Parking Department Salton",
+   "county": "vice-dale",
+   "area": {
+    "en": "Salton",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "U.S. 35",
+     "en": "U.S. 35"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "landen auf U.S. 35",
+    "en": "land on U.S. 35",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 37,
+    "nlm": 91,
+    "tgw": 105
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-vice-city-parking-department-tequesta",
+   "name": "Vice City Parking Department Tequesta",
+   "county": "vice-dale",
+   "area": {
+    "en": "Tequesta / Peacock Bay",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "an der SW 7th St",
+     "en": "on SW 7th St"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Metro-Zug",
+     "en": "metro train"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "überspringen: metro train",
+    "en": "clear the metro train",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 38,
+    "nlm": 98,
+    "tgw": 109
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-tequesta-mvp-park",
+   "name": "Tequesta MVP Park",
+   "county": "vice-dale",
+   "area": {
+    "en": "Tequesta",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "durchbrochene Mauer an der SE 2nd Ave",
+     "en": "broken wall on SE 2nd Ave"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 50 mph",
+    "en": "over 50 mph",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 39,
+    "nlm": 96,
+    "tgw": 94
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-tequesta-park-in",
+   "name": "Tequesta Park In",
+   "county": "vice-dale",
+   "area": {
+    "en": "Tequesta Retreat",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Parkhaus Saint Malo II",
+     "en": "Saint Malo II garage"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Partner und gestohlenes Fahrzeug",
+    "en": "partner and stolen vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 40,
+    "nlm": 93,
+    "tgw": 86
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-sw-4th-avenue-construction",
+   "name": "SW 4th Avenue Construction",
+   "county": "vice-dale",
+   "area": {
+    "en": "south Vice City",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "an der Eisenbahnbrücke",
+     "en": "by the train bridge"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Fluss",
+     "en": "river"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "landen auf LPL lot",
+    "en": "land in the LPL lot",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 41,
+    "nlm": 92,
+    "tgw": 20
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-vice-city-parking-department-downtown",
+   "name": "Vice City Parking Department Downtown",
+   "county": "vice-dale",
+   "area": {
+    "en": "south Downtown",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "unter der I-97",
+     "en": "under I-97"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "eigenes Fahrzeug",
+    "en": "personal vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 42,
+    "nlm": 84,
+    "tgw": 92
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-valdemar-on-the-river-parking-north",
+   "name": "Valdemar on the River Parking North",
+   "county": "vice-dale",
+   "area": {
+    "en": "Little Cuba",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "West Royale St",
+     "en": "West Royale St"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "landen auf West Royale St",
+    "en": "land on West Royale St",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 43,
+    "nlm": 81,
+    "tgw": 111
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-valdemar-on-the-river-parking-south",
+   "name": "Valdemar on the River Parking South",
+   "county": "vice-dale",
+   "area": {
+    "en": "Little Cuba",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "an der West Royale St",
+     "en": "on West Royale St"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "eigenes Fahrzeug",
+    "en": "personal vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 44,
+    "nlm": 82,
+    "tgw": 103
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-downtown-mvp-park",
+   "name": "Downtown MVP Park",
+   "county": "vice-dale",
+   "area": {
+    "en": "lower Downtown",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Parkhauskante an der SE 2nd St",
+     "en": "garage edge on SE 2nd St"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Partner und eigenes Fahrzeug",
+    "en": "partner and personal vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 45,
+    "nlm": 85,
+    "tgw": 95
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-shoreline-park-amphitheater",
+   "name": "Shoreline Park Amphitheater",
+   "county": "vice-dale",
+   "area": {
+    "en": "Downtown",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Plakatwand am Catalan Way",
+     "en": "billboard on Catalan Way"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "fahren: Declasse Burrito",
+    "en": "drive a Declasse Burrito",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 46,
+    "nlm": 83,
+    "tgw": 43
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-mariners-highway",
+   "name": "Mariner's Highway",
+   "county": "vice-dale",
+   "area": {
+    "en": "Downtown to Port Vice City",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "unfertige Brücke",
+     "en": "unfinished bridge"
+    }
+   ],
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "Highway",
+     "en": "Highway"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "landen auf highway",
+    "en": "land on the highway",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 47,
+    "nlm": 86,
+    "tgw": 42
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-port-vice-city-plus-parking",
+   "name": "Port Vice City Plus Parking",
+   "county": "vice-dale",
+   "area": {
+    "en": "Port Vice City",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Parkhaus Ebene 3 (Basin Dr)",
+     "en": "garage level 3 (Basin Dr)"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "3 Sterne, gestohlenes Fahrzeug",
+    "en": "3 stars, stolen vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 48,
+    "nlm": 87,
+    "tgw": 88
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-dalton-island-sculpture-park",
+   "name": "Dalton Island Sculpture Park",
+   "county": "vice-dale",
+   "area": {
+    "en": "Dalton Island",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Spitze der Skulptur",
+     "en": "tip of the sculpture"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 350 ft mit Dirty South Classics läuft",
+    "en": "over 350 ft with Dirty South Classics playing",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 49,
+    "nlm": 114,
+    "tgw": 37
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-ocean-beach-marina",
+   "name": "Ocean Beach Marina",
+   "county": "vice-dale",
+   "area": {
+    "en": "south Vice Beach",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Böschung",
+     "en": "slope"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Wasser",
+     "en": "water"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "mit Partner",
+    "en": "with partner",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 50,
+    "nlm": 113,
+    "tgw": 19
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-harrison-harbor-parking",
+   "name": "Harrison Harbor Parking",
+   "county": "vice-dale",
+   "area": {
+    "en": "Ocean Beach",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Ecke des Parkhauses",
+     "en": "garage corner"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Polizeifahrzeug mit Sirene",
+    "en": "law-enforcement vehicle with siren on",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 51,
+    "nlm": 108,
+    "tgw": 99
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-vice-beach-police-headquarters",
+   "name": "Vice Beach Police Headquarters",
+   "county": "vice-dale",
+   "area": {
+    "en": "central Ocean Beach",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "an der Harborside Ave",
+     "en": "on Harborside Ave"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Polizeifahrzeug mit Sirene",
+    "en": "law-enforcement vehicle with siren on",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 52,
+    "nlm": 109,
+    "tgw": 107
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-cruda-y-asi",
+   "name": "Cruda Y Asi",
+   "county": "vice-dale",
+   "area": {
+    "en": "Ocean Beach",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Parkplatz an der Huevo St",
+     "en": "car park on Huevo St"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Grotti Cheetah mit Vice City FM",
+    "en": "Grotti Cheetah with Vice City FM",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 53,
+    "nlm": 106,
+    "tgw": 90
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-sixth-and-harper-parking",
+   "name": "Sixth & Harper Parking",
+   "county": "vice-dale",
+   "area": {
+    "en": "Ocean Beach",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "von der Indigo St",
+     "en": "from Indigo St"
+    }
+   ],
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "Parkhaus",
+     "en": "garage"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "verketten mit Ocean Beach Plus Parking",
+    "en": "chain with Ocean Beach Plus Parking",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 54,
+    "nlm": 110,
+    "tgw": 91
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-ocean-beach-plus-parking",
+   "name": "Ocean Beach Plus Parking",
+   "county": "vice-dale",
+   "area": {
+    "en": "Ocean Beach",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Glasplatte an der Thompson Ave",
+     "en": "glass panel on Thompson Ave"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "verketten mit Sixth & Harper Parking",
+    "en": "chain with Sixth & Harper Parking",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 55,
+    "nlm": 111,
+    "tgw": 89
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-ocean-beach-mvp-park-south",
+   "name": "Ocean Beach MVP Park South",
+   "county": "vice-dale",
+   "area": {
+    "en": "Ocean Beach",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Parkhaus des Bohemia Hotel (Atlantic Ave)",
+     "en": "Bohemia Hotel garage (Atlantic Ave)"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Vorwärtssalto",
+    "en": "front flip",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 56,
+    "nlm": 112,
+    "tgw": 87
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-vice-city-parking-department-ocean-beach",
+   "name": "Vice City Parking Department Ocean Beach",
+   "county": "vice-dale",
+   "area": {
+    "en": "Ocean Beach",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Grape St",
+     "en": "Grape St"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "gestohlenes Fahrzeug",
+    "en": "stolen vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 57,
+    "nlm": 107,
+    "tgw": 73
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-vice-beach-park-in",
+   "name": "Vice Beach Park In",
+   "county": "vice-dale",
+   "area": {
+    "en": "Vice Beach",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Parkhaus an Thompson Ave / D St",
+     "en": "parking garage at Thompson Ave / D St"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "gestohlenes Fahrzeug",
+    "en": "stolen vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 58,
+    "nlm": 105,
+    "tgw": 15
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-7777-ocean-beach-parking",
+   "name": "7777 Ocean Beach Parking",
+   "county": "vice-dale",
+   "area": {
+    "en": "north Ocean Beach",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "verketten mit Nolan Center Parking während Honey FM läuft",
+    "en": "chain with Nolan Center Parking while Honey FM plays",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 59,
+    "nlm": 102,
+    "tgw": 106
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 0,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-nolan-center-parking",
+   "name": "Nolan Center Parking",
+   "county": "vice-dale",
+   "area": {
+    "en": "Vice Beach",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "an der Cabega St",
+     "en": "on Cabega St"
+    },
+    {
+     "src": "click",
+     "de": "Holzrampe auf dem Oberdeck",
+     "en": "wooden launch board on the upper deck"
+    }
+   ],
+   "direction": [
+    {
+     "src": "click",
+     "kind": "richtung/heading",
+     "de": "Richtung Cabega Street",
+     "en": "toward Cabega Street"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "verketten mit 7777 Ocean Beach Parking während Honey FM läuft",
+    "en": "chain with 7777 Ocean Beach Parking while Honey FM plays",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 60,
+    "nlm": 103,
+    "tgw": 102
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-ocean-beach-mvp-park-north",
+   "name": "Ocean Beach MVP Park North",
+   "county": "vice-dale",
+   "area": {
+    "en": "Vice Beach",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Glasshouse-Parkhaus (Oleander)",
+     "en": "Glasshouse garage (Oleander)"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "gestohlenes Fahrzeug",
+    "en": "stolen vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 61,
+    "nlm": 104,
+    "tgw": 44
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-hoopla-construction",
+   "name": "Hoopla Construction",
+   "county": "vice-dale",
+   "area": {
+    "en": "Washington Beach",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Strandpromenade",
+     "en": "boardwalk"
+    }
+   ],
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "Strand",
+     "en": "beach"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "mit Partner",
+    "en": "with partner",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 62,
+    "nlm": 101,
+    "tgw": 113
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-dolly-and-darrel-zimmermann-parking",
+   "name": "Dolly and Darrel Zimmermann Parking",
+   "county": "vice-dale",
+   "area": {
+    "en": "Penmarch Isle",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Ecke des Parkhauses",
+     "en": "garage corner"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "gelbes Taxi",
+    "en": "yellow taxi",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 63,
+    "nlm": 100,
+    "tgw": 93
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-opulence-construction",
+   "name": "Opulence Construction",
+   "county": "vice-dale",
+   "area": null,
+   "start": [
+    {
+     "src": "tgw",
+     "de": "am Kanal",
+     "en": "by the canal"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Wasser",
+     "en": "water"
+    }
+   ],
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "NE 19th",
+     "en": "NE 19th"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Partner und eigenes Fahrzeug",
+    "en": "partner and personal vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 64,
+    "nlm": 60,
+    "tgw": 65
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-interstate-97-west",
+   "name": "Interstate 97 West",
+   "county": "vice-dale",
+   "area": {
+    "en": "La Perle / North Vice City",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "seitlich an der Rampe I-97/US-10",
+     "en": "side of the I-97/US-10 ramp"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Vorwärtssalto",
+    "en": "front flip",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 65,
+    "nlm": 58,
+    "tgw": 115
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-interstate-97-east",
+   "name": "Interstate 97 East",
+   "county": "vice-dale",
+   "area": {
+    "en": "La Perle / North Vice City",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Rampe I-97 zur US-10, halb in der Kurve",
+     "en": "I-97 to US-10 ramp, halfway round the curve"
+    }
+   ],
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "I-97",
+     "en": "I-97"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "landen auf I-97",
+    "en": "land on I-97",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 66,
+    "nlm": 59,
+    "tgw": 117
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-mastodon-usa",
+   "name": "Mastodon U.S.A",
+   "county": "vice-dale",
+   "area": {
+    "en": "North Vice City",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Zementwerk",
+     "en": "cement plant"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Plakatwand",
+     "en": "billboard"
+    }
+   ],
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "I-97",
+     "en": "I-97"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Rückwärtssalto durch das Schild",
+    "en": "backflip through the sign",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 67,
+    "nlm": 62,
+    "tgw": 18
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "v9-0d0164e1",
+     "match": "eindeutig",
+     "note": "Name identisch (Alt-Schreibweise mit Punkt am Ende)"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-blackwell-sandrock",
+   "name": "Blackwell Sandrock",
+   "county": "vice-dale",
+   "area": {
+    "en": "Bayside",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "halbfertiges Gebäude",
+     "en": "half-built building"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "NE 3rd Ave",
+     "en": "NE 3rd Ave"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "mit Partner",
+    "en": "with partner",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 68,
+    "nlm": 77,
+    "tgw": 8
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "v9-1b88548d",
+     "match": "eindeutig",
+     "note": "Name identisch"
+    },
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-la-perle-parking-lot",
+   "name": "La Perle Parking Lot",
+   "county": "vice-dale",
+   "area": {
+    "en": "west La Perle",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "Saltbank Rd",
+     "en": "Saltbank Rd"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Partner und gestohlenes Fahrzeug",
+    "en": "partner and stolen vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 69,
+    "nlm": 63,
+    "tgw": 72
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-vice-dale-police-parking",
+   "name": "Vice-Dale Police Parking",
+   "county": "vice-dale",
+   "area": {
+    "en": "Crosstown",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Bahngleise",
+     "en": "train tracks"
+    }
+   ],
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "NW 8th",
+     "en": "NW 8th"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "überspringen: train in Polizeifahrzeug",
+    "en": "clear a train in a law-enforcement vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 70,
+    "nlm": 80,
+    "tgw": 50
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-apollo-aggregates-south",
+   "name": "Apollo Aggregates South",
+   "county": "vice-dale",
+   "area": {
+    "en": "Balsero",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "NW 15th St",
+     "en": "NW 15th St"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "eigenes Fahrzeug",
+    "en": "personal vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 71,
+    "nlm": 79,
+    "tgw": 76
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "v9-8ad92a64",
+     "match": "unsicher",
+     "note": "siehe Apollo Aggregates Quarry – zweiter Kandidat laut Alt-Notiz"
+    },
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.vice-dale-leone-street",
+   "name": "Leone Street",
+   "county": "vice-dale",
+   "area": {
+    "en": "north Balsero",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Fluss",
+     "en": "river"
+    }
+   ],
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "SR-120",
+     "en": "SR-120"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "eigenes Fahrzeug",
+    "en": "personal vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 72,
+    "nlm": 78,
+    "tgw": 41
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.leonard-lake-leonida-lock-south",
+   "name": "Lake Leonida Lock South",
+   "county": "leonard",
+   "area": {
+    "en": "south of Lake Leonida",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Kanalrampe",
+     "en": "canal ramp"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "die Sprünge südlich des Sees verketten",
+    "en": "chain the jumps south of the lake",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 73,
+    "nlm": 49,
+    "tgw": 47
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.leonard-waste-transfer-services-lake",
+   "name": "Waste Transfer Services Lake",
+   "county": "leonard",
+   "area": {
+    "en": "south Leonard County",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Betriebsstraße am See",
+     "en": "lake service road"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Fluss",
+     "en": "river"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "eigenes Fahrzeug",
+    "en": "personal vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 74,
+    "nlm": 56,
+    "tgw": 57
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.leonard-waste-transfer-services-pond",
+   "name": "Waste Transfer Services Pond",
+   "county": "leonard",
+   "area": {
+    "en": "south Leonard County",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "beim Bagger",
+     "en": "by the excavator"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Teich",
+     "en": "pond"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "verketten mit Waste Transfer Services North",
+    "en": "chain with Waste Transfer Services North",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 75,
+    "nlm": 55,
+    "tgw": 83
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.leonard-waste-transfer-services-north",
+   "name": "Waste Transfer Services North",
+   "county": "leonard",
+   "area": {
+    "en": "south Leonard County",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Deponiehügel",
+     "en": "landfill mound"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "verketten mit Waste Transfer Services Pond",
+    "en": "chain with Waste Transfer Services Pond",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 76,
+    "nlm": 57,
+    "tgw": 56
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.leonard-waste-transfer-services-south",
+   "name": "Waste Transfer Services South",
+   "county": "leonard",
+   "area": {
+    "en": "south Leonard County",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Deponiehügel",
+     "en": "landfill mound"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 350 ft",
+    "en": "over 350 ft",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 77,
+    "nlm": 61,
+    "tgw": 55
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.leonard-lake-bonner-construction-east",
+   "name": "Lake Bonner Construction East",
+   "county": "leonard",
+   "area": null,
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Erdhügel unter der I-97",
+     "en": "mound under I-97"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Wasser",
+     "en": "water"
+    }
+   ],
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "I-97",
+     "en": "I-97"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "landen auf I-97",
+    "en": "land on I-97",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 78,
+    "nlm": 53,
+    "tgw": 53
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.leonard-lake-bonner-construction-west",
+   "name": "Lake Bonner Construction West",
+   "county": "leonard",
+   "area": {
+    "en": "Waning Sands",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "T-Kreuzung am Mamey Cir",
+     "en": "T-junction at Mamey Cir"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Rückwärtssalto",
+    "en": "backflip",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 79,
+    "nlm": 52,
+    "tgw": 46
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.leonard-thundergulf",
+   "name": "Thundergulf",
+   "county": "leonard",
+   "area": {
+    "en": "Waning Sands",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Baustellenhügel",
+     "en": "construction hill"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Thundergolf-Anlage",
+     "en": "Thundergolf site"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Rückwärtssalto über Thundergolf",
+    "en": "backflip over Thundergolf",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 80,
+    "nlm": 50,
+    "tgw": 48
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": "Schreibweise: „Thundergulf“ (PowerPyx, The Click) gegen „Thundergolf“ (Neon Lights Media, TheGamesWiki). Ingame-Schreibweise prüfen.",
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.leonard-lake-leonida-lock-east",
+   "name": "Lake Leonida Lock East",
+   "county": "leonard",
+   "area": {
+    "en": "east of Lake Leonida",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Kanalrampe",
+     "en": "canal ramp"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "fahren: Interstate Yankee",
+    "en": "drive an Interstate Yankee",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 81,
+    "nlm": 47,
+    "tgw": 49
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.leonard-richard-barebone-overpass-south",
+   "name": "Richard Barebone Overpass South",
+   "county": "leonard",
+   "area": null,
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Mittelstreifen der I-97",
+     "en": "I-97 median"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 70 mph mit einem Muscle-Car",
+    "en": "over 70 mph in a muscle car",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 82,
+    "nlm": 20,
+    "tgw": 59
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "v9-63b3fc36",
+     "match": "unsicher",
+     "note": "Alt-Eintrag „Richard Barebone State Park (Freeway)“, Alt-Notiz: evtl. Overpass South, unbestätigt"
+    },
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.leonard-richard-barebone-overpass-north",
+   "name": "Richard Barebone Overpass North",
+   "county": "leonard",
+   "area": null,
+   "start": [
+    {
+     "src": "tgw",
+     "de": "unfertige Brücke an der I-97",
+     "en": "unfinished bridge at I-97"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 70 mph, Rückwärtssalto",
+    "en": "over 70 mph, backflip",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 83,
+    "nlm": 19,
+    "tgw": 12
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "v9-63b3fc36",
+     "match": "unsicher",
+     "note": "siehe Overpass South – zweiter Kandidat"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.leonard-the-free-state-of-henry-perculay",
+   "name": "The Free State of Henry Perculay",
+   "county": "leonard",
+   "area": {
+    "en": "north Leonard County",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Erdkante oberhalb einer Farm",
+     "en": "dirt ledge above a farm"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "beide verketten: National Park Trail jumps",
+    "en": "chain both National Park Trail jumps",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 84,
+    "nlm": 18,
+    "tgw": 129
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.leonard-kalaga-river",
+   "name": "Kalaga River",
+   "county": "leonard",
+   "area": {
+    "en": "north Leonard County",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Erdhügel an der Tallaloko Lake Rd nahe I-297",
+     "en": "dirt mound by Tallaloko Lake Rd near I-297"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Vorwärtssalto",
+    "en": "front flip",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 85,
+    "nlm": 16,
+    "tgw": 118
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-the-hog-house",
+   "name": "The Hog House",
+   "county": "kelly",
+   "area": null,
+   "start": null,
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": null,
+   "source_ordinals": {
+    "pp": 86,
+    "nlm": 44,
+    "tgw": 130
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 0,
+   "legacy_ids": [],
+   "note": "In allen vier gelesenen Listen genannt, aber nirgends beschrieben (TheGamesWiki: Ort nicht beschrieben).",
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-gellhorn-pylons",
+   "name": "Gellhorn Pylons",
+   "county": "kelly",
+   "area": {
+    "en": "South Kelly County",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "zwischen Masten",
+     "en": "between poles"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "mit einem Pick-up",
+    "en": "in a pickup",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 87,
+    "nlm": 43,
+    "tgw": 38
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-gellhorn-international-raceway",
+   "name": "Gellhorn International Raceway",
+   "county": "kelly",
+   "area": {
+    "en": "Gellhorn",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Streckenhügel nahe der I-404",
+     "en": "track mound near I-404"
+    },
+    {
+     "src": "click",
+     "de": "Erdhügel am Südrand bei der I-404",
+     "en": "dirt mound at the southern edge by I-404"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Rückwärtssalto über raceway",
+    "en": "backflip over the raceway",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 88,
+    "nlm": 42,
+    "tgw": 85
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-gellhorn-hilltop",
+   "name": "Gellhorn Hilltop",
+   "county": "kelly",
+   "area": {
+    "en": "east of Port Gellhorn",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Müllgrube am Ende der ATV-Strecke",
+     "en": "trash pit at the end of the ATV track"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "fahren: Mer-Can Outlaw",
+    "en": "drive a Mer-Can Outlaw",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 89,
+    "nlm": 40,
+    "tgw": 5
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-gellhorn-campsite",
+   "name": "Gellhorn Campsite",
+   "county": "kelly",
+   "area": {
+    "en": "Gellhorn",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "CR 62",
+     "en": "CR 62"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Vorwärtssalto mit Symphony FM",
+    "en": "front flip with Symphony FM",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 90,
+    "nlm": 41,
+    "tgw": 114
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-abandoned-radio-station",
+   "name": "Abandoned Radio Station",
+   "county": "kelly",
+   "area": {
+    "en": "Wild Hog Point",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "Flugfeld",
+     "en": "airfield"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Vorwärtssalto",
+    "en": "front flip",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 91,
+    "nlm": 36,
+    "tgw": 66
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-axiom-house",
+   "name": "Axiom House",
+   "county": "kelly",
+   "area": {
+    "en": "Draper Island",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Straßenrand an der Zufahrt zum Parkplatz des Axiom House",
+     "en": "roadside on the approach to the Axiom House car park"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "fahren: Mer-Can Blast",
+    "en": "drive a Mer-Can Blast",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 92,
+    "nlm": 21,
+    "tgw": 126
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-draper-island",
+   "name": "Draper Island",
+   "county": "kelly",
+   "area": {
+    "en": "central Draper Island",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Müllhaufen in grünem Container am Ende des Parkplatzes, zwischen den Fahrbahnen der SR-45",
+     "en": "trash pile in a green container where the car park ends, between the SR-45 lanes"
+    }
+   ],
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "I-45",
+     "en": "I-45"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "landen auf I-45",
+    "en": "land on I-45",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 93,
+    "nlm": 22,
+    "tgw": 125
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-gellhorn-drive-in-theatre",
+   "name": "Gellhorn Drive-In Theatre",
+   "county": "kelly",
+   "area": {
+    "en": "Port Gellhorn",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Seite des Imbissgebäudes",
+     "en": "side of the concession stand"
+    },
+    {
+     "src": "click",
+     "de": "Seite des früheren Imbisses",
+     "en": "side of the former snack bar"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "mit einem Quad",
+    "en": "on a quad bike",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 94,
+    "nlm": 30,
+    "tgw": 40
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-prairie-court",
+   "name": "Prairie Court",
+   "county": "kelly",
+   "area": {
+    "en": "Port Gellhorn",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "eingestürztes Dach in einem Hinterhof",
+     "en": "collapsed roof in a backyard"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "2 Sterne, auf Sanchez",
+    "en": "2 stars, on a Sanchez",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 95,
+    "nlm": 33,
+    "tgw": 33
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-port-gellhorn-center-of-praise-and-purpose",
+   "name": "Port Gellhorn Center of Praise & Purpose",
+   "county": "kelly",
+   "area": {
+    "en": "Port Gellhorn",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Erdhügel",
+     "en": "mound"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Gebäude",
+     "en": "building"
+    }
+   ],
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "I-404",
+     "en": "I-404"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Rückwärtssalto über building",
+    "en": "backflip over the building",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 96,
+    "nlm": 31,
+    "tgw": 27
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-gellhorn-roadworks-west",
+   "name": "Gellhorn Roadworks West",
+   "county": "kelly",
+   "area": {
+    "en": "north of US-183",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Erdhügel",
+     "en": "mound"
+    }
+   ],
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "US-183",
+     "en": "US-183"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "2 Sterne, auf Sanchez",
+    "en": "2 stars, on a Sanchez",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 97,
+    "nlm": 32,
+    "tgw": 39
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-gellhorn-roadworks-east",
+   "name": "Gellhorn Roadworks East",
+   "county": "kelly",
+   "area": {
+    "en": "east of Port Gellhorn",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Erdhügel",
+     "en": "mound"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Baustelle an der US-183",
+     "en": "US-183 works"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "doppelter Rückwärtssalto auf Sanchez",
+    "en": "double backflip on a Sanchez",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 98,
+    "nlm": 34,
+    "tgw": 26
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-starlet-motel-construction",
+   "name": "Starlet Motel Construction",
+   "county": "kelly",
+   "area": {
+    "en": "Port Gellhorn",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Geröllhaufen auf der Baustelle",
+     "en": "rock pile on the construction site"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "2-Sterne- Fahndung, auf Sanchez",
+    "en": "2-star wanted level, on a Sanchez",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 99,
+    "nlm": 35,
+    "tgw": 1
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-howe-dairy",
+   "name": "Howe Dairy",
+   "county": "kelly",
+   "area": {
+    "en": "north-east of Emerald Springs",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Erdhaufen",
+     "en": "dirt pile"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Scheune",
+     "en": "barn"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "überspringen: barn während Gloriana Blues läuft",
+    "en": "clear the barn while Gloriana Blues plays",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 100,
+    "nlm": 37,
+    "tgw": 11
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": "Backlog-Hinweis: fehlt möglicherweise im Video-Register von NRMgamingHD. In allen vier gelesenen Listen vorhanden.",
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-county-route-62-roadworks",
+   "name": "County Route 62 Roadworks",
+   "county": "kelly",
+   "area": {
+    "en": "north of Emerald Springs",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Erdhügel",
+     "en": "mound"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Fluss",
+     "en": "river"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 75 mph mit einem Pick-up",
+    "en": "over 75 mph in a pickup",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 101,
+    "nlm": 38,
+    "tgw": 14
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-kelly-river",
+   "name": "Kelly River",
+   "county": "kelly",
+   "area": {
+    "en": "Ambrosia / Frogswater",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Kelly River",
+     "en": "Kelly River"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 80 mph, eigenes Fahrzeug",
+    "en": "over 80 mph, personal vehicle",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 102,
+    "nlm": 39,
+    "tgw": 112
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-south-ambrosia-broken-bridge",
+   "name": "South Ambrosia Broken Bridge",
+   "county": "kelly",
+   "area": {
+    "en": "between Ambrosia and Emerald Springs",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Brücke der US-35",
+     "en": "US-35 bridge"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "3 Sterne, Muscle-Car",
+    "en": "3 stars, muscle car",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 103,
+    "nlm": 54,
+    "tgw": 35
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-south-ambrosia-water-treatment",
+   "name": "South Ambrosia Water Treatment",
+   "county": "kelly",
+   "area": {
+    "en": "west Ambrosia",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "Dach von Aggro Feed",
+     "en": "Aggro Feed roof"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "landen auf roof",
+    "en": "land on the roof",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 104,
+    "nlm": 51,
+    "tgw": 82
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": "Backlog-Hinweis: Im Video-Register von NRMgamingHD soll dieser Name doppelt stehen. In den vier gelesenen Listen steht er je einmal. Video heute nicht ausgewertet.",
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-saputka-river",
+   "name": "Saputka River",
+   "county": "kelly",
+   "area": null,
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Erdhügel",
+     "en": "dirt mound"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "SR-32",
+     "en": "SR-32"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 50 mph mit 3 Sterne",
+    "en": "over 50 mph with 3 stars",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 105,
+    "nlm": 29,
+    "tgw": 2
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-manifest-canyon-trail-east",
+   "name": "Manifest Canyon Trail East",
+   "county": "kelly",
+   "area": {
+    "en": "south Manifest Canyon",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Erdhügel am Trail nahe US-70",
+     "en": "dirt mound by the trail near US-70"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Feldweg",
+     "en": "dirt road"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "beide verketten: Manifest Canyon Trail jumps",
+    "en": "chain both Manifest Canyon Trail jumps",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 106,
+    "nlm": 25,
+    "tgw": 120
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-manifest-canyon-trail-west",
+   "name": "Manifest Canyon Trail West",
+   "county": "kelly",
+   "area": {
+    "en": "south Manifest Canyon",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Erdhügel an der Kurve der US-70",
+     "en": "dirt mound at the US-70 bend"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Interstate",
+     "en": "Interstate"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "beide verketten: Manifest Canyon Trail jumps",
+    "en": "chain both Manifest Canyon Trail jumps",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 107,
+    "nlm": 24,
+    "tgw": 121
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-north-kelly-county-railroad",
+   "name": "North Kelly County Railroad",
+   "county": "kelly",
+   "area": {
+    "en": "lower North Kelly County",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Gleise",
+     "en": "tracks"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Vorwärtssalto über a train",
+    "en": "front flip over a train",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 108,
+    "nlm": 26,
+    "tgw": 100
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-north-kelly-county-ledge",
+   "name": "North Kelly County Ledge",
+   "county": "kelly",
+   "area": {
+    "en": "south-west North Kelly County",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Schlucht voller Müll",
+     "en": "trash-filled ravine"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "mit einem Pick-up",
+    "en": "in a pickup",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 109,
+    "nlm": 27,
+    "tgw": 70
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-mud-club-pond",
+   "name": "Mud Club Pond",
+   "county": "kelly",
+   "area": {
+    "en": "North Kelly County",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Mud-Club-Strecke",
+     "en": "Mud Club track"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "kleiner Teich",
+     "en": "small pond"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "fahren: Vapid Marshall",
+    "en": "drive a Vapid Marshall",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 110,
+    "nlm": 28,
+    "tgw": 4
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-manifest-canyon",
+   "name": "Manifest Canyon",
+   "county": "kelly",
+   "area": {
+    "en": "central Manifest Canyon",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Klippe am Aussichtspunkt",
+     "en": "cliff launch at the overlook"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Moonstone Hwy",
+     "en": "Moonstone Hwy"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Vorwärtssalto",
+    "en": "front flip",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 111,
+    "nlm": 23,
+    "tgw": 122
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-lake-leonida-lock-northwest",
+   "name": "Lake Leonida Lock Northwest",
+   "county": "kelly",
+   "area": {
+    "en": "north-west of Lake Leonida",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Hügel an der Bootsrampe",
+     "en": "boat-launch hill"
+    }
+   ],
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "I-27",
+     "en": "I-27"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "landen auf I-27",
+    "en": "land on I-27",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 112,
+    "nlm": 45,
+    "tgw": 58
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-lake-leonida-lock-west",
+   "name": "Lake Leonida Lock West",
+   "county": "kelly",
+   "area": {
+    "en": "west of Lake Leonida",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Gebäude mit Rampe am Kanal",
+     "en": "ramped building by the canal"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "fahren: JoBuilt Rubble",
+    "en": "drive a JoBuilt Rubble",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 113,
+    "nlm": 46,
+    "tgw": 3
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.kelly-lake-leonida-lock-southwest",
+   "name": "Lake Leonida Lock Southwest",
+   "county": "kelly",
+   "area": {
+    "en": "south-west of Lake Leonida",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Kanalrampe",
+     "en": "canal ramp"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "die Sprünge südlich des Sees verketten",
+    "en": "chain the jumps south of the lake",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 114,
+    "nlm": 48,
+    "tgw": 45
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-mount-kalaga-lookout-point",
+   "name": "Mount Kalaga Lookout Point",
+   "county": "lummox",
+   "area": {
+    "en": "east Mount Kalaga National Park",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Klippen-Aussichtspunkt",
+     "en": "cliff overlook"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "verketten: National Park Trail jumps",
+    "en": "chain the National Park Trail jumps",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 115,
+    "nlm": 17,
+    "tgw": 34
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-kalaga-roadside",
+   "name": "Kalaga Roadside",
+   "county": "lummox",
+   "area": {
+    "en": "west of Millport",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Forest Mill Rd",
+     "en": "Forest Mill Rd"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "mit einem Wohnmobil",
+    "en": "in a motorhome",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 116,
+    "nlm": 15,
+    "tgw": 77
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-millport-harbor",
+   "name": "Millport Harbor",
+   "county": "lummox",
+   "area": {
+    "en": "east Millport",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Müllhaufen in grünem Container am Gebäude Rushwood Logging Port",
+     "en": "trash pile in a green container by the Rushwood Logging Port building"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Wasser",
+     "en": "water"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "über 75 mph",
+    "en": "over 75 mph",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 117,
+    "nlm": 13,
+    "tgw": 124
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-mount-kalaga-visitor-center",
+   "name": "Mount Kalaga Visitor Center",
+   "county": "lummox",
+   "area": {
+    "en": "Mount Kalaga National Park",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Gebäude",
+     "en": "building"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Vorwärtssalto",
+    "en": "front flip",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 118,
+    "nlm": 12,
+    "tgw": 101
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-west-kalaga-logging",
+   "name": "West Kalaga Logging",
+   "county": "lummox",
+   "area": {
+    "en": "Mount Kalaga",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Forest Mill Rd",
+     "en": "Forest Mill Rd"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Schlucht",
+     "en": "ravine"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Vorwärtssalto",
+    "en": "front flip",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 119,
+    "nlm": 11,
+    "tgw": 32
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-kalaga-pond",
+   "name": "Kalaga Pond",
+   "county": "lummox",
+   "area": {
+    "en": "Mount Kalaga National Park",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Hügel am Parkweg",
+     "en": "hill on the park path"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "mit einem Pick-up",
+    "en": "in a pickup",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 120,
+    "nlm": 10,
+    "tgw": 54
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-kalaga-ramp",
+   "name": "Kalaga Ramp",
+   "county": "lummox",
+   "area": {
+    "en": "north Mount Kalaga National Park",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Holzrampe",
+     "en": "wooden ramp"
+    },
+    {
+     "src": "click",
+     "de": "Holzrampe an einem Feldweg im nördlichen Nationalpark",
+     "en": "wooden ramp on a dirt trail in the northern national park"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "doppelter Rückwärtssalto auf Sanchez",
+    "en": "double backflip on a Sanchez",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 121,
+    "nlm": 9,
+    "tgw": 98
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-kalaga-ridge",
+   "name": "Kalaga Ridge",
+   "county": "lummox",
+   "area": {
+    "en": "west Mount Kalaga National Park",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Klippe",
+     "en": "cliff"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Bergstraße",
+     "en": "mountain road"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "mit Partner",
+    "en": "with partner",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 122,
+    "nlm": 14,
+    "tgw": 60
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-grayson-rail-tunnel",
+   "name": "Grayson Rail Tunnel",
+   "county": "lummox",
+   "area": {
+    "en": "Grayson border",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "click",
+     "de": "Hügel neben der Rockledge Road",
+     "en": "mound beside Rockledge Road"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Bahngleise",
+     "en": "train tracks"
+    },
+    {
+     "src": "click",
+     "kind": "richtung/heading",
+     "de": "oberhalb der Bahnstrecke",
+     "en": "overlooking the railway"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "überspringen: train",
+    "en": "clear a train",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 123,
+    "nlm": 8,
+    "tgw": 97
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 2,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-dock-coal-company-freeway",
+   "name": "Dock Coal Company Freeway",
+   "county": "lummox",
+   "area": {
+    "en": "south Moreau",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "umgestürzter Steg nahe US-628",
+     "en": "fallen walkway near US-628"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Rückwärtssalto",
+    "en": "backflip",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 124,
+    "nlm": 5,
+    "tgw": 71
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-moreau-coal-mound",
+   "name": "Moreau Coal Mound",
+   "county": "lummox",
+   "area": {
+    "en": "east Moreau",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Kohlehaufen an den Gleisen nahe US-628",
+     "en": "coal mound by the tracks near US-628"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Gleise",
+     "en": "tracks"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "Rückwärtssalto über tracks",
+    "en": "backflip over the tracks",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 125,
+    "nlm": 6,
+    "tgw": 123
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-us-route-628",
+   "name": "US Route 628",
+   "county": "lummox",
+   "area": {
+    "en": "Moreau / national park border",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "an der Rockledge Rd",
+     "en": "on Rockledge Rd"
+    }
+   ],
+   "direction": null,
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "gegenüberliegende Gleise",
+     "en": "opposite tracks"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "landen auf opposite tracks",
+    "en": "land on the opposite tracks",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 126,
+    "nlm": 4,
+    "tgw": 110
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-moreau-broken-bridge",
+   "name": "Moreau Broken Bridge",
+   "county": "lummox",
+   "area": {
+    "en": "north Mount Kalaga National Park, toward Moreau",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Ende der Parkbahn, zerbrochene Brücke",
+     "en": "end of the park railroad, broken bridge"
+    }
+   ],
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "US-628",
+     "en": "US-628"
+    }
+   ],
+   "landing": [
+    {
+     "src": "tgw",
+     "de": "gegenüberliegende Gleise",
+     "en": "opposite tracks"
+    }
+   ],
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "landen auf opposite tracks",
+    "en": "land on the opposite tracks",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 127,
+    "nlm": 7,
+    "tgw": 116
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-north-moreau-broken-bridge",
+   "name": "North Moreau Broken Bridge",
+   "county": "lummox",
+   "area": {
+    "en": "north Moreau",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "Küstenbrücke",
+     "en": "coastal bridge"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "mit Partner und Back Country Radio",
+    "en": "with partner and Back Country Radio",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 128,
+    "nlm": 2,
+    "tgw": 79
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [
+    {
+     "id": "stunts",
+     "match": "sammelnotiz",
+     "note": "Name steht in der Alt-Sammelnotiz „bekannte Namen (24 von 130)“; die Notiz ist kein Stuntobjekt und trägt keinen Einzelfortschritt"
+    }
+   ],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-bonanza-harbor",
+   "name": "Bonanza Harbor",
+   "county": "lummox",
+   "area": {
+    "en": "Bonanza",
+    "src": "tgw"
+   },
+   "start": null,
+   "direction": [
+    {
+     "src": "tgw",
+     "kind": "überquert/crosses",
+     "de": "Fischerhütte",
+     "en": "fishing hut"
+    }
+   ],
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "überspringen: fishing hut",
+    "en": "clear the fishing hut",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 129,
+    "nlm": 1,
+    "tgw": 78
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  },
+  {
+   "id": "story.stuntjump.lummox-macalister-gold-mine",
+   "name": "Macalister Gold Mine",
+   "county": "lummox",
+   "area": {
+    "en": "Moreau",
+    "src": "tgw"
+   },
+   "start": [
+    {
+     "src": "tgw",
+     "de": "linker Pfad den großen Hügel östlich der Mine hinauf, ab Rockledge Rd",
+     "en": "left trail up the big hill east of the mine, from Rockledge Rd"
+    }
+   ],
+   "direction": null,
+   "landing": null,
+   "access": null,
+   "vehicle_recommendation": null,
+   "challenge_optional": {
+    "de": "doppelter Rückwärtssalto",
+    "en": "double backflip",
+    "src": "tgw",
+    "note": "Zusatzaufgabe, eigener Zustand; für 100 % nicht nötig. DE ist eine Arbeitsübersetzung."
+   },
+   "source_ordinals": {
+    "pp": 130,
+    "nlm": 3,
+    "tgw": 128
+   },
+   "listed_in": [
+    "pp",
+    "click",
+    "nlm",
+    "tgw"
+   ],
+   "identity_pages_read": 4,
+   "detail_pages_read": 1,
+   "legacy_ids": [],
+   "note": null,
+   "position": null,
+   "position_status": "unverified",
+   "states": {
+    "discovered": null,
+    "completed": null,
+    "challenge_completed": null
+   },
+   "ingame_verified": false
+  }
+ ]
+}

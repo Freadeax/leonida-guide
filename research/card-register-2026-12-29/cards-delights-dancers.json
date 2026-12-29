@@ -1,0 +1,1212 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-delights-dancers",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Identity register candidate; no positions; no publication or map import. All 18 cards have one album slot; variant \"single\" is an editorial placeholder (NoobFeed writes \"Standard\"). Album slot 15 is named \"Officer XXX (Jason)\" by PowerPyx/The Click, \"Jason\" by NoobFeed, \"Agente XXX\" by Vandal. Primary occurrence text follows PowerPyx; other pages' area wording is kept per source reference.",
+ "set": {
+  "id": "story.cardset.delights-dancers",
+  "name": "Delights Dancers",
+  "target_expected": 18,
+  "target_source": "pp-del"
+ },
+ "sources": {
+  "pp-del": {
+   "name": "PowerPyx: Delights Dancers Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+   "published_at": "2026-12-03",
+   "modified_at": "2026-12-26",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "18 entries with album number, name, county and area; no colours; no placeholders; chapter notes for cards 3, 7 and 15.",
+   "retrieval_note": "Fetch service returned a stored copy dated 2026-12-28; no newer live fetch in this run."
+  },
+  "click-del": {
+   "name": "The Click GG: Delights Dancers Card Locations – All 18 Cards and Chapter 2 Warning",
+   "url": "https://www.theclick.gg/gta-6-delights-dancers-card-locations/",
+   "published_at": "2026-11-25",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "18 rows with name and area; alternatives for Amber and Vicki; chapter notes for Vicki and Officer XXX; method not stated.",
+   "retrieval_note": "Fetch service returned a stored copy dated 2026-12-28; no newer live fetch in this run."
+  },
+  "noob-del": {
+   "name": "NoobFeed: All Delights Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-delights-collectible-card",
+   "published_at": "2026-12-01",
+   "modified_at": "2026-12-02",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "18 entries (alphabetical), all labelled Standard; alternate copy for Vicki; chapter notes for Jason and Vicki; no statement on data collection."
+  },
+  "vandal-del": {
+   "name": "Vandal: Todos los cromos de Bailarines del Delights",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/bailarines-del-delights",
+   "published_at": "2026-12-28",
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "14 of 18 album slots filled (1–4, 6–11, 14–16, 18) with región and zona; slots 5, 12, 13, 17 marked as coming soon; slot numbers match PowerPyx."
+  },
+  "ps-del": {
+   "name": "Push Square: Delights Dancers Card Locations",
+   "url": "https://www.pushsquare.com/guides/gta-6-delights-dancers-card-locations",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: states 18 cards, 5 documented so far (incl. Thelma in Key Lento, #8 Tracy); snippet places a 'only after Delights has reopened in Chapter 3' reminder near the Tracy entry."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.delights-dancers.vicki.single",
+   "album_no": 1,
+   "album_no_source": "pp-del",
+   "name": "Vicki",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [
+    "c-karte-vicki-delights-dancers"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Southside",
+     "locator_de": "Unter einem blauen Campingstuhl auf einem Dach",
+     "locator_en": "Under a blue camping chair on a rooftop",
+     "requirement_de": "Auto neben dem Dach abstellen und hochspringen",
+     "requirement_en": "Park a car next to the roof to jump up",
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: Starlet Motel office bathroom (+ Southside rooftop)",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Starlet Motel, Port Gellhorn (alternate: Southside)",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-del",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Southside",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Kelly County · Port Gellhorn (Starlet Motel)",
+     "locator_de": "Bad des Motelbüros, am Boden neben der Toilette",
+     "locator_en": "Office bathroom of the motel, floor beside the toilet",
+     "requirement_de": "Nur in Kapitel 2; nach der Mission „Checking Out“ nicht mehr zugänglich",
+     "requirement_en": "Only during Chapter 2; inaccessible after the mission Checking Out",
+     "occurrence_kind": "missable-first-copy",
+     "source_refs": [
+      {
+       "source": "click-del",
+       "locator": "The Click und NoobFeed führen das Motel als ersten Fundort, das Dach in Southside als bleibende Alternative",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "The Click und NoobFeed führen das Motel als ersten Fundort, das Dach in Southside als bleibende Alternative",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.nicole.single",
+   "album_no": 2,
+   "album_no_source": "pp-del",
+   "name": "Nicole",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [
+    "v9-5a24ff6f"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Bett in der Wohnung ganz rechts im mittleren Block",
+     "locator_en": "Bed in the far-right apartment of the middle block",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: Hamlet apartment",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Hamlet, Vice-Dale County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-del",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Hamlet",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.harley.single",
+   "album_no": 3,
+   "album_no_source": "pp-del",
+   "name": "Harley",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [
+    "c-karte-3-harley-delights-dancers"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Kleine Sitznische an der Ostwand im Club Delights",
+     "locator_en": "Small booth seat on the east wall inside the Delights club",
+     "requirement_de": "Bis Ende Kapitel 2 holbar, später wieder nach erneutem Zugang zum Club",
+     "requirement_en": "Obtainable until the end of Chapter 2, later again once the club can be re-entered",
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: Delights Cabaret, east wall booth",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Port Gellhorn, Kelly County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-del",
+       "locator": "Gebiet laut Seite: Condado de Kelly · Port Gellhorn",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.thelma.single",
+   "album_no": 4,
+   "album_no_source": "pp-del",
+   "name": "Thelma",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Kleiner Fernseher im Kontrollraum eines Forschungsturms",
+     "locator_en": "Small TV in the control room of a research tower",
+     "requirement_de": "Turm hinaufsteigen",
+     "requirement_en": "Climb the tower",
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: Key Lento tower, upper control room",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Key Lento, Mariana County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-del",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Cayo Lento",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.amber.single",
+   "album_no": 5,
+   "album_no_source": "pp-del",
+   "name": "Amber",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-5-amber-delights-dancers"
+   ],
+   "occurrences": [
+    {
+     "region": "Leonard County · South Leonard County",
+     "locator_de": "Unter einem Stuhl auf einem Sims eines Förderturms",
+     "locator_en": "Under a chair on a ledge of a mining tower",
+     "requirement_de": "Gebäude erklimmen, dann Treppe nach oben",
+     "requirement_en": "Climb the building, then stairs to the top",
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: Draper Island yellow phone box (+2 alternatives)",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: South Leonard County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Draper Island (county not stated)",
+     "locator_de": "Gelber Telefonkasten bei den südlichen Wachposten",
+     "locator_en": "Yellow phone box beside the southern guard posts",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "click-del",
+       "locator": "bei The Click Hauptfundort",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Vice-Dale County · Vice Beach · Ocean Beach",
+     "locator_de": "Gelber Wandkasten auf einem Dach westlich eines Cafés",
+     "locator_en": "Yellow wall box on a rooftop west of a café",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "click-del",
+       "locator": "Zusatzfundort im Seitentext",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "unknown (\"Agricore tower\")",
+     "locator_de": "Sims am Eingang eines Turms",
+     "locator_en": "Entry ledge of a tower",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "click-del",
+       "locator": "möglicherweise identisch mit dem PowerPyx-Förderturm; nicht gesichert",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "note_de": "Alt-ID beschreibt die Fundorte von The Click (Insel mit Wachposten; Dach in Ocean Beach). PowerPyx/NoobFeed nennen stattdessen South Leonard County. Das Gebietsfeld der Alt-ID („Port Gellhorn“) passt zu keiner gelesenen Seite – im Bestand prüfen."
+  },
+  {
+   "id": "story.card.delights-dancers.kandi.single",
+   "album_no": 6,
+   "album_no_source": "pp-del",
+   "name": "Kandi",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Little Cuba",
+     "locator_de": "Geschlossene Toilette im Bad einer Wohnung über einer Apotheke",
+     "locator_en": "Closed toilet in the bathroom of an apartment above a pharmacy",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: Little Cuba, first upstairs apartment",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Little Cuba, Vice-Dale County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-del",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Little Cuba",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.crystal.single",
+   "album_no": 7,
+   "album_no_source": "pp-del",
+   "name": "Crystal",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Downtown",
+     "locator_de": "Unter einem Stuhl auf einem Steinbalkon in einer Gasse",
+     "locator_en": "Under a chair on a stone balcony in an alley",
+     "requirement_de": "Tür braucht die Snap Gun (ab Kapitel 3, Yasmani's Jewelry Jobs); Seite nennt einen alternativen Weg",
+     "requirement_en": "Door needs the Snap Gun (unlocked in Chapter 3, Yasmani's Jewelry Jobs); page names an alternative way up",
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: Downtown alley balcony",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Downtown Vice City",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-del",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Centro",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.tracy.single",
+   "album_no": 8,
+   "album_no_source": "pp-del",
+   "name": "Tracy",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [
+    "k-tracy"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · Salton",
+     "locator_de": "Raum auf dem Dach eines Wasserwerk-Gebäudes",
+     "locator_en": "Rooftop room of a water-department building",
+     "requirement_de": "Leiter hinter dem Gebäude",
+     "requirement_en": "Ladder behind the building",
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: Salton, water department storage room",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Salton, Vice-Dale County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-del",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Salton",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.nevaeh.single",
+   "album_no": 9,
+   "album_no_source": "pp-del",
+   "name": "Nevaeh",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [
+    "c-karte-9-nevaeh-delights-dancers"
+   ],
+   "occurrences": [
+    {
+     "region": "Lummox County · Bonanza",
+     "locator_de": "In einem halb über die Klippe gestürzten Gebäude",
+     "locator_en": "Inside a building half-collapsed over a cliff",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: Cliff-overhang building south of Bonanza",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Bonanza, Lummox County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-del",
+       "locator": "Gebiet laut Seite: Condado de Lummox · Bonanza",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.perla.single",
+   "album_no": 10,
+   "album_no_source": "pp-del",
+   "name": "Perla",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County (per PowerPyx) · Northern Balsero",
+     "locator_de": "Elektrokasten oben auf einem Kontrollgebäude",
+     "locator_en": "Electrical box on top of a control building",
+     "requirement_de": "Leitern eines Containerkrans hinauf",
+     "requirement_en": "Ladders up a container crane",
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: North Balsero rail yard control building",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Balsero, Vice-Dale County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-del",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Cayo Lento (!)",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Kleine gelbe Box auf dem Dach eines runden Gebäudes",
+     "locator_en": "Small yellow box on the roof of a circular building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "vandal-del",
+       "locator": "Vandal führt nur diesen Ort für Albumplatz 10",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.cleo.single",
+   "album_no": 11,
+   "album_no_source": "pp-del",
+   "name": "Cleo",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [
+    "v9-92ce6f2a"
+   ],
+   "occurrences": [
+    {
+     "region": "Lummox County · Mount Kalaga National Park",
+     "locator_de": "Auf einer Batterie in der hinteren rechten Ecke eines Gebäudes",
+     "locator_en": "On top of a battery in the far-right corner of a building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: White building by Kalaga Reservoir",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Mount Kalaga, Lummox County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-del",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Cayo Lento (!)",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Gelbe Box am äußeren Balkon des Forschungsturms",
+     "locator_en": "Yellow box on the outer balcony of the research tower",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "vandal-del",
+       "locator": "Vandal führt nur diesen Ort für Albumplatz 11",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.daisy.single",
+   "album_no": 12,
+   "album_no_source": "pp-del",
+   "name": "Daisy",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Pinnwand im Personalraum einer Tankstelle",
+     "locator_en": "Cork board in the staff room of a gas station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: North La Perle gas station staff room",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: La Perle, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.lucky.single",
+   "album_no": 13,
+   "album_no_source": "pp-del",
+   "name": "Lucky",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · La Perle",
+     "locator_de": "Kommode im Schlafzimmer eines Wohnwagens bei einem Pavillon",
+     "locator_en": "Bedroom dresser in a mobile home by a gazebo",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: La Perle trailer bedroom",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: La Perle, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.cyrus.single",
+   "album_no": 14,
+   "album_no_source": "pp-del",
+   "name": "Cyrus",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Salton",
+     "locator_de": "Küche am Kühlschrank in einer Apartmentanlage",
+     "locator_en": "Kitchen by the fridge in an apartment complex",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: Apartments east of VCIA",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Vice City International Airport (VCIA)",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-del",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Centro",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.officer-xxx-jason.single",
+   "album_no": 15,
+   "album_no_source": "pp-del",
+   "name": "Officer XXX (Jason)",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Waschtisch bei den Waschbecken im Bad des Clubs Delights",
+     "locator_en": "Bathroom counter by the sinks inside the Delights club",
+     "requirement_de": "Nach der Kapitel-2-Mission im Club; zurückkehren, sobald der Club in Kapitel 3 wieder geöffnet ist",
+     "requirement_en": "After the Chapter 2 mission at the club; return once the club has reopened in Chapter 3",
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: Delights Cabaret restroom counter",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Delights Cabaret, Port Gellhorn",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-del",
+       "locator": "Gebiet laut Seite: Condado de Kelly · Port Gellhorn",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.mario.single",
+   "album_no": 16,
+   "album_no_source": "pp-del",
+   "name": "Mario",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Southside",
+     "locator_de": "Sims bei einem blauen Plastikstuhl auf einem Dach",
+     "locator_en": "Ledge by a blue plastic chair on a roof",
+     "requirement_de": "Leitern hinter dem Klärwerksgebäude",
+     "requirement_en": "Ladders behind the sewage-works building",
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: Airport/Southside boundary, water building roof",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Southside, Vice-Dale County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-del",
+       "locator": "Gebiet laut Seite: Condado de Vice-Dale · Southside",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.lance.single",
+   "album_no": 17,
+   "album_no_source": "pp-del",
+   "name": "Lance",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "slot pending on page"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Schreibtisch neben einem Laptop in einer Rettungsschwimmerhütte",
+     "locator_en": "Desk beside a laptop in a lifeguard cabin",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: Southern Vice Beach lifeguard stand",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Vice Beach, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.delights-dancers.chip.single",
+   "album_no": 18,
+   "album_no_source": "pp-del",
+   "name": "Chip",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-del": "none stated",
+    "click-del": "not specified",
+    "noob-del": "Standard",
+    "vandal-del": "none stated"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 4,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Toilettensitz im Bad eines Hauses",
+     "locator_en": "Toilet seat in the bathroom of a house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-del",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-del",
+       "locator": "Gebiet laut Seite: Watson Bay northern island house",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-del",
+       "locator": "Gebiet laut Seite: Watson Bay, Mariana County",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "vandal-del",
+       "locator": "Gebiet laut Seite: Condado de Mariana · Watson Bay",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [
+  {
+   "legacy_id": "kl-badger",
+   "legacy_name": "Badger R&D Tower (WAiNK) + Karte „Thelma“",
+   "reason": "Sammelort mit mehreren Objekten (Scan, Thelma, Georgia aus anderem Set); keine 1:1-Karten-ID. Inhaltlich passend zu Thelma.",
+   "candidate_item": "story.card.delights-dancers.thelma.single"
+  },
+  {
+   "legacy_id": "starlet",
+   "legacy_name": "Starlet Motel",
+   "reason": "Basis-Eintrag mit Unterpunkten (Vicki, Victor Maravilla); keine Karten-ID. Vicki hat bereits die eigene Alt-ID c-karte-vicki-delights-dancers.",
+   "candidate_item": "story.card.delights-dancers.vicki.single"
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Amber: drei verschiedene Fundortangaben",
+   "details": "PowerPyx: Förderturm im südlichen Leonard County. NoobFeed: South Leonard County. The Click: Draper Island als Hauptort, dazu Dach in Ocean Beach und ein „Agricore tower“. Vandal: Platz 5 noch leer. Mehrfachfundorte plausibel (gelbe Kästen), aber nicht gesichert.",
+   "sources": [
+    "pp-del",
+    "noob-del",
+    "click-del"
+   ]
+  },
+  {
+   "topic": "Perla und Cleo bei Vandal in Key Lento",
+   "details": "Vandal verortet Albumplatz 10 (Perla) und 11 (Cleo) in gelben Kästen in Key Lento (Mariana). PowerPyx/The Click/NoobFeed: Perla in Nord-Balsero, Cleo am Kalaga Reservoir. Als gemeldete Zweitfundorte geführt; Fehlzuordnung bei Vandal ist ebenso möglich.",
+   "sources": [
+    "vandal-del",
+    "pp-del",
+    "click-del",
+    "noob-del"
+   ]
+  },
+  {
+   "topic": "Cyrus: Gebiet",
+   "details": "PowerPyx: Salton. The Click: Apartments östlich des Flughafens. NoobFeed: VCIA. Vandal: Centro. Beschreibung (Küche am Kühlschrank) überall gleich.",
+   "sources": [
+    "pp-del",
+    "click-del",
+    "noob-del",
+    "vandal-del"
+   ]
+  },
+  {
+   "topic": "Kleinere Gebietsabweichungen",
+   "details": "Lance: PowerPyx „Ocean Beach“, The Click/NoobFeed „Vice Beach“. Perla: PowerPyx setzt Nord-Balsero ins Leonard County, NoobFeed ins Vice-Dale County. Vicki: PowerPyx nennt nur das Dach in Southside, nicht das Motel.",
+   "sources": [
+    "pp-del",
+    "click-del",
+    "noob-del"
+   ]
+  },
+  {
+   "topic": "Push-Square-Ausschnitt zu Tracy",
+   "details": "Der Suchtreffer zeigt bei „#8 Tracy“ den Hinweis, die Karte sei erst nach Wiedereröffnung des Clubs in Kapitel 3 holbar. Das widerspricht allen gelesenen Seiten (Tracy liegt in Salton) und stammt vermutlich aus dem Nachbareintrag (Officer XXX). Nur Ausschnitt, nicht gewertet.",
+   "sources": [
+    "ps-del"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "PowerPyx, The Click und NoobFeed nennen dieselben Identitäten. Keine Seite weist eine eigene Erhebung nach; The Click und NoobFeed verwenden dieselben Farbbezeichnungen und fast durchgehend dieselben Gebietsangaben (beide alphabetisch bzw. nach derselben Vorlage sortiert) und sind vermutlich nicht unabhängig voneinander. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität. Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-del",
+    "click-del",
+    "noob-del",
+    "vandal-del"
+   ]
+  }
+ ],
+ "unlock_conditions": [
+  {
+   "card": "Vicki",
+   "kind": "missable-copy",
+   "de": "Das Exemplar im Starlet Motel ist nur in Kapitel 2 erreichbar (bis „Checking Out“); das Dach in Southside bleibt laut The Click, NoobFeed und PowerPyx als Fundort.",
+   "en": "The Starlet Motel copy is reachable only in Chapter 2 (until Checking Out); the Southside rooftop remains per The Click, NoobFeed and PowerPyx.",
+   "sources": [
+    "click-del",
+    "noob-del",
+    "pp-del"
+   ]
+  },
+  {
+   "card": "Officer XXX (Jason)",
+   "kind": "quest+chapter",
+   "de": "Erst nach der Kapitel-2-Mission „Afternoon Delight“ (Frankie und den Tänzerinnen helfen) und nachdem der Club in Kapitel 3 wieder öffnet (Textnachricht).",
+   "en": "Only after the Chapter 2 mission Afternoon Delight (helping Frankie and the dancers) and once the club reopens in Chapter 3 (text message).",
+   "sources": [
+    "pp-del",
+    "click-del",
+    "noob-del",
+    "vandal-del"
+   ]
+  },
+  {
+   "card": "Harley",
+   "kind": "chapter-window",
+   "de": "Im Club Delights: laut PowerPyx bis Ende Kapitel 2 und später wieder; The Click nennt nur „Zugang zum Club“.",
+   "en": "Inside the Delights club: per PowerPyx until the end of Chapter 2 and again later; The Click only says club access is needed.",
+   "sources": [
+    "pp-del",
+    "click-del"
+   ]
+  },
+  {
+   "card": "Crystal",
+   "kind": "tool",
+   "de": "Tür braucht laut PowerPyx die Snap Gun (Kapitel 3, „Yasmani's Jewelry Jobs“).",
+   "en": "Per PowerPyx the door needs the Snap Gun (Chapter 3, Yasmani's Jewelry Jobs).",
+   "sources": [
+    "pp-del"
+   ]
+  },
+  {
+   "card": "Tracy",
+   "kind": "mission-visit",
+   "de": "Der Bestand (public/data.js, Mission „Power Play“) nennt die Karte als Mitnahme während dieser Mission; die drei gelesenen Seiten nennen keine Bedingung.",
+   "en": "The existing guide data lists the card as a pickup during the mission Power Play; the three pages read state no requirement.",
+   "sources": []
+  }
+ ],
+ "metrics": {
+  "target_expected": 18,
+  "identity_listed": 18,
+  "grade_B": 18,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 18,
+  "with_multiple_occurrences": 4,
+  "legacy_mapped": 7,
+  "legacy_ids_total": 7,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt.",
+  "Seiteninhalte wurden über den Abrufdienst als strukturierte Auszüge gelesen, nicht als Rohtext; Einzelwörter (Schreibweisen) können vom Seitentext abweichen.",
+  "YouTube/Reddit nicht ausgewertet.",
+  "Dexerto-Wiki, gta.wiki, finalboss.io, mapmaster.io, actugaming.net, magicgameworld.com nur als Suchtreffer gesehen, nicht gelesen.",
+  "Push Square nur als Suchtreffer (5 Karten dokumentiert).",
+  "Vandal: Albumplätze 5, 12, 13 und 17 auf der Seite noch leer."
+ ]
+}

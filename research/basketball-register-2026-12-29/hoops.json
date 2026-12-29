@@ -1,0 +1,3906 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-basketball-register",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Identitätsregister-Kandidat für 100 physische Körbe; keine Positionen, kein Import, keine Veröffentlichung. IDs sind Vorschläge. Fremde laufende Nummern stehen nur in source_ordinals und sind keine Identität. Fortschritt = gewerteter Treffer je Korb, nicht Besuch.",
+ "id_scheme": "story.hoop.<county>-<kurzname>; Mehrkorb-Anlagen erhalten -1…-n, weil die Körbe einer Anlage in keiner gelesenen Quelle einzeln unterscheidbar beschrieben sind (Reihenfolge innerhalb der Anlage ist willkürlich und muss im Spiel festgelegt werden).",
+ "match_legend": {
+  "basis": "Eintrag stammt aus dieser Liste (Vandal ist die einzige gelesene Liste mit 100 Einzelzeilen samt Straßennamen)",
+  "eindeutig": "gleiches benanntes Merkmal (Straße, Geschäft, Gebäude, eindeutige Anlagengröße) in beiden Quellen",
+  "ausschluss": "einziger verbleibender Eintrag derselben Ortsgruppe in beiden Quellen, aber kein gemeinsames Merkmal – schwächer, vor Übernahme prüfen",
+  "unsicher": "nicht zusammengeführt; Kandidaten stehen in candidates_unsicher",
+  "kein-eintrag": "Quelle führt diesen Korb (noch) nicht",
+  "nicht-zugeordnet": "Quelle führt 100 Körbe, aber keine ihrer Zeilen ließ sich diesem Korb zuordnen"
+ },
+ "progress_rule": {
+  "kind": "scored-basket-per-physical-hoop",
+  "catalog": 100,
+  "min_for_100_percent": 90,
+  "all_for_challenge": "Basketball Pro (100; laut The Click, MeowDB, FinalBoss-Suchtreffer)",
+  "note": "Wiederholte Treffer am selben Korb zählen nicht erneut (The Click). Ingame-Zähler: Fortschritt > Aktivitäten > Sport > Basketball (R3 zeigt Regionen) bzw. Karte > Erkundung > Basketball Hoops (PowerPyx)."
+ },
+ "sources": {
+  "vandal": {
+   "name": "Vandal: Canastas de baloncesto (GTA VI)",
+   "url": "https://vandal.elespanol.com/guias-amp/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/canastas-de-baloncesto",
+   "published_at": "2026-12-23",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "100 nummerierte Zeilen #01–#100 mit Ortsteil, Straße und Merkmal; Reihenfolge Mariana 18, Kelly 14, Vice-Dale 49, Leonard 14, Lummox 5. Einleitung zu Lummox nennt irrtümlich 14, gelistet sind 5. Methode nicht genannt."
+  },
+  "pp": {
+   "name": "PowerPyx: All Basketball Hoop Locations",
+   "url": "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/",
+   "published_at": "2026-11-23",
+   "modified_at": "2026-11-23",
+   "accessed_at": "2026-12-29",
+   "fetch_copy_retrieved": "2026-12-28",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "100 Einträge „Basketball Hoop #N“ in Countyblöcken 18/49/14/14/5 (Mariana 1–18, Vice-Dale 19–67, Leonard 68–81, Kelly 82–95, Lummox 96–100). Fast keine Orts- oder Straßennamen, nur kurze Umgebungsbeschreibung und Bilder (Bilder nicht ausgewertet). Die letzten ca. 6 % des Seitentexts lagen außerhalb des Abrufs; alle 100 Nummern waren enthalten."
+  },
+  "click": {
+   "name": "The Click GG: Basketball Hoop Locations",
+   "url": "https://www.theclick.gg/gta-6-basketball-hoop-locations/",
+   "published_at": "2026-11-25",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "fetch_copy_retrieved": "2026-12-28",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "County-Checkliste in Ortsgruppen mit Anzahl (Summe 100, 18/49/14/14/5), Straßen- und Geschäftsnamen, keine laufenden Nummern. Erhebungsmethode nicht genannt; Formulierungen ähneln teils PowerPyx (Kajak, Picknicktisch, Hund-Haus) – Unabhängigkeit von PowerPyx nicht belegt."
+  },
+  "ps": {
+   "name": "Push Square: Basketball Hoop Locations (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-basketball-hoop-locations",
+   "published_at": "2026-11-18",
+   "modified_at": "2026-11-19",
+   "accessed_at": "2026-12-29",
+   "fetch_copy_retrieved": "2026-12-28",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "Unfertig: 15 Einträge (Mariana #1–#7, Kelly #1–#6, je ein Eintrag Avery Allen und Peacock Estates ohne County-Nummer); Einleitung nennt 11. Sagt ausdrücklich, dass an jedem Korb getroffen werden muss."
+  },
+  "meowdb": {
+   "name": "NiaDB/MeowDB: Basketball hoops",
+   "url": "https://meowdb.com/gta6/collectibles/basketball-hoops",
+   "published_at": null,
+   "modified_at": "2026-11-28",
+   "accessed_at": "2026-12-29",
+   "fetch_copy_retrieved": "2026-12-28",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "database-derived-from-video",
+   "read": "page",
+   "independent_of": [
+    "Game Guides Channel (Video)"
+   ],
+   "evidence": "100 Nummern mit County und Video-Zeitmarke, keine Ortsbeschreibung; Reihenfolge Mariana 1–18, Vice-Dale 19–67, Leonard 68–81, Lummox 82–86, Kelly 87–100. Nur für County-Summen verwendet; keine Einzelzuordnung möglich."
+  },
+  "gmtreks": {
+   "name": "GameTrek: All Basketball Hoop Locations",
+   "url": "https://gmtreks.com/gta6/page/01M871CAQJJEVCZQ4B1K9QZSGP",
+   "published_at": "2026-11-24",
+   "modified_at": "2026-11-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "not-run",
+   "independent_of": [],
+   "evidence": "Abruf lieferte nur Navigation, die Tabelle lag außerhalb des gelesenen Teils. Nicht ausgewertet."
+  },
+  "others-snippet": {
+   "name": "Suchtreffer ohne Seitenabruf: GTABase-Karte (DE), LibertyCity-Karte, MapMaster, pindrop.gg (85 von 100), FinalBoss, PS5Trophies- und Game-Guides-Channel-Videos",
+   "url": "https://www.gtabase.com/de/gta-6/map/?feature=basketball",
+   "accessed_at": "2026-12-29",
+   "kind": "map-or-video",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Nur Titel/Ausschnitt. Karten wurden bewusst nicht ausgelesen (keine fremden Positionen). Videos nicht gesichtet."
+  }
+ },
+ "county_subtotals": {
+  "target": {
+   "mariana": 18,
+   "vice-dale": 49,
+   "leonard": 14,
+   "kelly": 14,
+   "lummox": 5
+  },
+  "vandal": {
+   "mariana": 18,
+   "vice-dale": 49,
+   "leonard": 14,
+   "kelly": 14,
+   "lummox": 5
+  },
+  "pp": {
+   "mariana": 18,
+   "vice-dale": 49,
+   "leonard": 14,
+   "kelly": 14,
+   "lummox": 5
+  },
+  "click": {
+   "mariana": 18,
+   "vice-dale": 49,
+   "leonard": 14,
+   "kelly": 14,
+   "lummox": 5
+  },
+  "meowdb": {
+   "mariana": 18,
+   "vice-dale": 49,
+   "leonard": 14,
+   "kelly": 14,
+   "lummox": 5
+  },
+  "ps": {
+   "mariana": 7,
+   "vice-dale": 1,
+   "leonard": 0,
+   "kelly": 7,
+   "lummox": 0,
+   "note": "WIP, 15 Einträge; Seite nennt selbst 11"
+  },
+  "deviations": [
+   "Keine Abweichung der County-Summen zwischen den vier vollständigen Listen (alle 18/49/14/14/5 = 100).",
+   "Vandal: Einleitung zu Lummox nennt 14 statt 5 (Tippfehler; gelistet 5).",
+   "Push Square: Einleitung 11, gelistet 15; nur Mariana, Kelly und ein Vice-Dale-Eintrag.",
+   "Reihenfolge der Counties und damit jede laufende Nummer unterscheidet sich: PowerPyx M-VD-Leo-Kelly-Lum, Vandal M-Kelly-VD-Leo-Lum, MeowDB M-VD-Leo-Lum-Kelly.",
+   "Untergruppen innerhalb Vice-Dale sind nicht deckungsgleich benannt (The Click „Delamore Dr“ = Vandal „Leaf Links“; „Catalan Island“ = „Catalina Island/Rialto“)."
+  ]
+ },
+ "stats": {
+  "target_expected": {
+   "mariana": 18,
+   "vice-dale": 49,
+   "leonard": 14,
+   "kelly": 14,
+   "lummox": 5,
+   "total": 100
+  },
+  "progress_requirement": {
+   "100_percent": 90,
+   "basketball_pro_challenge": 100
+  },
+  "identified": {
+   "mariana": 18,
+   "vice-dale": 49,
+   "leonard": 14,
+   "kelly": 14,
+   "lummox": 5,
+   "total": 100
+  },
+  "confirmed_by_2plus_read_pages_eindeutig": {
+   "mariana": 14,
+   "vice-dale": 40,
+   "leonard": 10,
+   "kelly": 13,
+   "lummox": 5,
+   "total": 82
+  },
+  "confirmed_by_3plus_read_pages_eindeutig": {
+   "mariana": 8,
+   "vice-dale": 16,
+   "leonard": 6,
+   "kelly": 10,
+   "lummox": 4,
+   "total": 44
+  },
+  "single_page_only_or_weaker": {
+   "mariana": 4,
+   "vice-dale": 9,
+   "leonard": 4,
+   "kelly": 1,
+   "lummox": 0,
+   "total": 18
+  },
+  "pp_ordinal_firm(eindeutig+ausschluss)": {
+   "mariana": 3,
+   "vice-dale": 22,
+   "leonard": 6,
+   "kelly": 9,
+   "lummox": 5,
+   "total": 45
+  },
+  "pp_ordinals_not_firmly_assigned": {
+   "mariana": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    16,
+    17,
+    18
+   ],
+   "vice-dale": [
+    24,
+    25,
+    26,
+    27,
+    29,
+    30,
+    32,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    50,
+    52,
+    53,
+    54,
+    62,
+    63,
+    64
+   ],
+   "leonard": [
+    68,
+    69,
+    75,
+    76,
+    77,
+    79,
+    80,
+    81
+   ],
+   "kelly": [
+    82,
+    83,
+    86,
+    87,
+    94
+   ],
+   "lummox": []
+  },
+  "with_conflict_note": 19,
+  "with_legacy_id_eindeutig": 7,
+  "with_legacy_id_unsicher_only": 5,
+  "ingame_verified": 0,
+  "mapping_ready": 0
+ },
+ "entries": [
+  {
+   "id": "story.hoop.mariana-kl-jason",
+   "county": "mariana",
+   "area": "Key Lento",
+   "landmark": "Jasons Haus (Peach Palm Dr)",
+   "locator": {
+    "de": "Am Fuß der Treppe von Jasons Haus.",
+    "en": "At the foot of the stairs at Jason's house."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 1,
+    "click": "Key Lento: Jason's house, Peach Palm Dr",
+    "pp": 8,
+    "ps": "Mariana #3"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "eindeutig"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 4,
+   "legacy_ids": [
+    {
+     "id": "kl-jason-lesen",
+     "match": "eindeutig",
+     "note": "Unterpunkt „Basketballkorb neben dem Parkplatz“ in einem Sammelort; kein eigener Korb-Datensatz"
+    }
+   ],
+   "access": "Laut Bestand ist das Haus nach Kapitel 1 nicht mehr betretbar; ob der Korb im Freien erreichbar bleibt, nennt keine gelesene Quelle.",
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-kl-peach-palm-garage",
+   "county": "mariana",
+   "area": "Key Lento",
+   "landmark": "Garage an der Kurve Peach Palm Dr / Scuttlebutt Dr",
+   "locator": {
+    "de": "Über einem Garagentor an der Kurve zwischen Peach Palm Dr und Scuttlebutt Dr.",
+    "en": "Above a garage door at the bend between Peach Palm Dr and Scuttlebutt Dr."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 2,
+    "click": "Key Lento: house at Scuttlebutt bend",
+    "ps": "Mariana #4"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "nicht-zugeordnet",
+    "ps": "eindeutig"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-kl-sunset-north",
+   "county": "mariana",
+   "area": "Key Lento",
+   "landmark": "Haus am Nordende des Sunset Dr",
+   "locator": {
+    "de": "Hinterhof am nördlichen Sunset Dr, neben einem Vordach.",
+    "en": "Backyard at the northern end of Sunset Dr, beside an awning."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 3,
+    "click": "Key Lento: Sunset Dr",
+    "ps": "Mariana #5"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "nicht-zugeordnet",
+    "ps": "eindeutig"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [
+    {
+     "id": "kl-sunset",
+     "match": "eindeutig",
+     "note": "Unterpunkt „Basketballkorb im nördlichsten Haus am Sunset Dr“"
+    }
+   ],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-kl-surfside-small-court",
+   "county": "mariana",
+   "area": "Key Lento",
+   "landmark": "Kleiner Platz am Surfside Dr (nordöstlich von Pay 'n' Spray)",
+   "locator": {
+    "de": "Kleiner Basketballplatz am Surfside Dr.",
+    "en": "Small basketball court on Surfside Dr."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 4
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "unsicher",
+    "pp": "unsicher",
+    "ps": "unsicher"
+   },
+   "candidates_unsicher": {
+    "click": "Key Lento: fenced court near Crastenburg ODER eastern beach court",
+    "pp": [
+     4,
+     6
+    ],
+    "ps": "Mariana #6"
+   },
+   "pages_read_confirming": 1,
+   "legacy_ids": [
+    {
+     "id": "kl-surfside",
+     "match": "unsicher",
+     "note": "Unterpunkt „Korb westlich der Poolbar des Crastenburg Hotels (eingezäunt)“ – gehört zu diesem oder zum Platz Nautilus Ln"
+    }
+   ],
+   "access": null,
+   "conflict": "Zwei Plätze im Süden von Key Lento (Vandal #04/#05). Push Square und The Click nennen „eingezäunter Platz beim Crastenburg“ bzw. „östlicher Strandplatz“; welche Bezeichnung zu welchem Vandal-Eintrag gehört, ist aus Text allein nicht entscheidbar.",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-kl-nautilus-court",
+   "county": "mariana",
+   "area": "Key Lento",
+   "landmark": "Platz zwischen Nautilus Ln und Surfside Dr",
+   "locator": {
+    "de": "Basketballplatz zwischen Nautilus Ln und Surfside Dr.",
+    "en": "Basketball court between Nautilus Ln and Surfside Dr."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 5
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "unsicher",
+    "pp": "unsicher",
+    "ps": "unsicher"
+   },
+   "candidates_unsicher": {
+    "click": "Key Lento: fenced court near Crastenburg ODER eastern beach court",
+    "pp": [
+     4,
+     6
+    ],
+    "ps": "Mariana #6"
+   },
+   "pages_read_confirming": 1,
+   "legacy_ids": [
+    {
+     "id": "kl-surfside",
+     "match": "unsicher",
+     "note": "siehe kl-surfside-small-court"
+    }
+   ],
+   "access": null,
+   "conflict": "siehe story.hoop.mariana-kl-surfside-small-court",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-kl-barnacle-backyard",
+   "county": "mariana",
+   "area": "Key Lento",
+   "landmark": "Hinter The Red Lotus, neben Barnacle Beauties",
+   "locator": {
+    "de": "Hof hinter The Red Lotus, neben Barnacle Beauties.",
+    "en": "Yard behind The Red Lotus, next to Barnacle Beauties."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 6,
+    "click": "Key Lento: Red Lotus courtyard",
+    "ps": "Mariana #7"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "eindeutig"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     3
+    ]
+   },
+   "pages_read_confirming": 3,
+   "legacy_ids": [
+    {
+     "id": "kl-surfside",
+     "match": "eindeutig",
+     "note": "Unterpunkt „Korb hinter The Red Lotus neben Barnacle Beauties“"
+    }
+   ],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-kl-dolphin-garage",
+   "county": "mariana",
+   "area": "Key Lento",
+   "landmark": "Garage am Dolphin Dr (nördlich von Kentons Laden)",
+   "locator": {
+    "de": "Über einem Garagentor am Dolphin Dr.",
+    "en": "Above a garage door on Dolphin Dr."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 7,
+    "click": "Key Lento: 2x Dolphin Dr properties",
+    "ps": "Mariana #2"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "nicht-zugeordnet",
+    "ps": "eindeutig"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [
+    {
+     "id": "kl-dolphin",
+     "match": "eindeutig",
+     "note": "Unterpunkt „3 Basketballkörbe“ – Teil „über einer Garage“"
+    }
+   ],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-kl-dolphin-porch",
+   "county": "mariana",
+   "area": "Key Lento",
+   "landmark": "Veranda am Dolphin Dr, etwas nördlich der Garage",
+   "locator": {
+    "de": "Veranda eines Hauses am Dolphin Dr, etwas nördlich des Garagenkorbs.",
+    "en": "Porch of a house on Dolphin Dr, slightly north of the garage hoop."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 8,
+    "click": "Key Lento: 2x Dolphin Dr properties"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "nicht-zugeordnet",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 2,
+   "legacy_ids": [
+    {
+     "id": "kl-dolphin",
+     "match": "unsicher",
+     "note": "Unterpunkt „3 Basketballkörbe“ – Teil „Siedlung“ ist nicht sicher dieser Korb"
+    }
+   ],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-kl-ocean-sound",
+   "county": "mariana",
+   "area": "Key Lento",
+   "landmark": "Nordöstlichstes Haus bei der Ocean Sound Rd",
+   "locator": {
+    "de": "Garten des nordöstlichsten Hauses, östlich der Ocean Sound Rd.",
+    "en": "Garden of the north-easternmost house, east of Ocean Sound Rd."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 9,
+    "click": "Key Lento: Ocean Sound Rd house toward Corsair Key",
+    "ps": "Mariana #1"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "nicht-zugeordnet",
+    "ps": "eindeutig"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [
+    {
+     "id": "kl-dolphin",
+     "match": "eindeutig",
+     "note": "Unterpunkt „3 Basketballkörbe“ – Teil „Garten des nordöstlichsten Hauses“"
+    }
+   ],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-southwind-cangrejo",
+   "county": "mariana",
+   "area": "Southwind",
+   "landmark": "Blaues Haus an der Cangrejo St",
+   "locator": {
+    "de": "Vorgarten eines blauen Hauses an der Cangrejo St.",
+    "en": "Front yard of a blue house on Cangrejo St."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 10,
+    "click": "Southwind: blue house Cangrejo St"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     1
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-southwind-langosta",
+   "county": "mariana",
+   "area": "Southwind",
+   "landmark": "Gelbes Haus an der Langosta St",
+   "locator": {
+    "de": "Vorgarten eines gelben Hauses an der Langosta St.",
+    "en": "Front yard of a yellow house on Langosta St."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 11,
+    "click": "Southwind: yellow house Langosta St"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     2
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-watson-pelican-river",
+   "county": "mariana",
+   "area": "Watson Bay",
+   "landmark": "Hütte am Pelican River, abseits der Seabell Ave",
+   "locator": {
+    "de": "An einer kleinen Hütte am Pelican River, über einen Feldweg abseits der Seabell Ave.",
+    "en": "At a small shack by the Pelican River, down a dirt track off Seabell Ave."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 12,
+    "click": "Watson Bay: Pelican River shack",
+    "pp": 14
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-watson-buckeye-seabell",
+   "county": "mariana",
+   "area": "Watson Bay",
+   "landmark": "Garage an der Ecke Buckeye Rd / Seabell Ave",
+   "locator": {
+    "de": "Über einem Garagentor an der Ecke Buckeye Rd und Seabell Ave.",
+    "en": "Above a garage door at the corner of Buckeye Rd and Seabell Ave."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 13,
+    "click": "Watson Bay: Seabell Ave house"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "nicht-zugeordnet",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-watson-harrows-seagrape",
+   "county": "mariana",
+   "area": "Watson Bay",
+   "landmark": "Garage zwischen Harrows Ct und Seagrape Ln",
+   "locator": {
+    "de": "Über einem Garagentor zwischen Harrows Ct und Seagrape Ln.",
+    "en": "Above a garage door between Harrows Ct and Seagrape Ln."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 14,
+    "click": "Watson Bay: north house w/ boat"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "ausschluss",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     12
+    ]
+   },
+   "pages_read_confirming": 1,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-capri-jackals-track",
+   "county": "mariana",
+   "area": "Capri",
+   "landmark": "Jackal's Track and Football Field",
+   "locator": {
+    "de": "Neben Laufbahn und Sportfeld südöstlich von Capri.",
+    "en": "Beside the running track and sports field south-east of Capri."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 15,
+    "click": "Jackal's Track & Football Field: NW parking area",
+    "pp": 15
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-capri-clovis-way",
+   "county": "mariana",
+   "area": "Capri",
+   "landmark": "Haus am Clovis Way",
+   "locator": {
+    "de": "Hof vor der Garage eines Hauses am Clovis Way.",
+    "en": "Yard in front of a garage on Clovis Way."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 16,
+    "click": "Capri: Clovis Way"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "nicht-zugeordnet",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-capri-coconut-cove",
+   "county": "mariana",
+   "area": "Capri",
+   "landmark": "Haus am Coconut Cove Ct",
+   "locator": {
+    "de": "Vorgarten vor der Garage am Coconut Cove Ct.",
+    "en": "Front yard by the garage on Coconut Cove Ct."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 17,
+    "click": "Capri: Coconut Cove Ct"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "nicht-zugeordnet",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.mariana-capri-vela-rota-west",
+   "county": "mariana",
+   "area": "Capri",
+   "landmark": "Sackgasse westlich des Vela Rota Dr",
+   "locator": {
+    "de": "Vorgarten in einer Sackgasse westlich des Vela Rota Dr.",
+    "en": "Front yard on a dead-end street west of Vela Rota Dr."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 18,
+    "click": "Capri: NW peninsula villa"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "ausschluss",
+    "pp": "nicht-zugeordnet",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 1,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.kelly-pg-orchard-ave",
+   "county": "kelly",
+   "area": "Port Gellhorn",
+   "landmark": "Haus mit Pool an der Orchard Ave",
+   "locator": {
+    "de": "Vor einem Haus mit Pool an der Orchard Ave.",
+    "en": "In front of a house with a pool on Orchard Ave."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 19,
+    "click": "Port Gellhorn: Orchard Ave house",
+    "ps": "Kelly #6"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "eindeutig"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     94
+    ]
+   },
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.kelly-pg-tanglewood-trailer",
+   "county": "kelly",
+   "area": "Port Gellhorn",
+   "landmark": "Wohnwagen am Tanglewood Ln, nördlich von Sarena's Bargain Store",
+   "locator": {
+    "de": "Neben einem Wohnwagen am Tanglewood Ln, kurz nördlich von Sarena's Bargain Store.",
+    "en": "Beside a trailer on Tanglewood Ln, just north of Sarena's Bargain Store."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 20,
+    "click": "Port Gellhorn: mobile home near Tanglewood Ln",
+    "pp": 93,
+    "ps": "Kelly #1"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "eindeutig"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 4,
+   "legacy_ids": [
+    {
+     "id": "hoop-pg",
+     "match": "eindeutig",
+     "note": "eigener Korb-Datensatz mit ungefährer Position (g=0)"
+    }
+   ],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.kelly-pg-gellhorn-ave-court-1",
+   "county": "kelly",
+   "area": "Port Gellhorn",
+   "landmark": "Doppelplatz an der Gellhorn Ave",
+   "locator": {
+    "de": "Sportplatz an der Gellhorn Ave mit vier Körben. (Korb 1 von 4 dieser Anlage)",
+    "en": "Sports court on Gellhorn Ave with four hoops. (hoop 1 of 4 at this site)"
+   },
+   "group": "pg-gellhorn-ave-court",
+   "source_ordinals": {
+    "vandal": 21,
+    "click": "Port Gellhorn: 4 on double court (Gellhorn Ave/Washburn Ave)",
+    "pp": [
+     89,
+     90,
+     91,
+     92
+    ],
+    "ps": "Kelly #2–#5"
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "eindeutig"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 4,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.kelly-pg-gellhorn-ave-court-2",
+   "county": "kelly",
+   "area": "Port Gellhorn",
+   "landmark": "Doppelplatz an der Gellhorn Ave",
+   "locator": {
+    "de": "Sportplatz an der Gellhorn Ave mit vier Körben. (Korb 2 von 4 dieser Anlage)",
+    "en": "Sports court on Gellhorn Ave with four hoops. (hoop 2 of 4 at this site)"
+   },
+   "group": "pg-gellhorn-ave-court",
+   "source_ordinals": {
+    "vandal": 22,
+    "click": "Port Gellhorn: 4 on double court (Gellhorn Ave/Washburn Ave)",
+    "pp": [
+     89,
+     90,
+     91,
+     92
+    ],
+    "ps": "Kelly #2–#5"
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "eindeutig"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 4,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.kelly-pg-gellhorn-ave-court-3",
+   "county": "kelly",
+   "area": "Port Gellhorn",
+   "landmark": "Doppelplatz an der Gellhorn Ave",
+   "locator": {
+    "de": "Sportplatz an der Gellhorn Ave mit vier Körben. (Korb 3 von 4 dieser Anlage)",
+    "en": "Sports court on Gellhorn Ave with four hoops. (hoop 3 of 4 at this site)"
+   },
+   "group": "pg-gellhorn-ave-court",
+   "source_ordinals": {
+    "vandal": 23,
+    "click": "Port Gellhorn: 4 on double court (Gellhorn Ave/Washburn Ave)",
+    "pp": [
+     89,
+     90,
+     91,
+     92
+    ],
+    "ps": "Kelly #2–#5"
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "eindeutig"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 4,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.kelly-pg-gellhorn-ave-court-4",
+   "county": "kelly",
+   "area": "Port Gellhorn",
+   "landmark": "Doppelplatz an der Gellhorn Ave",
+   "locator": {
+    "de": "Sportplatz an der Gellhorn Ave mit vier Körben. (Korb 4 von 4 dieser Anlage)",
+    "en": "Sports court on Gellhorn Ave with four hoops. (hoop 4 of 4 at this site)"
+   },
+   "group": "pg-gellhorn-ave-court",
+   "source_ordinals": {
+    "vandal": 24,
+    "click": "Port Gellhorn: 4 on double court (Gellhorn Ave/Washburn Ave)",
+    "pp": [
+     89,
+     90,
+     91,
+     92
+    ],
+    "ps": "Kelly #2–#5"
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "eindeutig"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 4,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.kelly-ambrosia-magnolia-road",
+   "county": "kelly",
+   "area": "Ambrosia",
+   "landmark": "Haus an der Magnolia Rd",
+   "locator": {
+    "de": "Vor einem Haus an der Magnolia Rd im Nordwesten von Ambrosia.",
+    "en": "In front of a house on Magnolia Rd in north-west Ambrosia."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 25,
+    "click": "Other Kelly: Magnolia Rd duplex"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     86
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.kelly-ambrosia-maple-lane",
+   "county": "kelly",
+   "area": "Ambrosia",
+   "landmark": "Haus am Maple Ln (neben dem „Raumschiff-Haus“)",
+   "locator": {
+    "de": "Seitlicher Hof eines Hauses am Maple Ln.",
+    "en": "Side yard of a house on Maple Ln."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 26,
+    "click": "Ambrosia: Maple Ln house"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     87
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.kelly-ambrosia-willow-court-1",
+   "county": "kelly",
+   "area": "Ambrosia",
+   "landmark": "Platz an der Willow Ave",
+   "locator": {
+    "de": "Basketballplatz an der Willow Ave mit zwei Körben. (Korb 1 von 2 dieser Anlage)",
+    "en": "Basketball court by Willow Ave with two hoops. (hoop 1 of 2 at this site)"
+   },
+   "group": "ambrosia-willow-court",
+   "source_ordinals": {
+    "vandal": 27,
+    "click": "Ambrosia: 2 rec centre near tennis court",
+    "pp": [
+     84,
+     85
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.kelly-ambrosia-willow-court-2",
+   "county": "kelly",
+   "area": "Ambrosia",
+   "landmark": "Platz an der Willow Ave",
+   "locator": {
+    "de": "Basketballplatz an der Willow Ave mit zwei Körben. (Korb 2 von 2 dieser Anlage)",
+    "en": "Basketball court by Willow Ave with two hoops. (hoop 2 of 2 at this site)"
+   },
+   "group": "ambrosia-willow-court",
+   "source_ordinals": {
+    "vandal": 28,
+    "click": "Ambrosia: 2 rec centre near tennis court",
+    "pp": [
+     84,
+     85
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.kelly-ambrosia-reservoir-street",
+   "county": "kelly",
+   "area": "Ambrosia",
+   "landmark": "Garage an der Reservoir St",
+   "locator": {
+    "de": "Über einem Garagentor an der Reservoir St; der Ball liegt laut Vandal hinter dem Tor.",
+    "en": "Above a garage door on Reservoir St; per Vandal the ball is behind the door."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 29,
+    "click": "Ambrosia: 2 Reservoir St houses"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     82,
+     83
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.kelly-ambrosia-lakewood-way",
+   "county": "kelly",
+   "area": "Ambrosia",
+   "landmark": "Haus mit politischen Bannern am Lakewood Way",
+   "locator": {
+    "de": "Vor der Garage eines mit Bannern behängten Hauses am Lakewood Way.",
+    "en": "In front of the garage of a banner-covered house on Lakewood Way."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 30,
+    "click": "Ambrosia: 2 Reservoir St houses"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "ausschluss",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     82,
+     83
+    ]
+   },
+   "pages_read_confirming": 1,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "The Click nennt zwei Häuser an der Reservoir St, Vandal eines an der Reservoir St und eines am Lakewood Way.",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.kelly-north-kelly-avery-allen",
+   "county": "kelly",
+   "area": "North Kelly County",
+   "landmark": "Avery Allen & Co. Aviation Services",
+   "locator": {
+    "de": "Vor dem Hauptgebäude des Flugplatzes von Avery Allen & Co., östlich des Manifest Canyon.",
+    "en": "In front of the main building at the Avery Allen & Co. airstrip, east of Manifest Canyon."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 31,
+    "click": "Other Kelly: Avery Allen & Co. Aviation",
+    "pp": 88,
+    "ps": "Avery Allen & Co. (ohne County-Nummer)"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "eindeutig"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 4,
+   "legacy_ids": [
+    {
+     "id": "hoop-avery",
+     "match": "eindeutig",
+     "note": "eigener Korb-Datensatz mit ungefährer Position (g=0)"
+    }
+   ],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.kelly-gellhorn-state-prison",
+   "county": "kelly",
+   "area": "Gellhorn",
+   "landmark": "Leonida State Prison",
+   "locator": {
+    "de": "Im Hof des Staatsgefängnisses.",
+    "en": "In the yard of the state prison."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 32,
+    "click": "Other Kelly: Leonida State Prison yard",
+    "pp": 95
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": "Vandal: Zugang per Fallschirm oder Hubschrauber, Polizei reagiert feindlich. PowerPyx nennt keinen Zugang.",
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-hamlet-park",
+   "county": "vice-dale",
+   "area": "Hamlet",
+   "landmark": "Kleiner Hof/Park in Hamlet (Vandal: zwischen Pusley Ln und Palmetto Ave; The Click: Bantam Boxing Gym)",
+   "locator": {
+    "de": "Kleiner Trainingspark bzw. Hof in Hamlet.",
+    "en": "Small workout park or courtyard in Hamlet."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 33,
+    "click": "Hamlet: Bantam Boxing Gym courtyard",
+    "pp": 19
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "ausschluss",
+    "pp": "ausschluss",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 1,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "Einziger Hamlet-Korb außerhalb des Gefängnisses in allen drei Listen, aber mit unterschiedlichem Merkmal beschrieben (Trainingspark / Boxgym-Hof / Hof).",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-hamlet-prison-west-1",
+   "county": "vice-dale",
+   "area": "Hamlet",
+   "landmark": "Hamlet Prison, Westhof",
+   "locator": {
+    "de": "Westlicher Hof des Gefängnisses von Hamlet. (Korb 1 von 2 dieser Anlage)",
+    "en": "West yard of Hamlet prison. (hoop 1 of 2 at this site)"
+   },
+   "group": "hamlet-prison-west",
+   "source_ordinals": {
+    "vandal": 34,
+    "click": "Hamlet: 4 prison rec yards",
+    "pp": [
+     22,
+     23
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": "PowerPyx/The Click: Hubschrauber; Vandal: Fallschirm.",
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-hamlet-prison-west-2",
+   "county": "vice-dale",
+   "area": "Hamlet",
+   "landmark": "Hamlet Prison, Westhof",
+   "locator": {
+    "de": "Westlicher Hof des Gefängnisses von Hamlet. (Korb 2 von 2 dieser Anlage)",
+    "en": "West yard of Hamlet prison. (hoop 2 of 2 at this site)"
+   },
+   "group": "hamlet-prison-west",
+   "source_ordinals": {
+    "vandal": 35,
+    "click": "Hamlet: 4 prison rec yards",
+    "pp": [
+     22,
+     23
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": "PowerPyx/The Click: Hubschrauber; Vandal: Fallschirm.",
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-hamlet-prison-east-1",
+   "county": "vice-dale",
+   "area": "Hamlet",
+   "landmark": "Hamlet Prison, Osthof",
+   "locator": {
+    "de": "Östlicher Hof des Gefängnisses von Hamlet, beim Hauptgebäude. (Korb 1 von 2 dieser Anlage)",
+    "en": "East yard of Hamlet prison, by the main building. (hoop 1 of 2 at this site)"
+   },
+   "group": "hamlet-prison-east",
+   "source_ordinals": {
+    "vandal": 36,
+    "click": "Hamlet: 4 prison rec yards",
+    "pp": [
+     20,
+     21
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": "PowerPyx/The Click: Hubschrauber; Vandal: Fallschirm.",
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-hamlet-prison-east-2",
+   "county": "vice-dale",
+   "area": "Hamlet",
+   "landmark": "Hamlet Prison, Osthof",
+   "locator": {
+    "de": "Östlicher Hof des Gefängnisses von Hamlet, beim Hauptgebäude. (Korb 2 von 2 dieser Anlage)",
+    "en": "East yard of Hamlet prison, by the main building. (hoop 2 of 2 at this site)"
+   },
+   "group": "hamlet-prison-east",
+   "source_ordinals": {
+    "vandal": 37,
+    "click": "Hamlet: 4 prison rec yards",
+    "pp": [
+     20,
+     21
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": "PowerPyx/The Click: Hubschrauber; Vandal: Fallschirm.",
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-southside-kamar-devon",
+   "county": "vice-dale",
+   "area": "Southside",
+   "landmark": "Kamar Devon Community Center",
+   "locator": {
+    "de": "Hinterhof des Gemeindezentrums, an einer Mauer.",
+    "en": "Rear yard of the community centre, by a wall."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 38,
+    "click": "Southside: rear yard, Kamar Devon Community Center"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     27
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": "Vandal: liegt in einer Überfallzone mit Gegnern.",
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-peacock-tubbs-place",
+   "county": "vice-dale",
+   "area": "Peacock Bay",
+   "landmark": "Villa am Tubbs Pl",
+   "locator": {
+    "de": "Hof einer Villa am Tubbs Pl.",
+    "en": "Yard of a mansion on Tubbs Pl."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 39,
+    "click": "Peacock: Tubbs Pl mansion"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     26
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-peacock-palladia-court",
+   "county": "vice-dale",
+   "area": "Peacock Bay",
+   "landmark": "Privater Platz am Anfang der Palladia Ln",
+   "locator": {
+    "de": "Basketballplatz in einem privaten Garten am Anfang der Palladia Ln.",
+    "en": "Court in a private backyard near the start of Palladia Ln."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 40
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "unsicher",
+    "pp": "unsicher",
+    "ps": "unsicher"
+   },
+   "candidates_unsicher": {
+    "click": "Peacock: Palladia Ln mansion ODER waterfront backyard",
+    "pp": [
+     25
+    ],
+    "ps": "Peacock Estates Mansion (ohne County-Nummer)"
+   },
+   "pages_read_confirming": 1,
+   "legacy_ids": [
+    {
+     "id": "hoop-peacock",
+     "match": "unsicher",
+     "note": "eigener Korb-Datensatz „Palladia Ln – hinter dem Haus“; zwei Körbe an der Palladia Ln kommen in Frage"
+    }
+   ],
+   "access": null,
+   "conflict": "Zwei Körbe an der Palladia Ln (Vandal #40/#41). Push Square und The Click nennen nur „Villa an der Palladia Ln“.",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-peacock-palladia-end-garage",
+   "county": "vice-dale",
+   "area": "Peacock Bay",
+   "landmark": "Villa am Ende der Palladia Ln, seitliche Garagentore",
+   "locator": {
+    "de": "An den seitlichen Garagentoren einer Villa am Ende der Palladia Ln.",
+    "en": "By the side garage doors of a mansion at the end of Palladia Ln."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 41
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "unsicher",
+    "pp": "unsicher",
+    "ps": "unsicher"
+   },
+   "candidates_unsicher": {
+    "click": "Peacock: Palladia Ln mansion ODER waterfront backyard",
+    "pp": [
+     24
+    ],
+    "ps": "Peacock Estates Mansion (ohne County-Nummer)"
+   },
+   "pages_read_confirming": 1,
+   "legacy_ids": [
+    {
+     "id": "hoop-peacock",
+     "match": "unsicher",
+     "note": "siehe peacock-palladia-court"
+    }
+   ],
+   "access": null,
+   "conflict": "siehe story.hoop.vice-dale-peacock-palladia-court",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-peacock-sw5th-parking",
+   "county": "vice-dale",
+   "area": "Peacock Bay",
+   "landmark": "Parkplatz westlich der SW 5th Ave (The Click: Fire-Rescue Station 8)",
+   "locator": {
+    "de": "Parkplatz westlich der SW 5th Ave, südlich der Eternity-Apartments.",
+    "en": "Car park west of SW 5th Ave, south of the Eternity apartments."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 42,
+    "click": "Peacock: Fire-Rescue Station 8"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "ausschluss",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     29,
+     32
+    ]
+   },
+   "pages_read_confirming": 1,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "Vandal nennt keinen Feuerwachen-Bezug; Zuordnung zu The Click nur als Rest der Gruppe.",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-salton-slator-towing",
+   "county": "vice-dale",
+   "area": "Salton",
+   "landmark": "Slator Towing Inc.",
+   "locator": {
+    "de": "Am Pfeiler einer offenen Garage auf dem Hof von Slator Towing.",
+    "en": "On a pillar of an open garage in the Slator Towing yard."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 43,
+    "click": "Other city: Slator Towing open garage pillar",
+    "pp": 28
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": "PowerPyx: gegnerischer Unterschlupf.",
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-salton-sw17th-blue",
+   "county": "vice-dale",
+   "area": "Salton",
+   "landmark": "Blaues Haus an der SW 17th St",
+   "locator": {
+    "de": "Vorgarten eines blauen Hauses an der SW 17th St.",
+    "en": "Front yard of a blue house on SW 17th St."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 44,
+    "click": "Salton/airport: SW 17th St at SW 7th Ave"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     39,
+     41
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-salton-bayside-courts-1",
+   "county": "vice-dale",
+   "area": "Salton",
+   "landmark": "Zwei Plätze unter dem Highway am Bayside Dr",
+   "locator": {
+    "de": "Zwei Plätze unter der Hochstraße am Bayside Dr, je ein Korb an jedem Ende. (Korb 1 von 4 dieser Anlage)",
+    "en": "Two courts under the elevated highway on Bayside Dr, one hoop at each end. (hoop 1 of 4 at this site)"
+   },
+   "group": "salton-bayside-courts",
+   "source_ordinals": {
+    "vandal": 45,
+    "click": "Highway: 4 under highway in Salton"
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     35,
+     36,
+     37,
+     38,
+     44,
+     45,
+     46,
+     47
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "PowerPyx führt zwei Vierergruppen „unter dem Highway“ (#35–38, #44–47) ohne Ortsnamen; welche Gruppe Salton und welche Little Cuba ist, bleibt offen.",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-salton-bayside-courts-2",
+   "county": "vice-dale",
+   "area": "Salton",
+   "landmark": "Zwei Plätze unter dem Highway am Bayside Dr",
+   "locator": {
+    "de": "Zwei Plätze unter der Hochstraße am Bayside Dr, je ein Korb an jedem Ende. (Korb 2 von 4 dieser Anlage)",
+    "en": "Two courts under the elevated highway on Bayside Dr, one hoop at each end. (hoop 2 of 4 at this site)"
+   },
+   "group": "salton-bayside-courts",
+   "source_ordinals": {
+    "vandal": 46,
+    "click": "Highway: 4 under highway in Salton"
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     35,
+     36,
+     37,
+     38,
+     44,
+     45,
+     46,
+     47
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "PowerPyx führt zwei Vierergruppen „unter dem Highway“ (#35–38, #44–47) ohne Ortsnamen; welche Gruppe Salton und welche Little Cuba ist, bleibt offen.",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-salton-bayside-courts-3",
+   "county": "vice-dale",
+   "area": "Salton",
+   "landmark": "Zwei Plätze unter dem Highway am Bayside Dr",
+   "locator": {
+    "de": "Zwei Plätze unter der Hochstraße am Bayside Dr, je ein Korb an jedem Ende. (Korb 3 von 4 dieser Anlage)",
+    "en": "Two courts under the elevated highway on Bayside Dr, one hoop at each end. (hoop 3 of 4 at this site)"
+   },
+   "group": "salton-bayside-courts",
+   "source_ordinals": {
+    "vandal": 47,
+    "click": "Highway: 4 under highway in Salton"
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     35,
+     36,
+     37,
+     38,
+     44,
+     45,
+     46,
+     47
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "PowerPyx führt zwei Vierergruppen „unter dem Highway“ (#35–38, #44–47) ohne Ortsnamen; welche Gruppe Salton und welche Little Cuba ist, bleibt offen.",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-salton-bayside-courts-4",
+   "county": "vice-dale",
+   "area": "Salton",
+   "landmark": "Zwei Plätze unter dem Highway am Bayside Dr",
+   "locator": {
+    "de": "Zwei Plätze unter der Hochstraße am Bayside Dr, je ein Korb an jedem Ende. (Korb 4 von 4 dieser Anlage)",
+    "en": "Two courts under the elevated highway on Bayside Dr, one hoop at each end. (hoop 4 of 4 at this site)"
+   },
+   "group": "salton-bayside-courts",
+   "source_ordinals": {
+    "vandal": 48,
+    "click": "Highway: 4 under highway in Salton"
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     35,
+     36,
+     37,
+     38,
+     44,
+     45,
+     46,
+     47
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "PowerPyx führt zwei Vierergruppen „unter dem Highway“ (#35–38, #44–47) ohne Ortsnamen; welche Gruppe Salton und welche Little Cuba ist, bleibt offen.",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-salton-westbrook-yellow",
+   "county": "vice-dale",
+   "area": "Salton",
+   "landmark": "Gelbes Haus am Westbrook Dr",
+   "locator": {
+    "de": "Seitlicher Hof eines gelben Hauses am Westbrook Dr.",
+    "en": "Side yard of a yellow house on Westbrook Dr."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 49,
+    "click": "Salton/airport: Westbrook Dr"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     40
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-catalan-oceanarium",
+   "county": "vice-dale",
+   "area": "Catalan Key",
+   "landmark": "Vice City Oceanarium, Nebengebäude am Parkplatz",
+   "locator": {
+    "de": "Kleiner Hof am Parkplatz des Ozeanariums.",
+    "en": "Small yard by the oceanarium car park."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 50,
+    "click": "Catalan Island & Key: Oceanarium maintenance bldg"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "nicht-zugeordnet",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-gloriana-rowing-club",
+   "county": "vice-dale",
+   "area": "Gloriana Key",
+   "landmark": "Vice Rowing Club (bei einem Kajak)",
+   "locator": {
+    "de": "Am Ende eines gelben Gebäudes des Ruderclubs, neben einem Kajak.",
+    "en": "At the end of the rowing club's yellow building, beside a kayak."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 51,
+    "click": "Gloriana Key: Vice Rowing Club, by kayak",
+    "pp": 31
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "Vandal schreibt „Vice Bowing Club“; vermutlich Schreibfehler für Rowing.",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-port-fire-station",
+   "county": "vice-dale",
+   "area": "Port Vice City",
+   "landmark": "Feuerwache am Hafen (The Click: Fire Rescue Station 35)",
+   "locator": {
+    "de": "Hof der Feuerwache im Hafen.",
+    "en": "Yard of the port fire station."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 52,
+    "click": "Port Vice City: Fire Rescue Station 35"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     32,
+     29
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-port-street-court-1",
+   "county": "vice-dale",
+   "area": "Port Vice City",
+   "landmark": "Platz westlich der Hafen-Feuerwache",
+   "locator": {
+    "de": "Platz mit zwei Körben westlich der Hafen-Feuerwache. (Korb 1 von 2 dieser Anlage)",
+    "en": "Court with two hoops west of the port fire station. (hoop 1 of 2 at this site)"
+   },
+   "group": "port-street-court",
+   "source_ordinals": {
+    "vandal": 53,
+    "click": "Port Vice City: 2 street court",
+    "pp": [
+     33,
+     34
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "ausschluss",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-port-street-court-2",
+   "county": "vice-dale",
+   "area": "Port Vice City",
+   "landmark": "Platz westlich der Hafen-Feuerwache",
+   "locator": {
+    "de": "Platz mit zwei Körben westlich der Hafen-Feuerwache. (Korb 2 von 2 dieser Anlage)",
+    "en": "Court with two hoops west of the port fire station. (hoop 2 of 2 at this site)"
+   },
+   "group": "port-street-court",
+   "source_ordinals": {
+    "vandal": 54,
+    "click": "Port Vice City: 2 street court",
+    "pp": [
+     33,
+     34
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "ausschluss",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-little-cuba-northbrook-green",
+   "county": "vice-dale",
+   "area": "Little Cuba",
+   "landmark": "Grünes Haus am Northbrook Dr",
+   "locator": {
+    "de": "Hinterhof eines grünen Hauses am Northbrook Dr, nahe dem Fluss.",
+    "en": "Backyard of a green house on Northbrook Dr, near the river."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 55,
+    "click": "Highway: Northbrook Dr riverside house",
+    "pp": 49
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-little-cuba-sr25-apartments",
+   "county": "vice-dale",
+   "area": "Little Cuba",
+   "landmark": "Apartmenthaus an der SR-25",
+   "locator": {
+    "de": "Rückseite eines Apartmenthauses an der SR-25.",
+    "en": "Rear of an apartment building by SR-25."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 56,
+    "click": "Highway: apartment lot near SR-25"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     48
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-little-cuba-i97-courts-1",
+   "county": "vice-dale",
+   "area": "Little Cuba",
+   "landmark": "Plätze unter der Interstate 97 bei der NW 4th Ave",
+   "locator": {
+    "de": "Plätze unter der I-97 zwischen Rockridge und Little Cuba, vier Körbe. (Korb 1 von 4 dieser Anlage)",
+    "en": "Courts under I-97 between Rockridge and Little Cuba, four hoops. (hoop 1 of 4 at this site)"
+   },
+   "group": "little-cuba-i97-courts",
+   "source_ordinals": {
+    "vandal": 57,
+    "click": "Highway: 4 between Rockridge and Little Cuba"
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     35,
+     36,
+     37,
+     38,
+     44,
+     45,
+     46,
+     47
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "siehe story.hoop.vice-dale-salton-bayside-courts-1",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-little-cuba-i97-courts-2",
+   "county": "vice-dale",
+   "area": "Little Cuba",
+   "landmark": "Plätze unter der Interstate 97 bei der NW 4th Ave",
+   "locator": {
+    "de": "Plätze unter der I-97 zwischen Rockridge und Little Cuba, vier Körbe. (Korb 2 von 4 dieser Anlage)",
+    "en": "Courts under I-97 between Rockridge and Little Cuba, four hoops. (hoop 2 of 4 at this site)"
+   },
+   "group": "little-cuba-i97-courts",
+   "source_ordinals": {
+    "vandal": 58,
+    "click": "Highway: 4 between Rockridge and Little Cuba"
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     35,
+     36,
+     37,
+     38,
+     44,
+     45,
+     46,
+     47
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "siehe story.hoop.vice-dale-salton-bayside-courts-1",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-little-cuba-i97-courts-3",
+   "county": "vice-dale",
+   "area": "Little Cuba",
+   "landmark": "Plätze unter der Interstate 97 bei der NW 4th Ave",
+   "locator": {
+    "de": "Plätze unter der I-97 zwischen Rockridge und Little Cuba, vier Körbe. (Korb 3 von 4 dieser Anlage)",
+    "en": "Courts under I-97 between Rockridge and Little Cuba, four hoops. (hoop 3 of 4 at this site)"
+   },
+   "group": "little-cuba-i97-courts",
+   "source_ordinals": {
+    "vandal": 59,
+    "click": "Highway: 4 between Rockridge and Little Cuba"
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     35,
+     36,
+     37,
+     38,
+     44,
+     45,
+     46,
+     47
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "siehe story.hoop.vice-dale-salton-bayside-courts-1",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-little-cuba-i97-courts-4",
+   "county": "vice-dale",
+   "area": "Little Cuba",
+   "landmark": "Plätze unter der Interstate 97 bei der NW 4th Ave",
+   "locator": {
+    "de": "Plätze unter der I-97 zwischen Rockridge und Little Cuba, vier Körbe. (Korb 4 von 4 dieser Anlage)",
+    "en": "Courts under I-97 between Rockridge and Little Cuba, four hoops. (hoop 4 of 4 at this site)"
+   },
+   "group": "little-cuba-i97-courts",
+   "source_ordinals": {
+    "vandal": 60,
+    "click": "Highway: 4 between Rockridge and Little Cuba"
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     35,
+     36,
+     37,
+     38,
+     44,
+     45,
+     46,
+     47
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "siehe story.hoop.vice-dale-salton-bayside-courts-1",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-downtown-nw5th-apartments",
+   "county": "vice-dale",
+   "area": "Downtown",
+   "landmark": "Apartmenthof an der NW 5th St",
+   "locator": {
+    "de": "Innenhof einer Apartmentanlage an der NW 5th St.",
+    "en": "Courtyard of an apartment complex on NW 5th St."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 61,
+    "click": "Other city: apartment courtyard w/ picnic table"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "ausschluss",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     50
+    ]
+   },
+   "pages_read_confirming": 1,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-downtown-eris-store",
+   "county": "vice-dale",
+   "area": "Downtown",
+   "landmark": "Eris-Sportgeschäft an der Sahara Arena",
+   "locator": {
+    "de": "Kleiner Platz am bzw. im Eris-Geschäft bei der Sahara Arena.",
+    "en": "Small court at or inside the Eris store by Sahara Arena."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 62,
+    "click": "Downtown: inside Eris store near Sahara Arena",
+    "pp": 51
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "PowerPyx/The Click: im Geschäft; Vandal: überdachte Terrasse am Geschäft.",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-rockridge-nw8th-place",
+   "county": "vice-dale",
+   "area": "Rockridge",
+   "landmark": "Hof an der NW 8th Pl (The Click: Samba Pl)",
+   "locator": {
+    "de": "Kleiner Hof zwischen Häusern an der NW 8th Pl.",
+    "en": "Small yard between houses on NW 8th Pl."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 63,
+    "click": "Other city: Samba Pl at NW 8th Pl"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     30,
+     43
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-balsero-nw24th-place",
+   "county": "vice-dale",
+   "area": "Balsero",
+   "landmark": "Haus an der NW 24th Pl",
+   "locator": {
+    "de": "Einfahrt neben einem Haus an der NW 24th Pl.",
+    "en": "Driveway beside a house on NW 24th Pl."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 64,
+    "click": "Balsero: NW 24th Pl driveway"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     30,
+     43
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-balsero-bare-with-me",
+   "county": "vice-dale",
+   "area": "Balsero",
+   "landmark": "Bare With Me (Nachtclub), erhöhte Terrasse",
+   "locator": {
+    "de": "Erhöhte Terrasse des Clubs, über die Treppe am hinteren Parkplatz.",
+    "en": "Raised terrace of the club, via the stairs from the rear car park."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 65,
+    "click": "Balsero: Bare With Me (car park stairs, far end)",
+    "pp": 42
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-starfish-first-left",
+   "county": "vice-dale",
+   "area": "Starfish Island",
+   "landmark": "Erstes Haus links nach der Brücke",
+   "locator": {
+    "de": "Vorgarten des ersten Hauses links nach der Brücke.",
+    "en": "Front yard of the first house on the left after the bridge."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 66,
+    "click": "Starfish Island: southern beige villa"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "ausschluss",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     52,
+     53,
+     54
+    ]
+   },
+   "pages_read_confirming": 1,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-starfish-north-garage",
+   "county": "vice-dale",
+   "area": "Starfish Island",
+   "landmark": "Villa im Norden neben einer Whitehorn-Baustelle",
+   "locator": {
+    "de": "Vor einer Garage einer Villa an der Nordseite.",
+    "en": "In front of a garage of a villa on the north side."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 67,
+    "click": "Starfish Island: 2 northern mansions"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     52,
+     53,
+     54
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-starfish-north-court",
+   "county": "vice-dale",
+   "area": "Starfish Island",
+   "landmark": "Villa im Norden mit Platz im Garten",
+   "locator": {
+    "de": "Platz im Garten einer Villa an der Nordseite, etwas östlich der Garagen-Villa.",
+    "en": "Court in the garden of a north-side villa, slightly east of the garage villa."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 68,
+    "click": "Starfish Island: 2 northern mansions"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     52,
+     53,
+     54
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-rialto-regent-court",
+   "county": "vice-dale",
+   "area": "Rialto Islands",
+   "landmark": "Haus am Regent Ct (Vandal: Catalina Island)",
+   "locator": {
+    "de": "Vorgarten eines Hauses am Regent Ct.",
+    "en": "Front yard of a house on Regent Ct."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 69,
+    "click": "Catalan Island & Key: west villa"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "ausschluss",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     62,
+     63,
+     64
+    ]
+   },
+   "pages_read_confirming": 1,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "Inselname: Vandal „Catalina Island“ (Rialto Islands), The Click „Catalan Island“.",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-rialto-neptune-cream-garage",
+   "county": "vice-dale",
+   "area": "Rialto Islands",
+   "landmark": "Cremefarbenes Haus am Neptune Cir (Vespucci Island)",
+   "locator": {
+    "de": "Über dem Garagentor eines cremefarbenen Hauses am Neptune Cir.",
+    "en": "Above the garage door of a cream house on Neptune Cir."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 70,
+    "click": "Vespucci Island: NE villa garage / Neptune Circle property"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     62,
+     63,
+     64
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-rialto-neptune-white-garage",
+   "county": "vice-dale",
+   "area": "Rialto Islands",
+   "landmark": "Weißes Haus am Neptune Cir (Vespucci Island)",
+   "locator": {
+    "de": "Seitlich an der Garage eines weißen Hauses am Neptune Cir.",
+    "en": "At the side of the garage of a white house on Neptune Cir."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 71,
+    "click": "Vespucci Island: NE villa garage / Neptune Circle property"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     62,
+     63,
+     64
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-ocean-beach-hummingbird-park",
+   "county": "vice-dale",
+   "area": "Ocean Beach",
+   "landmark": "Hummingbird Park",
+   "locator": {
+    "de": "Im Hummingbird Park, unter einem großen Baum.",
+    "en": "In Hummingbird Park, under a large tree."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 72,
+    "click": "Vice Beach: Hummingbird Park",
+    "pp": 58
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "ausschluss",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-ocean-beach-rooftop-court-1",
+   "county": "vice-dale",
+   "area": "Ocean Beach",
+   "landmark": "Dachplatz westlich der Harborside Ave",
+   "locator": {
+    "de": "Dachplatz mit drei Körben; Zugang über eine Außentreppe. (Korb 1 von 3 dieser Anlage)",
+    "en": "Rooftop court with three hoops; reached by an outside staircase. (hoop 1 of 3 at this site)"
+   },
+   "group": "ocean-beach-rooftop-court",
+   "source_ordinals": {
+    "vandal": 73,
+    "click": "Vice Beach: 3 on roof w/ exterior stair",
+    "pp": [
+     55,
+     56,
+     57
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": "Alle drei Quellen: Außentreppe/Gerüsttreppe; PowerPyx alternativ Hubschrauber.",
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-ocean-beach-rooftop-court-2",
+   "county": "vice-dale",
+   "area": "Ocean Beach",
+   "landmark": "Dachplatz westlich der Harborside Ave",
+   "locator": {
+    "de": "Dachplatz mit drei Körben; Zugang über eine Außentreppe. (Korb 2 von 3 dieser Anlage)",
+    "en": "Rooftop court with three hoops; reached by an outside staircase. (hoop 2 of 3 at this site)"
+   },
+   "group": "ocean-beach-rooftop-court",
+   "source_ordinals": {
+    "vandal": 74,
+    "click": "Vice Beach: 3 on roof w/ exterior stair",
+    "pp": [
+     55,
+     56,
+     57
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": "Alle drei Quellen: Außentreppe/Gerüsttreppe; PowerPyx alternativ Hubschrauber.",
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-ocean-beach-rooftop-court-3",
+   "county": "vice-dale",
+   "area": "Ocean Beach",
+   "landmark": "Dachplatz westlich der Harborside Ave",
+   "locator": {
+    "de": "Dachplatz mit drei Körben; Zugang über eine Außentreppe. (Korb 3 von 3 dieser Anlage)",
+    "en": "Rooftop court with three hoops; reached by an outside staircase. (hoop 3 of 3 at this site)"
+   },
+   "group": "ocean-beach-rooftop-court",
+   "source_ordinals": {
+    "vandal": 75,
+    "click": "Vice Beach: 3 on roof w/ exterior stair",
+    "pp": [
+     55,
+     56,
+     57
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": "Alle drei Quellen: Außentreppe/Gerüsttreppe; PowerPyx alternativ Hubschrauber.",
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-washington-beach-hotel-terrace-1",
+   "county": "vice-dale",
+   "area": "Washington Beach",
+   "landmark": "Hotel Y, Terrasse im 7. Stock (Shorebeach Rd)",
+   "locator": {
+    "de": "Terrasse bzw. Dach eines großen Gebäudes mit je einem Korb an jedem Ende. (Korb 1 von 2 dieser Anlage)",
+    "en": "Terrace or roof of a large building with one hoop at each end. (hoop 1 of 2 at this site)"
+   },
+   "group": "washington-beach-hotel-terrace",
+   "source_ordinals": {
+    "vandal": 76,
+    "click": "Washington Beach: 2 Washington Beach roof",
+    "pp": [
+     60,
+     61
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": "PowerPyx/The Click: Hubschrauber. Vandal nennt keinen Zugang.",
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-washington-beach-hotel-terrace-2",
+   "county": "vice-dale",
+   "area": "Washington Beach",
+   "landmark": "Hotel Y, Terrasse im 7. Stock (Shorebeach Rd)",
+   "locator": {
+    "de": "Terrasse bzw. Dach eines großen Gebäudes mit je einem Korb an jedem Ende. (Korb 2 von 2 dieser Anlage)",
+    "en": "Terrace or roof of a large building with one hoop at each end. (hoop 2 of 2 at this site)"
+   },
+   "group": "washington-beach-hotel-terrace",
+   "source_ordinals": {
+    "vandal": 77,
+    "click": "Washington Beach: 2 Washington Beach roof",
+    "pp": [
+     60,
+     61
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": "PowerPyx/The Click: Hubschrauber. Vandal nennt keinen Zugang.",
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-washington-beach-high-tide-path",
+   "county": "vice-dale",
+   "area": "Washington Beach",
+   "landmark": "Hinter dem High Tide Hotel am Strandweg (The Click: Toiletten an der Shorebeach Rd)",
+   "locator": {
+    "de": "Hof hinter dem High Tide Hotel am Strandweg.",
+    "en": "Yard behind the High Tide hotel beside the beach path."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 78,
+    "click": "Vice Beach: near Shorebeach Rd restrooms",
+    "pp": 59
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "ausschluss",
+    "pp": "ausschluss",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 1,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-leaf-links-mansion-court-1",
+   "county": "vice-dale",
+   "area": "Leaf Links",
+   "landmark": "Villa mit Platz im Osten der Insel (The Click: Delamore Dr)",
+   "locator": {
+    "de": "Platz mit zwei Körben auf einem Villengrundstück nahe dem Golfclub. (Korb 1 von 2 dieser Anlage)",
+    "en": "Court with two hoops in a mansion's grounds near the golf club. (hoop 1 of 2 at this site)"
+   },
+   "group": "leaf-links-mansion-court",
+   "source_ordinals": {
+    "vandal": 79,
+    "click": "Delamore Dr: 2 mansion lawn court opposite Leaf Links",
+    "pp": [
+     65,
+     66
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-leaf-links-mansion-court-2",
+   "county": "vice-dale",
+   "area": "Leaf Links",
+   "landmark": "Villa mit Platz im Osten der Insel (The Click: Delamore Dr)",
+   "locator": {
+    "de": "Platz mit zwei Körben auf einem Villengrundstück nahe dem Golfclub. (Korb 2 von 2 dieser Anlage)",
+    "en": "Court with two hoops in a mansion's grounds near the golf club. (hoop 2 of 2 at this site)"
+   },
+   "group": "leaf-links-mansion-court",
+   "source_ordinals": {
+    "vandal": 80,
+    "click": "Delamore Dr: 2 mansion lawn court opposite Leaf Links",
+    "pp": [
+     65,
+     66
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.vice-dale-leaf-links-northwest-home",
+   "county": "vice-dale",
+   "area": "Leaf Links",
+   "landmark": "Privathaus im Nordwesten neben einem unbebauten Grundstück",
+   "locator": {
+    "de": "Hof eines Privathauses im Nordwesten der Insel.",
+    "en": "Yard of a private home in the island's north-west."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 81,
+    "click": "Delamore Dr: driveway",
+    "pp": 67
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "ausschluss",
+    "pp": "ausschluss",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 1,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.leonard-waning-mamey-east",
+   "county": "leonard",
+   "area": "Waning Sands",
+   "landmark": "Haus im Ostteil des Mamey Cir",
+   "locator": {
+    "de": "Vorgarten eines Hauses im östlichen Mamey Cir.",
+    "en": "Front yard of a house in the eastern part of Mamey Cir."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 82,
+    "click": "Waning Sands: 2 Mamey Circle homes"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     68,
+     69,
+     76,
+     77,
+     79,
+     80
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.leonard-waning-mamey-north",
+   "county": "leonard",
+   "area": "Waning Sands",
+   "landmark": "Haus im Nordteil des Mamey Cir",
+   "locator": {
+    "de": "Vorgarten eines Hauses im nördlichen Mamey Cir.",
+    "en": "Front yard of a house in the northern part of Mamey Cir."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 83,
+    "click": "Waning Sands: 2 Mamey Circle homes"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     68,
+     69,
+     76,
+     77,
+     79,
+     80
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.leonard-waning-catalan-boulevard",
+   "county": "leonard",
+   "area": "Waning Sands",
+   "landmark": "Privatgrundstück am Catalan Blvd (The Click: gelbe Villa am Leith River)",
+   "locator": {
+    "de": "Privater Hof am Catalan Blvd, südlich einer Xero-Tankstelle.",
+    "en": "Private yard on Catalan Blvd, south of a Xero station."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 84,
+    "click": "Waning Sands & coast: yellow villa near Leith River"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "ausschluss",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     75
+    ]
+   },
+   "pages_read_confirming": 1,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.leonard-waning-baller-world",
+   "county": "leonard",
+   "area": "Waning Sands",
+   "landmark": "Baller World (Evergreen Mall)",
+   "locator": {
+    "de": "Hängender Korb vor dem Geschäft Baller World, rechts vom Eingang.",
+    "en": "Hanging hoop outside the Baller World shop, right of the entrance."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 85,
+    "click": "Waning Sands: Baller World shopping courtyard",
+    "pp": 78
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.leonard-waning-flamingo-parkway-pink",
+   "county": "leonard",
+   "area": "Waning Sands",
+   "landmark": "Rosa Villa mit Tor am Flamingo Pkwy",
+   "locator": {
+    "de": "Platz vor einer rosa, umzäunten Villa am Flamingo Pkwy.",
+    "en": "Court in front of a gated pink villa on Flamingo Pkwy."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 86,
+    "click": "Waning Sands: gated pink villa court",
+    "pp": 74
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.leonard-waning-evergreen-culdesac",
+   "county": "leonard",
+   "area": "Waning Sands",
+   "landmark": "Sackgasse mit Wendekreis nordwestlich der Evergreen Mall",
+   "locator": {
+    "de": "Hof in einer Sackgasse nordwestlich der Evergreen Mall.",
+    "en": "Yard in a cul-de-sac north-west of Evergreen Mall."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 87,
+    "click": "Waning Sands: 2 Fairview Dr houses"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "ausschluss",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     68,
+     69,
+     76,
+     77,
+     79,
+     80
+    ]
+   },
+   "pages_read_confirming": 1,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.leonard-waning-evergreen-garage",
+   "county": "leonard",
+   "area": "Waning Sands",
+   "landmark": "Garage im Wohngebiet nordwestlich der Evergreen Mall",
+   "locator": {
+    "de": "Neben einem Garagentor im Ostteil des Wohngebiets nordwestlich der Evergreen Mall.",
+    "en": "Beside a garage door on the east side of the neighbourhood north-west of Evergreen Mall."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 88,
+    "click": "Waning Sands: 2 Fairview Dr houses"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "ausschluss",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     68,
+     69,
+     76,
+     77,
+     79,
+     80
+    ]
+   },
+   "pages_read_confirming": 1,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.leonard-belville-chateau-cellerica",
+   "county": "leonard",
+   "area": "Belville",
+   "landmark": "Chateau Cellerica (bewachte Wohnanlage im Norden)",
+   "locator": {
+    "de": "Hof in der Wohnanlage Chateau Cellerica nördlich von Belville.",
+    "en": "Yard in the Chateau Cellerica gated community north of Belville."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 89,
+    "click": "Belville: northern mansion"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "ausschluss",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     81
+    ]
+   },
+   "pages_read_confirming": 1,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.leonard-belville-lake-courts-1",
+   "county": "leonard",
+   "area": "Belville",
+   "landmark": "Zwei Plätze am Parksee bei der Chastity Ave",
+   "locator": {
+    "de": "Zwei Plätze im Park mit kleinem See, vier Körbe. (Korb 1 von 4 dieser Anlage)",
+    "en": "Two courts in the park with a small lake, four hoops. (hoop 1 of 4 at this site)"
+   },
+   "group": "belville-lake-courts",
+   "source_ordinals": {
+    "vandal": 90,
+    "click": "Belville: 4 courts by park lake",
+    "pp": [
+     70,
+     71,
+     72,
+     73
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.leonard-belville-lake-courts-2",
+   "county": "leonard",
+   "area": "Belville",
+   "landmark": "Zwei Plätze am Parksee bei der Chastity Ave",
+   "locator": {
+    "de": "Zwei Plätze im Park mit kleinem See, vier Körbe. (Korb 2 von 4 dieser Anlage)",
+    "en": "Two courts in the park with a small lake, four hoops. (hoop 2 of 4 at this site)"
+   },
+   "group": "belville-lake-courts",
+   "source_ordinals": {
+    "vandal": 91,
+    "click": "Belville: 4 courts by park lake",
+    "pp": [
+     70,
+     71,
+     72,
+     73
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.leonard-belville-lake-courts-3",
+   "county": "leonard",
+   "area": "Belville",
+   "landmark": "Zwei Plätze am Parksee bei der Chastity Ave",
+   "locator": {
+    "de": "Zwei Plätze im Park mit kleinem See, vier Körbe. (Korb 3 von 4 dieser Anlage)",
+    "en": "Two courts in the park with a small lake, four hoops. (hoop 3 of 4 at this site)"
+   },
+   "group": "belville-lake-courts",
+   "source_ordinals": {
+    "vandal": 92,
+    "click": "Belville: 4 courts by park lake",
+    "pp": [
+     70,
+     71,
+     72,
+     73
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.leonard-belville-lake-courts-4",
+   "county": "leonard",
+   "area": "Belville",
+   "landmark": "Zwei Plätze am Parksee bei der Chastity Ave",
+   "locator": {
+    "de": "Zwei Plätze im Park mit kleinem See, vier Körbe. (Korb 4 von 4 dieser Anlage)",
+    "en": "Two courts in the park with a small lake, four hoops. (hoop 4 of 4 at this site)"
+   },
+   "group": "belville-lake-courts",
+   "source_ordinals": {
+    "vandal": 93,
+    "click": "Belville: 4 courts by park lake",
+    "pp": [
+     70,
+     71,
+     72,
+     73
+    ]
+   },
+   "ordinal_scope": "gruppe",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.leonard-belville-grace-ave",
+   "county": "leonard",
+   "area": "Belville",
+   "landmark": "Haus an der Grace Ave",
+   "locator": {
+    "de": "Über einem Garagentor an der Grace Ave.",
+    "en": "Above a garage door on Grace Ave."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 94,
+    "click": "Belville: Grace Ave house"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     68,
+     69,
+     76,
+     77,
+     79,
+     80
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.leonard-belville-harmony-drive",
+   "county": "leonard",
+   "area": "Belville",
+   "landmark": "Haus am Harmony Dr (gegenüber The Grain of Truth)",
+   "locator": {
+    "de": "Neben einer Garage am Harmony Dr.",
+    "en": "Beside a garage on Harmony Dr."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 95,
+    "click": "Belville: Harmony Dr house"
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "unsicher",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": {
+    "pp": [
+     68,
+     69,
+     76,
+     77,
+     79,
+     80
+    ]
+   },
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.lummox-kalaga-stone-hill-sawmill",
+   "county": "lummox",
+   "area": "Mount Kalaga National Park",
+   "landmark": "Stone Hill(s) Sawmill",
+   "locator": {
+    "de": "An der Wand eines Sägewerk-Gebäudes.",
+    "en": "On the wall of a sawmill building."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 96,
+    "click": "Lummox: Stone Hill Sawmill",
+    "pp": 100
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.lummox-kalaga-forest-mill-shed",
+   "county": "lummox",
+   "area": "Mount Kalaga National Park",
+   "landmark": "Roter Schuppen an der Forest Mill Rd",
+   "locator": {
+    "de": "In einem roten Schuppen an der Straße, links an der Wand.",
+    "en": "Inside a red roadside shed, on the left wall."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 97,
+    "click": "Lummox: red shed by road, northern Kalaga hills",
+    "pp": 99
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.lummox-tallaloko-boatyard-wall",
+   "county": "lummox",
+   "area": "Tallaloko",
+   "landmark": "Overkeel Boatyard & Marina",
+   "locator": {
+    "de": "An der Wand eines weißen Gebäudes auf dem Bootshof.",
+    "en": "On the wall of a white building in the boatyard."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 98,
+    "click": "Lummox: Overkeel Boatyard & Marina",
+    "pp": 98
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.lummox-tallaloko-dog-house",
+   "county": "lummox",
+   "area": "Tallaloko",
+   "landmark": "Haus mit vielen Hunden östlich des Lake Tallaloko",
+   "locator": {
+    "de": "Vor einem Haus mit vielen Hunden im Garten.",
+    "en": "In front of a house with many dogs in the garden."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 99,
+    "click": "Lummox: house with dogs, east of Lake Tallaloko",
+    "pp": 97
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "eindeutig",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 3,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": null,
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  },
+  {
+   "id": "story.hoop.lummox-millport-chestnut-drive",
+   "county": "lummox",
+   "area": "Millport",
+   "landmark": "Grünes Haus am Chestnut Dr",
+   "locator": {
+    "de": "Seitlicher Hof eines Hauses am Chestnut Dr, östlich der Xero-Tankstelle.",
+    "en": "Side yard of a house on Chestnut Dr, east of the Xero station."
+   },
+   "group": null,
+   "source_ordinals": {
+    "vandal": 100,
+    "click": "Lummox: green house, Chestnut Dr near I-297",
+    "pp": 96
+   },
+   "ordinal_scope": "einzeln",
+   "match": {
+    "vandal": "basis",
+    "click": "eindeutig",
+    "pp": "ausschluss",
+    "ps": "kein-eintrag"
+   },
+   "candidates_unsicher": null,
+   "pages_read_confirming": 2,
+   "legacy_ids": [],
+   "access": null,
+   "conflict": "Schreibweise: Vandal „Chesnaut Drive“, The Click „Chestnut Dr“. PowerPyx beschreibt einen Hof mit Gewächshaus bzw. grünem Haus.",
+   "position": null,
+   "position_status": "unverified",
+   "progress_rule": "scored-basket",
+   "ingame_verified": false
+  }
+ ]
+}

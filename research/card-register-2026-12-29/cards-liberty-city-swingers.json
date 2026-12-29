@@ -1,0 +1,1273 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-liberty-city-swingers",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/deep-red/navy-blue (slots 7–15) and three in bronze/silver/gold (slots 16–24). All three pages read use the same colour names. Primary occurrence text follows PowerPyx; other pages' area wording is kept per source reference.",
+ "set": {
+  "id": "story.cardset.liberty-city-swingers",
+  "name": "Liberty City Swingers",
+  "target_expected": 24,
+  "target_source": "pp-lcs"
+ },
+ "sources": {
+  "pp-lcs": {
+   "name": "PowerPyx: Liberty City Swingers Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/",
+   "published_at": "2026-12-05",
+   "modified_at": "2026-12-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with album number, player, colour for 18 of them, county and area; no placeholders; one mission note (card 2).",
+   "retrieval_note": "Fetch service returned a stored copy dated 2026-12-28; no newer live fetch in this run."
+  },
+  "click-lcs": {
+   "name": "The Click GG: Liberty City Swingers Card Locations – 24-Card Checklist",
+   "url": "https://www.theclick.gg/?p=134541",
+   "published_at": "2026-11-28",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 rows with player, colour and area; no album numbers; several pickups called 'reported'/'not independently confirmed'; mission notes for Ichiro Yamada (Silver) and Garth Buxton."
+  },
+  "noob-lcs": {
+   "name": "NoobFeed: All Liberty City Swingers Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-liberty-city-swingers-collectible-card-locations",
+   "published_at": "2026-11-25",
+   "modified_at": "2026-11-26",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with player, colour and area/county; no alternatives; mission note for Ichiro Yamada (Silver); no statement on data collection."
+  },
+  "tab-lcs": {
+   "name": "The Tab: All 24 Liberty City Swingers collectible cards",
+   "url": "https://thetab.com/2026/12/14/heres-where-to-find-all-24-liberty-city-swingers-collectible-cards-in-gta-6",
+   "published_at": "2026-12-14",
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: Blake Balls (Bronze) on a shoe rack by the back entrance of a grey house east of Lake Tallaloko, East Lummox County."
+  },
+  "gc-lcs": {
+   "name": "Game Checklists: Card sets checklist (cited in research/2026-12-05-kartenvarianten.md)",
+   "url": "https://game-checklists.com/gta6/card-sets-checklist/",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "checklist",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Not fetched in this run; only known through the repository's own note of 2026-12-05 (Ichiro Yamada variants, Juan Carlos Garcia garage hint)."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.liberty-city-swingers.juan-carlos-garcia.single",
+   "album_no": 1,
+   "album_no_source": "pp-lcs",
+   "name": "Juan Carlos Garcia",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcs": "none stated",
+    "click-lcs": "not specified",
+    "noob-lcs": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "v9-df0fac23"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City",
+     "locator_de": "Neben einer Bank an einer Bushaltestelle",
+     "locator_en": "Beside a bench at a bus station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Table: \"Mariana County\"; leads: Downtown bus stop, central Key Lento garage (both unconfirmed)",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Downtown Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Kiste in einer Garage in der Mitte von Key Lento",
+     "locator_en": "Box in a garage in the middle of Key Lento",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "click-lcs",
+       "locator": "von The Click als nicht unabhängig bestätigter Hinweis geführt; deckt sich mit dem Bestand (v9-df0fac23, kl-mitte)",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "note_de": "Alt-ID beschreibt die Garage in Key Lento; PowerPyx und NoobFeed nennen eine Bushaltestelle in Vice City/Downtown. Identität widerspruchsfrei, Fundort widersprüchlich (siehe research/2026-12-05-kartenvarianten.md)."
+  },
+  {
+   "id": "story.card.liberty-city-swingers.garth-buxton.single",
+   "album_no": 2,
+   "album_no_source": "pp-lcs",
+   "name": "Garth Buxton",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcs": "none stated",
+    "click-lcs": "not specified",
+    "noob-lcs": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-2-garth-buxton-liberty-city-swinge"
+   ],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Telefonkasten hinter einem Lagerhaus",
+     "locator_en": "Phone box behind a warehouse",
+     "requirement_de": "Ort wird in Andys Mission „Puff Puff Pass“ besucht",
+     "requirement_en": "Location is visited during Andy's mission Puff Puff Pass",
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Watson Bay / Belville",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Belville, Leonard County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Im gelesenen Auszug nicht näher beschrieben",
+     "locator_en": "Not described further in the extract read",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "click-lcs",
+       "locator": "The Click nennt als Gebiet „Watson Bay / Belville“; Belville dort als Zweitfundort während „Puff Puff Pass“",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.ricardo-zamudio.single",
+   "album_no": 3,
+   "album_no_source": "pp-lcs",
+   "name": "Ricardo Zamudio",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcs": "none stated",
+    "click-lcs": "not specified",
+    "noob-lcs": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Balsero",
+     "locator_de": "Tisch neben einem Radio am Eingang eines Markts",
+     "locator_en": "Desk beside a radio at the entrance of a market",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Balsero",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Emerald Springs, Kelly County (!)",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.seo-jun-kim.single",
+   "album_no": 4,
+   "album_no_source": "pp-lcs",
+   "name": "Seo-Jun Kim",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcs": "none stated",
+    "click-lcs": "not specified",
+    "noob-lcs": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-4-seo-jun-kim-liberty-city-swinger"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Oben auf der hohen Treppe der Baseball-Tribüne im Park, Nordwestecke",
+     "locator_en": "Top of the tall stairs in the baseball stands of a park, north-west corner",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Ocean Beach",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Ocean Beach, Vice Beach",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.christian-delgado.single",
+   "album_no": 5,
+   "album_no_source": "pp-lcs",
+   "name": "Christian Delgado",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcs": "none stated",
+    "click-lcs": "not specified",
+    "noob-lcs": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Shoeless Keys",
+     "locator_de": "Oben auf grünen Spinden",
+     "locator_en": "On top of green lockers",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Shoeless Keys",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Shoeless Keys",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.steven-kendricks.single",
+   "album_no": 6,
+   "album_no_source": "pp-lcs",
+   "name": "Steven Kendricks",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcs": "none stated",
+    "click-lcs": "not specified",
+    "noob-lcs": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "In einem kleinen Türmchen auf einem Dach",
+     "locator_en": "Inside a small rooftop tower",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Ocean Beach",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Ocean Beach, Vice Beach",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.mario-rugama.silver",
+   "album_no": 7,
+   "album_no_source": "pp-lcs",
+   "name": "Mario Rugama",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcs": "Silver",
+    "click-lcs": "Silver",
+    "noob-lcs": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Millport",
+     "locator_de": "Tisch vor einer Tankstelle",
+     "locator_en": "Table outside a gas station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Millport",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Millport, Lummox County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.mario-rugama.deep-red",
+   "album_no": 8,
+   "album_no_source": "pp-lcs",
+   "name": "Mario Rugama",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-lcs": "Deep Red",
+    "click-lcs": "Deep Red",
+    "noob-lcs": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Washington Beach",
+     "locator_de": "Auf einem Dach, neben einem Stuhl",
+     "locator_en": "On a roof, next to a chair",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Oldby Island",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Oldby Island, Vice Beach",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.mario-rugama.navy-blue",
+   "album_no": 9,
+   "album_no_source": "pp-lcs",
+   "name": "Mario Rugama",
+   "variant": "navy-blue",
+   "variant_as_named": {
+    "pp-lcs": "Navy Blue",
+    "click-lcs": "Navy Blue",
+    "noob-lcs": "Navy Blue"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "In einer Garage",
+     "locator_en": "Inside a garage",
+     "requirement_de": "Ist der Zugang versperrt, das Hindernis mit einem Auto wegstoßen",
+     "requirement_en": "If the entrance is blocked, ram the obstruction with a car",
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Belville",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Belville, Leonard County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.duke-king.silver",
+   "album_no": 10,
+   "album_no_source": "pp-lcs",
+   "name": "Duke King",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcs": "Silver",
+    "click-lcs": "Silver",
+    "noob-lcs": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Breakwater (PowerPyx: \"Breakwater County\")",
+     "locator_de": "Im kleinsten Gebäude",
+     "locator_en": "Inside the smallest building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Breakwater Quarry",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Breakwater Quarry, North Mariana County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.duke-king.deep-red",
+   "album_no": 11,
+   "album_no_source": "pp-lcs",
+   "name": "Duke King",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-lcs": "Deep Red",
+    "click-lcs": "Deep Red",
+    "noob-lcs": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "In einer Garage",
+     "locator_en": "Inside a garage",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Ambrosia",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Ambrosia, Kelly County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.duke-king.navy-blue",
+   "album_no": 12,
+   "album_no_source": "pp-lcs",
+   "name": "Duke King",
+   "variant": "navy-blue",
+   "variant_as_named": {
+    "pp-lcs": "Navy Blue",
+    "click-lcs": "Navy Blue",
+    "noob-lcs": "Navy Blue"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Dach eines Hähnchen-Restaurants, auf einem Klimagerät bei Stühlen",
+     "locator_en": "Roof of a chicken restaurant, on an AC unit by chairs",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Hamlet",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Hamlet, Vice-Dale County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.christian-freeman.silver",
+   "album_no": 13,
+   "album_no_source": "pp-lcs",
+   "name": "Christian Freeman",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcs": "Silver",
+    "click-lcs": "Silver",
+    "noob-lcs": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Oben auf dem großen Ortsschild",
+     "locator_en": "Top of the town's big sign",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Port Gellhorn",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Port Gellhorn, Kelly County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.christian-freeman.deep-red",
+   "album_no": 14,
+   "album_no_source": "pp-lcs",
+   "name": "Christian Freeman",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-lcs": "Deep Red",
+    "click-lcs": "Deep Red",
+    "noob-lcs": "Deep Red"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Downtown",
+     "locator_de": "Sitz im obersten Stock einer Metrostation",
+     "locator_en": "Seat on the top floor of a metro station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Downtown",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Downtown Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.christian-freeman.navy-blue",
+   "album_no": 15,
+   "album_no_source": "pp-lcs",
+   "name": "Christian Freeman",
+   "variant": "navy-blue",
+   "variant_as_named": {
+    "pp-lcs": "Navy Blue",
+    "click-lcs": "Navy Blue",
+    "noob-lcs": "Navy Blue"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Hintergasse hinter Häusern",
+     "locator_en": "Back alley behind houses",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Watson Bay",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Watson Bay, Mariana County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.blake-balls.bronze",
+   "album_no": 16,
+   "album_no_source": "pp-lcs",
+   "name": "Blake Balls",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lcs": "Bronze",
+    "click-lcs": "Bronze",
+    "noob-lcs": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Tallaloko",
+     "locator_de": "Fuß eines Basketballkorbs im Vorgarten",
+     "locator_en": "Base of a basketball hoop in a front yard",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Lake Tallaloko",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Lake Tallaloko, Lummox County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.blake-balls.silver",
+   "album_no": 17,
+   "album_no_source": "pp-lcs",
+   "name": "Blake Balls",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcs": "Silver",
+    "click-lcs": "Silver",
+    "noob-lcs": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Regal in einer Garage",
+     "locator_en": "Shelf in a garage",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Capri",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Capri, Mariana County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.blake-balls.gold",
+   "album_no": 18,
+   "album_no_source": "pp-lcs",
+   "name": "Blake Balls",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lcs": "Gold",
+    "click-lcs": "Gold",
+    "noob-lcs": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Zweites Schlafzimmer rechts in einem blauen Haus",
+     "locator_en": "Second bedroom on the right in a blue house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Ambrosia",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Ambrosia, Kelly County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.lalo-velasco.bronze",
+   "album_no": 19,
+   "album_no_source": "pp-lcs",
+   "name": "Lalo Velasco",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lcs": "Bronze",
+    "click-lcs": "Bronze",
+    "noob-lcs": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Neben einem Fernseher",
+     "locator_en": "Next to a TV",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Ambrosia",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Ambrosia, Kelly County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.lalo-velasco.silver",
+   "album_no": 20,
+   "album_no_source": "pp-lcs",
+   "name": "Lalo Velasco",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcs": "Silver",
+    "click-lcs": "Silver",
+    "noob-lcs": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Ecke einer halbhohen Wand im Flur des ersten Stocks eines Hotels",
+     "locator_en": "Corner of a half-wall in the first-floor hallway of a hotel",
+     "requirement_de": "Zugang über die schwarze Tür in der Hintergasse",
+     "requirement_en": "Enter through the black door in the back alley",
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Ocean Beach",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Ocean Beach, Vice Beach",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.lalo-velasco.gold",
+   "album_no": 21,
+   "album_no_source": "pp-lcs",
+   "name": "Lalo Velasco",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lcs": "Gold",
+    "click-lcs": "Gold",
+    "noob-lcs": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-21-lalo-velasco-gold-liberty-city-"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Regal in der Garage des ersten Hauses östlich vom Strand",
+     "locator_en": "Shelf in the garage of the first house east of the beach",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Capri",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Capri, Mariana County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.ichiro-yamada.bronze",
+   "album_no": 22,
+   "album_no_source": "pp-lcs",
+   "name": "Ichiro Yamada",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lcs": "Bronze",
+    "click-lcs": "Bronze",
+    "noob-lcs": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "k-ichiro-bronze"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vespucci Island",
+     "locator_de": "Garage, neben einem Müllsack",
+     "locator_en": "Garage, next to a trash bag",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Vespucci Island",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Vespucci Island, Vice Beach",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.ichiro-yamada.silver",
+   "album_no": 23,
+   "album_no_source": "pp-lcs",
+   "name": "Ichiro Yamada",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcs": "Silver",
+    "click-lcs": "Silver",
+    "noob-lcs": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "k-ichiro"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Port Vice City",
+     "locator_de": "Tisch im Gepäck-/Lagergebäude des Hafenterminals",
+     "locator_en": "Table in the luggage/storage building of the port terminal",
+     "requirement_de": "The Click/NoobFeed: Mitnahme in der Kapitel-5-Mission „Doggie Bag“; Zugang außerhalb der Mission laut The Click nicht gesichert",
+     "requirement_en": "The Click/NoobFeed: pickup during the Chapter 5 mission Doggie Bag; access outside the mission not reliably established (The Click)",
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Port Vice City",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Port Vice City",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-swingers.ichiro-yamada.gold",
+   "album_no": 24,
+   "album_no_source": "pp-lcs",
+   "name": "Ichiro Yamada",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lcs": "Gold",
+    "click-lcs": "Gold",
+    "noob-lcs": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "k-ichiro-gold"
+   ],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Couch in einer Garage",
+     "locator_en": "Couch in a garage",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcs",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcs",
+       "locator": "Gebiet laut Seite: Waning Sands",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcs",
+       "locator": "Gebiet laut Seite: Waning Sands, Leonard County",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [
+  {
+   "legacy_id": "kl-mitte",
+   "legacy_name": "Mitte von Key Lento: Karte, Flamingo",
+   "reason": "Sammelort mit mehreren Objekten (u. a. Juan Carlos Garcia, Dartanyon Pearson aus Liberty City Wrath); keine 1:1-Karten-ID. Juan Carlos Garcia hat zusätzlich v9-df0fac23 – mögliche Dublette im Bestand.",
+   "candidate_item": "story.card.liberty-city-swingers.juan-carlos-garcia.single"
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Juan Carlos Garcia: Fundort",
+   "details": "PowerPyx: Bushaltestelle in Vice City. NoobFeed: Downtown Vice City. The Click: Tabelle „Mariana County“, dazu Bushaltestelle Downtown und Garage in Key Lento als unbestätigte Hinweise. Bestand: Garage in Key Lento. Ob mehrere Aufnahmeorte existieren, bleibt offen.",
+   "sources": [
+    "pp-lcs",
+    "noob-lcs",
+    "click-lcs"
+   ]
+  },
+  {
+   "topic": "Ricardo Zamudio: Gebiet",
+   "details": "PowerPyx und The Click: Balsero. NoobFeed: Emerald Springs, Kelly County. Möglicher Zweitfundort oder Fehler; nicht als Vorkommen übernommen.",
+   "sources": [
+    "pp-lcs",
+    "click-lcs",
+    "noob-lcs"
+   ]
+  },
+  {
+   "topic": "Mario Rugama (Deep Red): Gebiet",
+   "details": "PowerPyx: Washington Beach. The Click/NoobFeed: Oldby Island. Vermutlich Zone vs. Insel (bei Liberty City Wrath schreibt PowerPyx selbst „Washington Beach (Oldby Island)“).",
+   "sources": [
+    "pp-lcs",
+    "click-lcs",
+    "noob-lcs"
+   ]
+  },
+  {
+   "topic": "Blake Balls (Bronze): Ablageort",
+   "details": "PowerPyx: am Basketballkorb im Vorgarten (ausdrücklich nicht hinten). The-Tab-Suchtreffer: Schuhregal am Hintereingang eines grauen Hauses östlich des Lake Tallaloko. Gleiches Gebiet, anderer Ablageort; Suchtreffer nicht gewertet.",
+   "sources": [
+    "pp-lcs",
+    "tab-lcs"
+   ]
+  },
+  {
+   "topic": "Garth Buxton: Watson Bay",
+   "details": "The Click führt „Watson Bay / Belville“; PowerPyx und NoobFeed nur Belville. Watson Bay als gemeldetes Zweitvorkommen ohne Ortsbeschreibung geführt.",
+   "sources": [
+    "click-lcs",
+    "pp-lcs",
+    "noob-lcs"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "PowerPyx, The Click und NoobFeed nennen dieselben Identitäten. Keine Seite weist eine eigene Erhebung nach; The Click und NoobFeed verwenden dieselben Farbbezeichnungen und fast durchgehend dieselben Gebietsangaben (beide alphabetisch bzw. nach derselben Vorlage sortiert) und sind vermutlich nicht unabhängig voneinander. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität. Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-lcs",
+    "click-lcs",
+    "noob-lcs"
+   ]
+  }
+ ],
+ "unlock_conditions": [
+  {
+   "card": "Ichiro Yamada (Silver)",
+   "kind": "mission",
+   "de": "Mitnahme während der Kapitel-5-Mission „Doggie Bag“ (The Click, NoobFeed; auch im Bestand). PowerPyx nennt keine Bedingung. Ob der Raum außerhalb der Mission zugänglich ist, bezeichnet The Click als nicht gesichert.",
+   "en": "Pickup during the Chapter 5 mission Doggie Bag (The Click, NoobFeed; also in the existing guide). PowerPyx states no requirement. The Click calls access outside the mission not reliably established.",
+   "sources": [
+    "click-lcs",
+    "noob-lcs",
+    "pp-lcs"
+   ]
+  },
+  {
+   "card": "Garth Buxton",
+   "kind": "mission-visit",
+   "de": "Fundort in Belville wird in Andys Mission „Puff Puff Pass“ besucht (PowerPyx, The Click); als Freischaltbedingung nicht ausdrücklich genannt.",
+   "en": "The Belville spot is visited during Andy's mission Puff Puff Pass (PowerPyx, The Click); not explicitly stated as an unlock requirement.",
+   "sources": [
+    "pp-lcs",
+    "click-lcs"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 24,
+  "identity_listed": 24,
+  "grade_B": 24,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 24,
+  "with_multiple_occurrences": 2,
+  "legacy_mapped": 7,
+  "legacy_ids_total": 7,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt.",
+  "Seiteninhalte wurden über den Abrufdienst als strukturierte Auszüge gelesen, nicht als Rohtext; Einzelwörter (Schreibweisen) können vom Seitentext abweichen.",
+  "YouTube/Reddit nicht ausgewertet.",
+  "Dexerto-Wiki, gta.wiki, finalboss.io, mapmaster.io, actugaming.net, magicgameworld.com nur als Suchtreffer gesehen, nicht gelesen.",
+  "Game Checklists und The Tab nicht gelesen (nur Repo-Notiz bzw. Suchtreffer).",
+  "Keine Push-Square- oder Vandal-Seite zu diesem Set gelesen.",
+  "Albumnummern stammen allein von PowerPyx (Bestand stützt 2, 4, 21)."
+ ]
+}

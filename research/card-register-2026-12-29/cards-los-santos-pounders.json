@@ -1,0 +1,983 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-los-santos-pounders",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "grade_rule": "B = at least two read pages that are not evidently dependent on each other name the same identity (name and variant); C = identity named by read pages that form one evident source chain, or variant unresolved; D = no read page. Independence is not proven for any grade.",
+ "notice": "Identity register candidate; no positions; no publication or map import. Variant \"single\" is an editorial placeholder for cards with one album slot. Locators are own short descriptions of facts stated by the cited source.",
+ "set": {
+  "id": "story.cardset.los-santos-pounders",
+  "name": "Los Santos Pounders",
+  "target_expected": 24,
+  "target_source": "pp-lsp2"
+ },
+ "unlock_notes": [
+  {
+   "de": "PowerPyx-Übersicht (allgemein, nicht kartenbezogen): Verschlossene Türen und Garagen setzen Kapitel 3 „Yasmani's Jewelry Jobs“ voraus; gelbe Container öffnen sich nach Kapitel 3 „Meet the Heders“.",
+   "en": "PowerPyx overview (general, not per card): locked doors and garages require Chapter 3 'Yasmani's Jewelry Jobs'; yellow shipping containers open after Chapter 3 'Meet the Heders'.",
+   "source_url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
+  }
+ ],
+ "sources": {
+  "pp-lsp2": {
+   "name": "PowerPyx: Los Santos Pounders Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/",
+   "published_at": "2026-12-01",
+   "modified_at": "2026-12-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with album number, player, county and area; no colour named for any card; no placeholders."
+  },
+  "noob-lsp2": {
+   "name": "NoobFeed: All Los Santos Pounders Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-los-santos-pounders-collectible-card",
+   "published_at": "2026-11-28",
+   "modified_at": "2026-11-29",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with player, colour and area, alphabetical; no album numbers; single cards labelled \"Standard\"; method not stated."
+  },
+  "click-lsp2": {
+   "name": "The Click GG: Los Santos Pounders Card Locations – All 24 Cards",
+   "url": "https://www.theclick.gg/?p=134579",
+   "published_at": "2026-11-25",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 rows with player and colour; states slot ranges 7–9 Apa, 10–12 Mease, 13–15 Goldbart, 16–18 Butler, 19–21 Maivia, 22–24 Topolski; method not stated.",
+   "read_via": "page fetch tool (answer summarised the table; direct download hit a waiting page and was not retried around it)"
+  },
+  "ps-lsp2": {
+   "name": "Push Square: card locations (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-los-santos-pounders-card-locations",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: work in progress, 1 card documented."
+  },
+  "dex-lsp2": {
+   "name": "Dexerto wiki: card pages",
+   "url": "https://www.dexerto.com/wikis/gta-6/collectible-cards/los-santos-pounders/",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "wiki",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippets only: Maximus Goldbart card 13 described as silver; Laki Maivia card 19 as bronze."
+  },
+  "actu-lsp2": {
+   "name": "ActuGaming: Cartes Los Santos Pounders",
+   "url": "https://www.actugaming.net/emplacement-cartes-los-santos-pounders-gta-6-833989/",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippets only: #9 Sione Apa (Jaune), #10 Dravy Mease (Argent), #12 Dravy Mease (Jaune)."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.los-santos-pounders.granian-beach.single",
+   "album_no": 1,
+   "name": "Granian Beach",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Standard",
+    "click-lsp2": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-592b8413"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Schlafzimmerboden eines Hauses (erstes Schlafzimmer rechts)",
+     "locator_en": "Bedroom floor of a house (first bedroom on the right)",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.zander-paton.single",
+   "album_no": 2,
+   "name": "Zander Paton",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Standard",
+    "click-lsp2": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "An der Bank vor einem Pavillon",
+     "locator_en": "By the bench outside a pavilion",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.lionel-taber.single",
+   "album_no": 3,
+   "name": "Lionel Taber",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Standard",
+    "click-lsp2": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Auf der Toilette im Bad eines Hauses",
+     "locator_en": "On the toilet in the bathroom of a house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.tyson-brooks.single",
+   "album_no": 4,
+   "name": "Tyson Brooks",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Standard",
+    "click-lsp2": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Theke in einer Garage",
+     "locator_en": "Counter inside a garage",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.benjamin-quintana.single",
+   "album_no": 5,
+   "name": "Benjamin Quintana",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Standard",
+    "click-lsp2": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Ambrosia",
+     "locator_de": "Fensterbank an der Vordachseite eines Gebäudes",
+     "locator_en": "Windowsill on the canopy side of a building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.bingo-johnson.single",
+   "album_no": 6,
+   "name": "Bingo Johnson",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Standard",
+    "click-lsp2": "not specified"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-7994abe7"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Am Kühlschrank in einem Wohnwagen",
+     "locator_en": "On the refrigerator inside a trailer",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.sione-apa.silver",
+   "album_no": 7,
+   "name": "Sione Apa",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Silver",
+    "click-lsp2": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Rockridge",
+     "locator_de": "Schreibtisch im hinteren Zimmer einer Wohnung im obersten Stock",
+     "locator_en": "Desk in the back room of a top-floor apartment",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.sione-apa.deep-red",
+   "album_no": 8,
+   "name": "Sione Apa",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Deep Red",
+    "click-lsp2": "Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-8-sione-apa-rot-red-los-santos-pou"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Umkleide im Fitnessraum der Vice Seven Condominiums",
+     "locator_en": "Locker room of the Vice Seven Condominiums gym",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.sione-apa.yellow",
+   "album_no": 9,
+   "name": "Sione Apa",
+   "variant": "yellow",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Yellow",
+    "click-lsp2": "Yellow"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Grayson",
+     "locator_de": "In einer Zeitschrift auf einer seitlichen Veranda",
+     "locator_en": "Tucked into a magazine on a side porch",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.dravy-mease.silver",
+   "album_no": 10,
+   "name": "Dravy Mease",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Silver",
+    "click-lsp2": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Washington Beach",
+     "locator_de": "Flur am Pool im ersten Obergeschoss, bei einer Kiste mit Sportandenken",
+     "locator_en": "Second-floor poolside hallway, with a box of sports memorabilia",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.dravy-mease.deep-red",
+   "album_no": 11,
+   "name": "Dravy Mease",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Deep Red",
+    "click-lsp2": "Deep Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Geländer vor Skeeter's",
+     "locator_en": "Banister in front of Skeeter's",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.dravy-mease.yellow",
+   "album_no": 12,
+   "name": "Dravy Mease",
+   "variant": "yellow",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Yellow",
+    "click-lsp2": "Yellow"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "An Spinden in einem Container am Trainingsbereich Muscle Sands",
+     "locator_en": "On lockers inside a shipping container at the Muscle Sands workout area",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.maximus-goldbart.silver",
+   "album_no": 13,
+   "name": "Maximus Goldbart",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Silver",
+    "click-lsp2": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Southwind",
+     "locator_de": "TV-Möbel vor dem Schuppen unter einem Haus",
+     "locator_en": "TV stand outside the shed below a house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.maximus-goldbart.deep-red",
+   "album_no": 14,
+   "name": "Maximus Goldbart",
+   "variant": "deep-red",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Deep Red",
+    "click-lsp2": "Deep Red"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Salton",
+     "locator_de": "Schachtisch direkt vor einem Gebäude",
+     "locator_en": "Chess table just outside a building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.maximus-goldbart.yellow",
+   "album_no": 15,
+   "name": "Maximus Goldbart",
+   "variant": "yellow",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Yellow",
+    "click-lsp2": "Yellow"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-15-maximus-goldbart-gelb-yellow-lo"
+   ],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Regal an der Rückwand einer Garage",
+     "locator_en": "Shelf on the back wall of a garage",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.rider-butler.bronze",
+   "album_no": 16,
+   "name": "Rider Butler",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Bronze",
+    "click-lsp2": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Balsero",
+     "locator_de": "Wohnzimmer eines Wohnwagens",
+     "locator_en": "Living room of a trailer",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.rider-butler.silver",
+   "album_no": 17,
+   "name": "Rider Butler",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Silver",
+    "click-lsp2": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Lummox County · Millport",
+     "locator_de": "Boden neben einer Bank am Bahnhof",
+     "locator_en": "Floor next to a bench at the train station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.rider-butler.gold",
+   "album_no": 18,
+   "name": "Rider Butler",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Gold",
+    "click-lsp2": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Bank in einem Schwimmbadbereich",
+     "locator_en": "Bench in a swimming pool area",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.laki-maivia.bronze",
+   "album_no": 19,
+   "name": "Laki Maivia",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Bronze",
+    "click-lsp2": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "c-karte-19-laki-maivia-bronze-los-santos-p"
+   ],
+   "occurrences": [
+    {
+     "region": "Mariana County · Cottonmouth Lake",
+     "locator_de": "In einem Tresor",
+     "locator_en": "Inside a safe",
+     "requirement_de": "Tresorcode 44017 laut Quellen.",
+     "requirement_en": "Safe code 44017 per the sources.",
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.laki-maivia.silver",
+   "album_no": 20,
+   "name": "Laki Maivia",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Silver",
+    "click-lsp2": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Ocean Beach",
+     "locator_de": "Dachterrasse bei den Trainingsgeräten, über eine Leiter erreichbar",
+     "locator_en": "Rooftop living area near workout equipment, reached by a ladder",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.laki-maivia.gold",
+   "album_no": 21,
+   "name": "Laki Maivia",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Gold",
+    "click-lsp2": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [
+    "v9-edba41c8"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Rialto Islands",
+     "locator_de": "Trainingsraum im Obergeschoss eines Hauses",
+     "locator_en": "Workout room on the second floor of a house",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.randolph-topolski.bronze",
+   "album_no": 22,
+   "name": "Randolph Topolski",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Bronze",
+    "click-lsp2": "Bronze"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Boden einer kleinen Hütte",
+     "locator_en": "Floor of a small shack",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.randolph-topolski.silver",
+   "album_no": 23,
+   "name": "Randolph Topolski",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Silver",
+    "click-lsp2": "Silver"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Kelly County · Manifest Canyon",
+     "locator_de": "Oberer Teil der Scheune der Apfelplantage, Zugang über einen Traktor an der Rückseite",
+     "locator_en": "Upper part of the apple-orchard barn, entered by climbing a tractor at the back",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.los-santos-pounders.randolph-topolski.gold",
+   "album_no": 24,
+   "name": "Randolph Topolski",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lsp2": "none stated",
+    "noob-lsp2": "Gold",
+    "click-lsp2": "Gold"
+   },
+   "read_pages_naming_identity": 3,
+   "read_pages_not_evidently_dependent": 3,
+   "grade": "B",
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Tequesta",
+     "locator_de": "Dach, neben einem Stuhl vor einer verschlossenen Dachtür",
+     "locator_en": "Roof, next to a chair outside a locked roof door",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lsp2",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [
+  {
+   "legacy_id": "kl-partyhaus",
+   "file": "public/data.js",
+   "candidate_item": "story.card.los-santos-pounders.lionel-taber.single",
+   "reason_de": "Sammeleintrag (Uhr, Magazin, Karte, Hund, Garagencode); die Karte „Lionel Taber“ ist nur ein Unterpunkt, keine 1:1-ID. Inhaltlich passend (Partyhaus Key Lento, Toilette; NoobFeed und The Click nennen dasselbe Haus)."
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Farben nur aus Zweitquellen",
+   "details": "PowerPyx nennt für dieses Set keine Farbe. Die Zuordnung Farbe ↔ Albumplatz stammt aus dem Ortsabgleich PowerPyx ↔ NoobFeed (gleiches Gebiet, gleiche Stelle) und aus den Platzbereichen bei The Click; sie ergibt ein einheitliches Muster (Apa, Mease, Goldbart: Silber/Dunkelrot/Gelb; Butler, Maivia, Topolski: Bronze/Silber/Gold). Suchtreffer von Dexerto (13 Silber, 19 Bronze) und ActuGaming (9 Gelb, 10 Silber, 12 Gelb) passen dazu. Die Reihenfolge innerhalb der Dreiergruppen ist damit abgeleitet, nicht wörtlich von einer gelesenen Seite je Platz genannt.",
+   "sources": [
+    "pp-lsp2",
+    "noob-lsp2",
+    "click-lsp2",
+    "dex-lsp2",
+    "actu-lsp2"
+   ]
+  },
+  {
+   "topic": "Farbname Rot / Dunkelrot",
+   "details": "NoobFeed schreibt „Deep Red“, The Click (laut Abrufantwort) bei Sione Apa „Red“, bei Mease und Goldbart „Deep Red“; der Altbestand führt Karte 8 als „Rot“. Register: „deep-red“. Die Anzeige im Spiel ist nicht belegt.",
+   "sources": [
+    "noob-lsp2",
+    "click-lsp2"
+   ]
+  },
+  {
+   "topic": "Randolph Topolski Bronze (Platz 22): Gebiet",
+   "details": "PowerPyx: Hamlet, Boden einer kleinen Hütte. NoobFeed und The Click: Bluegrass, Farmschuppen an der Farmers Walk, unter einem Stuhl. Gleiche Stelle mit anderer Gebietsbezeichnung oder Zweitfundort – ungeklärt; nicht als zweites Vorkommen übernommen.",
+   "sources": [
+    "pp-lsp2",
+    "noob-lsp2",
+    "click-lsp2"
+   ]
+  },
+  {
+   "topic": "Abweichende Ortsangaben",
+   "details": "Laki Maivia Gold: PowerPyx „Rialto Islands“, NoobFeed/The Click „Casanova Island“ (Altbestand: Casanova Island). Sione Apa Silber: PowerPyx „Apartment 23“, NoobFeed „Apartment 21“. Rider Butler Gold: PowerPyx Bank am Pool, NoobFeed Sockel einer Palme am Pool im Hummingbird Park. Topolski Silber: PowerPyx oberer Scheunenteil, NoobFeed kleiner Hinterraum.",
+   "sources": [
+    "pp-lsp2",
+    "noob-lsp2",
+    "click-lsp2"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "Keine der gelesenen Seiten weist eine eigene Erhebung nach. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität (Name und Variante). Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-lsp2",
+    "noob-lsp2",
+    "click-lsp2"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 24,
+  "identity_listed": 24,
+  "with_two_read_pages": 24,
+  "with_two_read_pages_not_evidently_dependent": 24,
+  "grade_B": 24,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 24,
+  "multi_location_items": 0,
+  "legacy_mapped": 6,
+  "legacy_ids_mapped": 6,
+  "legacy_unmapped": 1,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "The Click: direkter Download zeigte eine Warteseite („One moment, please“); nicht umgangen. Gelesen über das Abrufwerkzeug, dessen Antwort die Tabelle zusammenfasst – kein wörtlicher Tabellenabgleich.",
+  "Push Square, Dexerto, ActuGaming nur als Suchtreffer.",
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
+ ]
+}

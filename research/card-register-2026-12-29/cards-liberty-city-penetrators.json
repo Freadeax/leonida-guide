@@ -1,0 +1,1232 @@
+{
+ "schema": "leonida.research.candidate/v1-proposal",
+ "mode": "story",
+ "batch_id": "story-p1-2026-12-29-cards-liberty-city-penetrators",
+ "date": "2026-12-29",
+ "status": "review-required",
+ "notice": "Identity register candidate; no positions; no publication or map import. 12 players: six with one album slot (variant \"single\" is an editorial placeholder; NoobFeed writes \"Standard\"), three in silver/navy-blue/bright-orange (slots 7–15) and three in bronze/silver/gold (slots 16–24). Slugs \"navy-blue\" and \"bright-orange\" follow The Click/NoobFeed; PowerPyx writes \"Blue\" and \"Orange\" – in-game labels not verified. Primary occurrence text follows PowerPyx.",
+ "set": {
+  "id": "story.cardset.liberty-city-penetrators",
+  "name": "Liberty City Penetrators",
+  "target_expected": 24,
+  "target_source": "pp-lcp"
+ },
+ "sources": {
+  "pp-lcp": {
+   "name": "PowerPyx: Liberty City Penetrators Collectible Card Set Locations",
+   "url": "https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/",
+   "published_at": "2026-12-05",
+   "modified_at": "2026-12-27",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries with album number, player, colour for 18 of them, county and area; no placeholders; three break-ins noted; no chapter requirements.",
+   "retrieval_note": "Fetch service returned a stored copy dated 2026-12-28; no newer live fetch in this run."
+  },
+  "click-lcp": {
+   "name": "The Click GG: Liberty City Penetrators Card Locations – 24-Card Checklist",
+   "url": "https://www.theclick.gg/?p=126451",
+   "published_at": "2026-11-28",
+   "modified_at": "2026-12-08",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 rows with player, colour, district and spot; no album numbers; one alternative (D'Angelou Miles); method not stated."
+  },
+  "noob-lcp": {
+   "name": "NoobFeed: All Liberty City Penetrators Collectible Card Locations",
+   "url": "https://www.noobfeed.com/articles/gta-6-liberty-city-penetrators-collectible-card",
+   "published_at": "2026-11-28",
+   "modified_at": "2026-11-29",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "independent_of": [],
+   "evidence": "24 entries in the same alphabetical order and with the same colour names and areas as The Click; no alternatives; no statement on data collection."
+  },
+  "ps-lcp": {
+   "name": "Push Square: Liberty City Penetrators Card Locations (WIP)",
+   "url": "https://www.pushsquare.com/guides/gta-6-liberty-city-penetrators-card-locations",
+   "published_at": null,
+   "modified_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "PS5",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "snippet",
+   "independent_of": [],
+   "evidence": "Search snippet only: 1 card documented so far."
+  }
+ },
+ "items": [
+  {
+   "id": "story.card.liberty-city-penetrators.asher-rodriguez.single",
+   "album_no": 1,
+   "album_no_source": "pp-lcp",
+   "name": "Asher Rodriguez",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcp": "none stated",
+    "click-lcp": "not specified",
+    "noob-lcp": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · Tequesta",
+     "locator_de": "Parkdeck eines Bankgebäudes",
+     "locator_en": "Parking deck of a bank building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 1",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Tequesta, condominium top deck",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Tequesta",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.wenyen-deng.single",
+   "album_no": 2,
+   "album_no_source": "pp-lcp",
+   "name": "Wenyen Deng",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcp": "none stated",
+    "click-lcp": "not specified",
+    "noob-lcp": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Watson Bay",
+     "locator_de": "Hinter einem Gebäude, unter dem Schild einer Sportsbar",
+     "locator_en": "Behind a building, below a sports-bar sign",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 2",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Watson Bay, electrical box",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Watson Bay",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.dangelou-miles.single",
+   "album_no": 3,
+   "album_no_source": "pp-lcp",
+   "name": "D'Angelou Miles",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcp": "none stated",
+    "click-lcp": "not specified",
+    "noob-lcp": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "v9-b0104993"
+   ],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Stuhl auf einem Balkon im dritten Stock",
+     "locator_en": "Chair on a third-floor balcony",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 3",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Waning Sands, villa balcony (alt: Key Lento)",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Waning Sands",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    },
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Rechteckiges betretbares Gebäude südlich einer Bar, in einer Kiste",
+     "locator_en": "Rectangular enterable building south of a bar, in a box",
+     "requirement_de": null,
+     "requirement_en": null,
+     "occurrence_kind": "alternative-reported",
+     "source_refs": [
+      {
+       "source": "click-lcp",
+       "locator": "Ausweichort laut The Click; deckt sich mit dem Bestandseintrag",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "note_de": "Alt-ID beschreibt den Fundort in Key Lento (bei The Click Ausweichort); PowerPyx/NoobFeed nennen Waning Sands. Identität widerspruchsfrei, zwei Fundorte gemeldet."
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.lamont-berry.single",
+   "album_no": 4,
+   "album_no_source": "pp-lcp",
+   "name": "Lamont Berry",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcp": "none stated",
+    "click-lcp": "not specified",
+    "noob-lcp": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · Little Cuba",
+     "locator_de": "Kühlschrank in einem Haus",
+     "locator_en": "Fridge inside a house",
+     "requirement_de": "Einbruch nötig",
+     "requirement_en": "Break-in",
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 4",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Little Cuba, house fridge",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Little Cuba",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.dimitri-petrov.single",
+   "album_no": 5,
+   "album_no_source": "pp-lcp",
+   "name": "Dimitri Petrov",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcp": "none stated",
+    "click-lcp": "not specified",
+    "noob-lcp": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Belville",
+     "locator_de": "Tribüne an einem Basketballplatz",
+     "locator_en": "Bleachers by a basketball court",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 5",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Belville, basketball court bleachers",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Belville",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.taylor-blanc.single",
+   "album_no": 6,
+   "album_no_source": "pp-lcp",
+   "name": "Taylor Blanc",
+   "variant": "single",
+   "variant_as_named": {
+    "pp-lcp": "none stated",
+    "click-lcp": "not specified",
+    "noob-lcp": "Standard"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · Southside",
+     "locator_de": "Büro einer Tankstelle",
+     "locator_en": "Office of a gas station",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 6",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Southside, gas station office desk",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Southside",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.alexander-avain.silver",
+   "album_no": 7,
+   "album_no_source": "pp-lcp",
+   "name": "Alexander Avain",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcp": "Silver",
+    "click-lcp": "Silver",
+    "noob-lcp": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-7-alexander-avain-silber-silver-li"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · Crosstown",
+     "locator_de": "Wohnung im dritten Stock westlich des Clubs Jack of Hearts",
+     "locator_en": "Third-floor apartment west of the Jack of Hearts club",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 7",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Crosstown, apartment closet",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Crosstown",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.alexander-avain.navy-blue",
+   "album_no": 8,
+   "album_no_source": "pp-lcp",
+   "name": "Alexander Avain",
+   "variant": "navy-blue",
+   "variant_as_named": {
+    "pp-lcp": "Blue",
+    "click-lcp": "Navy Blue",
+    "noob-lcp": "Navy Blue"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-8-alexander-avain-blau-blue-libert"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Hamlet",
+     "locator_de": "Hinterraum eines Lebensmittelmarkts",
+     "locator_en": "Back room of a food mart",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 8",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Hamlet, staff room",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Hamlet",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ],
+   "note_de": "Alt-ID führt die Farbe als „Blau“ (wie PowerPyx)."
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.alexander-avain.bright-orange",
+   "album_no": 9,
+   "album_no_source": "pp-lcp",
+   "name": "Alexander Avain",
+   "variant": "bright-orange",
+   "variant_as_named": {
+    "pp-lcp": "Orange",
+    "click-lcp": "Bright Orange",
+    "noob-lcp": "Bright Orange"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice Beach · Ocean Beach",
+     "locator_de": "Zweiter Stock, unter einer Couch vor einem Zimmer",
+     "locator_en": "Second floor, below a couch outside a room",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 9",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Ocean Beach, apartment balcony",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Ocean Beach",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.remy-herbert.silver",
+   "album_no": 10,
+   "album_no_source": "pp-lcp",
+   "name": "Remy Herbert",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcp": "Silver",
+    "click-lcp": "Silver",
+    "noob-lcp": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-10-remy-herbert-silber-silver-libe"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · Little Cuba",
+     "locator_de": "Betretbare Wohnung im zweiten Stock östlich eines Pfandhauses",
+     "locator_en": "Enterable second-floor apartment east of a pawn shop",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 10",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Little Cuba, upstairs apartment",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Little Cuba",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.remy-herbert.navy-blue",
+   "album_no": 11,
+   "album_no_source": "pp-lcp",
+   "name": "Remy Herbert",
+   "variant": "navy-blue",
+   "variant_as_named": {
+    "pp-lcp": "Blue",
+    "click-lcp": "Navy Blue",
+    "noob-lcp": "Navy Blue"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "Garage mit Fitnessraum",
+     "locator_en": "Garage with a gym",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 11",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Capri, villa gym",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Capri",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.remy-herbert.bright-orange",
+   "album_no": 12,
+   "album_no_source": "pp-lcp",
+   "name": "Remy Herbert",
+   "variant": "bright-orange",
+   "variant_as_named": {
+    "pp-lcp": "Orange",
+    "click-lcp": "Bright Orange",
+    "noob-lcp": "Bright Orange"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Key Lento",
+     "locator_de": "Auf einem Basketballplatz, bei einer Tasche",
+     "locator_en": "Inside a basketball court, near a bag",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 12",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Key Lento, resort basketball court",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Key Lento",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.rion-yapa.silver",
+   "album_no": 13,
+   "album_no_source": "pp-lcp",
+   "name": "Rion Yapa",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcp": "Silver",
+    "click-lcp": "Silver",
+    "noob-lcp": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-13-rion-yapa-silber-silver-liberty"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · Crosstown",
+     "locator_de": "Garage voller Sneaker-Kartons unter dem Highway",
+     "locator_en": "Garage full of sneaker boxes under the highway",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 13",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Crosstown, storage unit",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Crosstown",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.rion-yapa.navy-blue",
+   "album_no": 14,
+   "album_no_source": "pp-lcp",
+   "name": "Rion Yapa",
+   "variant": "navy-blue",
+   "variant_as_named": {
+    "pp-lcp": "Blue",
+    "click-lcp": "Navy Blue",
+    "noob-lcp": "Navy Blue"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice Beach · Penmarch Isle",
+     "locator_de": "Rückseite eines Gebäudes neben dem Personaleingang",
+     "locator_en": "Back of a building beside the employee entrance",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 14",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Penmarch Isle, medical centre",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Penmarch Isle",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.rion-yapa.bright-orange",
+   "album_no": 15,
+   "album_no_source": "pp-lcp",
+   "name": "Rion Yapa",
+   "variant": "bright-orange",
+   "variant_as_named": {
+    "pp-lcp": "Orange",
+    "click-lcp": "Bright Orange",
+    "noob-lcp": "Bright Orange"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Leonard County · Waning Sands",
+     "locator_de": "Pavillon am Wasser",
+     "locator_en": "Pavilion by the water",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 15",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Waning Sands, eastern island south tip",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Waning Sands",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.lev-volkov.bronze",
+   "album_no": 16,
+   "album_no_source": "pp-lcp",
+   "name": "Lev Volkov",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lcp": "Bronze",
+    "click-lcp": "Bronze",
+    "noob-lcp": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · La Perle",
+     "locator_de": "Dritte Wohnung im zweiten Stock",
+     "locator_en": "Third apartment on the second floor",
+     "requirement_de": "Einbruch nötig",
+     "requirement_en": "Break-in",
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 16",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: La Perle, apartment TV shelf",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: La Perle",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.lev-volkov.silver",
+   "album_no": 17,
+   "album_no_source": "pp-lcp",
+   "name": "Lev Volkov",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcp": "Silver",
+    "click-lcp": "Silver",
+    "noob-lcp": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Capri",
+     "locator_de": "In einer Garage",
+     "locator_en": "Inside a garage",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 17",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Northwest Capri, villa detached gym",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Capri",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.lev-volkov.gold",
+   "album_no": 18,
+   "album_no_source": "pp-lcp",
+   "name": "Lev Volkov",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lcp": "Gold",
+    "click-lcp": "Gold",
+    "noob-lcp": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice Beach · Leaf Links",
+     "locator_de": "Basketballplatz",
+     "locator_en": "Basketball court",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 18",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Delamore Drive mansion, court chair",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Delamore Drive",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.demario-richardson.bronze",
+   "album_no": 19,
+   "album_no_source": "pp-lcp",
+   "name": "Demario Richardson",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lcp": "Bronze",
+    "click-lcp": "Bronze",
+    "noob-lcp": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · Salton",
+     "locator_de": "Regal in der Garage ganz rechts",
+     "locator_en": "Shelf in the rightmost garage",
+     "requirement_de": "Einbruch nötig",
+     "requirement_en": "Break-in",
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 19",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Salton, container shelf",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Salton",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.demario-richardson.silver",
+   "album_no": 20,
+   "album_no_source": "pp-lcp",
+   "name": "Demario Richardson",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcp": "Silver",
+    "click-lcp": "Silver",
+    "noob-lcp": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice Beach · Ocean Beach",
+     "locator_de": "Dach eines Sportgeschäfts",
+     "locator_en": "Roof of a sports-store building",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 20",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Ocean Beach, rooftop chair",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Ocean Beach",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.demario-richardson.gold",
+   "album_no": 21,
+   "album_no_source": "pp-lcp",
+   "name": "Demario Richardson",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lcp": "Gold",
+    "click-lcp": "Gold",
+    "noob-lcp": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "c-karte-21-demario-richardson-gold-liberty"
+   ],
+   "occurrences": [
+    {
+     "region": "Kelly County · Port Gellhorn",
+     "locator_de": "Regal im Hinterraum eines Juwelier- und Pfandhauses",
+     "locator_en": "Shelf in the back room of a jewellery and pawn shop",
+     "requirement_de": "Hinterraum des Ladens",
+     "requirement_en": "Back room of the shop",
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 21",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Port Gellhorn, pawn storeroom",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Port Gellhorn",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.noah-marcus.bronze",
+   "album_no": 22,
+   "album_no_source": "pp-lcp",
+   "name": "Noah Marcus",
+   "variant": "bronze",
+   "variant_as_named": {
+    "pp-lcp": "Bronze",
+    "click-lcp": "Bronze",
+    "noob-lcp": "Bronze"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [
+    "v9-b68b84ab"
+   ],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice Beach · Vespucci Island",
+     "locator_de": "Billardtisch in einer Garage",
+     "locator_en": "Pool table inside a garage",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 22",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Vespucci Island, mansion garage",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Vespucci Island",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.noah-marcus.silver",
+   "album_no": 23,
+   "album_no_source": "pp-lcp",
+   "name": "Noah Marcus",
+   "variant": "silver",
+   "variant_as_named": {
+    "pp-lcp": "Silver",
+    "click-lcp": "Silver",
+    "noob-lcp": "Silver"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Vice-Dale County · Vice City · Tequesta Retreat",
+     "locator_de": "Auf einem Tisch in einem Zelt",
+     "locator_en": "On a table in a tent",
+     "requirement_de": null,
+     "requirement_en": null,
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 23",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Tequesta Retreat, gazebo table",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Tequesta Retreat",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  },
+  {
+   "id": "story.card.liberty-city-penetrators.noah-marcus.gold",
+   "album_no": 24,
+   "album_no_source": "pp-lcp",
+   "name": "Noah Marcus",
+   "variant": "gold",
+   "variant_as_named": {
+    "pp-lcp": "Gold",
+    "click-lcp": "Gold",
+    "noob-lcp": "Gold"
+   },
+   "grade": "B",
+   "read_pages_naming_identity": 3,
+   "legacy_ids": [],
+   "occurrences": [
+    {
+     "region": "Mariana County · Mile Zero Air Station",
+     "locator_de": "Oben auf dem Turm",
+     "locator_en": "Top of the tower",
+     "requirement_de": "The Click: Transportmittel zur Insel nötig",
+     "requirement_en": "The Click: transport to the island needed",
+     "source_refs": [
+      {
+       "source": "pp-lcp",
+       "locator": "Albumkarte 24",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "click-lcp",
+       "locator": "Gebiet laut Seite: Riquezas Keys, west coast tower",
+       "evidence_kind": "read-text"
+      },
+      {
+       "source": "noob-lcp",
+       "locator": "Gebiet laut Seite: Riquezas Keys",
+       "evidence_kind": "read-text"
+      }
+     ],
+     "position": null,
+     "position_status": "unverified"
+    }
+   ]
+  }
+ ],
+ "legacy_unmapped": [
+  {
+   "legacy_id": "kl-karten-rusty",
+   "legacy_name": "Karten rund um The Rusty Anchor",
+   "reason": "Sammelort mit mehreren Karten aus verschiedenen Sets (u. a. D'Angelou Miles); keine 1:1-Karten-ID. D'Angelou Miles hat zusätzlich die eigene Alt-ID v9-b0104993 – mögliche Dublette im Bestand.",
+   "candidate_item": "story.card.liberty-city-penetrators.d-angelou-miles.single"
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Farbnamen",
+   "details": "PowerPyx „Blue“/„Orange“, The Click und NoobFeed „Navy Blue“/„Bright Orange“. Register-Slugs folgen The Click/NoobFeed; Anzeige im Spiel nicht geprüft.",
+   "sources": [
+    "pp-lcp",
+    "click-lcp",
+    "noob-lcp"
+   ]
+  },
+  {
+   "topic": "Noah Marcus (Gold): Gebiet",
+   "details": "PowerPyx: Mile Zero Air Station (Turm). The Click/NoobFeed: Riquezas Keys, Turm an der Westküste. Vermutlich derselbe Turm mit anderer Gebietsbezeichnung; nicht gesichert.",
+   "sources": [
+    "pp-lcp",
+    "click-lcp",
+    "noob-lcp"
+   ]
+  },
+  {
+   "topic": "Lev Volkov (Gold): Gebiet",
+   "details": "PowerPyx: Leaf Links (Basketballplatz). The Click/NoobFeed: Villa am Delamore Drive, am Platz. Vermutlich Zone vs. Straßenname.",
+   "sources": [
+    "pp-lcp",
+    "click-lcp",
+    "noob-lcp"
+   ]
+  },
+  {
+   "topic": "Abweichende Detailbeschreibungen",
+   "details": "Wenyen Deng: PowerPyx hinter einem Gebäude unter einem Schild, The Click Elektrokasten. Demario Richardson (Bronze): PowerPyx Garage, The Click Container. Rion Yapa (Orange): Pavillon vs. Südspitze einer Insel. Jeweils gleiches Gebiet.",
+   "sources": [
+    "pp-lcp",
+    "click-lcp"
+   ]
+  },
+  {
+   "topic": "Unabhängigkeit der Quellen",
+   "details": "PowerPyx, The Click und NoobFeed nennen dieselben Identitäten. Keine Seite weist eine eigene Erhebung nach; The Click und NoobFeed verwenden dieselben Farbbezeichnungen und fast durchgehend dieselben Gebietsangaben (beide alphabetisch bzw. nach derselben Vorlage sortiert) und sind vermutlich nicht unabhängig voneinander. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität. Echte Unabhängigkeit ist nicht belegt.",
+   "sources": [
+    "pp-lcp",
+    "click-lcp",
+    "noob-lcp"
+   ]
+  }
+ ],
+ "unlock_conditions": [
+  {
+   "card": "Lamont Berry, Lev Volkov (Bronze), Demario Richardson (Bronze)",
+   "kind": "break-in",
+   "de": "Laut PowerPyx jeweils Einbruch nötig; keine Kapitelbedingung genannt (allgemeiner PowerPyx-Hinweis: Türen/Garagen aufbrechen erst ab Kapitel 3).",
+   "en": "Per PowerPyx a break-in is needed in each case; no chapter stated (general PowerPyx note: breaking into doors/garages only from Chapter 3).",
+   "sources": [
+    "pp-lcp"
+   ]
+  },
+  {
+   "card": "Noah Marcus (Gold)",
+   "kind": "vehicle",
+   "de": "Turm auf einer Insel; Transportmittel nötig (The Click).",
+   "en": "Tower on an island; transport needed (The Click).",
+   "sources": [
+    "click-lcp"
+   ]
+  }
+ ],
+ "metrics": {
+  "target_expected": 24,
+  "identity_listed": 24,
+  "grade_B": 24,
+  "grade_C": 0,
+  "grade_D": 0,
+  "with_occurrence": 24,
+  "with_multiple_occurrences": 1,
+  "legacy_mapped": 7,
+  "legacy_ids_total": 7,
+  "mapping_ready": 0,
+  "ingame_verified": 0
+ },
+ "not_run": [
+  "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt.",
+  "Seiteninhalte wurden über den Abrufdienst als strukturierte Auszüge gelesen, nicht als Rohtext; Einzelwörter (Schreibweisen) können vom Seitentext abweichen.",
+  "YouTube/Reddit nicht ausgewertet.",
+  "Dexerto-Wiki, gta.wiki, finalboss.io, mapmaster.io, actugaming.net, magicgameworld.com nur als Suchtreffer gesehen, nicht gelesen.",
+  "Push Square nur als Suchtreffer (1 Karte dokumentiert).",
+  "Keine Vandal-Seite zu diesem Set gesucht/gefunden.",
+  "Albumnummern stammen allein von PowerPyx (Bestand stützt 7, 8, 10, 13, 21)."
+ ]
+}
