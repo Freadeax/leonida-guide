@@ -441,7 +441,7 @@
         }
       ],
       "preparable": true,
-      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden; Farb-Slugs vereinheitlicht (Grundfarbe ohne Tonzusatz: red, blue, orange; früher deep-red, navy-blue, light-blue, bright-orange; Regel und Test in tools/register_summary.mjs). Weiter offen bis done: Gate inventory (Alt-ID-Zuordnung als v0.3-Batch, kein Import erfolgt), Empfehlungen der Prüfer ins Register übernehmen (ActuGaming/The Click/Vandal als gelesene Quellen, Ratface-Grad, Namensvarianten Manatees), Pounders Farbe-Albumplatz, Manatees Platz 9, keine Positionen, keine Ingame-Prüfung. Dateien: research/card-register-2026-12-29/, research/source-audit-2026-12-29/cards-los-santos-panic.json, research/zweitpruefung-2026-12-29/karten/."
+      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden; Farb-Slugs vereinheitlicht (Grundfarbe ohne Tonzusatz: red, blue, orange; früher deep-red, navy-blue, light-blue, bright-orange; Regel und Test in tools/register_summary.mjs). Weiter offen bis done: Gate inventory (Alt-ID-Zuordnung als v0.3-Batch, kein Import erfolgt), Pounders Farbe-Albumplatz, Manatees Platz 9, keine Positionen, keine Ingame-Prüfung. Empfehlungen der Prüfer sind übernommen (gelesene Quellen ergänzt, Ratface Grad B, Namensvarianten Manatees). Dateien: research/card-register-2026-12-29/, research/source-audit-2026-12-29/cards-los-santos-panic.json, research/zweitpruefung-2026-12-29/karten/."
     },
     {
       "id": "basketball-register",
@@ -533,7 +533,7 @@
         }
       ],
       "preparable": true,
-      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden. Vor einem Import zu klären: Thundergulf gegen Thundergolf (drei Listen schreiben -golf), Gebiet Starlet Motel Construction (Port Gellhorn nicht gedeckt, allthings.how nennt Frogswater), leere area bei fünf Sprüngen (Saputka River, Key Lento Bridge West und East, Richard Barebone Overpass North und South), Hinweis Berserker Sanchez hat eine zweite Seite. Ortsdetails von 106 Sprüngen weiter nur von einer schwachen Seite. Gate inventory offen."
+      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden. Empfehlungen übernommen (fünf Gebiete ergänzt, zwei Seiten als gelesen, Berserker Sanchez). Vor einem Import zu klären: Thundergulf gegen Thundergolf (drei Listen schreiben -golf), Gebiet Starlet Motel Construction (im Register jetzt ungeklärt). Ortsdetails von 106 Sprüngen weiter nur von einer schwachen Seite. Gate inventory offen."
     },
     {
       "id": "weapon-register",
@@ -579,7 +579,7 @@
         }
       ],
       "preparable": true,
-      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden, Varianten mit Auflagen vor Import: Kennzahl 'nur 10 Varianten auf zwei Seiten' ist falsch (130), src-Felder ergänzen; Spangled statt Sprangled und Nite Raptor als Vorgabe; BZI/DZI, Hauners/Haunser, Vom/VOM Feuer, WCR1/WCR-1 am Spielmenü klären, erst dann IDs einfrieren; vier Erwerbsangaben berichtigen oder als Konflikt führen (Kingpin Heathen, Little Friend W-10, Raul's 1922, Mossy Mediator); Preisnotiz Vice City Heathen streichen; Bestandsquelle ist data.js 18, gebiete.js 104, community.js 8, nicht funde.js; Cursed Knife existiert als Easter-Egg-Eintrag in nachtrag.js. Gate inventory offen."
+      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden, Varianten mit Auflagen vor Import: BZI/DZI, Hauners/Haunser, Vom/VOM Feuer, WCR1/WCR-1 am Spielmenü klären, erst dann IDs einfrieren; Erwerb von Little Friend W-10, Raul's 1922 und Mossy Mediator als Konflikt geführt. Übrige Empfehlungen übernommen (130 Varianten auf mindestens zwei Herausgebern, src-Felder, Spangled und Nite Raptor, Kingpin Heathen, Preisnotizen). Bestandsquelle ist data.js 18, gebiete.js 104, community.js 8, nicht funde.js; Cursed Knife existiert als Easter-Egg-Eintrag in nachtrag.js. Gate inventory offen."
     },
     {
       "id": "map-quality",
@@ -628,7 +628,7 @@
       ],
       "evidence": [],
       "preparable": true,
-      "note": "Vorbereitung 29.12.2026: 31 Einzelclaims (8 auf zwei gelesenen Seiten), Randy-Kette und freie Verkäufe getrennt modelliert, 9 Widersprüche zwischen Bestand und Quellen gelistet; kein Guide nennt einen Patchstand. Nichts importiert. research/economy-catalog-2026-12-29/."
+      "note": "Vorbereitung 29.12.2026: 31 Einzelclaims (8 auf zwei gelesenen Seiten), Randy-Kette und freie Verkäufe getrennt modelliert, 9 Widersprüche zwischen Bestand und Quellen gelistet; kein Guide nennt einen Patchstand. Nichts importiert. research/economy-catalog-2026-12-29/. Stand später am 29.12.: die 9 Widersprüche sind entschieden, soweit ohne Wartungskern möglich, mit unabhängiger Gegenprüfung; App-Texte korrigiert (research/economy-resolution-2026-12-29/). Offen: Art-Feld im Katalog, Listeneinträge in nachtrag.js, Glitch-Status Rote Scheune, Ingame."
     },
     {
       "id": "developer-catalog",

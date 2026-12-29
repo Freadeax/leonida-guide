@@ -95,9 +95,36 @@
    "platform": "unknown",
    "version": "unknown",
    "kind": "editorial-guide",
-   "read": "not-run",
+   "read": "page",
    "independent_of": [],
-   "evidence": "Not read: download showed a waiting page, the fetch tool returned a client error. Only a search snippet seen (Captain Kreuks Blue/Maroon/Purple rows)."
+   "evidence": "Read in the second review (second attempt; first read showed a waiting page): 36 identities with own location descriptions and street names; slot numbers 19, 28, 34, 36 match. Shares details with gamingdeputy.com; no statement on data collection.",
+   "read_by": "zweitpruefung-2026-12-29"
+  },
+  "gd-rat": {
+   "name": "Gaming Deputy (FR): Legends of Ratface",
+   "url": "https://www.gamingdeputy.com/france/gta-6-cartes-legends-of-ratface-emplacements-2/",
+   "published_at": "2026-12-16",
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "read_by": "zweitpruefung-2026-12-29",
+   "independent_of": [],
+   "evidence": "Read in the second review: album numbers 1–36, images from techwiser.com; may be connected to The Click."
+  },
+  "moba-rat": {
+   "name": "Mobalytics: Collectible Cards Map",
+   "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-collectible-cards-map",
+   "published_at": null,
+   "accessed_at": "2026-12-29",
+   "platform": "unknown",
+   "version": "unknown",
+   "kind": "editorial-guide",
+   "read": "page",
+   "read_by": "zweitpruefung-2026-12-29",
+   "independent_of": [],
+   "evidence": "Read in the second review (stored copy): card overview with 36 identities for this set."
   }
  },
  "items": [
@@ -111,9 +138,9 @@
     "noob-rat": "Purple",
     "gg-rat": "Purple"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -144,9 +171,9 @@
     "noob-rat": "Maroon",
     "gg-rat": "Maroon"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -177,9 +204,9 @@
     "noob-rat": "Blue",
     "gg-rat": "Blue"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -210,9 +237,9 @@
     "noob-rat": "Purple",
     "gg-rat": "Purple"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -243,9 +270,9 @@
     "noob-rat": "Maroon",
     "gg-rat": "Maroon"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -276,9 +303,9 @@
     "noob-rat": "Blue",
     "gg-rat": "Blue"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -309,9 +336,9 @@
     "noob-rat": "Purple",
     "gg-rat": "Purple"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -342,9 +369,9 @@
     "noob-rat": "Maroon",
     "gg-rat": "Maroon"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -375,9 +402,9 @@
     "noob-rat": "Blue",
     "gg-rat": "Blue"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -408,9 +435,9 @@
     "noob-rat": "Purple",
     "gg-rat": "Purple"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [
     "c-karte-10-illuminaughty-lila-purple-the-l"
    ],
@@ -443,9 +470,9 @@
     "noob-rat": "Maroon",
     "gg-rat": "Maroon"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -476,9 +503,9 @@
     "noob-rat": "Blue",
     "gg-rat": "Blue"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -509,9 +536,9 @@
     "noob-rat": "Purple",
     "gg-rat": "Purple"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -542,9 +569,9 @@
     "noob-rat": "Maroon",
     "gg-rat": "Maroon"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -575,9 +602,9 @@
     "noob-rat": "Blue",
     "gg-rat": "Blue"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [
     "c-karte-15-captain-kreuks-blau-blue-the-le"
    ],
@@ -610,9 +637,9 @@
     "noob-rat": "Purple",
     "gg-rat": "Purple"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -643,9 +670,9 @@
     "noob-rat": "Maroon",
     "gg-rat": "Maroon"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -676,9 +703,9 @@
     "noob-rat": "Blue",
     "gg-rat": "Blue"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -709,9 +736,9 @@
     "noob-rat": "Purple",
     "gg-rat": "Purple"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [
     "k-ratster"
    ],
@@ -744,9 +771,9 @@
     "noob-rat": "Maroon",
     "gg-rat": "Maroon"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -777,9 +804,9 @@
     "noob-rat": "Blue",
     "gg-rat": "Blue"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -810,9 +837,9 @@
     "noob-rat": "Purple",
     "gg-rat": "Purple"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -843,9 +870,9 @@
     "noob-rat": "Maroon",
     "gg-rat": "Maroon"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -876,9 +903,9 @@
     "noob-rat": "Blue",
     "gg-rat": "Blue"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -909,9 +936,9 @@
     "noob-rat": "Purple",
     "gg-rat": "Purple"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -942,9 +969,9 @@
     "noob-rat": "Maroon",
     "gg-rat": "Maroon"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -975,9 +1002,9 @@
     "noob-rat": "Blue",
     "gg-rat": "Blue"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [
     "v9-13cac0f2"
    ],
@@ -1010,9 +1037,9 @@
     "noob-rat": "Purple",
     "gg-rat": "Purple"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -1043,9 +1070,9 @@
     "noob-rat": "Maroon",
     "gg-rat": "Maroon"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -1076,9 +1103,9 @@
     "noob-rat": "Blue",
     "gg-rat": "Blue"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -1109,9 +1136,9 @@
     "noob-rat": "Purple",
     "gg-rat": "Purple"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -1142,9 +1169,9 @@
     "noob-rat": "Maroon",
     "gg-rat": "Maroon"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -1175,9 +1202,9 @@
     "noob-rat": "Blue",
     "gg-rat": "Blue"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -1208,9 +1235,9 @@
     "noob-rat": "Purple",
     "gg-rat": "Purple"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [
     "v9-cf761859"
    ],
@@ -1243,9 +1270,9 @@
     "noob-rat": "Maroon",
     "gg-rat": "Maroon"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -1276,9 +1303,9 @@
     "noob-rat": "Blue",
     "gg-rat": "Blue"
    },
-   "read_pages_naming_identity": 3,
-   "read_pages_not_evidently_dependent": 1,
-   "grade": "C",
+   "read_pages_naming_identity": 4,
+   "read_pages_not_evidently_dependent": 2,
+   "grade": "B",
    "legacy_ids": [],
    "occurrences": [
     {
@@ -1313,11 +1340,12 @@
   },
   {
    "topic": "Unabhängigkeit der Quellen",
-   "details": "NoobFeed folgt der PowerPyx-Route in identischer Reihenfolge; GAMES.GG übernimmt Platznummern, Gebietsnamen und weitgehend die Ortsbeschreibung. Beide sind erkennbar von PowerPyx abhängig. Für dieses Set gibt es damit zwar je Karte drei gelesene Seiten, aber faktisch eine Quellenkette. The Click konnte nicht gelesen werden. Keine der gelesenen Seiten weist eine eigene Erhebung nach. Grad B heißt hier nur: mindestens zwei gelesene Seiten nennen dieselbe Identität (Name und Variante). Echte Unabhängigkeit ist nicht belegt.",
+   "details": "NoobFeed folgt der PowerPyx-Route in identischer Reihenfolge; GAMES.GG übernimmt Platznummern, Gebietsnamen und weitgehend die Ortsbeschreibung. Beide sind erkennbar von PowerPyx abhängig. The Click war in der Zweitprüfung lesbar und nennt alle 36 Identitäten mit eigenen Ortsbeschreibungen; damit gibt es zwei nicht erkennbar voneinander abhängige Seiten (Grad C → B). read_pages_naming_identity zählt PowerPyx, NoobFeed, GAMES.GG und The Click; die wörtlichen Farbnamen je Karte bei The Click wurden nicht protokolliert und fehlen deshalb in variant_as_named. Keine Seite weist eine eigene Erhebung nach. Echte Unabhängigkeit ist nicht belegt.",
    "sources": [
     "pp-rat",
     "noob-rat",
-    "gg-rat"
+    "gg-rat",
+    "click-rat"
    ]
   },
   {
@@ -1328,15 +1356,24 @@
     "noob-rat",
     "gg-rat"
    ]
+  },
+  {
+   "topic": "Gebietsnamen einzelner Karten",
+   "details": "Platz 1 Ratface Lila: PowerPyx Lake Tallaloko, The Click „East Lummox“ (Tidewater Drive). Platz 9 iFred Blau: PowerPyx und The Click Downtown, Gaming Deputy „Vice Dock“.",
+   "sources": [
+    "pp-rat",
+    "click-rat",
+    "gd-rat"
+   ]
   }
  ],
  "metrics": {
   "target_expected": 36,
   "identity_listed": 36,
   "with_two_read_pages": 36,
-  "with_two_read_pages_not_evidently_dependent": 0,
-  "grade_B": 0,
-  "grade_C": 36,
+  "with_two_read_pages_not_evidently_dependent": 36,
+  "grade_B": 36,
+  "grade_C": 0,
   "grade_D": 0,
   "with_occurrence": 36,
   "multi_location_items": 0,
@@ -1347,8 +1384,13 @@
   "ingame_verified": 0
  },
  "not_run": [
-  "The Click (?p=134606): Warteseite beim Download, Abrufwerkzeug meldete Fehler – nicht gelesen, nicht umgangen.",
+  "The Click: kein wörtlicher Tabellenabgleich; Farbnamen je Karte nicht protokolliert.",
   "Push Square und Dexerto nur als Suchtreffer.",
   "Keine Ingame-Prüfung; Plattform/Version aller Guides unbekannt."
- ]
+ ],
+ "second_review": {
+  "date": "2026-12-29",
+  "report": "research/zweitpruefung-2026-12-29/karten/",
+  "applied": "The Click als gelesen geführt, 36 Karten von Grad C auf B gehoben, zwei Gebietsabweichungen vermerkt."
+ }
 }

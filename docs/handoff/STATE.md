@@ -5,7 +5,7 @@ Dieser Abschnitt ist der Einstieg. Darunter folgen der Ausgangsstand vom 28.12. 
 - Version 14.2.0. main `0dbea69`, `gh-pages` `ad4c7ba`; `build.json` der Live-Seite nennt `0dbea69`. Kein offener PR. Dieser Stand gilt vor dem Übergabe-PR, der nur `docs/handoff` und `CHANGELOG.md` ändert; SHAs danach neu lesen.
 - Am 29.12. auf `0dbea69` erneut ausgeführt: `npm run test:unit` (68 Node, 29 Python, grün), `npm run inventory` (1.723 Vorkommen, 1.682 mit Position, 41 ohne), Roadmap-Check (17 Aufgaben, gültig). `npm run check` (Chromium) und `npm run check:webkit` (WebKit 26.5) am Stand des Übergabe-PRs: je 0 Fehler, 0 Warnungen, 6 Profile × 19 Ansichten. Nicht geprüft: echtes iPad/Handy, Ingame.
 - Aufgaben laut `research/roadmap.json`: sechs `done`; `card-register`, `basketball-register`, `stunt-register`, `weapon-register` auf `review` (Gate `research-evidence` bestanden, Gate `inventory` nicht gelaufen); `map-quality`, `economy-catalog`, `developer-catalog`, `routing-ui`, `ingame-verification` auf `todo`; `online-data-compatibility`, `runtime-adapters` blockiert.
-- Nächste Schritte: siehe Ende von Nachtrag 4 (Empfehlungen der Prüfer übernehmen, dann Alt-ID-Zuordnung als v0.3-Batches).
+- Nächste Schritte: siehe Ende von Nachtrag 4. Die Empfehlungen der Prüfer sind für Stunts, Waffen und Karten übernommen (eigener Nachtrag unter Nachtrag 4), Basketball in PR #31; danach Alt-ID-Zuordnung als v0.3-Batches.
 - Offene Punkte der Oberfläche: siehe Nachträge 3, 5 und 6.
 - Der Squash-Commit von PR #29 trägt im Titel „14.1.0“; die Version ist 14.2.0.
 - Gemergte Zweige liegen noch auf GitHub und sind von Hand zu löschen (aus der Claude-Umgebung nicht möglich).
@@ -88,6 +88,15 @@ Basis `origin/main` `c42960f`. Arbeitsweise: Aufgaben, Prüfnachweise und Review
 
 Nächste Schritte in dieser Reihenfolge: (1) Empfehlungen der Prüfer in die vier Register übernehmen, je Register ein kleiner Zweig; (2) Alt-ID-Zuordnung und Schreibfehler im Bestand als v0.3-Batches, damit Gate `inventory` laufen kann; (3) Grundwaffen als Listeneinträge ohne Karte; (4) Widersprüche Wirtschaft im Bestand klären; (5) Schreibweisen und Farbnamen im Spiel prüfen.
 
+## Nachtrag 29.12.2026 · Stunt-, Waffen- und Karten-Register nachgezogen
+
+Basis `origin/main` `a5f6ad7`, zeitlich nach Nachtrag 6. Schritt (1) aus Nachtrag 4 für diese drei Register; das Basketball-Register läuft getrennt in PR #31. Lokal mit PAIEF geführt (je Register `npm run test:unit`, Roadmap-Check, `npm run registers`), gegengelesen von einem getrennten Prüfer mit anderem Modell gegen die Berichte der Zweitprüfung, nicht gegen die Webseiten.
+
+- Stunts: Gebiete für Saputka River, Key Lento Bridge West/East und Richard Barebone Overpass North/South ergänzt; Starlet Motel Construction ist jetzt ungeklärt. Thundergulf/Thundergolf bleibt offen. IDs unverändert.
+- Waffen: Varianten auf mindestens zwei Herausgebern 130 statt 10. Zwei Kandidaten-IDs heißen jetzt `…spangled-vatra` und `…star-spangled-556`. BZI/DZI, Hauners/Haunser, VOM/Vom und WCR1/WCR-1 bleiben bis zum Blick ins Spielmenü offen, ebenso der Erwerb von Little Friend W-10, Raul's 1922 und Mossy Mediator.
+- Karten: „Legends of Ratface“ Grad B (zweite Seite gelesen, Unabhängigkeit nicht belegt); offen bleiben Manatees Platz 9, die Schreibweise George/Georgie Macklerath und die abgeleitete Farbe ↔ Albumplatz bei Pounders.
+- Status aller drei bleibt `review`: Gate `inventory` ist `not-run`. Kein Import, keine Position, keine Ingame-Prüfung. Nächster Schritt: Alt-ID-Zuordnung als v0.3-Batches.
+
 ## Nachtrag 29.12.2026 (7) · Vercel parallel zu GitHub Pages
 
 - Auftrag Philipp: Vercel direkt starten, beide Wege vollständig bedienen, bis Vercel sauber läuft; erst danach über eine Abschaltung von Pages nachdenken.
@@ -121,6 +130,12 @@ Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen
 - Datenmodell: Profil erhält `kap` (1–6) und `mv: 3`. `S.einst.kapitel` bleibt der Wert, den Karte, Atlas und Suche lesen, und wird bei jedem Profilwechsel aus `kap` und den Haken gesetzt. Export enthält `kap`, Import übernimmt es.
 - Annahme, nicht belegt: Die Reihenfolge innerhalb eines Kapitels folgt der Quellenliste; parallele Missionsstränge sind dort nicht abgebildet. Deshalb zieht ein einzelner Haken nur frühere Kapitel nach, „Bis hierher erledigt“ ist eine bewusste Wahl des Spielers.
 - Offen: „verschiedene Möglichkeiten“ einer Mission (Entscheidungen, Enden) stehen weiter nur als Tricktext in `LH.MISSION_TIPPS`. Ein eigenes Feld dafür braucht belegte Daten je Mission.
+
+## Nachtrag 29.12.2026 (7) · Widersprüche in der Wirtschaft
+
+- Neun Widersprüche und der Zweifel zu Southside Storage entschieden, mit Gegenprüfung durch einen getrennten Prüfer: [research/economy-resolution-2026-12-29](../../research/economy-resolution-2026-12-29/README.md).
+- App-Texte in `data.js`, `data-en.js`, `community.js` korrigiert. Keine Ingame-Prüfung.
+- Offen: Listeneinträge in `nachtrag.js` nennen weiter Pauschalen (Wartung 0.3 korrigiert keine Listeneinträge), Art-Feld für den Katalog, Glitch-Status Rote Scheune. `economy-catalog` bleibt `todo` (Abhängigkeit `map-quality`).
 
 ## Nachtrag 29.12.2026 (7) · Basketball-Register berichtigt
 
