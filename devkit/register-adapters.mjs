@@ -4,13 +4,14 @@
 const fail = m => { throw new Error(m); };
 const text = x => typeof x === 'string' && x.trim().length > 0;
 const pair = (de, en) => text(de) && text(en) ? {de, en} : null;
-export const researchSourceId = key => 'research:' + key;
+// Schlüssel wie „pp“ kommen in mehreren Registern mit verschiedenen Seiten vor; dort trägt die ID den Bereich.
+export const researchSourceId = (key, scope = null) => 'research:' + (scope ? scope + '.' : '') + key;
 
-function sources(data, file) {
+function sources(data, file, scope = null) {
   return Object.entries(data.sources ?? {}).map(([key, s]) => {
     if (!text(s?.name) || !text(s?.url)) fail(`${file}: Quelle ${key} ohne Name oder URL`);
     return {
-      id: researchSourceId(key), name: s.name, url: s.url, kind: s.kind ?? null,
+      id: researchSourceId(key, scope), name: s.name, url: s.url, kind: s.kind ?? null,
       read: s.read ?? null, accessedAt: s.accessed_at ?? null,
       platform: s.platform ?? 'unknown', version: s.version ?? 'unknown',
     };
@@ -53,8 +54,91 @@ export function adaptCards(data, file) {
   };
 }
 
-/** Welche Datei von welchem Übersetzer gelesen wird. Weitere Register folgen in Schritt 2. */
+const COUNTIES = Object.freeze({'vice-dale': 'Vice-Dale County', mariana: 'Mariana County', kelly: 'Kelly County', leonard: 'Leonard County', lummox: 'Lummox County', ambrosia: 'Ambrosia County'});
+const county = (slug, file) => text(slug) ? {id: 'story.county.' + slug, name: COUNTIES[slug] ?? fail(`${file}: unbekanntes County ${slug}`)} : null;
+const noPosition = (e, file) => { if (e.position != null) fail(`${file}: ${e.id} trägt eine Position; Register dürfen keine setzen`); };
+const meta = (data, file, subtype, entries, conflicts) => ({file, batchId: data.batch_id ?? null, date: data.date ?? null, status: data.status ?? null, subtype, entries, conflicts});
+
+/** Basketballkörbe: ein Korb = eine Entität mit genau einem Kandidaten-Vorkommen. Der Name wird abgeleitet. */
+export function adaptHoops(data, file) {
+  if (!Array.isArray(data.entries)) fail(`${file}: kein Korbregister (entries)`);
+  const known = new Set(Object.keys(data.sources ?? {})), ZAEHLT = new Set(['basis', 'eindeutig', 'ausschluss', 'unsicher']);
+  const entities = data.entries.map(e => {
+    const locator = pair(e.locator?.de, e.locator?.en), group = county(e.county, file);
+    if (!text(e.id) || !text(e.area) || !text(e.landmark) || !locator || !group) fail(`${file}: Korb ${e.id} ohne Gebiet, Ortsmarke, County oder Ortsbeschreibung DE/EN`);
+    noPosition(e, file);
+    const evidence = Object.entries(e.match ?? {}).filter(([, m]) => ZAEHLT.has(m)).map(([key, m]) => {
+      if (!known.has(key)) fail(`${file}: ${e.id} verweist auf unbekannte Quelle ${key}`);
+      const ord = e.source_ordinals?.[key];
+      return {sourceId: researchSourceId(key, 'hoop'), locator: ord == null ? null : String(ord), kind: 'match-' + m};
+    });
+    if (!evidence.length) fail(`${file}: ${e.id} ohne Beleg`);
+    return {
+      id: e.id, kind: 'activity-reference', subtype: 'hoop',
+      name: {de: `Basketballkorb: ${e.area} – ${e.landmark}`, en: `Basketball hoop: ${e.area} – ${e.landmark}`}, nameDerived: true,
+      group, variant: null, grade: null,
+      attributes: {pagesReadConfirming: e.pages_read_confirming ?? null, conflict: e.conflict != null, ingameVerified: e.ingame_verified === true},
+      guideLinks: legacy(e.legacy_ids),
+      occurrences: [{region: `${group.name} · ${e.area}`, locator, requirement: null, occurrenceKind: 'primary', positionStatus: e.position_status ?? 'unverified', evidence}],
+    };
+  });
+  return {register: meta(data, file, 'hoop', entities.length, data.entries.filter(e => e.conflict != null).length), sources: sources(data, file, 'hoop'), entities};
+}
+
+/** Stuntsprünge: Name ist der Ingame-Name; die Ortsbeschreibung ist der Startpunkt, soweit eine Quelle ihn nennt. */
+export function adaptStunts(data, file) {
+  if (!Array.isArray(data.entries)) fail(`${file}: kein Stuntregister (entries)`);
+  const known = new Set(Object.keys(data.sources ?? {}));
+  const entities = data.entries.map(e => {
+    const group = county(e.county, file);
+    if (!text(e.id) || !text(e.name) || !group) fail(`${file}: Sprung ${e.id} ohne Name oder County`);
+    noPosition(e, file);
+    const start = (e.start ?? [])[0] ?? null, detail = new Set((e.start ?? []).map(s => s.src));
+    const evidence = (e.listed_in ?? []).map(key => {
+      if (!known.has(key)) fail(`${file}: ${e.id} verweist auf unbekannte Quelle ${key}`);
+      const ord = e.source_ordinals?.[key];
+      return {sourceId: researchSourceId(key, 'stuntjump'), locator: ord == null ? null : String(ord), kind: detail.has(key) ? 'listed-with-detail' : 'listed'};
+    });
+    if (!evidence.length) fail(`${file}: ${e.id} ohne Beleg`);
+    return {
+      id: e.id, kind: 'activity-reference', subtype: 'stuntjump', name: {de: e.name, en: e.name}, nameDerived: false,
+      group, variant: null, grade: null,
+      attributes: {identityPagesRead: e.identity_pages_read ?? null, detailPagesRead: e.detail_pages_read ?? null, ingameVerified: e.ingame_verified === true},
+      guideLinks: legacy(e.legacy_ids),
+      occurrences: [{region: text(e.area?.en) ? `${group.name} · ${e.area.en}` : group.name, locator: start ? pair(start.de, start.en) : null, requirement: pair(e.access?.de, e.access?.en), occurrenceKind: 'primary', positionStatus: e.position_status ?? 'unverified', evidence}],
+    };
+  });
+  return {register: meta(data, file, 'stuntjump', entities.length, 0), sources: sources(data, file, 'stuntjump'), entities};
+}
+
+/** Waffen: Grundwaffe und jede Variante sind eigene Entitäten; das Vorkommen beschreibt den Erwerb (ohne Gebiet). */
+export function adaptWeapons(data, file) {
+  if (!Array.isArray(data.weapons)) fail(`${file}: kein Waffenregister (weapons)`);
+  const known = new Set(Object.keys(data.sources ?? {}));
+  const one = (w, base) => {
+    if (!text(w.id) || !text(w.name)) fail(`${file}: Waffe ohne id oder name`);
+    const cls = base?.class ?? w.class, acq = w.acquisition ?? {}, locator = pair(acq.de, acq.en);
+    if (!text(cls)) fail(`${file}: ${w.id} ohne Klasse`);
+    const evidence = (w.src ?? []).map(key => known.has(key) ? {sourceId: researchSourceId(key), locator: null, kind: 'listed'} : fail(`${file}: ${w.id} verweist auf unbekannte Quelle ${key}`));
+    if (!evidence.length) fail(`${file}: ${w.id} ohne Beleg`);
+    return {
+      id: w.id, kind: 'weapon-reference', subtype: base ? 'weapon-variant' : 'weapon', name: {de: w.name, en: w.name}, nameDerived: false,
+      group: {id: 'story.weaponclass.' + cls, name: cls}, variant: null, grade: null,
+      attributes: {baseEntityId: base?.id ?? null, acquisitionKind: acq.kind ?? null, shopPriceUsd: Number.isFinite(acq.shop_price_usd) ? acq.shop_price_usd : null, missable: typeof w.missable === 'string' ? w.missable : null, edition: typeof w.edition === 'string' ? w.edition : null},
+      guideLinks: legacy(w.legacy_ids),
+      // Ohne Erwerbstext DE/EN entsteht kein Vorkommen; die Belege bleiben dann nur im Register.
+      occurrences: locator ? [{region: null, locator, requirement: null, occurrenceKind: 'acquisition-' + (acq.kind ?? 'unknown'), positionStatus: w.position_status ?? base?.position_status ?? 'unverified', evidence}] : [],
+    };
+  };
+  const entities = data.weapons.flatMap(w => [one(w, null), ...(w.variants ?? []).map(v => one(v, w))]);
+  return {register: meta(data, file, 'weapon', entities.length, (data.conflicts ?? []).length), sources: sources(data, file), entities};
+}
+
+/** Welche Datei von welchem Übersetzer gelesen wird. Übersichtsdateien ohne Einträge haben keinen. */
 export const ADAPTERS = Object.freeze([
   {subtype: 'card', match: f => /(^|\/)(card-register-[^/]+|source-audit-[^/]+)\/cards-[^/]+\.json$/.test(f), adapt: adaptCards},
+  {subtype: 'hoop', match: f => /(^|\/)basketball-register-[^/]+\/hoops\.json$/.test(f), adapt: adaptHoops},
+  {subtype: 'stuntjump', match: f => /(^|\/)stunt-register-[^/]+\/jumps\.json$/.test(f), adapt: adaptStunts},
+  {subtype: 'weapon', match: f => /(^|\/)weapon-register-[^/]+\/weapons\.json$/.test(f), adapt: adaptWeapons},
 ]);
 export const adapterFor = file => ADAPTERS.find(a => a.match(file)) ?? null;

@@ -119,7 +119,7 @@ export function validateCatalogV2(b) {
     if (e.origin.type === 'registry') {
       if (e.verification !== 'legacy-guide-reference' || !e.occurrences.length || e.occurrences.some(o => o.type !== 'guide')) fail('Registry entity needs guide occurrences only: ' + e.id);
     } else if (e.origin.type === 'register') {
-      if (e.verification !== 'candidate-read' || !files.has(e.origin.file) || !e.occurrences.length) fail('Register entity without register or occurrence: ' + e.id);
+      if (e.verification !== 'candidate-read' || !files.has(e.origin.file)) fail('Register entity without register: ' + e.id);
       perRegister.set(e.origin.file, (perRegister.get(e.origin.file) ?? 0) + 1);
     } else fail('Invalid origin: ' + e.id);
     const linked = new Set(); let n = 0;
@@ -131,7 +131,7 @@ export function validateCatalogV2(b) {
         linked.add(o.guideId);
       } else if (o?.type === 'candidate') {
         n++;
-        if (!exact(o, CANDIDATE_OCC) || o.uid !== occurrenceUid(e.id, n) || uids.has(o.uid) || !text(o.region) || !pair(o.locator) || (o.requirement !== null && !pair(o.requirement)) || !text(o.occurrenceKind) || !text(o.positionStatus)) fail('Invalid candidate occurrence: ' + e.id);
+        if (!exact(o, CANDIDATE_OCC) || o.uid !== occurrenceUid(e.id, n) || uids.has(o.uid) || (o.region !== null && !text(o.region)) || (o.locator !== null && !pair(o.locator)) || (o.region === null && o.locator === null) || (o.requirement !== null && !pair(o.requirement)) || !text(o.occurrenceKind) || !text(o.positionStatus)) fail('Invalid candidate occurrence: ' + e.id);
         // Ein Kandidat bekommt durch den Katalog nie eine Position.
         if (o.position !== null) fail('Candidate occurrence must not carry a position: ' + e.id);
         if (!Array.isArray(o.evidence) || !o.evidence.length || o.evidence.some(v => !exact(v, ['sourceId', 'locator', 'kind']) || !sourceIds.has(v.sourceId))) fail('Candidate occurrence without known evidence: ' + e.id);

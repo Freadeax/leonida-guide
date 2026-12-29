@@ -29,7 +29,7 @@
       "relation": {"enum": ["reference", "alternate-copy", "related-reference", "register-match"]}, "match": {"type": ["string", "null"]},
       "sourceIds": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/text"}}}},
     "candidateOccurrence": {"type": "object", "additionalProperties": false, "required": ["type", "uid", "region", "locator", "requirement", "occurrenceKind", "position", "positionStatus", "evidence"], "properties": {
-      "type": {"const": "candidate"}, "uid": {"type": "string", "pattern": "^leonida:occurrence:[a-z][a-z0-9.-]*#[1-9][0-9]*$"}, "region": {"$ref": "#/$defs/text"}, "locator": {"$ref": "#/$defs/localized"},
+      "type": {"const": "candidate"}, "uid": {"type": "string", "pattern": "^leonida:occurrence:[a-z][a-z0-9.-]*#[1-9][0-9]*$"}, "region": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/text"}]}, "locator": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/localized"}]},
       "requirement": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/localized"}]}, "occurrenceKind": {"$ref": "#/$defs/text"}, "position": {"type": "null"}, "positionStatus": {"$ref": "#/$defs/text"},
       "evidence": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["sourceId", "locator", "kind"], "properties": {"sourceId": {"type": "string", "pattern": "^research:"}, "locator": {"type": ["string", "null"]}, "kind": {"type": ["string", "null"]}}}}}},
     "entity": {"type": "object", "additionalProperties": false,
@@ -42,7 +42,7 @@
         "variant": {"type": ["string", "null"]}, "verification": {"enum": ["legacy-guide-reference", "candidate-read", "ingame-reported"]}, "grade": {"enum": ["A", "B", "C", "D", null]},
         "attributes": {"type": "object", "additionalProperties": {"type": ["string", "number", "boolean", "null"]}},
         "origin": {"type": "object", "additionalProperties": false, "required": ["type", "file"], "properties": {"type": {"enum": ["registry", "register"]}, "file": {"$ref": "#/$defs/text"}}},
-        "occurrences": {"type": "array", "minItems": 1, "items": {"oneOf": [{"$ref": "#/$defs/guideOccurrence"}, {"$ref": "#/$defs/candidateOccurrence"}]}},
+        "occurrences": {"type": "array", "items": {"oneOf": [{"$ref": "#/$defs/guideOccurrence"}, {"$ref": "#/$defs/candidateOccurrence"}]}},
         "license": {"type": "null"}, "engineReference": {"type": "null"}, "gameVersion": {"type": "null"}}}
   }
 }
