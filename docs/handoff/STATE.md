@@ -65,11 +65,11 @@ Nächste Schritte in dieser Reihenfolge: (1) Zweitprüfung der vier Register dur
 
 ## Nachtrag 29.12.2026 (4) · Zweitprüfung der vier P1-Register, Farb-Slugs
 
-Basis main `c42960f`. Arbeitsweise: Aufgaben, Prüfnachweise und Reviews wurden lokal mit PAIEF geführt (fünf Aufgaben, je `npm run test:unit`, Roadmap-Check und `npm run check` mit Chromium am Aufgabenstand). Keine Änderung an `public/`, kein Import, keine Position, keine Ingame-Prüfung.
+Basis `origin/main` `c42960f`. Arbeitsweise: Aufgaben, Prüfnachweise und Reviews wurden lokal mit PAIEF geführt (fünf Aufgaben, je `npm run test:unit`, Roadmap-Check und `npm run check` mit Chromium am Aufgabenstand). Keine Änderung an `public/`, kein Import, keine Position, keine Ingame-Prüfung.
 
 - Vier Prüfer, die die Erstellung nicht gesehen haben, haben die Quellseiten neu abgerufen; ein fünfter, getrennter Reviewer hat die Berichte gegen die Register gegengelesen (erst „fail“, nach Korrektur „pass“). Übersicht: [research/zweitpruefung-2026-12-29](../../research/zweitpruefung-2026-12-29/README.md).
-- Gate `research-evidence` steht bei `card-register`, `basketball-register`, `stunt-register`, `weapon-register` jetzt auf `pass` – für den Kandidatenstatus, mit den dort genannten Einschränkungen (zusammenfassender Abrufdienst, überwiegend gespeicherte Kopien, Unabhängigkeit der Seiten nicht belegt). Alle vier bleiben `review`: Gate `inventory` ist `not-run`.
-- Karten: 479 von 480 Identitäten auf mindestens zwei selbst gelesenen Seiten bestätigt; offen Manatees Platz 9. Corkers Farbe ↔ Albumplatz und Club de Fútbol Platz 5 (Teal) gestützt, Ratface nicht mehr nur eine Quellenkette, Pounders weiter abgeleitet.
+- Gate `research-evidence` steht bei `card-register`, `basketball-register`, `stunt-register`, `weapon-register` jetzt auf `pass` – für den Kandidatenstatus, mit den dort genannten Einschränkungen (zusammenfassender Abrufdienst, überwiegend gespeicherte Kopien, Unabhängigkeit der Seiten nicht belegt). Alle vier bleiben `review`: Gate `inventory` ist `not-run`. In der Roadmap steht der neue Beleg hinter dem alten `not-run`-Eintrag desselben Gates; maßgeblich ist der jüngste.
+- Karten: 479 von 480 Identitäten auf mindestens zwei selbst gelesenen Seiten bestätigt; offen Manatees Platz 9. Corkers Farbe ↔ Albumplatz und Club de Fútbol Platz 5 (Teal) gestützt, für Ratface liegt eine zweite lesbare Seite vor (Grad neu zu bewerten), Pounders weiter abgeleitet.
 - Farb-Slugs vereinheitlicht: `variant` ist die Grundfarbe ohne Tonzusatz (`red`, `blue`, `orange`); 42 Karten-IDs in sieben Sets haben eine neue Endung. `npm run registers` und ein Unit-Test lehnen Tonzusätze ab. Die Regel ist redaktionell; die Bezeichnung im Spiel ist nicht geprüft.
 - Waffen: Die Kennzahl „nur 10 Varianten auf zwei Seiten“ im Register ist falsch (130). Mehrere Schreibweisen (Spangled/Sprangled, BZI/DZI, Hauners/Haunser, WCR1/WCR-1) sind vor dem Einfrieren von IDs am Spielmenü zu klären.
 

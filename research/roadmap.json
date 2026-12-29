@@ -437,7 +437,7 @@
           "gate": "research-evidence",
           "result": "pass",
           "date": "2026-12-29",
-          "proof": "Zweitprüfung durch zwei Prüfer, die die Erstellung nicht gesehen haben: research/zweitpruefung-2026-12-29/karten/. 479 von 480 Identitäten auf mindestens zwei selbst gelesenen Seiten bestätigt (Teil A 222/222, Teil B und Pilot 257/258; offen Manatees Platz 9). Kein fehlender, überzähliger oder falscher Name. Corkers Farbe-Albumplatz durch ActuGaming gestützt, Club de Fútbol Platz 5 Teal gestützt, Ratface nicht mehr nur eine Quellenkette. Pounders Farbe-Albumplatz weiter abgeleitet. Einschränkung: Abrufe über einen zusammenfassenden Dienst, überwiegend Zwischenspeicher-Kopien vom 25.–29.12.; Unabhängigkeit der Seiten nicht belegt; keine Ingame-Prüfung. Skripte der Prüfer nicht eingecheckt. Bericht von einem getrennten Reviewer gegen das Register gegengelesen (erst fail, nach Korrektur pass)."
+          "proof": "Zweitprüfung durch zwei Prüfer, die die Erstellung nicht gesehen haben: research/zweitpruefung-2026-12-29/karten/. 479 von 480 Identitäten auf mindestens zwei selbst gelesenen Seiten bestätigt (Teil A 222/222, Teil B und Pilot 257/258; offen Manatees Platz 9). Kein fehlender, überzähliger oder falscher Name. Corkers Farbe-Albumplatz durch ActuGaming gestützt, Club de Fútbol Platz 5 Teal gestützt, für Ratface liegt eine zweite lesbare Seite vor (Grad neu zu bewerten, Zusammenhang der Seiten ungeklärt). Pounders Farbe-Albumplatz weiter abgeleitet. Einschränkung: Abrufe über einen zusammenfassenden Dienst, überwiegend Zwischenspeicher-Kopien vom 25.–29.12.; Unabhängigkeit der Seiten nicht belegt; keine Ingame-Prüfung. Skripte der Prüfer nicht eingecheckt. Bericht von einem getrennten Reviewer gegen das Register gegengelesen (erst fail, nach Korrektur pass)."
         }
       ],
       "preparable": true,
@@ -483,11 +483,11 @@
           "gate": "research-evidence",
           "result": "pass",
           "date": "2026-12-29",
-          "proof": "Zweitprüfung: research/zweitpruefung-2026-12-29/koerbe-stunts/. 100 Körbe, Verteilung 18/49/14/14/5, 90 für 100 % und Treffer statt Besuch auf fünf selbst gelesenen Seiten bestätigt (pindrop.gg neu). Von 82 als eindeutig geführten Einträgen 80 nachvollzogen. Einschränkung: Abrufe über einen zusammenfassenden Dienst, überwiegend Zwischenspeicher-Kopien vom 25.–29.12.; Unabhängigkeit der Seiten nicht belegt; keine Ingame-Prüfung. Skripte der Prüfer nicht eingecheckt. Bericht von einem getrennten Reviewer gegen das Register gegengelesen (erst fail, nach Korrektur pass)."
+          "proof": "Zweitprüfung: research/zweitpruefung-2026-12-29/koerbe-stunts/. 100 Körbe, Verteilung 18/49/14/14/5, 90 für 100 % und Treffer statt Besuch auf fünf selbst gelesenen Seiten bestätigt (pindrop.gg neu). Von 82 als eindeutig geführten Einträgen 80 nachvollzogen. Einschränkung: Abrufe über einen zusammenfassenden Dienst, teils Zwischenspeicher-Kopien vom 25.–29.12.; Unabhängigkeit der Seiten nicht belegt; keine Ingame-Prüfung. Skripte der Prüfer nicht eingecheckt. Bericht von einem getrennten Reviewer gegen das Register gegengelesen (erst fail, nach Korrektur pass)."
         }
       ],
       "preparable": true,
-      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden. Vor einem Import zu berichtigen: Einstufung bei Starfish Island Nord (2), lummox-tallaloko-boatyard-wall und Wohnwagen Port Gellhorn; README-Satz zum Fallschirm am Hoteldach; Ambrosia steht 2:1 für Reservoir St. Weiter offen: 55 PowerPyx-Nummern, 31 Körbe in Mehrkorb-Anlagen, keine Positionen, Gate inventory. Abhängigkeit card-register noch nicht done."
+      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden. Vor einem Import zu berichtigen: Einstufung match.click bei sechs Einträgen (Starfish Island Nord 2, lummox-tallaloko-boatyard-wall, Peach-Palm-Garage, Barnacle-Hinterhof, Bare With Me) und match.pp beim Wohnwagen Port Gellhorn; README-Satz zum Fallschirm am Hoteldach; Ambrosia steht 2:1 für Reservoir St. Weiter offen: 55 PowerPyx-Nummern, 31 Körbe in Mehrkorb-Anlagen, keine Positionen, Gate inventory. Abhängigkeit card-register noch nicht done."
     },
     {
       "id": "stunt-register",
@@ -533,7 +533,7 @@
         }
       ],
       "preparable": true,
-      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden. Vor einem Import zu klären: Thundergulf gegen Thundergolf (drei Listen schreiben -golf), Gebiet Starlet Motel Construction (Port Gellhorn nicht gedeckt, allthings.how nennt Frogswater), leere area bei vier Sprüngen, Hinweis Berserker Sanchez hat eine zweite Seite. Ortsdetails von 106 Sprüngen weiter nur von einer schwachen Seite. Gate inventory offen."
+      "note": "29.12.2026 (Zweitprüfung): Gate research-evidence für den Kandidatenstatus bestanden. Vor einem Import zu klären: Thundergulf gegen Thundergolf (drei Listen schreiben -golf), Gebiet Starlet Motel Construction (Port Gellhorn nicht gedeckt, allthings.how nennt Frogswater), leere area bei fünf Sprüngen (Saputka River, Key Lento Bridge West und East, Richard Barebone Overpass North und South), Hinweis Berserker Sanchez hat eine zweite Seite. Ortsdetails von 106 Sprüngen weiter nur von einer schwachen Seite. Gate inventory offen."
     },
     {
       "id": "weapon-register",
