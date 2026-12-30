@@ -37,6 +37,15 @@ EXTRA = {
     "patches": {"version", "datum", "plattform"},
 }
 BLOCK_IDS = {"constructor", "__proto__", "prototype"}
+# Text corrections of list rows that the generated nachtrag.js itself carries.
+# Glitches (status merge by name), jagd and patches stay out on purpose.
+LIST_CORRECTABLE = {
+    "tipps": ("thema", "t"),
+    "bugs": ("n", "loesung"),
+    "autos": ("titel", "text"),
+    "lager": ("titel", "text"),
+    "verpassbar": ("n", "t"),
+}
 
 
 def fail(msg):
@@ -228,7 +237,7 @@ def check_graph(places):
 def prepare(original, locations, snap, batch, sitehash):
     """Pure candidate construction. Full runtime verification follows."""
     object_keys(batch, ("schema_version", "batch_id", "date", "base_site_sha256", "sources", "entries"),
-                ("corrections", "positions", "duplicate_reviews"))
+                ("corrections", "positions", "list_corrections", "duplicate_reviews"))
     require(type(batch["schema_version"]) is int and batch["schema_version"] == VERSION, "Nur Schema v3")
     require(identifier(batch["batch_id"]), "Ungültige Batch-ID")
     iso(batch["date"])
@@ -374,7 +383,54 @@ def prepare(original, locations, snap, batch, sitehash):
         add_place_sources(ident,p["src"])
         moved[ident]=p
 
-    require(added or corrected or moved,"Leerer Batch")
+    listfixed=[]
+    touched=set()
+    list_corrections=batch.get("list_corrections", [])
+    require(isinstance(list_corrections,list),"Listenkorrekturen ungültig")
+    for c in list_corrections:
+        object_keys(c,("section","fields","en","src","reason","expected"))
+        section=c["section"]
+        require(section in LIST_CORRECTABLE, f"Listenkorrektur für {section} nicht freigegeben")
+        allowed=LIST_CORRECTABLE[section]
+        require(nonempty(c["reason"],12),"Korrekturbegründung fehlt")
+        require(isinstance(c["fields"],dict) and c["fields"] and set(c["fields"])<=set(allowed),
+                f"{section}: nur {'/'.join(allowed)} korrigierbar")
+        bilingual({**c["fields"],"en":c["en"]},tuple(c["fields"]))
+        validate_src(c["src"],sources,used)
+        exp=c["expected"]
+        object_keys(exp,("de","en","src"))
+        require(isinstance(exp["de"],dict) and isinstance(exp["en"],dict) and
+                set(exp["de"])==set(allowed)==set(exp["en"]) and isinstance(exp["src"],list),
+                f"{section}: Erwartung braucht alle Textfelder DE/EN und die bisherigen Quellen")
+        hits=[i for i,row in enumerate(n.get(section,[]))
+              if all(row.get(k)==exp["de"][k] for k in allowed) and
+              all((row.get("en") or {}).get(k)==exp["en"][k] for k in allowed) and
+              row.get("src",[])==exp["src"]]
+        require(len(hits)==1, f"{section}: erwarteter Nachtragseintrag nicht eindeutig gefunden ({len(hits)} Treffer); "
+                "Einträge aus Basisdateien korrigiert 0.3 nicht")
+        require((section,hits[0]) not in touched, f"{section}: Eintrag doppelt korrigiert")
+        touched.add((section,hits[0]))
+        row=n[section][hits[0]]
+        new_de={**exp["de"],**c["fields"]}
+        new_en={**exp["en"],**c["en"]}
+        require(new_de!=exp["de"] or new_en!=exp["en"] or bool(set(c["src"])-set(exp["src"])),
+                f"{section}: keine tatsächliche Korrektur")
+        # A renamed row must not collide with any runtime row, base files included.
+        keyof=(lambda r: listkey(section,r)) if section in FIELDS else (lambda r: normalized(r.get(allowed[0]) or ""))
+        key=keyof(new_de)
+        if key!=keyof(exp["de"]):
+            others=[other for i,other in enumerate(n[section]) if i!=hits[0]]
+            require(all(keyof(other)!=key for other in [*others,*snap["de"]["lists"].get(section,[])]),
+                    f"{section}: Korrektur erzeugt eine Listendublette")
+        row.update(c["fields"])
+        row["en"]={**row["en"],**c["en"]}
+        row["src"]=list(dict.fromkeys([*exp["src"],*c["src"]]))
+        row["korrigiert"]=batch["date"]
+        listfixed.append({"section":section,"fields":allowed,
+                          "old":{"de":exp["de"],"en":exp["en"],"src":exp["src"]},
+                          "new":{"de":new_de,"en":new_en,"src":row["src"]}})
+
+    require(added or corrected or moved or listfixed,"Leerer Batch")
     require(used==set(sources),f"Unbenutzte Batchquellen: {sorted(set(sources)-used)}")
     check_graph(known)
     for section, rows in expected_lists.items():
@@ -384,9 +440,9 @@ def prepare(original, locations, snap, batch, sitehash):
     unresolved=[v for k,v in candidates.items() if k not in reviews]
     n["importiert"].append(batch["batch_id"])
     n["log"].append({"datum":batch["date"],"version":"Wartung 0.3",
-                     "de":[f"{sum(added.values())} neue Einträge, {len(corrected)} Korrekturen, {len(moved)} Positionen"],
-                     "en":[f"{sum(added.values())} new entries, {len(corrected)} corrections, {len(moved)} positions"]})
-    return n,l,{"added":added,"new":new,"corrected":corrected,"moved":moved,"lists":expected_lists,
+                     "de":[f"{sum(added.values())} neue Einträge, {len(corrected)+len(listfixed)} Korrekturen, {len(moved)} Positionen"],
+                     "en":[f"{sum(added.values())} new entries, {len(corrected)+len(listfixed)} corrections, {len(moved)} positions"]})
+    return n,l,{"added":added,"new":new,"corrected":corrected,"moved":moved,"lists":expected_lists,"listfixed":listfixed,
                  "duplicates":list(candidates.values()),"unresolved":unresolved}
 
 
@@ -424,6 +480,7 @@ def verify_changes(before, after, plan, *, derived=False):
                     f"{lang}/{ident}: spätere Datenebene überschreibt Position – nicht importiert")
             require(o.get("anker")==p.get("anchor") and ("region" not in p or o.get("gebiet")==p["region"]), f"{lang}/{ident}: Lageanker/Gebiet überschrieben")
             if derived: require(o["access"] is not None,f"{ident}: Zugangsdaten fehlen")
+        fixed=plan.get("listfixed",[])
         for section, rows in plan["lists"].items():
             actual=after[lang]["lists"][section]
             require(len(actual)==len(before[lang]["lists"][section])+len(rows),
@@ -435,8 +492,32 @@ def verify_changes(before, after, plan, *, derived=False):
                             set(row["src"])<=set(o.get("src",[])) for o in actual),
                         f"{lang}/{section}: Listeneintrag/Quellen nicht in finalen Daten")
         # No growth for untouched lists; later overlays must not drop previous entries.
+        # A list correction replaces exactly one old row by its corrected text; everything else stays.
         for section, old in before[lang]["lists"].items():
-            require(all(row in after[lang]["lists"][section] for row in old), f"{lang}/{section}: Altbestand verändert")
+            remaining=list(old)
+            actual=after[lang]["lists"][section]
+            for fix in (f for f in fixed if f["section"]==section):
+                with_src=section!="verpassbar"  # the runtime keeps no sources for this list
+                def same(row,state):
+                    return (all(row.get(k)==state[lang][k] for k in fix["fields"]) and
+                            (not with_src or row.get("src",[])==state["src"]))
+                hits=[i for i,row in enumerate(remaining) if same(row,fix["old"])]
+                require(len(hits)==1, f"{lang}/{section}: zu korrigierender Eintrag fehlt in den Laufzeitdaten oder ist mehrdeutig")
+                del remaining[hits[0]]
+                # A correction may leave one language (or, without sources, both observable
+                # texts of it) untouched; the old state can only vanish where it changed.
+                changed=(any(fix["old"][lang][k]!=fix["new"][lang][k] for k in fix["fields"]) or
+                         (with_src and fix["old"]["src"]!=fix["new"]["src"]))
+                if changed:
+                    ok=sum(same(row,fix["new"]) for row in actual)==1 and not any(same(row,fix["old"]) for row in actual)
+                else:
+                    ok=sum(same(row,fix["new"]) for row in actual)==sum(same(row,fix["old"]) for row in old)
+                require(ok, f"{lang}/{section}: Listenkorrektur nicht in finalen Daten")
+            require(len(actual)==len(old)+len(plan["lists"].get(section,[])), f"{lang}/{section}: unerwartete Listenlänge")
+            pool=list(actual)
+            for row in remaining:
+                require(row in pool, f"{lang}/{section}: Altbestand verändert")
+                pool.remove(row)
     return True
 
 
@@ -474,6 +555,7 @@ def process(site, batch, output=None):
         "status":"duplicate-review-required" if plan["unresolved"] else "planned",
         "base_site_sha256":digest,"schema_version":VERSION,"batch_id":batch["batch_id"],
         "added":plan["added"],"corrected":sorted(plan["corrected"]),"positions":sorted(plan["moved"]),
+        "list_corrections":[{"section":f["section"],"old":f["old"]["de"],"new":f["new"]["de"]} for f in plan["listfixed"]],
         "duplicate_candidates":plan["duplicates"],"unresolved":plan["unresolved"],
         "before":summary(before),
     }

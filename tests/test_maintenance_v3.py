@@ -121,6 +121,76 @@ class PlanTests(unittest.TestCase):
         self.n["importiert"]=["test-v3-fixture"]
         with self.assertRaisesRegex(ValueError,"bereits importiert"):self.prep()
 
+    def list_fix(self):
+        self.n["tipps"]=[{"thema":"Geld","t":"Alter Testwert","en":{"thema":"Money","t":"Old fixture value"},"src":["oldsrc"],"neu":"2026-11-21"}]
+        self.b["entries"]={}
+        self.b["list_corrections"]=[{"section":"tipps","fields":{"t":"Neuer Testwert"},"en":{"t":"New fixture value"},
+            "src":["test-v3-source"],"reason":"Synthetische Listenkorrektur, nicht übernehmen",
+            "expected":{"de":{"thema":"Geld","t":"Alter Testwert"},"en":{"thema":"Money","t":"Old fixture value"},"src":["oldsrc"]}}]
+
+    def test_list_correction_keeps_row_and_sources(self):
+        self.list_fix()
+        n,_,p=self.prep()
+        self.assertEqual(len(n["tipps"]),1)
+        self.assertEqual((n["tipps"][0]["t"],n["tipps"][0]["en"],n["tipps"][0]["src"]),
+                         ("Neuer Testwert",{"thema":"Money","t":"New fixture value"},["oldsrc","test-v3-source"]))
+        self.assertEqual(n["tipps"][0]["neu"],"2026-11-21")
+        self.assertEqual(p["listfixed"][0]["old"]["de"]["t"],"Alter Testwert")
+        self.assertEqual(self.n["tipps"][0]["t"],"Alter Testwert")  # pure dry-run
+
+    def test_list_correction_stale_or_base_row(self):
+        self.list_fix()
+        self.b["list_corrections"][0]["expected"]["de"]["t"]="Steht nur in einer Basisdatei"
+        with self.assertRaisesRegex(ValueError,"nicht eindeutig gefunden"):self.prep()
+
+    def test_list_correction_needs_english_and_change(self):
+        self.list_fix()
+        self.b["list_corrections"][0]["en"]={}
+        with self.assertRaisesRegex(ValueError,"EN-Texte"):self.prep()
+        self.list_fix()
+        self.n["tipps"][0]["src"]=["test-v3-source"]
+        self.b["list_corrections"][0].update(fields={"t":"Alter Testwert"},en={"t":"Old fixture value"})
+        self.b["list_corrections"][0]["expected"]["src"]=["test-v3-source"]
+        with self.assertRaisesRegex(ValueError,"keine tatsächliche Korrektur"):self.prep()
+
+    def test_list_correction_blocked_sections_and_twice(self):
+        self.list_fix()
+        self.b["list_corrections"][0]["section"]="glitches"
+        with self.assertRaisesRegex(ValueError,"nicht freigegeben"):self.prep()
+        self.list_fix()
+        self.b["list_corrections"]*=2
+        with self.assertRaisesRegex(ValueError,"nicht eindeutig gefunden|doppelt korrigiert"):self.prep()
+
+    def test_verify_rejects_unexpected_list_change(self):
+        fix={"section":"tipps","fields":("thema","t"),
+             "old":{"de":{"thema":"Geld","t":"alt"},"en":{"thema":"Money","t":"old"},"src":["a"]},
+             "new":{"de":{"thema":"Geld","t":"neu"},"en":{"thema":"Money","t":"new"},"src":["a","b"]}}
+        def snap(t_de,t_en,src,extra=()):
+            mk=lambda thema,t:{"places":[],"refGroups":{},"lists":{"tipps":[{"thema":thema,"t":t,"src":src},*extra]}}
+            return {"de":mk("Geld",t_de),"en":mk("Money",t_en)}
+        plan={"new":{},"corrected":{},"moved":{},"lists":{},"listfixed":[fix]}
+        self.assertTrue(m.verify_changes(snap("alt","old",["a"]),snap("neu","new",["a","b"]),plan))
+        with self.assertRaisesRegex(ValueError,"Listenkorrektur nicht in finalen Daten"):
+            m.verify_changes(snap("alt","old",["a"]),snap("alt","old",["a"]),plan)
+        other=({"thema":"x","t":"y","src":[]},)
+        with self.assertRaisesRegex(ValueError,"Listenlänge|Altbestand"):
+            m.verify_changes(snap("alt","old",["a"],other),snap("neu","new",["a","b"]),plan)
+
+    def test_verify_accepts_correction_of_one_language(self):
+        # verpassbar keeps no sources at runtime: an unchanged EN text equals old and new state.
+        fix={"section":"verpassbar","fields":("n","t"),
+             "old":{"de":{"n":"Frist","t":"alt"},"en":{"n":"Deadline","t":"same"},"src":["a"]},
+             "new":{"de":{"n":"Frist","t":"neu"},"en":{"n":"Deadline","t":"same"},"src":["a","b"]}}
+        def snap(t_de,t_en="same"):
+            mk=lambda n,t:{"places":[],"refGroups":{},"lists":{"verpassbar":[{"n":n,"t":t}]}}
+            return {"de":mk("Frist",t_de),"en":mk("Deadline",t_en)}
+        plan={"new":{},"corrected":{},"moved":{},"lists":{},"listfixed":[fix]}
+        self.assertTrue(m.verify_changes(snap("alt"),snap("neu"),plan))
+        with self.assertRaisesRegex(ValueError,"Listenkorrektur nicht in finalen Daten"):
+            m.verify_changes(snap("alt"),snap("alt"),plan)
+        with self.assertRaisesRegex(ValueError,"Listenkorrektur nicht in finalen Daten|Altbestand"):
+            m.verify_changes(snap("alt"),snap("neu","changed"),plan)
+
     def test_source_has_no_unverified_extra_keys(self):
         self.b["sources"]["test-v3-source"]["evil"]=True
         with self.assertRaisesRegex(ValueError,"unbekannt/fehlend"):self.prep()
@@ -160,6 +230,32 @@ class RealCheckoutTests(unittest.TestCase):
             self.assertIn("research/compass.csv",result["files"])
             self.assertTrue((out/"research/batches-v3/test-v3-fixture.json").is_file())
             self.assertEqual(m.base_hash(self.site),self.digest)
+
+    def test_list_correction_on_real_nachtrag_row(self):
+        old,_,_=m.decode((self.site/"nachtrag.js").read_text(encoding="utf-8"))
+        row=next(r for r in old["autos"] if r.get("en") and r.get("src"))
+        batch=synthetic_batch(self.digest)
+        batch["entries"]={}
+        batch["list_corrections"]=[{"section":"autos","fields":{"text":"SYNTHETISCH – nicht veröffentlichen"},
+            "en":{"text":"SYNTHETIC – never publish"},"src":["test-v3-source"],"reason":"Synthetischer Regressionstest",
+            "expected":{"de":{k:row[k] for k in ("titel","text")},"en":{k:row["en"][k] for k in ("titel","text")},"src":row["src"]}}]
+        result=m.process(self.site,batch)
+        self.assertEqual(result["status"],"dry-run-passed")
+        self.assertEqual(result["after"]["listen"],result["before"]["listen"])
+        self.assertEqual(list(result["files"]),["public/nachtrag.js","research/batches-v3/test-v3-fixture.json"])
+        self.assertEqual(m.base_hash(self.site),self.digest)
+
+    def test_list_correction_rename_checks_base_rows(self):
+        old,_,_=m.decode((self.site/"nachtrag.js").read_text(encoding="utf-8"))
+        own={m.listkey("autos",r) for r in old["autos"]}
+        base=next(r for r in self.snapshot["de"]["lists"]["autos"] if m.listkey("autos",r) not in own)
+        row=next(r for r in old["autos"] if r.get("en") and r.get("src"))
+        batch=synthetic_batch(self.digest)
+        batch["entries"]={}
+        batch["list_corrections"]=[{"section":"autos","fields":{"titel":base["titel"]},
+            "en":{"titel":"SYNTHETIC – never publish"},"src":["test-v3-source"],"reason":"Synthetischer Regressionstest",
+            "expected":{"de":{k:row[k] for k in ("titel","text")},"en":{k:row["en"][k] for k in ("titel","text")},"src":row["src"]}}]
+        with self.assertRaisesRegex(ValueError,"Listendublette"):m.process(self.site,batch)
 
     def test_checkout_output_rejected(self):
         with self.assertRaisesRegex(ValueError,"außerhalb"):
