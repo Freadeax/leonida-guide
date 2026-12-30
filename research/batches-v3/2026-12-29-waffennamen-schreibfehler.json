@@ -1,0 +1,309 @@
+{
+  "schema_version": 3,
+  "batch_id": "2026-12-29-waffennamen-schreibfehler",
+  "date": "2026-12-29",
+  "base_site_sha256": "d1d39031997e8797898469af7193e0274605530a7e36460b57f89a2558abef00",
+  "entries": {},
+  "corrections": [
+    {
+      "id": "waffe-brainwasher-1992",
+      "fields": {
+        "n": "Brainwasher 1922"
+      },
+      "en": {
+        "n": "Brainwasher 1922"
+      },
+      "src": [
+        "waffennamen-pp",
+        "waffennamen-kg"
+      ],
+      "reason": "Schreibfehler im Waffennamen: die Grundwaffe heißt in den gelesenen Waffenlisten „Duke 1922“, nicht „1992“. Die ID bleibt unverändert.",
+      "expected": {
+        "de": {
+          "n": "Brainwasher 1992"
+        },
+        "en": {
+          "n": "Brainwasher 1992"
+        },
+        "src": [
+          "det",
+          "n835c89",
+          "n062db5",
+          "n0749d3"
+        ]
+      }
+    },
+    {
+      "id": "waffe-brian-s-1992",
+      "fields": {
+        "n": "Brian's 1922"
+      },
+      "en": {
+        "n": "Brian's 1922"
+      },
+      "src": [
+        "waffennamen-pp",
+        "waffennamen-kg"
+      ],
+      "reason": "Schreibfehler im Waffennamen: die Grundwaffe heißt in den gelesenen Waffenlisten „Duke 1922“, nicht „1992“. Die ID bleibt unverändert.",
+      "expected": {
+        "de": {
+          "n": "Brian's 1992"
+        },
+        "en": {
+          "n": "Brian's 1992"
+        },
+        "src": [
+          "det",
+          "n835c89",
+          "n062db5"
+        ]
+      }
+    },
+    {
+      "id": "waffe-deadringer-1992",
+      "fields": {
+        "n": "Deadringer 1922"
+      },
+      "en": {
+        "n": "Deadringer 1922"
+      },
+      "src": [
+        "waffennamen-pp",
+        "waffennamen-kg"
+      ],
+      "reason": "Schreibfehler im Waffennamen: die Grundwaffe heißt in den gelesenen Waffenlisten „Duke 1922“, nicht „1992“. Die ID bleibt unverändert.",
+      "expected": {
+        "de": {
+          "n": "Deadringer 1992"
+        },
+        "en": {
+          "n": "Deadringer 1992"
+        },
+        "src": [
+          "det",
+          "r9385d13"
+        ]
+      }
+    },
+    {
+      "id": "waffe-money-bag-1992",
+      "fields": {
+        "n": "Money Bag 1922",
+        "r": "Auf der Couch eines Wohnwagens am Südufer des Moreau River (Ost-Lummox County) – gleicher Ort wie Deadringer 1922."
+      },
+      "en": {
+        "n": "Money Bag 1922",
+        "r": "On the couch of a mobile home on the south bank of the Moreau River, East Lummox County – same spot as the Deadringer 1922."
+      },
+      "src": [
+        "waffennamen-pp",
+        "waffennamen-kg"
+      ],
+      "reason": "Schreibfehler im Waffennamen: die Grundwaffe heißt in den gelesenen Waffenlisten „Duke 1922“, nicht „1992“. Die ID bleibt unverändert.",
+      "expected": {
+        "de": {
+          "n": "Money Bag 1992",
+          "r": "Auf der Couch eines Wohnwagens am Südufer des Moreau River (Ost-Lummox County) – gleicher Ort wie Deadringer 1992."
+        },
+        "en": {
+          "n": "Money Bag 1992",
+          "r": "On the couch of a mobile home on the south bank of the Moreau River, East Lummox County – same spot as the Deadringer 1992."
+        },
+        "src": [
+          "det",
+          "r97ff422"
+        ]
+      }
+    },
+    {
+      "id": "waffe-martha-s-1992",
+      "fields": {
+        "n": "Martha's 1922"
+      },
+      "en": {
+        "n": "Martha's 1922"
+      },
+      "src": [
+        "waffennamen-pp",
+        "waffennamen-kg"
+      ],
+      "reason": "Schreibfehler im Waffennamen: die Grundwaffe heißt in den gelesenen Waffenlisten „Duke 1922“, nicht „1992“. Die ID bleibt unverändert.",
+      "expected": {
+        "de": {
+          "n": "Martha's 1992"
+        },
+        "en": {
+          "n": "Martha's 1992"
+        },
+        "src": [
+          "det"
+        ]
+      }
+    },
+    {
+      "id": "waffe-monty-s-1992",
+      "fields": {
+        "n": "Monty's 1922"
+      },
+      "en": {
+        "n": "Monty's 1922"
+      },
+      "src": [
+        "waffennamen-pp",
+        "waffennamen-kg"
+      ],
+      "reason": "Schreibfehler im Waffennamen: die Grundwaffe heißt in den gelesenen Waffenlisten „Duke 1922“, nicht „1992“. Die ID bleibt unverändert.",
+      "expected": {
+        "de": {
+          "n": "Monty's 1992"
+        },
+        "en": {
+          "n": "Monty's 1992"
+        },
+        "src": [
+          "det",
+          "ce72c75"
+        ]
+      }
+    },
+    {
+      "id": "waffe-raul-s-1992",
+      "fields": {
+        "n": "Raul's 1922"
+      },
+      "en": {
+        "n": "Raul's 1922"
+      },
+      "src": [
+        "waffennamen-pp",
+        "waffennamen-kg"
+      ],
+      "reason": "Schreibfehler im Waffennamen: die Grundwaffe heißt in den gelesenen Waffenlisten „Duke 1922“, nicht „1992“. Die ID bleibt unverändert.",
+      "expected": {
+        "de": {
+          "n": "Raul's 1992"
+        },
+        "en": {
+          "n": "Raul's 1992"
+        },
+        "src": [
+          "det",
+          "n0749d3",
+          "n835c89",
+          "n062db5"
+        ]
+      }
+    },
+    {
+      "id": "waffe-russo-s-1992",
+      "fields": {
+        "n": "Russo's 1922"
+      },
+      "en": {
+        "n": "Russo's 1922"
+      },
+      "src": [
+        "waffennamen-pp",
+        "waffennamen-kg"
+      ],
+      "reason": "Schreibfehler im Waffennamen: die Grundwaffe heißt in den gelesenen Waffenlisten „Duke 1922“, nicht „1992“. Die ID bleibt unverändert.",
+      "expected": {
+        "de": {
+          "n": "Russo's 1992"
+        },
+        "en": {
+          "n": "Russo's 1992"
+        },
+        "src": [
+          "det",
+          "n0749d3",
+          "n835c89",
+          "n5614bb",
+          "n062db5"
+        ]
+      }
+    },
+    {
+      "id": "waffe-brontasaurus-bat",
+      "fields": {
+        "n": "Buntosaurus Bat"
+      },
+      "en": {
+        "n": "Buntosaurus Bat"
+      },
+      "src": [
+        "waffennamen-pp",
+        "waffennamen-kg"
+      ],
+      "reason": "Schreibfehler im Namen der Variante: die gelesenen Waffenlisten schreiben „Buntosaurus Bat“. Die ID bleibt unverändert.",
+      "expected": {
+        "de": {
+          "n": "Brontasaurus Bat"
+        },
+        "en": {
+          "n": "Brontasaurus Bat"
+        },
+        "src": [
+          "det",
+          "c07311f",
+          "c944303",
+          "openAtlas"
+        ]
+      }
+    },
+    {
+      "id": "n-outlaw-s-cabin",
+      "fields": {
+        "t": "Hütte – im Kamin liegt auch die Waffe Martha's 1922. Mit der WAiNK-App scannen (Wahrzeichen)."
+      },
+      "en": {
+        "t": "Cabin – Martha's 1922 is in its fireplace. Scan with the WAiNK app (landmark)."
+      },
+      "src": [
+        "waffennamen-pp",
+        "waffennamen-kg"
+      ],
+      "reason": "Schreibfehler im Waffennamen: die Grundwaffe heißt in den gelesenen Waffenlisten „Duke 1922“, nicht „1992“. Die ID bleibt unverändert.",
+      "expected": {
+        "de": {
+          "t": "Hütte – im Kamin liegt auch die Waffe Martha's 1992. Mit der WAiNK-App scannen (Wahrzeichen)."
+        },
+        "en": {
+          "t": "Cabin – Martha's 1992 is in its fireplace. Scan with the WAiNK app (landmark)."
+        },
+        "src": [
+          "n9d2311",
+          "n5c0a5d",
+          "openAtlas"
+        ]
+      }
+    }
+  ],
+  "sources": {
+    "waffennamen-pp": {
+      "name": "PowerPyx: All Weapon Variants Locations",
+      "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "published": "2026-12-15",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Variantenliste Nr. 1 bis 130, Einträge mit „1922“ und „Buntosaurus Bat“",
+      "evidence": "Die Liste führt neun Varianten der Duke 1922 durchgehend mit „1922“ und den Schläger als „Buntosaurus Bat“. Abgleich: research/weapon-register-2026-12-29 und research/zweitpruefung-2026-12-29/waffen. Einschränkung: gelesen über einen zusammenfassenden Abrufdienst als Kopie vom 28.12.2026; die Unabhängigkeit der Ratgeberseiten voneinander ist nicht belegt, die Schreibweise im Spielmenü ist nicht geprüft."
+    },
+    "waffennamen-kg": {
+      "name": "KeenGamer: All Weapons List and How to Get Them",
+      "url": "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "published": "2026-11-27",
+      "kind": "editorial",
+      "platform": "PS5/Xbox Series X (nur laut Seitenmarkierung)",
+      "version": "unknown",
+      "locator": "Liste der 66 Grundwaffen (Duke 1922) und Liste der Variantennamen",
+      "evidence": "Führt die Grundwaffe als „Duke 1922“ und 129 der 130 Variantennamen in derselben Schreibweise wie PowerPyx, darunter „Buntosaurus Bat“. In der Zweitprüfung gelesen. Einschränkung: gelesen über einen zusammenfassenden Abrufdienst als Kopie vom 28.12.2026; die Unabhängigkeit der Ratgeberseiten voneinander ist nicht belegt, die Schreibweise im Spielmenü ist nicht geprüft."
+    }
+  }
+}
