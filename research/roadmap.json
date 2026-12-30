@@ -689,7 +689,7 @@
       "priority": "P2",
       "role": "architecture",
       "title": "Wiederverwendbare Entitäten-, Modelreferenz- und Modulregister",
-      "status": "todo",
+      "status": "in_progress",
       "dependencies": [
         "economy-catalog",
         "developer-export"
@@ -714,10 +714,22 @@
           "result": "pass",
           "date": "2026-12-29",
           "proof": "npm run test:unit auf dem Zweig claude/p1-p3-register-2026-12-29: 59 Node + 29 Python, 0 Fehler; node tools/register_summary.mjs: 23 Dateien ohne Fehler."
+        },
+        {
+          "gate": "unit",
+          "result": "pass",
+          "date": "2026-12-30",
+          "proof": "npm run test:unit mit tests/catalog_v2.test.mjs (12) und tests/catalog_v2_select.test.mjs (6); npm run catalog:v2 -- --check: 909 Entitäten, 928 Kandidaten-Vorkommen, 31 Aussagen; erzeugter Katalog gegen devkit/developer-catalog-v2.schema.json geprüft."
+        },
+        {
+          "gate": "inventory",
+          "result": "pass",
+          "date": "2026-12-30",
+          "proof": "npm run registers:legacy ohne Fehler (358 Zuordnungen); der Katalog bricht ab, wenn eine Alt-ID im Bestand fehlt, und setzt keine Position."
         }
       ],
       "preparable": true,
-      "note": "Vorbereitung 28./29.12.2026: Catalog v1 (3 Entitäten/4 Links) plus Überführungsplan für die neuen Register und Lesewerkzeug tools/register_summary.mjs (npm run registers). Catalog v1 verlangt ein Guide-Vorkommen je Entität und reicht für die Register nicht; v2 ist eine offene Architekturentscheidung. research/developer-catalog-2026-12-29/."
+      "note": "Stand 30.12.2026: Catalog v2 wird aus den Registern gebaut (PR 40, 45 und Auswahl/CSV): Entität, Vorkommen, Beleg und Aussage; Register-IDs unverändert, Kandidaten gekennzeichnet, v1 bleibt gültig. Offen bis done: Abhängigkeit economy-catalog; Gate research-evidence für den Katalog nicht gelaufen; Fahrzeuge und Händler der Wirtschaft sind noch keine Entitäten (Aussagen ohne subjectEntityId); Quellen je Vorkommen und Aussage, nicht je Feld; technische Namen, Lizenz und Version überall null, weil unbelegt. Die Kennungen werden erst verbindlich, wenn ein eigenständiges Modul sie nutzt – davor Philipps Zustimmung einholen. Entwurf und frühere Vorbereitung: research/developer-catalog-2026-12-29/, docs/DEVELOPER_KIT.md."
     },
     {
       "id": "routing-ui",
