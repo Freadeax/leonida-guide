@@ -16,7 +16,7 @@ Der Planer nimmt sonst immer den nächsten Straßenpunkt. Liegt dieser an einem 
 
 ### Ohne Netz
 
-Straßendaten und Router werden beim ersten Berechnen geladen und bleiben im Speicher, bis die Seite neu geladen wird. Danach rechnen alle Profile ohne Netz. Beim allerersten Aufruf ohne Netz erscheint „Erneut versuchen“. Ein Neuladen der Seite ohne Netz wird nicht unterstützt (kein Service Worker). Geprüft in `scripts/route-check.mjs`.
+Straßendaten und Router werden beim ersten Berechnen geladen und bleiben im Speicher, bis die Seite neu geladen wird. Danach rechnen alle Profile ohne Netz. Beim allerersten Aufruf ohne Netz erscheint „Erneut versuchen“. Ein Neuladen der Seite ohne Netz geht seit dem Service Worker ebenfalls: Router und Straßendaten werden beim ersten Besuch gespeichert (`docs/OFFLINE.md`). Geprüft in `scripts/route-check.mjs`.
 
 Die Zeit ist eine Schätzung aus den Geschwindigkeiten der Straßendaten. Verkehr, Beschleunigung, Ampeln, Abbiegeverbote ohne Daten, gesperrte Tore und Fußwege fehlen. Der Guide kennt die aktuelle Spielerposition nicht. Hinweise entstehen aus Winkeln, Straßennamen und Rampen. Insbesondere an parallelen Fahrbahnen, Brücken und Tunneln kann bei einem zweidimensionalen Ziel die falsche Zufahrt gewählt werden.
 

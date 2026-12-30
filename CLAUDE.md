@@ -8,6 +8,7 @@ Projektsprache ist Deutsch. Statische Web-App (Karte + Ratgeber zu GTA VI / Leon
 - `public/` – die Seite selbst (wird unverändert ausgeliefert): `index.html`, Karte (`karte2.js`, `legende.js`, `symbole.js`, `lage.js`, `positionen.js`), Inhalte (`data.js`, `gebiete.js`, `funde.js`, `community.js`, `orte.js`, `nachtrag.js`), Englisch (`data-en.js`, `i18n.js`, `i18n-en.js`), Leaflet + markercluster, `tiles/`, `_headers`.
 - `nachtrag.js` und `lage.js` werden von Werkzeugen erzeugt (eigene Werkzeuge und Schema im GitHub-Repo, siehe `docs/MAINTENANCE.md`) – nicht von Hand ändern. Nach Nachträgen `lage.js` neu bauen.
 - `scripts/build.mjs` – baut `public/` → `dist/`, hängt Inhalts-Hashes an Skripte/Styles (`?v=…`) und schreibt `dist/build.json` (Commit + Zeit).
+- `public/sw.js` + `public/offline.js` – Start ohne Netz (siehe `docs/OFFLINE.md`). Der Build trägt Dateiliste und Fassung in `dist/sw.js` ein; im Service Worker nur relative Adressen.
 - `scripts/check.mjs` – alle Prüfungen (siehe 2).
 - `scripts/verify-deploy.mjs` – vergleicht nach dem Deploy die Build-ID der Live-Seite mit dem Commit.
 - `dist/` wird nie eingecheckt.

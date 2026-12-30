@@ -40,6 +40,8 @@
 | ein Datensatz mit zwei Varianten | 1 (`akulus`: Swamp Bait Akulus + Cruel Huntsman's SM-69) |
 | Varianten ohne Datensatz | 8 (Mahi Nipper .38, Pocketblast DSG, Nightmare KZ-59, Shack Attack W-14, Bae-Luxe's Bat, Candy Suxxx Bat, Donnie's Knife, Cursed Knife) |
 
+**Nachtrag 29.12.2026 (abends):** Der Batch `grundwaffen-2026-12-29` hat die 63 fehlenden Grundwaffen als Ortsdatensätze ohne Position ergänzt (IDs `waffe-grund-…`, als `legacy_ids` an den Grundwaffen in `weapons.json`). Die Tabelle oben beschreibt den Stand davor. Die Einträge der App stützen sich nur auf PowerPyx; Preise und Freischaltbedingungen dieses Registers sind nicht übernommen.
+
 Der Bestand ist also fast ein reines **Varianten**-Register. Die 66 Grundwaffen, auf die sich die 100-%-Zeile bezieht, führt er nicht einzeln: 63 fehlen als Eintrag. Die Übereinstimmung „130 Orte“ mit „130 Varianten“ ist Zufall.
 
 Abweichende Schreibweisen im Bestand: neunmal „1992“ statt „1922“, „Dazzler DQ-9“ (DW-9), „Throttler Vero“ (Verro), „Brontasaurus Bat“ (Buntosaurus), „Bae-Lux's“ (Bae-Luxe's), „WCR-1“ (WCR1), „Black Eagle Import Kalinga“ (ohne .50). Eindeutig falsch sind nur die ersten vier; die übrigen stehen so auch auf gelesenen Seiten. Welche Fassung das Spiel zeigt, ist nicht geprüft.

@@ -1,0 +1,1104 @@
+{
+  "schema_version": 3,
+  "batch_id": "grundwaffen-2026-12-29",
+  "date": "2026-12-29",
+  "base_site_sha256": "61f82e45ddad7093adaf10645679fd001c2d92170e9b7271b98962e727cde96d",
+  "sources": {
+    "lkPpWeap": {
+      "name": "PowerPyx (alle Waffen)",
+      "url": "https://www.powerpyx.com/gta-6-all-weapons/",
+      "grade": "B",
+      "accessed": "2026-12-29",
+      "published": "2026-11-26",
+      "kind": "editorial",
+      "platform": "unknown",
+      "version": "unknown",
+      "locator": "Einleitung und Listen „Guns (53 Total)“, „Melee (9 Total)“, „Explosives (4 Total)“",
+      "evidence": "Nennt alle 66 Standardwaffen namentlich; Kauf bei Ammu-Nation, größte Auswahl in Läden mit erweitertem Sortiment; für 100 % reichen 50 der 66. Seite am 29.12.2026 direkt abgerufen und alle 66 Namen maschinell gegen das Register abgeglichen (Stand der Seite 15.12.2026). Keine Prüfung im Spiel."
+    }
+  },
+  "entries": {
+    "orte": [
+      {
+        "id": "waffe-grund-scorpio-nipper-38",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "e",
+        "n": "Scorpio Nipper .38 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Scorpio Nipper .38 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-klose-k17",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "e",
+        "n": "Klose K17 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Klose K17 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-duke-1922",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "e",
+        "n": "Duke 1922 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Duke 1922 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-girardi-es9",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "e",
+        "n": "Girardi ES9 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Girardi ES9 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-girardi-es18",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "e",
+        "n": "Girardi ES18 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Girardi ES18 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-klose-k17-mcd",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "e",
+        "n": "Klose K17 MCD (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Klose K17 MCD (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-schlamm-drx",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "e",
+        "n": "Schlamm DRX (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Schlamm DRX (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-fairview-kalinga-50",
+        "k": "waffe",
+        "typ": "Pistole",
+        "q": "e",
+        "n": "Fairview Kalinga .50 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Pistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Fairview Kalinga .50 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class pistol. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-hawk-and-little-38",
+        "k": "waffe",
+        "typ": "Revolver",
+        "q": "e",
+        "n": "Hawk & Little .38 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Revolver. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Hawk & Little .38 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class revolver. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-duke-mustang-357",
+        "k": "waffe",
+        "typ": "Revolver",
+        "q": "e",
+        "n": "Duke Mustang .357 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Revolver. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Duke Mustang .357 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class revolver. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-wcr1",
+        "k": "waffe",
+        "typ": "Revolver",
+        "q": "e",
+        "n": "Wortham WCR1 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Revolver. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Wortham WCR1 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class revolver. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-scorpio-akulus",
+        "k": "waffe",
+        "typ": "Revolver",
+        "q": "e",
+        "n": "Scorpio Akulus (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Revolver. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Scorpio Akulus (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class revolver. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-vf5",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "e",
+        "n": "VOM Feuer VF5 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "VOM Feuer VF5 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-wortham-w-10",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "e",
+        "n": "Wortham W-10 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Wortham W-10 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-zhang-wu-type-9",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "e",
+        "n": "Zhang Wu Type 9 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Zhang Wu Type 9 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-deever-tech-dsg",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "e",
+        "n": "Deever Tech DSG (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Deever Tech DSG (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-vf5c",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "e",
+        "n": "VOM Feuer VF5C (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "VOM Feuer VF5C (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-schlamm-dw-9",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "e",
+        "n": "Schlamm DW-9 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Schlamm DW-9 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-vatra",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "e",
+        "n": "DZI Vatra (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "DZI Vatra (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-adb-pd-90",
+        "k": "waffe",
+        "typ": "MP",
+        "q": "e",
+        "n": "ADB PD-90 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinenpistole. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "ADB PD-90 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class SMG. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-mason-and-keen-longshot",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "e",
+        "n": "Mason & Keen Longshot (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Mason & Keen Longshot (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-fortune-and-son-moreland-850",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "e",
+        "n": "Fortune & Son Moreland 850 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Fortune & Son Moreland 850 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-girardi-verro",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "e",
+        "n": "Girardi Verro (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Girardi Verro (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-girardi-az1200",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "e",
+        "n": "Girardi AZ1200 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Girardi AZ1200 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-fortune-and-son-gorse-425",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "e",
+        "n": "Fortune & Son Gorse 425 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Fortune & Son Gorse 425 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-shrewsbury-drifter",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "e",
+        "n": "Shrewsbury Drifter (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Shrewsbury Drifter (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-shrewsbury-hobo",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "e",
+        "n": "Shrewsbury Hobo (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Shrewsbury Hobo (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-mason-and-keen-shortstraw",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "e",
+        "n": "Mason & Keen Shortstraw (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Mason & Keen Shortstraw (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-goodwin-comshot-12",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "e",
+        "n": "Goodwin Comshot 12 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Goodwin Comshot 12 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-girardi-super400",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "e",
+        "n": "Girardi Super400 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Girardi Super400 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-kozlov-kvga-12",
+        "k": "waffe",
+        "typ": "Schrotflinte",
+        "q": "e",
+        "n": "Kozlov KVGA-12 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Schrotflinte. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Kozlov KVGA-12 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class shotgun. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-kozlov-kz-59",
+        "k": "waffe",
+        "typ": "Sturmgewehr",
+        "q": "e",
+        "n": "Kozlov KZ-59 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sturmgewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Kozlov KZ-59 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class assault rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-hillinger-heathen",
+        "k": "waffe",
+        "typ": "Sturmgewehr",
+        "q": "e",
+        "n": "Hillinger Heathen (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sturmgewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Hillinger Heathen (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class assault rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-duke-556",
+        "k": "waffe",
+        "typ": "Sturmgewehr",
+        "q": "e",
+        "n": "Duke 556 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sturmgewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Duke 556 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class assault rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-kozlov-hind",
+        "k": "waffe",
+        "typ": "Sturmgewehr",
+        "q": "e",
+        "n": "Kozlov Hind (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sturmgewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Kozlov Hind (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class assault rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-vf-g1",
+        "k": "waffe",
+        "typ": "Sturmgewehr",
+        "q": "e",
+        "n": "VOM Feuer VF-G1 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sturmgewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "VOM Feuer VF-G1 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class assault rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-adb-fra",
+        "k": "waffe",
+        "typ": "Sturmgewehr",
+        "q": "e",
+        "n": "ADB FRA (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sturmgewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "ADB FRA (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class assault rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-wortham-w-22",
+        "k": "waffe",
+        "typ": "Jagdgewehr",
+        "q": "e",
+        "n": "Wortham W-22 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse taktisches Gewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Wortham W-22 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class tactical rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-hillinger-m306",
+        "k": "waffe",
+        "typ": "Jagdgewehr",
+        "q": "e",
+        "n": "Hillinger M306 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse taktisches Gewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Hillinger M306 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class tactical rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-hawk-and-little-mediator",
+        "k": "waffe",
+        "typ": "Jagdgewehr",
+        "q": "e",
+        "n": "Hawk & Little Mediator (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse taktisches Gewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Hawk & Little Mediator (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class tactical rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-wortham-w-14",
+        "k": "waffe",
+        "typ": "Jagdgewehr",
+        "q": "e",
+        "n": "Wortham W-14 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse taktisches Gewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Wortham W-14 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class tactical rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-hillinger-m306-tmr",
+        "k": "waffe",
+        "typ": "Jagdgewehr",
+        "q": "e",
+        "n": "Hillinger M306 TMR (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse taktisches Gewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Hillinger M306 TMR (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class tactical rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-fairview-ff-sr",
+        "k": "waffe",
+        "typ": "Scharfschützengewehr",
+        "q": "e",
+        "n": "Fairview FF-SR (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Scharfschützengewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Fairview FF-SR (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class sniper rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-shrewsbury-sms-01",
+        "k": "waffe",
+        "typ": "Scharfschützengewehr",
+        "q": "e",
+        "n": "Shrewsbury SMS-01 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Scharfschützengewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Shrewsbury SMS-01 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class sniper rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-fortune-and-son-laird-350",
+        "k": "waffe",
+        "typ": "Scharfschützengewehr",
+        "q": "e",
+        "n": "Fortune & Son Laird 350 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Scharfschützengewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Fortune & Son Laird 350 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class sniper rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-fairview-ff-50",
+        "k": "waffe",
+        "typ": "Scharfschützengewehr",
+        "q": "e",
+        "n": "Fairview FF-50 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Scharfschützengewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Fairview FF-50 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class sniper rifle. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-goodwin-lmg-6",
+        "k": "waffe",
+        "typ": "Schwere Waffe",
+        "q": "e",
+        "n": "Goodwin LMG 6 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinengewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Goodwin LMG 6 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class machine gun. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-adb-m350",
+        "k": "waffe",
+        "typ": "Schwere Waffe",
+        "q": "e",
+        "n": "ADB M350 (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Maschinengewehr. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "ADB M350 (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class machine gun. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-hillinger-boomer",
+        "k": "waffe",
+        "typ": "Schwere Waffe",
+        "q": "e",
+        "n": "Hillinger Boomer (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Werfer. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Hillinger Boomer (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class launcher. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-h-at",
+        "k": "waffe",
+        "typ": "Schwere Waffe",
+        "q": "e",
+        "n": "Haunser H-AT (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Werfer. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Haunser H-AT (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class launcher. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-baseball-bat",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "e",
+        "n": "Baseball Bat (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Baseball Bat (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class melee weapon. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-brass-knuckles",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "e",
+        "n": "Brass Knuckles (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Brass Knuckles (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class melee weapon. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-hammer",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "e",
+        "n": "Hammer (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Hammer (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class melee weapon. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-golf-club",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "e",
+        "n": "Golf Club (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Golf Club (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class melee weapon. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-knife",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "e",
+        "n": "Knife (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Knife (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class melee weapon. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-heavy-duty-blade",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "e",
+        "n": "Heavy-Duty Blade (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Heavy-Duty Blade (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class melee weapon. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-wrench",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "e",
+        "n": "Wrench (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Wrench (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class melee weapon. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-pool-cue",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "e",
+        "n": "Pool Cue (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Pool Cue (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class melee weapon. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-switchblade",
+        "k": "waffe",
+        "typ": "Nahkampf",
+        "q": "e",
+        "n": "Switchblade (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Nahkampfwaffe. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Switchblade (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class melee weapon. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-flash-grenade",
+        "k": "waffe",
+        "typ": "Sonstige Waffe",
+        "q": "e",
+        "n": "Flash Grenade (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sprengmittel. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Flash Grenade (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class explosive. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-frag-grenade",
+        "k": "waffe",
+        "typ": "Sonstige Waffe",
+        "q": "e",
+        "n": "Frag Grenade (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sprengmittel. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Frag Grenade (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class explosive. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-molotov",
+        "k": "waffe",
+        "typ": "Sonstige Waffe",
+        "q": "e",
+        "n": "Molotov (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sprengmittel. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Molotov (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class explosive. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      },
+      {
+        "id": "waffe-grund-sticky-bomb",
+        "k": "waffe",
+        "typ": "Sonstige Waffe",
+        "q": "e",
+        "n": "Sticky Bomb (Grundwaffe)",
+        "r": "Ammu-Nation, kein einzelner Fundort",
+        "t": "Grundwaffe, Klasse Sprengmittel. Laut PowerPyx gibt es Schusswaffen, Nahkampfwaffen und Sprengmittel bei Ammu-Nation; die größte Auswahl haben Läden, deren Kartensymbol „Expanded“ (erweitertes Sortiment) anzeigt. Auch von Gegnern fallen gelassene Waffen zählen. Einen eigenen Erwerbsweg oder Preis für diese Waffe nennt die Seite nicht. Zählt zu den 66 Standardwaffen, von denen 50 für 100 % reichen.",
+        "en": {
+          "n": "Sticky Bomb (standard weapon)",
+          "r": "Ammu-Nation, no single location",
+          "t": "Standard weapon, class explosive. Per PowerPyx, guns, melee weapons and explosives are sold at Ammu-Nation; stores whose map icon shows “Expanded” inventory have the biggest selection. Weapons dropped by enemies count as well. The page gives no separate way to get this weapon and no price. One of the 66 standard weapons, of which 50 are enough for 100%."
+        },
+        "src": [
+          "lkPpWeap"
+        ]
+      }
+    ]
+  },
+  "duplicate_reviews": {
+    "orte:563d639ab8c6ec92fdba": "Zwei verschiedene Standardwaffen mit ähnlichem Namen: PowerPyx führt „Girardi ES18“ und „Girardi ES9“ als getrennte Einträge der 66er-Liste.",
+    "orte:4f0c98b4db256d126fb0": "Zwei verschiedene Standardwaffen mit ähnlichem Namen: PowerPyx führt „Klose K17 MCD“ und „Klose K17“ als getrennte Einträge der 66er-Liste.",
+    "orte:3c115dfe48448691b73a": "Zwei verschiedene Standardwaffen mit ähnlichem Namen: PowerPyx führt „VOM Feuer VF5C“ und „VOM Feuer VF5“ als getrennte Einträge der 66er-Liste.",
+    "orte:ecf3ac7abeb018d5db3d": "Zwei verschiedene Standardwaffen mit ähnlichem Namen: PowerPyx führt „Wortham W-14“ und „Wortham W-22“ als getrennte Einträge der 66er-Liste.",
+    "orte:53af12436a97b1455f55": "Zwei verschiedene Standardwaffen mit ähnlichem Namen: PowerPyx führt „Hillinger M306 TMR“ und „Hillinger M306“ als getrennte Einträge der 66er-Liste.",
+    "orte:f28fa9ef035b57ab3ab5": "Zwei verschiedene Standardwaffen mit ähnlichem Namen: PowerPyx führt „Fairview FF-50“ und „Fairview FF-SR“ als getrennte Einträge der 66er-Liste.",
+    "orte:43ab8b93e70edeea1f72": "Zwei verschiedene Standardwaffen mit ähnlichem Namen: PowerPyx führt „Frag Grenade“ und „Flash Grenade“ als getrennte Einträge der 66er-Liste."
+  }
+}
