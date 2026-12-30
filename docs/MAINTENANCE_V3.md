@@ -108,10 +108,14 @@ Recherche verwendet ausschließlich das [Schema 0.3](../research/SCHEMA.md).
   entfernt oder zusammengeführt.
 - Bestehende Ortskorrekturen nur in `n`, `r`, `t` bzw. ergänzenden
   Quellen; DE/EN-Felder und exakte Änderungserwartungen sind Pflicht.
-  Listen-Bestandskorrekturen und vorhandene Glitch-Statuswechsel sind in
-  0.3 bewusst nicht blind freigegeben.
+- Listenkorrekturen (`list_corrections`, seit 29.12.2026): nur der Text
+  eines Eintrags, den `nachtrag.js` selbst trägt, in `tipps`, `bugs`,
+  `autos`, `lager` und `verpassbar`; der bisherige Wortlaut DE/EN und die
+  bisherigen Quellen müssen exakt stimmen. Einträge aus Basisdateien werden
+  dort begründet von Hand berichtigt. Glitch-Statuswechsel, `jagd` und
+  `patches` sind weiter nicht freigegeben.
 - Neue Listeneinträge: Tipps, Glitches, Bugs, Auto-/Lagerinfos, Patches.
-  `verpassbar` und `jagd` sind vorerst blockiert, weil die aktuelle
+  Neue Einträge in `verpassbar` und `jagd` sind vorerst blockiert, weil die aktuelle
   Runtime ihre Quellenzuordnungen nicht vollständig erhält. Für diese
   Bereiche zuerst Quellenanzeige/Datenstruktur erweitern. Alte, unveränderte
   Einträge dieser Kategorien bleiben im Bestand.

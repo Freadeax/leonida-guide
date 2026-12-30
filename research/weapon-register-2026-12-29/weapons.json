@@ -571,7 +571,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-scorpio-nipper-38"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -765,7 +767,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-klose-k17"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -1043,7 +1047,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-duke-1922"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -1153,7 +1159,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-girardi-es9"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -1208,7 +1216,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-girardi-es18"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -1290,7 +1300,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-klose-k17-mcd"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -1372,7 +1384,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-schlamm-drx"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -1482,7 +1496,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-fairview-kalinga-50"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -1648,7 +1664,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-hawk-and-little-38"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -1730,7 +1748,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-duke-mustang-357"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -1784,7 +1804,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-wcr1"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -1866,7 +1888,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-scorpio-akulus"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -1976,7 +2000,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-vf5"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -2170,7 +2196,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-wortham-w-10"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -2280,7 +2308,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-zhang-wu-type-9"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -2360,7 +2390,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-deever-tech-dsg"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -2415,7 +2447,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-vf5c"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -2497,7 +2531,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-schlamm-dw-9"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -2635,7 +2671,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-vatra"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -2660,7 +2698,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-adb-pd-90"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -2714,7 +2754,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-mason-and-keen-longshot"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -2824,7 +2866,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-fortune-and-son-moreland-850"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -2879,7 +2923,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-girardi-verro"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -2933,7 +2979,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-girardi-az1200"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -3043,7 +3091,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-fortune-and-son-gorse-425"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -3125,7 +3175,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-shrewsbury-drifter"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -3207,7 +3259,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-shrewsbury-hobo"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -3261,7 +3315,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-mason-and-keen-shortstraw"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -3343,7 +3399,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-goodwin-comshot-12"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -3425,7 +3483,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-girardi-super400"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -3479,7 +3539,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-kozlov-kvga-12"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -3672,7 +3734,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-kozlov-kz-59"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -3754,7 +3818,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-hillinger-heathen"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -4004,7 +4070,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-duke-556"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -4058,7 +4126,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-kozlov-hind"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -4112,7 +4182,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-vf-g1"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -4166,7 +4238,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-adb-fra"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -4248,7 +4322,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-wortham-w-22"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -4273,7 +4349,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-hillinger-m306"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -4327,7 +4405,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-hawk-and-little-mediator"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -4407,7 +4487,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-wortham-w-14"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -4462,7 +4544,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-hillinger-m306-tmr"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -4516,7 +4600,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-fairview-ff-sr"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -4738,7 +4824,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-shrewsbury-sms-01"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -4904,7 +4992,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-fortune-and-son-laird-350"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -4958,7 +5048,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-fairview-ff-50"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5040,7 +5132,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-goodwin-lmg-6"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5065,7 +5159,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-adb-m350"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5090,7 +5186,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-hillinger-boomer"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5142,7 +5240,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-h-at"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5275,7 +5375,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-baseball-bat"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5300,7 +5402,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-brass-knuckles"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5325,7 +5429,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-hammer"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5350,7 +5456,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-golf-club"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5546,7 +5654,9 @@
      ]
     }
    ],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-knife"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5571,7 +5681,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-heavy-duty-blade"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5596,7 +5708,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-wrench"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5621,7 +5735,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-pool-cue"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5646,7 +5762,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-switchblade"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5671,7 +5789,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-flash-grenade"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5696,7 +5816,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-frag-grenade"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5721,7 +5843,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-molotov"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",
@@ -5746,7 +5870,9 @@
    },
    "position_status": "position-unverified",
    "variants": [],
-   "legacy_ids": [],
+   "legacy_ids": [
+    "waffe-grund-sticky-bomb"
+   ],
    "src": [
     "pp-weapons",
     "kg-weapons",

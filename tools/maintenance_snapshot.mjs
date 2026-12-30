@@ -76,6 +76,7 @@ const run=lang=>{
     autos:list("AUTOS",o=>({titel:o.titel||"",text:o.text||""})),
     lager:list("LAGER",o=>({titel:o.titel||"",text:o.text||""})),
     patches:list("PATCHES",o=>({version:o.version,datum:o.datum,plattform:o.plattform,inhalt:o.inhalt})),
+    verpassbar:list("VERPASSBAR",o=>({n:o.n,t:o.t})),
   };
   return {places,sources:L.QUELLEN,categories:[...categories].sort(),types:[...types].sort(),lists,
     links:links.length,sourcesUsed:sourcesUsed.size,errors:[...new Set(errors)].sort(),refGroups,

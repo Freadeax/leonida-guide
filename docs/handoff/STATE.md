@@ -169,6 +169,7 @@ Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen
 - Ab 1100 px beschriftet neben den Zoomknöpfen, darunter drei runde Knöpfe über den Zoomknöpfen. Keine Animation, keine Daten- oder Routenänderung, Version bleibt 14.3.0.
 - Tests: `scripts/guide-check.mjs` prüft Zurück und alle drei Knöpfe in den sechs Profilen. Nicht geprüft: echtes iPad/Handy.
 - Einzelheiten: `docs/OBERFLAECHE.md`, Abschnitt „Schneller bewegen und arbeiten“.
+
 ## Nachtrag 30.12.2026 · Waffennamen berichtigt, Gate inventory belegt
 
 - Basis `origin/main` `9ee517c`. Batch `research/batches-v3/2026-12-29-waffennamen-schreibfehler.json` über `tools/maintenance_v3.py plan` und `stage` erzeugt; `public/nachtrag.js` und `research/compass.csv` stammen aus dem Staging, nichts von Hand.
@@ -177,3 +178,13 @@ Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen
 - Nicht in diesem Batch: „Throttler Vero“ in der Waffenliste der Gangs in `public/gebiete.js` (kein Ortseintrag, der Wartungskern erfasst das Feld nicht).
 - Gate `inventory` für Waffen, Karten, Körbe und Stunts: neue Nachweise mit Zahlen in `research/roadmap.json`, Ergebnis weiter `not-run`, weil kein Registereintrag importiert ist.
 
+## Nachtrag 29.12.2026 (8) · Inhaltliche Lücken, Grundwaffen, Listenkorrekturen
+
+- Basis `origin/main` `d7b19ea` (nach PR #31 bis #42; beide Batches nach dem Merge von PR #42 mit neuer Basissumme neu erzeugt). Geprüft wurden die Zweifel aus der Stand-Notiz vom 30.11. am aktuellen Bestand; mehrere waren schon erledigt: Alle 125 Flamingos sind nummeriert und haben ein Suchgebiet, Weißfuchs (Deck 15) steht bei Emerald Springs, die Sammelgruppe der No-Flusher-Tags zählt 15.
+- Wartung 0.3 korrigiert jetzt Texte vorhandener Listeneinträge des Nachtrags (`list_corrections` in `tools/maintenance_v3.py`, Regeln in `research/SCHEMA.md`, Tests in `tests/test_maintenance_v3.py`). Nicht freigegeben: Einträge aus Basisdateien, Glitch-Status, `jagd`, `patches`. `npm run inventory:v3` zählt zusätzlich die Liste `verpassbar`.
+- Batch `luecken-korrekturen-2026-12-29` (6 Ortskorrekturen, 2 Listenkorrekturen): DWNPLY's K17 (Club VYB, „Headliners“, verpassbar), `w-nf1` als Dublette benannt, Hinweise an Positano Towers und Hathaway Apartments berichtigt, Brets Decks 4 und 6 mit den im Spiel markierten Gebieten, Randy-Pauschale im Auto-Eintrag, „Bad Driver!“ optional.
+- Batch `grundwaffen-2026-12-29` (63 neue Orte ohne Position): alle Standardwaffen, die der Bestand nicht einzeln führte. 1.786 Vorkommen, 1.682 mit Position, 104 ohne; jeder neue Eintrag hat einen Ortsbezug in `public/ortsbezug.js`. Die Alt-IDs stehen in `research/weapon-register-2026-12-29/weapons.json`.
+- Belege: PowerPyx, GTABase, MetaForge, allthings.how, Push Square und Game Rant am 29.12. direkt abgerufen und gelesen. Die Grundwaffen stützen sich nur auf die direkt gelesene PowerPyx-Seite (Sicherheit `e`): Name, Klasse, Kauf bei Ammu-Nation, 50 von 66 für 100 %. Preise und Freischaltbedingungen aus KeenGamer und Alcast stehen nur im Waffenregister und nicht in der App, weil beide Seiten in diesem Lauf nicht abrufbar waren und ihre Unabhängigkeit nicht belegt ist. Nichts ist im Spiel geprüft.
+- Nach der Durchsicht von PR #44: Listenkorrekturen prüfen Umbenennungen jetzt gegen den ganzen Laufzeitbestand (auch Basisdateien) und lassen eine unveränderte Sprache zu; der Ortsbezug der Grundwaffen verspricht nicht mehr jede Filiale.
+- Offen geblieben: Welcher der beiden Tags (Positano Towers oder Hathaway Apartments) mit „No Flusher Tag 1“ gemeint war; der Eintrag lässt sich in 0.3 nicht löschen. Die K17 behält ihren alten ungefähren Kartenpunkt, eine belegte Position des Club VYB fehlt. Status der Scheunen-Schleife bleibt „unklar“: Suchtreffer widersprechen sich (beendet seit 30.11. gegen weiter nutzbar), gelesen wurde dazu nichts. 73 ältere unnummerierte Flamingo-Hinweise bleiben, zehn davon ohne Position. Southside Storage war in PR #33 geklärt.
+- Herstellernamen DZI/BZI, Haunser/Hauners, VOM/Vom Feuer und WCR1/WCR-1 sind weiter am Spielmenü zu klären; die sechs betroffenen Einträge folgen der Schreibweise von PowerPyx, ihre IDs enthalten den strittigen Teil nicht.
