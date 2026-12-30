@@ -17,7 +17,9 @@ const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 /** Liest alle Register, für die es einen Übersetzer gibt; die übrigen werden nur gezählt. */
 export function readRegisters(research = path.join(root, 'research')) {
   const adapted = [], skipped = [];
-  for (const abs of findFiles(research)) {
+  // Die Wirtschaftsdaten liegen außerhalb der Register-Ordner, die register_summary zählt.
+  const economy = fs.readdirSync(research, {withFileTypes: true}).filter(d => d.isDirectory() && /^economy-catalog-/.test(d.name)).map(d => path.join(research, d.name, 'economy.json')).filter(p => fs.existsSync(p));
+  for (const abs of [...findFiles(research), ...economy].sort()) {
     const file = path.relative(path.dirname(research), abs).split(path.sep).join('/');
     const adapter = adapterFor(file);
     if (!adapter) { skipped.push(file); continue; }

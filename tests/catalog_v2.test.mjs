@@ -7,7 +7,7 @@ import {summarize} from '../tools/register_summary.mjs';
 import {readRegisters} from '../tools/developer_catalog_v2.mjs';
 import {buildCatalogV2, validateCatalogV2, CATALOG_V2} from '../devkit/catalog-v2-contract.mjs';
 import {buildCatalog} from '../devkit/catalog-contract.mjs';
-import {adaptCards, adaptHoops, adaptStunts, adaptWeapons, adapterFor} from '../devkit/register-adapters.mjs';
+import {adaptCards, adaptHoops, adaptStunts, adaptWeapons, adaptEconomy, adapterFor} from '../devkit/register-adapters.mjs';
 
 const url = p => new URL(p, import.meta.url);
 const full = buildExport(snapshot(url('../public/').pathname), {all: true});
@@ -23,7 +23,7 @@ test('ohne Kandidaten entspricht v2 dem handgepflegten Verzeichnis von v1', () =
   assert.deepEqual(plain.entities.map(e => e.uid), v1.entities.map(e => e.uid));
   assert.equal(plain.stats.guideLinks, v1.stats.links);
   assert.equal(plain.stats.candidateEntities, 0);
-  assert.deepEqual([plain.registers, plain.sources], [[], []]);
+  assert.deepEqual([plain.registers, plain.sources, plain.claims], [[], [], []]);
   assert.deepEqual(plain.guide, full);
 });
 
@@ -36,7 +36,8 @@ test('jede Karte der Register wird genau eine Entität mit unveränderter Kennun
   assert.ok(cards.every(e => e.verification === 'candidate-read' && e.group?.id.startsWith('story.cardset.')));
   assert.equal(all.registers.length, adapted.length);
   assert.ok(skipped.every(f => !adapterFor(f)));
-  if (dateien) assert.equal(adapted.length + skipped.length, dateien.length);
+  // Die Wirtschaftsdatei liegt außerhalb der Register-Ordner und kommt zusätzlich dazu.
+  if (dateien) assert.equal(adapted.filter(a => a.register.subtype !== 'economy-claim').length + skipped.length, dateien.length);
 });
 
 test('Kandidaten tragen Belege, aber nie Position, Lizenz oder technische Namen', () => {
@@ -124,6 +125,39 @@ test('Übersetzer für Körbe, Sprünge und Waffen lehnen Positionen und unbekan
     [adaptStunts, jump, [d => { d.entries[0].position = {x: 1}; }, d => { d.entries[0].listed_in = []; }, d => { d.entries[0].listed_in = ['x']; }, d => { delete d.entries[0].name; }]],
     [adaptWeapons, weapon, [d => { d.weapons[0].src = []; }, d => { d.weapons[0].variants[0].src = ['x']; }, d => { delete d.weapons[0].class; }]],
   ]) for (const mod of mods) { const d = basis(); mod(d); assert.throws(() => adapt(d, 'f')); }
+});
+
+test('Wirtschaft: jede Aussage des Registers wird genau eine Aussage mit Belegen', () => {
+  const eco = JSON.parse(readFileSync(url('../research/economy-catalog-2026-12-29/economy.json')));
+  assert.deepEqual(all.claims.map(c => c.id), eco.claims.map(c => c.id).sort());
+  assert.equal(all.stats.claims, eco.claims.length);
+  const quellen = new Set(all.sources.map(s => s.id));
+  assert.ok(all.claims.every(c => c.uid === 'leonida:claim:' + c.id && c.verification === 'candidate-read' && c.subjectEntityId === null && c.evidence.length > 0 && c.evidence.every(v => quellen.has(v.sourceId))));
+  // Jeder Betrag des Registers ist entweder übernommen oder als „nur im Register“ gekennzeichnet.
+  for (const c of eco.claims) { const k = all.claims.find(x => x.id === c.id); assert.equal(c.amount_usd != null, k.amountUsd !== null || k.amountInRegisterOnly, c.id); }
+  const randy = all.claims.find(c => c.id === 'eco.randy.payout');
+  assert.deepEqual(randy.amountUsd, {min: 30000, max: 35000, unit: 'per car', openEnded: false});
+  // Aussagen sind keine Entitäten und verändern deren Zahl nicht.
+  assert.ok(all.entities.every(e => !e.id.startsWith('eco.')));
+});
+
+test('Vertrag und Übersetzer weisen verfälschte Aussagen zurück', () => {
+  for (const mod of [
+    b => { b.claims[0].evidence = []; },
+    b => { b.claims[0].evidence[0].sourceId = 'research:unbekannt'; },
+    b => { b.claims[0].uid = 'leonida:claim:anders'; },
+    b => { b.claims[0].verification = 'ingame-reported'; },
+    b => { b.claims[0].subjectEntityId = 'gibt.es.nicht'; },
+    b => { b.claims.find(c => c.amountUsd).amountUsd.min = 1e9; },
+    b => { b.claims.find(c => c.amountUsd).amountInRegisterOnly = true; },
+    b => { b.claims.push(b.claims[0]); },
+    b => { b.stats.claims++; },
+  ]) { const b = structuredClone(all); mod(b); assert.throws(() => validateCatalogV2(b)); }
+  const basis = () => ({sources: {s: {name: 'S', url: 'https://example.org/'}}, claims: [{id: 'eco.x', topic: 't', claim: {de: 'd', en: 'e'}, amount_usd: {usd: 5, unit: 'once'}, src_read: ['s'], src_snippet: []}]});
+  assert.deepEqual(adaptEconomy(basis(), 'f').claims[0].amountUsd, {min: 5, max: 5, unit: 'once', openEnded: false});
+  for (const mod of [d => { d.claims[0].src_read = []; }, d => { d.claims[0].src_read = ['x']; }, d => { d.claims[0].claim.en = ''; }, d => { d.claims[0].amount_usd = {min: 9, max: 1, unit: 'u'}; }, d => { delete d.claims[0].topic; }]) {
+    const d = basis(); mod(d); assert.throws(() => adaptEconomy(d, 'f'));
+  }
 });
 
 test('gleiches Ergebnis bei wiederholtem Lauf', () => {

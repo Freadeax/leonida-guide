@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-30
+- Developer Catalog v2, Schritt 3: Wirtschaftsdaten als eigener Baustein „Aussage“ (`claims[]`, `leonida:claim:<id>`). 31 Aussagen aus `research/economy-catalog-2026-12-29/` mit Text DE/EN, Betrag, Bedingung, Grenze, Patchstand und getrennten Belegen (gelesen/Suchtreffer); Randy-Kette und freie Verkäufe bleiben getrennt. Beträge sind Quellenangaben, keine bestätigten Werte. Kein Import, keine Änderung an der App.
+
 ## 2026-12-29
 - Übergabe nachgeführt: `docs/handoff/state.json` (`current`, Aufgabenstatus, Läufe bis PR #44, offene Oberflächenpunkte) und der Kurzstand in `docs/handoff/STATE.md` stehen auf 14.3.0 und main `5f047d8`. Vermerkt ist der zuletzt gelesene Pages-Stand. Keine Änderung an App oder Daten.
 - Inhaltliche Lücken geschlossen (Batches `luecken-korrekturen-2026-12-29` und `grundwaffen-2026-12-29`): DWNPLY's K17 hat einen Fundort (Club VYB, Mission „Headliners“, verpassbar); bei den No-Flusher-Tags ist der doppelte Eintrag benannt („No Flusher Tag 1“ zählt nicht mit, es bleiben 15); Brets Decks 4 und 6 nennen die im Spiel markierten Gebiete; „Bad Driver!“ ist laut PowerPyx und GTABase optional und für 100 % nicht nötig; der ältere Listeneintrag mit Randys Pauschale von 30.000–35.000 $ nennt jetzt den Lohn je Modell. 63 Grundwaffen stehen als Listeneinträge ohne Kartenpunkt im Bestand (zusammen mit drei vorhandenen alle 66), nur mit dem, was die direkt gelesene PowerPyx-Seite sagt; Ladenpreise bleiben im Waffenregister. Wartung 0.3 kann dafür Texte vorhandener Listeneinträge korrigieren (`list_corrections`, Regeln in `research/SCHEMA.md`). Keine neue Position, keine Prüfung im Spiel.
