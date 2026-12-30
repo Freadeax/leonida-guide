@@ -65,3 +65,45 @@ node devkit/catalog-sample-consumer.mjs /tmp/leonida-catalog.json
 ```
 
 Vertrag: Eigene stabile ID `leonida:entity:<id>`; Vorkommen behalten `leonida:place:<id>`. Jede Zuordnung verweist auf die exakten bisherigen DE/EN-Namen und Quellen; eine umbenannte oder entfernte Guide-ID blockiert den Export bis zur redaktionellen Nachprüfung. Filter behalten Entity-ID und nur die ausgewählten Vorkommen samt Quellen. Feldquellen für Name und Art übernehmen ausschließlich die verknüpften Legacy-Quellen; sie sind kein erneuter Recherchebeleg. Lizenz, Spielversion und Engine-Referenz bleiben `null`, Karte bleibt Guide-Raster. Der Katalogfingerabdruck deckt Guide, Entitäten und Statistik ab. JSON Schema und JS-Vertragsvalidierung ergänzen einander; der JS-Check erzwingt insbesondere referenzielle Integrität, Quellenabschluss und Fingerabdruck. Der Gesamtbestand besitzt 1.723 Guide-Vorkommen, 1.682 positioniert; 3 Beispielentitäten mit 4 zugeordneten und 1.719 noch unzugeordneten Vorkommen. Diese P2-Vorbereitung erzeugt keine neuen Spielinhalte und ist keine P2-Freigabe.
+
+## Developer Catalog v2 – aus den Registern gebaut (29.12.2026)
+
+Der Katalog v2 wird **aus den Registern gebaut** statt von Hand gepflegt. Die Register unter `research/` bleiben die einzige Stelle, an der Inhalte geändert werden; ein kleiner Übersetzer je Register (`devkit/register-adapters.mjs`) bringt die Einträge in eine gemeinsame Form. v1 bleibt unverändert daneben bestehen. Der Katalog wird bei Bedarf erzeugt, nicht eingecheckt und berührt `public/` nicht.
+
+```sh
+npm run catalog:v2 -- --check
+node tools/developer_catalog_v2.mjs --all > /tmp/leonida-catalog-v2.json                      # nur Verzeichnis (wie v1)
+node tools/developer_catalog_v2.mjs --all --include-candidates > /tmp/leonida-catalog-v2.json # mit Register-Kandidaten
+node devkit/catalog-v2-sample-consumer.mjs /tmp/leonida-catalog-v2.json
+```
+
+Drei Bausteine ([Schema v2](../devkit/developer-catalog-v2.schema.json), Vertragsprüfung `devkit/catalog-v2-contract.mjs`):
+
+| Baustein | Inhalt |
+|---|---|
+| Entität | `id`/`uid`, `kind` (grobe Art), `subtype` (z. B. `card`), `name` DE/EN, `group` (Kartensatz), `variant`, `verification`, `grade`, `origin` |
+| Vorkommen | `type: "guide"` = Verweis auf einen bestehenden Guide-Datensatz (`leonida:place:<id>`), oder `type: "candidate"` = Gebiet und Ortsbeschreibung DE/EN aus dem Register, `position` immer `null` |
+| Beleg | `evidence[]` je Kandidaten-Vorkommen, verweist auf `sources[]` (`research:<Schlüssel>`) mit Leseart und Abrufdatum |
+
+Regeln:
+
+- **Kennungen:** Die Register-ID wird unverändert übernommen (`leonida:entity:story.card.<set>.<name>.<variante>`), es gibt keine zweite umgeformte Kennung. Die v1-Kennungen bleiben gültig. Verbindlich werden die Kennungen erst, wenn ein eigenständiges Modul sie nutzt; davor ist Philipps Zustimmung einzuholen.
+- **Prüfstand:** Verzeichnis-Entitäten `legacy-guide-reference`, Register-Entitäten `candidate-read`. `ingame-reported` ist vorgesehen, wird aber noch von keinem Übersetzer vergeben. Ohne `--include-candidates` enthält der Export keine Kandidaten.
+- **Alt-IDs:** `legacy_ids` des Registers werden zu Guide-Vorkommen mit `relation: "register-match"`. Das ist die Zuordnung des Registers, keine redaktionelle Entscheidung über `reference`/`alternate-copy`. Eine Alt-ID, die im Bestand fehlt, bricht den Lauf ab.
+- **Unbekannt bleibt leer:** `license`, `engineReference`, `gameVersion` sind `null`; kein Kandidat erhält eine Position; die Belegstufe (`grade`) wird unverändert übernommen. Konflikte stehen als Anzahl je Register in `registers[]`, entschieden wird im Register.
+- Neue Orte gelangen weiterhin nur über den Wartungskern v0.3 in den Guide, nicht über den Katalog.
+
+Stand nach Schritt 2 (alle vier Register, gemessen auf `main` e6fe4b7): 909 Entitäten (3 Verzeichnis, 480 Karten, 100 Körbe, 130 Sprünge, 66 Waffen, 130 Waffenvarianten), 276 mit Guide-Vorkommen, 289 Guide-Verweise auf 256 verschiedene Guide-Datensätze, 928 Kandidaten-Vorkommen, 127 Recherchequellen aus 21 Registerdateien. Zwei Übersichtsdateien ohne Einträge (`sets-overview.json`, `collections.json`) haben bewusst keinen Übersetzer. Folgeschritte: Wirtschaftsdaten als eigener Baustein „Aussage“; Filter, CSV und Beispielmodul. Das ist keine P2-Freigabe.
+
+### Besonderheiten je Register (Schritt 2)
+
+| Register | Entität | Vorkommen | Hinweis |
+|---|---|---|---|
+| Körbe (`hoop`) | ein Korb, `kind: activity-reference`, Gruppe = County | ein Kandidat mit Gebiet und Ortsbeschreibung DE/EN | Körbe haben keinen Eigennamen: der Name wird aus Gebiet und Ortsmarke gebildet (`nameDerived: true`). Die Ortsmarke steht im Register nur einmal und wird in DE und EN gleich übernommen. |
+| Sprünge (`stuntjump`) | ein Sprung, Name = Ingame-Name | ein Kandidat; `locator` = Startpunkt, falls eine Quelle ihn nennt, sonst `null` (22 Sprünge) | Richtung, Landung und Zusatzaufgabe bleiben im Register. |
+| Waffen (`weapon`, `weapon-variant`) | Grundwaffe und jede Variante je eine Entität; Variante verweist über `attributes.baseEntityId` auf die Grundwaffe; Gruppe = Waffenklasse | der Erwerb als Kandidat ohne Gebiet (`region: null`, `occurrenceKind: acquisition-<art>`) | Preis und Erwerbsart stehen in `attributes`. |
+
+- Ein Kandidaten-Vorkommen hat mindestens Gebiet oder Ortsbeschreibung; beides zugleich darf nicht fehlen.
+- Belege der Körbe nennen die Art der Zuordnung des Registers (`match-basis`, `match-eindeutig`, `match-ausschluss`, `match-unsicher`); „kein Eintrag“ ist kein Beleg.
+- Alt-IDs behalten die Einstufung des Registers in `match` (`eindeutig`, `unsicher`, `sammelnotiz`). Nur `eindeutig` ist eine feste Zuordnung.
+- Quellenkürzel wie `pp` kommen in mehreren Registern mit verschiedenen Seiten vor. Bei Körben und Sprüngen trägt die Quellen-ID deshalb den Bereich (`research:hoop.pp`, `research:stuntjump.pp`).
