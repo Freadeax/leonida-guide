@@ -126,3 +126,18 @@ Wirtschaftsdaten sind keine Dinge mit Fundort, sondern Aussagen über Preise, Be
 Beträge sind Angaben der Quellen, keine bestätigten Werte. Die in `research/economy-resolution-2026-12-29/` geklärten Widersprüche betreffen die App-Texte; der Katalog liest weiterhin die ursprünglichen Aussagen und deren Konfliktvermerke. Eine Quelle darf statt einer Webadresse auf eine Prüfdatei im Repo zeigen (`research/…`).
 
 Stand nach Schritt 3 (`main` 9ee517c): 31 Aussagen, davon 9 mit übernommenem Betrag, 4 mit Betrag nur im Register, 18 mit Konfliktvermerk; zusammen mit den Registern 909 Entitäten und 148 Recherchequellen aus 22 Dateien.
+
+### Auswahl und CSV (Schritt 4)
+
+```sh
+npm run --silent catalog:v2 -- --select --subtype card --group story.cardset.vice-city-narcos > /tmp/narcos.json
+npm run --silent catalog:v2 -- --select --subtype hoop --subtype stuntjump --not-in-guide --format csv-entities > /tmp/offen.csv
+npm run --silent catalog:v2 -- --select --topic fence --format csv-claims > /tmp/hehler.csv
+node devkit/catalog-v2-sample-consumer.mjs /tmp/narcos.json
+```
+
+Filter: `--kind`, `--subtype`, `--group` (Gruppen-ID), `--verification`, `--id` (Entität oder Aussage), `--topic` (Aussagen), `--in-guide` / `--not-in-guide`. Alle Bedingungen müssen zutreffen; derselbe Filter mehrfach bedeutet „eines davon“. Filter auf Entitäten wählen keine Aussagen und umgekehrt. Eine unbekannte Kennung bricht ab.
+
+Die JSON-Ausgabe ist ein eigenes kleines Dokument (`leonida.developer-catalog-selection/v2`, `devkit/catalog-v2-select.mjs`): die gewählten Entitäten und Aussagen unverändert, genau die von ihnen zitierten Quellen, der Fingerabdruck des Katalogs, aus dem sie stammt, und ein eigener Fingerabdruck. Guide-Datensätze sind nicht eingebettet; Guide-Vorkommen verweisen über `leonida:place:<id>` auf den Guide-Export. `validateSelection` prüft Zählung, Quellenabschluss und Fingerabdruck ohne den vollen Katalog.
+
+CSV hat eine Zeile je Entität (`csv-entities`, Vorkommen gezählt, erstes Gebiet) oder je Aussage (`csv-claims`); Einzelheiten zu Vorkommen und Belegen stehen nur im JSON. Zeilenende CRLF, Felder mit Komma, Anführungszeichen oder Umbruch in Anführungszeichen.

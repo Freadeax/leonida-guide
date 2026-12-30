@@ -56,7 +56,7 @@ Weitere Eingaben/Artefakte: research/SCHEMA.md, candidate-evidence.json, coverag
 | devkit/sample-consumer.mjs | eigenständiger Beispielconsumer |
 | tools/developer_catalog.mjs / npm run catalog -- --check | Guide plus explizite Entities und Vorkommenslinks, selektiver Export; JSON stdout |
 | devkit/entity-registry.json, developer-catalog.schema.json, catalog-contract.mjs, catalog-sample-consumer.mjs | redaktionelle Entity-Zuordnungen, Schema, Vertragsprüfung und Consumer; keine native Mod-API |
-| tools/developer_catalog_v2.mjs / npm run catalog:v2 -- --check, devkit/catalog-v2-contract.mjs, register-adapters.mjs, developer-catalog-v2.schema.json, catalog-v2-sample-consumer.mjs | Katalog v2 (Karten, Körbe, Sprünge, Waffen): aus den Registern gebaut, Entität/Vorkommen/Beleg, Kandidaten ohne Position; v1 bleibt gültig |
+| tools/developer_catalog_v2.mjs / npm run catalog:v2 -- --check, devkit/catalog-v2-contract.mjs, register-adapters.mjs, developer-catalog-v2.schema.json, catalog-v2-sample-consumer.mjs | Katalog v2 (Karten, Körbe, Sprünge, Waffen, Wirtschaftsaussagen; Auswahl und CSV über `--select`, devkit/catalog-v2-select.mjs): aus den Registern gebaut, Entität/Vorkommen/Beleg, Kandidaten ohne Position; v1 bleibt gültig |
 
 Export nicht in public ablegen. Siehe [Developer Kit](../DEVELOPER_KIT.md) und [Domain Architecture](../DOMAIN_ARCHITECTURE.md).
 

@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-30
+- Developer Catalog v2, Schritt 4: Auswahl und CSV (`npm run catalog:v2 -- --select …`, `devkit/catalog-v2-select.mjs`). Filter nach Art, Unterart, Gruppe, Prüfstand, Kennung, Thema und Guide-Bezug; Ausgabe als eigenständiges Auswahl-Dokument mit Quellenabschluss und Fingerabdruck oder als CSV je Entität bzw. Aussage; das Beispielmodul liest Katalog und Auswahl. Roadmap: `developer-catalog` auf `in_progress` mit Belegen und offenen Punkten. Kein Import, keine Änderung an der App.
 - Developer Catalog v2, Schritt 3: Wirtschaftsdaten als eigener Baustein „Aussage“ (`claims[]`, `leonida:claim:<id>`). 31 Aussagen aus `research/economy-catalog-2026-12-29/` mit Text DE/EN, Betrag, Bedingung, Grenze, Patchstand und getrennten Belegen (gelesen/Suchtreffer); Randy-Kette und freie Verkäufe bleiben getrennt. Beträge sind Quellenangaben, keine bestätigten Werte. Kein Import, keine Änderung an der App.
 
 ## 2026-12-29

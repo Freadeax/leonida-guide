@@ -69,7 +69,7 @@ Basis main `88df8a9`. Fünf Helfer liefen tatsächlich parallel (Karten A, Karte
 | weapon-register | review | 66/66 Grundwaffen, 130/130 Varianten | Bestand führt nur 3 Grundwaffen; 8 Varianten fehlen; Schreibweisen im Spielmenü prüfen |
 | map-quality | todo (vorbereitet) | Positions-Audit, 41 ohne Position bestätigt | etwa ein Dutzend davon hat keinen sinnvollen Einzelort; kein Feld für Start/Ziel/Zugang |
 | economy-catalog | todo (vorbereitet) | 31 Claims, 9 Widersprüche zum Bestand | kein Guide nennt einen Patchstand |
-| developer-catalog | todo (vorbereitet) | Überführungsplan, Register-Übersicht | Catalog v2 nötig – Architekturentscheidung |
+| developer-catalog | in_progress | Catalog v2 aus den Registern: 909 Entitäten, 928 Kandidaten-Vorkommen, 31 Aussagen, Auswahl und CSV | hängt an economy-catalog; Gate research-evidence offen; Kennungen vor erstem Modul von Philipp bestätigen lassen |
 | routing-ui | todo (vorbereitet) | Kandidat erneut geprüft, Plan in sieben Schritten | nicht integriert, kein Browserlauf |
 | ingame-verification | todo (vorbereitet) | Protokoll, Schema, Werkzeug, Anleitung | keine echte Spielprüfung vorhanden |
 
