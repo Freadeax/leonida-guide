@@ -107,3 +107,22 @@ Stand nach Schritt 2 (alle vier Register, gemessen auf `main` e6fe4b7): 909 Enti
 - Belege der Körbe nennen die Art der Zuordnung des Registers (`match-basis`, `match-eindeutig`, `match-ausschluss`, `match-unsicher`); „kein Eintrag“ ist kein Beleg.
 - Alt-IDs behalten die Einstufung des Registers in `match` (`eindeutig`, `unsicher`, `sammelnotiz`). Nur `eindeutig` ist eine feste Zuordnung.
 - Quellenkürzel wie `pp` kommen in mehreren Registern mit verschiedenen Seiten vor. Bei Körben und Sprüngen trägt die Quellen-ID deshalb den Bereich (`research:hoop.pp`, `research:stuntjump.pp`).
+
+### Aussagen (Schritt 3, Wirtschaft)
+
+Wirtschaftsdaten sind keine Dinge mit Fundort, sondern Aussagen über Preise, Bedingungen und Grenzen. Der Katalog führt sie in `claims[]` neben den Entitäten; Quelle ist `research/economy-catalog-2026-12-29/economy.json`, Übersetzer `adaptEconomy`.
+
+| Feld | Inhalt |
+|---|---|
+| `id` / `uid` | Register-ID unverändert, `leonida:claim:<id>` (z. B. `leonida:claim:eco.randy.payout`) |
+| `topic` | Art laut Register (`randy-mission`, `free-vehicle-sale`, `fence`, …); Randy-Kette und freie Verkäufe bleiben getrennt |
+| `statement`, `condition`, `limit` | Text DE/EN |
+| `amountUsd` | `{min, max, unit, openEnded}` für Spannen, Obergrenzen und Einzelwerte; sonst `null` |
+| `amountInRegisterOnly` | `true`, wenn das Register eine Tabelle oder Beispielliste nennt, die der Katalog nicht vereinfacht |
+| `sourcePatch`, `platform`, `glitchDependent`, `evidenceLevel`, `conflicts` | unverändert aus dem Register; `conflicts` ist die Anzahl der dort vermerkten Widersprüche |
+| `evidence[]` | gelesene Seiten (`read`) und reine Suchtreffer (`snippet`) getrennt |
+| `subjectEntityId` | Verweis auf eine Entität, heute überall `null`: für Händler und Fahrzeuge der Wirtschaft gibt es noch keine Entitäten |
+
+Beträge sind Angaben der Quellen, keine bestätigten Werte. Die in `research/economy-resolution-2026-12-29/` geklärten Widersprüche betreffen die App-Texte; der Katalog liest weiterhin die ursprünglichen Aussagen und deren Konfliktvermerke. Eine Quelle darf statt einer Webadresse auf eine Prüfdatei im Repo zeigen (`research/…`).
+
+Stand nach Schritt 3 (`main` 9ee517c): 31 Aussagen, davon 9 mit übernommenem Betrag, 4 mit Betrag nur im Register, 18 mit Konfliktvermerk; zusammen mit den Registern 909 Entitäten und 148 Recherchequellen aus 22 Dateien.

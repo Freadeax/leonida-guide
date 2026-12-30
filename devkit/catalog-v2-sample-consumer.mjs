@@ -13,5 +13,7 @@ try {
     if (e.occurrences.some(o => o.type === 'guide')) g.inGuide++;
     g.candidateOccurrences += e.occurrences.filter(o => o.type === 'candidate').length;
   }
-  console.log(JSON.stringify({schema: catalog.schema, stats: catalog.stats, groups}, null, 2));
+  const claimsByTopic = {};
+  for (const c of catalog.claims) claimsByTopic[c.topic] = (claimsByTopic[c.topic] ?? 0) + 1;
+  console.log(JSON.stringify({schema: catalog.schema, stats: catalog.stats, groups, claimsByTopic}, null, 2));
 } catch (e) { console.error(e.message); process.exitCode = 1; }

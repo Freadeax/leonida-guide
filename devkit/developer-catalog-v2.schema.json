@@ -3,7 +3,7 @@
   "title": "Leonida reference catalog v2",
   "description": "Entitäten, Vorkommen und Belege. Referenzdaten ohne Spiel-IDs; Kandidaten tragen nie eine Position. Referenzielle Prüfungen (Bestand, Quellen, Zählung, Fingerabdruck) erzwingt devkit/catalog-v2-contract.mjs.",
   "type": "object",
-  "required": ["schema", "contentSha256", "guide", "registers", "sources", "entities", "stats"],
+  "required": ["schema", "contentSha256", "guide", "registers", "sources", "entities", "claims", "stats"],
   "additionalProperties": false,
   "properties": {
     "schema": {"const": "leonida.developer-catalog/v2"},
@@ -12,8 +12,9 @@
     "registers": {"type": "array", "items": {"$ref": "#/$defs/register"}},
     "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}},
     "entities": {"type": "array", "items": {"$ref": "#/$defs/entity"}},
+    "claims": {"type": "array", "items": {"$ref": "#/$defs/claim"}},
     "stats": {"type": "object", "additionalProperties": false,
-      "required": ["guideOccurrences", "positioned", "entities", "registryEntities", "candidateEntities", "entitiesWithGuideOccurrence", "guideLinks", "candidateOccurrences", "researchSources", "mappedGuideOccurrences", "unmappedGuideOccurrences"],
+      "required": ["guideOccurrences", "positioned", "entities", "registryEntities", "candidateEntities", "entitiesWithGuideOccurrence", "guideLinks", "candidateOccurrences", "claims", "researchSources", "mappedGuideOccurrences", "unmappedGuideOccurrences"],
       "patternProperties": {"^[a-zA-Z]+$": {"type": "integer", "minimum": 0}}}
   },
   "$defs": {
@@ -23,7 +24,7 @@
     "register": {"type": "object", "additionalProperties": false, "required": ["file", "batchId", "date", "status", "subtype", "entries", "conflicts"], "properties": {
       "file": {"$ref": "#/$defs/text"}, "batchId": {"type": ["string", "null"]}, "date": {"type": ["string", "null"]}, "status": {"type": ["string", "null"]}, "subtype": {"type": "string"}, "entries": {"type": "integer", "minimum": 0}, "conflicts": {"type": "integer", "minimum": 0}}},
     "source": {"type": "object", "additionalProperties": false, "required": ["id", "name", "url", "kind", "read", "accessedAt", "platform", "version"], "properties": {
-      "id": {"type": "string", "pattern": "^research:[a-zA-Z0-9._-]+$"}, "name": {"$ref": "#/$defs/text"}, "url": {"type": "string", "pattern": "^https://"}, "kind": {"type": ["string", "null"]}, "read": {"type": ["string", "null"]}, "accessedAt": {"type": ["string", "null"]}, "platform": {"type": "string"}, "version": {"type": "string"}}},
+      "id": {"type": "string", "pattern": "^research:[a-zA-Z0-9._-]+$"}, "name": {"$ref": "#/$defs/text"}, "url": {"type": "string", "pattern": "^(https://|research/)"}, "kind": {"type": ["string", "null"]}, "read": {"type": ["string", "null"]}, "accessedAt": {"type": ["string", "null"]}, "platform": {"type": "string"}, "version": {"type": "string"}}},
     "guideOccurrence": {"type": "object", "additionalProperties": false, "required": ["type", "uid", "guideId", "relation", "match", "sourceIds"], "properties": {
       "type": {"const": "guide"}, "uid": {"type": "string", "pattern": "^leonida:place:[a-zA-Z0-9._-]+$"}, "guideId": {"type": "string", "pattern": "^[a-zA-Z0-9._-]+$"},
       "relation": {"enum": ["reference", "alternate-copy", "related-reference", "register-match"]}, "match": {"type": ["string", "null"]},
@@ -32,6 +33,19 @@
       "type": {"const": "candidate"}, "uid": {"type": "string", "pattern": "^leonida:occurrence:[a-z][a-z0-9.-]*#[1-9][0-9]*$"}, "region": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/text"}]}, "locator": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/localized"}]},
       "requirement": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/localized"}]}, "occurrenceKind": {"$ref": "#/$defs/text"}, "position": {"type": "null"}, "positionStatus": {"$ref": "#/$defs/text"},
       "evidence": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["sourceId", "locator", "kind"], "properties": {"sourceId": {"type": "string", "pattern": "^research:"}, "locator": {"type": ["string", "null"]}, "kind": {"type": ["string", "null"]}}}}}},
+    "evidence": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["sourceId", "locator", "kind"], "properties": {"sourceId": {"type": "string", "pattern": "^research:"}, "locator": {"type": ["string", "null"]}, "kind": {"type": ["string", "null"]}}}},
+    "optionalLocalized": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/localized"}]},
+    "claim": {"type": "object", "additionalProperties": false,
+      "required": ["id", "uid", "topic", "statement", "amountUsd", "amountInRegisterOnly", "condition", "limit", "sourcePatch", "platform", "glitchDependent", "evidenceLevel", "conflicts", "verification", "subjectEntityId", "origin", "evidence"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "uid": {"type": "string", "pattern": "^leonida:claim:[a-z][a-z0-9.-]*$"}, "topic": {"$ref": "#/$defs/text"}, "statement": {"$ref": "#/$defs/localized"},
+        "amountUsd": {"oneOf": [{"type": "null"}, {"type": "object", "additionalProperties": false, "required": ["min", "max", "unit", "openEnded"], "properties": {"min": {"type": ["number", "null"]}, "max": {"type": ["number", "null"]}, "unit": {"$ref": "#/$defs/text"}, "openEnded": {"type": "boolean"}}}]},
+        "amountInRegisterOnly": {"type": "boolean"},
+        "condition": {"$ref": "#/$defs/optionalLocalized"}, "limit": {"$ref": "#/$defs/optionalLocalized"},
+        "sourcePatch": {"$ref": "#/$defs/text"}, "platform": {"$ref": "#/$defs/text"}, "glitchDependent": {"type": "boolean"}, "evidenceLevel": {"type": ["string", "null"]}, "conflicts": {"type": "integer", "minimum": 0},
+        "verification": {"const": "candidate-read"}, "subjectEntityId": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/id"}]},
+        "origin": {"type": "object", "additionalProperties": false, "required": ["type", "file"], "properties": {"type": {"const": "register"}, "file": {"$ref": "#/$defs/text"}}},
+        "evidence": {"$ref": "#/$defs/evidence"}}},
     "entity": {"type": "object", "additionalProperties": false,
       "required": ["id", "uid", "kind", "subtype", "name", "nameDerived", "mode", "group", "variant", "verification", "grade", "attributes", "origin", "occurrences", "license", "engineReference", "gameVersion"],
       "properties": {

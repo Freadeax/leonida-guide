@@ -134,11 +134,44 @@ export function adaptWeapons(data, file) {
   return {register: meta(data, file, 'weapon', entities.length, (data.conflicts ?? []).length), sources: sources(data, file), entities};
 }
 
+/**
+ * Wirtschaft: keine Dinge mit Fundort, sondern Aussagen (Preis, Bedingung, Grenze) mit Belegen.
+ * Beträge sind Angaben der Quellen, keine bestätigten Werte; Widersprüche bleiben im Register.
+ */
+export function adaptEconomy(data, file) {
+  if (!Array.isArray(data.claims)) fail(`${file}: keine Wirtschaftsdaten (claims)`);
+  const known = new Set(Object.keys(data.sources ?? {}));
+  const ref = (key, kind, id) => known.has(key) ? {sourceId: researchSourceId(key, 'economy'), locator: null, kind} : fail(`${file}: ${id} verweist auf unbekannte Quelle ${key}`);
+  const claims = data.claims.map(c => {
+    const statement = pair(c.claim?.de, c.claim?.en);
+    if (!text(c.id) || !text(c.topic) || !statement) fail(`${file}: Aussage ${c.id} ohne Thema oder Text DE/EN`);
+    const evidence = [...(c.src_read ?? []).map(k => ref(k, 'read', c.id)), ...(c.src_snippet ?? []).map(k => ref(k, 'snippet', c.id))];
+    if (!evidence.length) fail(`${file}: ${c.id} ohne Beleg`);
+    // Nur einfache Formen (Spanne, Obergrenze, Einzelwert mit Einheit) werden übernommen.
+    // Tabellen und Beispiellisten bleiben im Register und werden als solche gekennzeichnet.
+    const a = c.amount_usd, num = Number.isFinite;
+    const amount = a == null || !text(a.unit) ? null
+      : num(a.usd) ? {min: a.usd, max: a.usd, unit: a.unit, openEnded: false}
+      : num(a.min) || num(a.max) ? {min: num(a.min) ? a.min : null, max: num(a.max) ? a.max : null, unit: a.unit, openEnded: a.open_ended === true}
+      : null;
+    if (amount && amount.min !== null && amount.max !== null && amount.min > amount.max) fail(`${file}: ${c.id} mit unlesbarem Betrag`);
+    return {
+      id: c.id, topic: c.topic, statement,
+      amountUsd: amount, amountInRegisterOnly: a != null && amount === null,
+      condition: pair(c.condition?.de, c.condition?.en), limit: pair(c.cooldown_or_limit?.de, c.cooldown_or_limit?.en),
+      sourcePatch: c.source_patch ?? 'unknown', platform: c.platform ?? 'unknown', glitchDependent: c.glitch_dependent === true,
+      evidenceLevel: c.evidence_level ?? null, conflicts: (c.conflicts ?? []).length, evidence,
+    };
+  });
+  return {register: meta(data, file, 'economy-claim', claims.length, claims.filter(c => c.conflicts > 0).length), sources: sources(data, file, 'economy'), entities: [], claims};
+}
+
 /** Welche Datei von welchem Übersetzer gelesen wird. Übersichtsdateien ohne Einträge haben keinen. */
 export const ADAPTERS = Object.freeze([
   {subtype: 'card', match: f => /(^|\/)(card-register-[^/]+|source-audit-[^/]+)\/cards-[^/]+\.json$/.test(f), adapt: adaptCards},
   {subtype: 'hoop', match: f => /(^|\/)basketball-register-[^/]+\/hoops\.json$/.test(f), adapt: adaptHoops},
   {subtype: 'stuntjump', match: f => /(^|\/)stunt-register-[^/]+\/jumps\.json$/.test(f), adapt: adaptStunts},
   {subtype: 'weapon', match: f => /(^|\/)weapon-register-[^/]+\/weapons\.json$/.test(f), adapt: adaptWeapons},
+  {subtype: 'economy-claim', match: f => /(^|\/)economy-catalog-[^/]+\/economy\.json$/.test(f), adapt: adaptEconomy},
 ]);
 export const adapterFor = file => ADAPTERS.find(a => a.match(file)) ?? null;
