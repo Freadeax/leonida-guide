@@ -438,6 +438,12 @@
           "result": "pass",
           "date": "2026-12-29",
           "proof": "Zweitprüfung durch zwei Prüfer, die die Erstellung nicht gesehen haben: research/zweitpruefung-2026-12-29/karten/. 479 von 480 Identitäten auf mindestens zwei selbst gelesenen Seiten bestätigt (Teil A 222/222, Teil B und Pilot 257/258; offen Manatees Platz 9). Kein fehlender, überzähliger oder falscher Name. Corkers Farbe-Albumplatz durch ActuGaming gestützt, Club de Fútbol Platz 5 Teal gestützt, für Ratface liegt eine zweite lesbare Seite vor (Grad neu zu bewerten, Zusammenhang der Seiten ungeklärt). Pounders Farbe-Albumplatz weiter abgeleitet. Einschränkung: Abrufe über einen zusammenfassenden Dienst, überwiegend Zwischenspeicher-Kopien vom 25.–29.12.; Unabhängigkeit der Seiten nicht belegt; keine Ingame-Prüfung. Skripte der Prüfer nicht eingecheckt. Bericht von einem getrennten Reviewer gegen das Register gegengelesen (erst fail, nach Korrektur pass)."
+        },
+        {
+          "gate": "inventory",
+          "result": "not-run",
+          "date": "2026-12-29",
+          "proof": "Stand main 9ee517c: npm run inventory und inventory:v3 lesen 1723 Orte, 1682 mit Position, 767 Quellen, 131 Kachelpakete ohne Abweichung; npm run registers:legacy: 295 Zuordnungen ohne falsche ID. 106 Karten im Bestand: 102 fest zugeordnet, 4 offen (k-malena, v9-a4feecfa, v9-2494c314, v9-1571dc22). Gate bleibt offen: Die Registereinträge selbst sind nicht importiert; offene und unsichere Zuordnungen und die Auflagen der Zweitprüfung sind vorher zu klären."
         }
       ],
       "preparable": true,
@@ -484,6 +490,12 @@
           "result": "pass",
           "date": "2026-12-29",
           "proof": "Zweitprüfung: research/zweitpruefung-2026-12-29/koerbe-stunts/. 100 Körbe, Verteilung 18/49/14/14/5, 90 für 100 % und Treffer statt Besuch auf fünf selbst gelesenen Seiten bestätigt (pindrop.gg neu). Von 82 als eindeutig geführten Einträgen 80 nachvollzogen. Einschränkung: Abrufe über einen zusammenfassenden Dienst, teils Zwischenspeicher-Kopien vom 25.–29.12.; Unabhängigkeit der Seiten nicht belegt; keine Ingame-Prüfung. Skripte der Prüfer nicht eingecheckt. Bericht von einem getrennten Reviewer gegen das Register gegengelesen (erst fail, nach Korrektur pass)."
+        },
+        {
+          "gate": "inventory",
+          "result": "not-run",
+          "date": "2026-12-29",
+          "proof": "Stand main 9ee517c: npm run inventory und inventory:v3 lesen 1723 Orte, 1682 mit Position, 767 Quellen, 131 Kachelpakete ohne Abweichung; npm run registers:legacy: 295 Zuordnungen ohne falsche ID. 3 Körbe im Bestand: 2 fest zugeordnet, 1 unsicher. Gate bleibt offen: Die Registereinträge selbst sind nicht importiert; offene und unsichere Zuordnungen und die Auflagen der Zweitprüfung sind vorher zu klären."
         }
       ],
       "preparable": true,
@@ -530,6 +542,12 @@
           "result": "pass",
           "date": "2026-12-29",
           "proof": "Zweitprüfung: research/zweitpruefung-2026-12-29/koerbe-stunts/. 130/130 Namen und County 17/55/13/29/16 per Skript gegen PowerPyx und The Click ohne Abweichung, drei weitere Listen mit den vermerkten Varianten; 202/40/25 und 397/300/250 auf fünf bis sechs gelesenen Seiten, keine Rockstar-Angabe. Einschränkung: Abrufe über einen zusammenfassenden Dienst, überwiegend Zwischenspeicher-Kopien vom 25.–29.12.; Unabhängigkeit der Seiten nicht belegt; keine Ingame-Prüfung. Skripte der Prüfer nicht eingecheckt. Bericht von einem getrennten Reviewer gegen das Register gegengelesen (erst fail, nach Korrektur pass)."
+        },
+        {
+          "gate": "inventory",
+          "result": "not-run",
+          "date": "2026-12-29",
+          "proof": "Stand main 9ee517c: npm run inventory und inventory:v3 lesen 1723 Orte, 1682 mit Position, 767 Quellen, 131 Kachelpakete ohne Abweichung; npm run registers:legacy: 295 Zuordnungen ohne falsche ID. 11 Sprünge im Bestand: 6 fest, 4 unsicher, 1 offen (v9-e008ea21). Gate bleibt offen: Die Registereinträge selbst sind nicht importiert; offene und unsichere Zuordnungen und die Auflagen der Zweitprüfung sind vorher zu klären."
         }
       ],
       "preparable": true,
@@ -576,6 +594,12 @@
           "result": "pass",
           "date": "2026-12-29",
           "proof": "Zweitprüfung: research/zweitpruefung-2026-12-29/waffen/. 66/66 Grundwaffen auf fünf Herausgebern, 130/130 Varianten auf mindestens fünf Herausgebern, Sammlungszahlen 125/100, 108/100, 33, 15 je auf mindestens zwei Herausgebern. Varianten mit Auflagen. Einschränkung: Abrufe über einen zusammenfassenden Dienst, überwiegend Zwischenspeicher-Kopien vom 25.–29.12.; Unabhängigkeit der Seiten nicht belegt; keine Ingame-Prüfung. Skripte der Prüfer nicht eingecheckt. Bericht von einem getrennten Reviewer gegen das Register gegengelesen (erst fail, nach Korrektur pass)."
+        },
+        {
+          "gate": "inventory",
+          "result": "not-run",
+          "date": "2026-12-29",
+          "proof": "Stand main 9ee517c: npm run inventory und inventory:v3 lesen 1723 Orte, 1682 mit Position, 767 Quellen, 131 Kachelpakete ohne Abweichung; npm run registers:legacy: 295 Zuordnungen ohne falsche ID. 130 Waffen im Bestand: 129 fest zugeordnet, 1 offen (c-bullhead-harpune). Batch 2026-12-29-waffennamen-schreibfehler (v0.3, gestagt) berichtigt zehn Namen im Bestand (1992 zu 1922, Brontasaurus zu Buntosaurus), IDs unverändert. Gate bleibt offen: Die Registereinträge selbst sind nicht importiert; offene und unsichere Zuordnungen und die Auflagen der Zweitprüfung sind vorher zu klären."
         }
       ],
       "preparable": true,

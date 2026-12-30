@@ -2,7 +2,7 @@
   "schema_version": 3,
   "batch_id": "grundwaffen-2026-12-29",
   "date": "2026-12-29",
-  "base_site_sha256": "d92d408a13a4aa9a2e9de94ff1f7d3322c755268e579e786a4d62b1186ed7d02",
+  "base_site_sha256": "61f82e45ddad7093adaf10645679fd001c2d92170e9b7271b98962e727cde96d",
   "sources": {
     "lkPpWeap": {
       "name": "PowerPyx (alle Waffen)",

@@ -2,7 +2,7 @@
   "schema_version": 3,
   "batch_id": "luecken-korrekturen-2026-12-29",
   "date": "2026-12-29",
-  "base_site_sha256": "722e9ad632ebc645f2c4dc7757d412b0a4c3ceca87adb1244b68b5c9dd16a477",
+  "base_site_sha256": "87f6cb0df314ed6b1efb2b6b299d5c2df394aba1b871bc02bd332967c1ada3d3",
   "sources": {
     "lkPpVar": {
       "name": "PowerPyx (Waffenvarianten)",
