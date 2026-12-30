@@ -66,6 +66,7 @@ Export nicht in public ablegen. Siehe [Developer Kit](../DEVELOPER_KIT.md) und [
 |---|---|
 | scripts/preflight.mjs | npm run preflight: tatsächlicher Start beider Browser |
 | scripts/check.mjs | npm run check (Chromium) / npm run check:webkit: Syntax, Daten, Build, Browser, Offline, A11y und Größenbudget |
+| public/sw.js / public/offline.js | Start ohne Netz: Service Worker und Einstellung „Ohne Netz nutzen“; Liste und Fassung setzt scripts/build.mjs; siehe docs/OFFLINE.md |
 | scripts/guide-check.mjs / map-check.mjs / route-check.mjs | Guide/UI/Profile/Navigation, Kartenintegration, Routenprofile mit Netzausfall; über Hauptsuite |
 | scripts/road-check.mjs | node scripts/road-check.mjs: Graph-/Routingregression, A* vs. Dijkstra |
 | tests/*.test.mjs und tests/test_*.py | npm run test:unit: Vertrags-, Orchestrator-, Coverage-, Wartungs-, Staging-, Domain-, Release-Guard-Tests |
