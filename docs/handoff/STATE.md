@@ -169,3 +169,11 @@ Bei neuem Arbeitsstand GitHub Main-/Pages-SHAs und offene PRs erneut feststellen
 - Ab 1100 px beschriftet neben den Zoomknöpfen, darunter drei runde Knöpfe über den Zoomknöpfen. Keine Animation, keine Daten- oder Routenänderung, Version bleibt 14.3.0.
 - Tests: `scripts/guide-check.mjs` prüft Zurück und alle drei Knöpfe in den sechs Profilen. Nicht geprüft: echtes iPad/Handy.
 - Einzelheiten: `docs/OBERFLAECHE.md`, Abschnitt „Schneller bewegen und arbeiten“.
+## Nachtrag 30.12.2026 · Waffennamen berichtigt, Gate inventory belegt
+
+- Basis `origin/main` `9ee517c`. Batch `research/batches-v3/2026-12-29-waffennamen-schreibfehler.json` über `tools/maintenance_v3.py plan` und `stage` erzeugt; `public/nachtrag.js` und `research/compass.csv` stammen aus dem Staging, nichts von Hand.
+- Zehn Korrekturen, nur Namen und Verweise im Text: acht Duke-Varianten „1992“ zu „1922“, „Brontasaurus Bat“ zu „Buntosaurus Bat“, Text von `n-outlaw-s-cabin`. Die IDs behalten die alte Schreibweise (`waffe-…-1992`, `waffe-brontasaurus-bat`), damit Haken der Nutzer erhalten bleiben.
+- Belegt durch PowerPyx und KeenGamer (Grad B). Nicht belegt: Unabhängigkeit der beiden Seiten. Nicht geprüft: Schreibweise im Spielmenü. Beides steht im Beleg des Batches.
+- Nicht in diesem Batch: „Throttler Vero“ in der Waffenliste der Gangs in `public/gebiete.js` (kein Ortseintrag, der Wartungskern erfasst das Feld nicht).
+- Gate `inventory` für Waffen, Karten, Körbe und Stunts: neue Nachweise mit Zahlen in `research/roadmap.json`, Ergebnis weiter `not-run`, weil kein Registereintrag importiert ist.
+
