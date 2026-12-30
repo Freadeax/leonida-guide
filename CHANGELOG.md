@@ -1,7 +1,9 @@
 # Changelog
 
-## 2026-12-29
+## 2026-12-30
 - Developer Catalog v2, Schritt 3: Wirtschaftsdaten als eigener Baustein „Aussage“ (`claims[]`, `leonida:claim:<id>`). 31 Aussagen aus `research/economy-catalog-2026-12-29/` mit Text DE/EN, Betrag, Bedingung, Grenze, Patchstand und getrennten Belegen (gelesen/Suchtreffer); Randy-Kette und freie Verkäufe bleiben getrennt. Beträge sind Quellenangaben, keine bestätigten Werte. Kein Import, keine Änderung an der App.
+
+## 2026-12-29
 - Developer Catalog v2, Schritt 2: Übersetzer für Basketballkörbe, Stuntsprünge und Waffen samt Varianten (`devkit/register-adapters.mjs`). Der Katalog enthält jetzt alle vier Register: 909 Entitäten (480 Karten, 100 Körbe, 130 Sprünge, 66 Waffen, 130 Varianten, 3 aus dem Verzeichnis), 928 belegte Kandidaten-Vorkommen ohne Position und 289 Verweise auf bestehende Guide-Einträge. Körbe erhalten einen abgeleiteten, gekennzeichneten Namen; Varianten verweisen auf ihre Grundwaffe. Register-IDs unverändert, kein Import, keine Änderung an der App.
 - Developer Catalog v2, Pilot für Sammelkarten (`npm run catalog:v2 -- --check`): Der Katalog wird aus den Registern gebaut statt von Hand gepflegt. Neues Schema und Vertragsprüfung (`devkit/developer-catalog-v2.schema.json`, `devkit/catalog-v2-contract.mjs`), Übersetzer für die 18 Kartenregister (`devkit/register-adapters.mjs`), Beispielmodul und 7 Tests. Stand: 483 Entitäten, davon 480 Karten als Kandidaten mit 502 belegten Fundorten ohne Position und 109 Verweisen auf bestehende Guide-Einträge. Register-IDs bleiben unverändert, v1 bleibt daneben gültig. Kein Import, keine Position, keine Änderung an der App.
 - `docs/VERCEL.md`: Zwischenstand der Abnahme (Build-ID, Dateivergleich, Header, Spielstand-Übertragung); Header und Caching abgehakt. Keine Änderung an App oder Daten.
