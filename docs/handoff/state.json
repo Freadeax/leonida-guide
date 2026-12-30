@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "repository": "Freadeax/leonida-guide",
   "baseline_commit": "f7c4f27f5ec69ed7286da9efe8f19ad1c7eaf9c1",
   "baseline_tree": "1f5b9ef36a79e1ef6f810d5b3c127f93bf46f4fd",
@@ -46,31 +46,33 @@
     "live_url": "https://freadeax.github.io/leonida-guide/build.json"
   },
   "current": {
-    "date": "2026-12-29",
-    "version": "14.2.0",
-    "main_commit": "0dbea69c125323a1db809b63ee49227a033db23b",
-    "pages_commit": "ad4c7baa8e7a710fed20d660e3d324b663a17a8f",
-    "live_build_commit": "0dbea69c125323a1db809b63ee49227a033db23b",
-    "live_build_read": "build.json der Live-Seite am 29.12.2026 gelesen",
-    "last_pr": 29,
+    "date": "2026-12-30",
+    "version": "14.3.0",
+    "main_commit": "5f047d8912ebf0947ae8fee28b47cd5bb3f6535f",
+    "pages_commit": "e462d5501a13abed5ff91c3fa35b8aab0eeabeec",
+    "live_build_commit": "4ecc39ddf43c288a60d0600f5941dec3644e3564",
+    "live_build_read": "build.json im Zweig gh-pages am 30.12.2026 um 01:10 UTC gelesen: Pages nennt 4ecc39d und steht sechs PRs hinter main; die Veröffentlichung von 5f047d8 war angekündigt. Vercel baut main selbst, dort nicht gelesen.",
+    "last_pr": 44,
     "open_prs": 0,
-    "note": "Stand vor dem Übergabe-PR, der nur docs/handoff und CHANGELOG ändert. Main- und Pages-SHA danach neu von GitHub lesen.",
+    "note": "Stand nach PR #31 bis #42 und #44, vor dem Übergabe-PR #43, der nur docs/handoff und CHANGELOG ändert. Main-, Pages- und Vercel-Stand vor jedem Lauf neu lesen.",
     "qa": {
-      "unit_node": 68,
-      "unit_python": 29,
-      "unit_scope": "am 29.12.2026 auf 0dbea69 erneut ausgeführt",
-      "browser": "npm run check (Chromium) und npm run check:webkit (WebKit 26.5) am 29.12.2026 am Stand des Übergabe-PRs ausgeführt: je 0 Fehler, 0 Warnungen, 6 Profile × 19 Ansichten",
+      "unit_node": 109,
+      "unit_python": 37,
+      "unit_scope": "am 30.12.2026 am Stand 5f047d8 ausgeführt",
+      "browser": "npm run check (Chromium) am 30.12.2026 am Stand 5f047d8: 0 Fehler, 0 Warnungen, 6 Profile × 19 Ansichten, 179 Build-Dateien, Programm + Daten 2.089 KiB. npm run check:webkit in dieser Sitzung nicht ausgeführt (Browser-Download gesperrt); WebKit-Belege stehen in den einzelnen PRs.",
       "not_run": [
+        "check:webkit in dieser Sitzung",
+        "verify-deploy",
         "echtes iPad/Handy",
         "ingame"
       ]
     },
     "inventory": {
-      "guide_occurrences": 1723,
+      "guide_occurrences": 1786,
       "positioned": 1682,
-      "unpositioned": 41,
-      "source_keys": 752,
-      "scope": "npm run inventory am 29.12.2026 auf 0dbea69"
+      "unpositioned": 104,
+      "source_keys": 778,
+      "scope": "npm run inventory am 30.12.2026 am Stand 5f047d8; der Zuwachs ohne Position stammt aus PR #44 (63 Grundwaffen als Listeneinträge ohne Karte)"
     }
   },
   "tasks": {
@@ -86,10 +88,13 @@
       "card-register",
       "basketball-register",
       "stunt-register",
-      "weapon-register"
+      "weapon-register",
+      "map-quality"
+    ],
+    "in_progress": [
+      "routing-ui"
     ],
     "todo": [
-      "map-quality",
       "economy-catalog",
       "developer-catalog",
       "ingame-verification"
@@ -98,10 +103,7 @@
       "online-data-compatibility",
       "runtime-adapters"
     ],
-    "source": "research/roadmap.json ist maßgeblich; diese Liste ist eine Kopie vom 29.12.2026",
-    "in_progress": [
-      "routing-ui"
-    ]
+    "source": "research/roadmap.json ist maßgeblich; diese Liste ist eine Kopie vom 30.12.2026 (Stand 5f047d8)"
   },
   "next_steps": [
     "Empfehlungen der Zweitprüfung: Stunts, Waffen und Karten übernommen; Basketball siehe PR #31",
@@ -111,10 +113,8 @@
     "Schreibweisen und Farbnamen im Spiel prüfen"
   ],
   "open_ui": [
-    "Formulare in Geld/Autos und Spielstand nur farblich angepasst",
-    "Karte ohne Kopf- und Arbeitsleiste",
-    "einzelne deutsche Sätze in der englischen Fassung",
-    "Entscheidungen/Enden von Missionen nur als Tricktext"
+    "Entscheidungen/Enden von Missionen nur als Tricktext",
+    "Titel deutscher Quellen bleiben in der englischen Fassung deutsch (Absicht)"
   ],
   "runs_2026-12-29": [
     {
@@ -187,8 +187,92 @@
       "task": "Missionen: Stand und Aufgabenstruktur",
       "result": "14.2.0",
       "main_commit": "0dbea69"
+    },
+    {
+      "pr": 30,
+      "task": "Übergabe Kurzstand",
+      "result": "nur Doku",
+      "main_commit": "a5f6ad7"
+    },
+    {
+      "pr": 35,
+      "task": "Vercel parallel zu Pages",
+      "result": "zweiter Auslieferungsweg",
+      "main_commit": "d37897e"
+    },
+    {
+      "pr": 31,
+      "task": "Basketball-Register berichtigt",
+      "result": "review",
+      "main_commit": "c427f20"
+    },
+    {
+      "pr": 36,
+      "task": "Stunt-, Waffen-, Karten-Register berichtigt",
+      "result": "review",
+      "main_commit": "ace3298"
+    },
+    {
+      "pr": 33,
+      "task": "Wirtschaft: Widersprüche",
+      "result": "App-Texte korrigiert",
+      "main_commit": "0ca792a"
+    },
+    {
+      "pr": 32,
+      "task": "Routenplaner Zufahrten, ohne Netz",
+      "result": "routing-ui in_progress",
+      "main_commit": "7585f34"
+    },
+    {
+      "pr": 34,
+      "task": "map-quality: Ortsbezug",
+      "result": "14.3.0, review",
+      "main_commit": "e833415"
+    },
+    {
+      "pr": 37,
+      "task": "Oberflächenreste: Englisch, Formulare, README",
+      "result": "open_ui bereinigt",
+      "main_commit": "4ecc39d"
+    },
+    {
+      "pr": 39,
+      "task": "Karte: Zurück-Knopf und Arbeitsleiste",
+      "result": "gemergt",
+      "main_commit": "e6fe4b7"
+    },
+    {
+      "pr": 41,
+      "task": "Start ohne Netz (Service Worker)",
+      "result": "gemergt",
+      "main_commit": "18d7c02"
+    },
+    {
+      "pr": 38,
+      "task": "Vercel-Abnahme, Zwischenstand",
+      "result": "gemergt",
+      "main_commit": "2ead5af"
+    },
+    {
+      "pr": 40,
+      "task": "Developer Catalog v2 aus den Registern",
+      "result": "gemergt",
+      "main_commit": "9ee517c"
+    },
+    {
+      "pr": 42,
+      "task": "Waffennamen: zehn Schreibfehler, Gate inventory",
+      "result": "gemergt",
+      "main_commit": "d7b19ea"
+    },
+    {
+      "pr": 44,
+      "task": "Inhaltliche Lücken, 63 Grundwaffen, Listenkorrekturen",
+      "result": "gemergt",
+      "main_commit": "5f047d8"
     }
   ],
   "stale_branches": "Gemergte Zweige liegen noch auf GitHub (u. a. claude/source-audit-2026-12-29, claude/p1-p3-register-2026-12-29, claude/zweitpruefung-register-2026-12-29, missionen-stand-struktur). Löschen ist aus der Claude-Umgebung nicht möglich; von Hand auf GitHub.",
-  "runs_note": "PR-Nummern und Merge-Commits am 29.12.2026 über die GitHub-API gelesen (PR #25–#29 gemergt)."
+  "runs_note": "PR-Nummern und Merge-Commits über die GitHub-API gelesen (PR #25–#42 und #44 gemergt, Stand 30.12.2026 01:10 UTC)."
 }
